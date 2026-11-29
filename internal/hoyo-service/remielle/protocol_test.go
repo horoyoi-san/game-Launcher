@@ -1,10 +1,23 @@
-package hoyoService
+package remielle
 
 import (
 	"encoding/binary"
 	"strings"
 	"testing"
 )
+
+func init() {
+	if ok, message := (&HoyoService{}).ConfigureDiskStats([]DiskStatConfig{
+		{ID: 11103, MainValue: 550, SubValue: 112, AllowedMainSlots: []uint32{1}},
+		{ID: 11102, MainValue: 750, SubValue: 300, AllowedMainSlots: []uint32{4, 5, 6}},
+		{ID: 12103, MainValue: 79, SubValue: 19, AllowedMainSlots: []uint32{2}},
+		{ID: 12102, MainValue: 750, SubValue: 300, AllowedMainSlots: []uint32{4, 5, 6}},
+		{ID: 13103, MainValue: 46, SubValue: 15, AllowedMainSlots: []uint32{3}},
+		{ID: 23203, SubValue: 9}, {ID: 20103, MainValue: 600, SubValue: 240, AllowedMainSlots: []uint32{4}},
+	}); !ok {
+		panic(message)
+	}
+}
 
 func TestBuildCreateWeaponPacket(t *testing.T) {
 	packet, err := buildCreateWeaponPacket(1, 14160, 60, 5, 0x12345678)

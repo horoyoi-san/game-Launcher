@@ -1,8 +1,9 @@
-package hoyoService
+package remielle
 
 import (
 	"errors"
 	"fmt"
+	"sync"
 	"time"
 
 	"sunbringer-launcher/pkg/constant"
@@ -14,35 +15,57 @@ type statDefinition struct {
 	allowedMainSlots map[uint32]bool
 }
 
-var diskStats = map[uint32]statDefinition{
-	11103: {mainValue: 550, subValue: 112, allowedMainSlots: slots(1)},
-	11102: {mainValue: 750, subValue: 300, allowedMainSlots: slots(4, 5, 6)},
-	12103: {mainValue: 79, subValue: 19, allowedMainSlots: slots(2)},
-	12102: {mainValue: 750, subValue: 300, allowedMainSlots: slots(4, 5, 6)},
-	13103: {mainValue: 46, subValue: 15, allowedMainSlots: slots(3)},
-	13102: {mainValue: 1200, subValue: 480, allowedMainSlots: slots(4, 5, 6)},
-	23203: {subValue: 9},
-	23103: {mainValue: 600, allowedMainSlots: slots(5)},
-	31402: {mainValue: 750, allowedMainSlots: slots(6)},
-	31203: {mainValue: 23, subValue: 9, allowedMainSlots: slots(4)},
-	21103: {mainValue: 1200, subValue: 480, allowedMainSlots: slots(4)},
-	20103: {mainValue: 600, subValue: 240, allowedMainSlots: slots(4)},
-	30502: {mainValue: 1500, allowedMainSlots: slots(6)},
-	12202: {mainValue: 450, allowedMainSlots: slots(6)},
-	31803: {mainValue: 750, allowedMainSlots: slots(5)},
-	31903: {mainValue: 750, allowedMainSlots: slots(5)},
-	31603: {mainValue: 750, allowedMainSlots: slots(5)},
-	31703: {mainValue: 750, allowedMainSlots: slots(5)},
-	31503: {mainValue: 750, allowedMainSlots: slots(5)},
-	32303: {mainValue: 750, allowedMainSlots: slots(5)},
+type DiskStatConfig struct {
+	ID               uint32   `json:"id"`
+	MainValue        uint32   `json:"mainValue"`
+	SubValue         uint32   `json:"subValue"`
+	AllowedMainSlots []uint32 `json:"allowedMainSlots"`
 }
 
-func slots(values ...uint32) map[uint32]bool {
-	result := make(map[uint32]bool, len(values))
-	for _, value := range values {
-		result[value] = true
+var diskStatsMu sync.RWMutex
+
+// diskStats is populated from the shared Hoyo webpage configuration at runtime.
+var diskStats map[uint32]statDefinition
+
+func (s *HoyoService) ConfigureDiskStats(config []DiskStatConfig) (bool, string) {
+	updated := make(map[uint32]statDefinition, len(config))
+	for _, item := range config {
+		if item.ID == 0 || item.MainValue == 0 && item.SubValue == 0 {
+			return false, fmt.Sprintf("invalid disk stat configuration for ID %d", item.ID)
+		}
+		if _, exists := updated[item.ID]; exists {
+			return false, fmt.Sprintf("duplicate disk stat ID %d", item.ID)
+		}
+		definition := statDefinition{mainValue: item.MainValue, subValue: item.SubValue, allowedMainSlots: make(map[uint32]bool)}
+		for _, slot := range item.AllowedMainSlots {
+			if slot < 1 || slot > 6 {
+				return false, fmt.Sprintf("disk stat %d has invalid main slot %d", item.ID, slot)
+			}
+			definition.allowedMainSlots[slot] = true
+		}
+		updated[item.ID] = definition
 	}
-	return result
+	if len(updated) == 0 {
+		return false, "disk stat configuration cannot be empty"
+	}
+	diskStatsMu.Lock()
+	diskStats = updated
+	diskStatsMu.Unlock()
+	return true, ""
+}
+
+func currentDiskStats() map[uint32]statDefinition {
+	diskStatsMu.RLock()
+	defer diskStatsMu.RUnlock()
+	stats := make(map[uint32]statDefinition, len(diskStats))
+	for id, definition := range diskStats {
+		definition.allowedMainSlots = make(map[uint32]bool, len(definition.allowedMainSlots))
+		for slot, allowed := range diskStats[id].allowedMainSlots {
+			definition.allowedMainSlots[slot] = allowed
+		}
+		stats[id] = definition
+	}
+	return stats
 }
 
 func containsID(values []uint32, target uint32) bool {
@@ -83,9 +106,6 @@ func (s *HoyoService) EquipDiskSet(
 ) (bool, string) {
 	if playerUID == 0 || avatarID == 0 {
 		return result(errors.New("player UID and character ID must be greater than zero"))
-	}
-	if !containsID(characterIDs, avatarID) {
-		return result(fmt.Errorf("unknown character ID %d", avatarID))
 	}
 	disks, err := prepareDiskLoadout(playerUID, setIDs, ranks, slots, mainStats, subStatIDs, subRolls)
 	if err != nil {
@@ -149,9 +169,6 @@ func (s *HoyoService) EquipAgentBuild(
 	if playerUID == 0 || avatarID == 0 {
 		return result(errors.New("player UID and character ID must be greater than zero"))
 	}
-	if !containsID(characterIDs, avatarID) {
-		return result(fmt.Errorf("unknown character ID %d", avatarID))
-	}
 	disks, err := prepareDiskLoadout(playerUID, setIDs, ranks, slots, mainStats, subStatIDs, subRolls)
 	if err != nil {
 		return result(err)
@@ -202,9 +219,6 @@ func (s *HoyoService) EquipWeapon(
 	if playerUID == 0 || avatarID == 0 {
 		return result(errors.New("player UID and character ID must be greater than zero"))
 	}
-	if !containsID(characterIDs, avatarID) {
-		return result(fmt.Errorf("unknown character ID %d", avatarID))
-	}
 	if _, err := buildCreateWeaponPacket(playerUID, weaponID, level, refinement, 1); err != nil {
 		return result(err)
 	}
@@ -227,9 +241,6 @@ func (s *HoyoService) UnlockCharacter(playerUID, avatarID uint32) (bool, string)
 	if playerUID == 0 {
 		return result(errors.New("player UID must be greater than zero"))
 	}
-	if !containsID(characterIDs, avatarID) {
-		return result(fmt.Errorf("unknown character ID %d", avatarID))
-	}
 
 	if err := disconnectUIDBeforeSaveEdit(playerUID, "unlocking a character"); err != nil {
 		return result(err)
@@ -248,9 +259,6 @@ func (s *HoyoService) UnlockCharacter(playerUID, avatarID uint32) (bool, string)
 func (s *HoyoService) DeleteCharacterSave(playerUID, avatarID uint32) (bool, string) {
 	if playerUID == 0 {
 		return result(errors.New("player UID must be greater than zero"))
-	}
-	if !containsID(characterIDs, avatarID) {
-		return result(fmt.Errorf("unknown character ID %d", avatarID))
 	}
 	if err := disconnectUIDBeforeSaveEdit(playerUID, "deleting a character"); err != nil {
 		return result(err)
@@ -271,9 +279,6 @@ func (s *HoyoService) DeleteCharacterSave(playerUID, avatarID uint32) (bool, str
 func (s *HoyoService) DeleteAllCharactersSave(playerUID, keepAvatarID uint32) (bool, string) {
 	if playerUID == 0 || keepAvatarID == 0 {
 		return result(errors.New("player UID and character ID to keep must be greater than zero"))
-	}
-	if !containsID(characterIDs, keepAvatarID) {
-		return result(fmt.Errorf("unknown character ID %d", keepAvatarID))
 	}
 	if err := disconnectUIDBeforeSaveEdit(playerUID, "deleting all other characters"); err != nil {
 		return result(err)
@@ -392,9 +397,6 @@ func (s *HoyoService) ModifyCharacter(
 ) (bool, string) {
 	if playerUID == 0 {
 		return result(errors.New("player UID must be greater than zero"))
-	}
-	if !containsID(characterIDs, avatarID) {
-		return result(fmt.Errorf("unknown character ID %d", avatarID))
 	}
 	if level > 60 {
 		return result(errors.New("character level must be between 1 and 60"))

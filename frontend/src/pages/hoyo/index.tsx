@@ -2,8 +2,13 @@ import { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, Copy, ExternalLink, LoaderCircle, RefreshCw, Search, ShieldCheck, Sparkles, Trash2, X } from "lucide-react";
 import { toast } from "react-toastify";
 import { FSService } from "@bindings/sunbringer-launcher/internal/fs-service";
-import { HoyoService } from "@bindings/sunbringer-launcher/internal/hoyo-service";
+import { getHoyoService } from "@/helper/hoyoControl";
+import { HoyoService as RemielleHoyoService } from "@bindings/sunbringer-launcher/internal/hoyo-service/remielle";
+import { deleteAllCharactersSave as deleteAllRemielleCharactersSave, deleteCharacterSave as deleteRemielleCharacterSave, modifyCharacter as modifyRemielleCharacter, unlockCharacter as unlockRemielleCharacter } from "@/helper/hoyoControl/remielle/characterEdit";
+import { deleteAllCharactersSave as deleteAllKafkaCharactersSave, deleteCharacterSave as deleteKafkaCharacterSave, modifyCharacter as modifyKafkaCharacter, unlockCharacter as unlockKafkaCharacter } from "@/helper/hoyoControl/kafka/characterEdit";
+import useSettingStore from "@/stores/settingStore";
 import discRecommendations from "./disc-recommendations.json";
+import catalogConfig from "./catalog-config.json";
 
 type CatalogItem = {
     id: number;
@@ -25,6 +30,125 @@ type HoyoCatalog = {
     disks: CatalogItem[];
     skinDataError?: string;
 };
+
+const CHARACTER_IMAGES: Record<number, string> = {
+    1011: "Anby Demara.webp",
+    1021: "Nekomiya Mana.webp",
+    1031: "Nicole Demara.webp",
+    1041: "Soldier 11.webp",
+    1051: "Yidhari Murphy.webp",
+    1061: "Corin Wickes.webp",
+    1071: "Caesar King.webp",
+    1081: "Billy Kid.webp",
+    1091: "Hoshimi Miyabi.webp",
+    1101: "Koleda Belobog.webp",
+    1111: "Anton Ivanov.webp",
+    1121: "Ben Bigger.webp",
+    1131: "Soukaku.webp",
+    1141: "Von Lycaon.webp",
+    1151: "Luciana de Montefio.webp",
+    1161: "Lighter.webp",
+    1171: "Burnice White.webp",
+    1181: "Grace Howard.webp",
+    1191: "Ellen Joe.webp",
+    1201: "Asaba Harumasa.webp",
+    1211: "Alexandrina Sebastiane.webp",
+    1221: "Tsukishiro Yanagi.webp",
+    1241: "Zhu Yuan.webp",
+    1251: "Qingyi.webp",
+    1261: "Jane Doe.webp",
+    1271: "Seth Lowell.webp",
+    1281: "Piper.webp",
+    1291: "Hugo Vlad.webp",
+    1301: "Orphie Magnusson & Magus.webp",
+    1311: "Astra Yao.webp",
+    1321: "Evelyn Chevalier.webp",
+    1331: "Vivian Banshee.webp",
+    1341: "Zhao.webp",
+    1351: "Pulchra Fellini.webp",
+    1361: "Trigger.webp",
+    1371: "Yixuan.webp",
+    1381: "Soldier 0 - Anby.webp",
+    1391: "Ju Fufu.webp",
+    1401: "Alice Thymefield.webp",
+    1411: "Ukinami Yuzuha.webp",
+    1421: "Pan Yinhu.webp",
+    1431: "Ye Shunguang.webp",
+    1441: "Komano Manato.webp",
+    1451: "Lucia Elowen.webp",
+    1461: "Seed.webp",
+    1471: "Banyue.webp",
+    1481: "Dialyn.webp",
+    1491: "Sunna.webp",
+    1501: "Aria.webp",
+    1511: "Nangong Yu.webp",
+    1521: "Cissia.webp",
+    1531: "Starlight - Billy.webp",
+    1541: "Promeia.webp",
+    1551: "Pyrois.webp",
+    1561: "Velina Airgid.webp",
+    1571: "Norma Hollowell.webp",
+    1581: "Remielle Dan.webp",
+    1591: "Sigrid de Lazur.webp",
+    1601: "Sunbringer.webp",
+    1611: "Claret Flint.webp",
+    1621: "Roxy Ifrita Pryce.webp",
+    1631: "Severian Lowell.webp",
+    1641: "Phoenix Reffaella.webp",
+    1651: "Kafka.webp",
+    1661: "Robin.webp",
+    1671: "Secilia.webp"
+};
+
+const WEAPON_IMAGE_OVERRIDES: Record<number, string> = {
+    13112: "Big Cylinde.webp"
+};
+
+const catalogIdSets = {
+    characters: new Set(catalogConfig.characters),
+    weapons: new Set(catalogConfig.weapons),
+    disks: new Set(catalogConfig.disks),
+};
+
+const DISK_STATS = {
+    11103: { mainValue: 550, subValue: 112, allowedMainSlots: [1] },
+    11102: { mainValue: 750, subValue: 300, allowedMainSlots: [4, 5, 6] },
+    12103: { mainValue: 79, subValue: 19, allowedMainSlots: [2] },
+    12102: { mainValue: 750, subValue: 300, allowedMainSlots: [4, 5, 6] },
+    13103: { mainValue: 46, subValue: 15, allowedMainSlots: [3] },
+    13102: { mainValue: 1200, subValue: 480, allowedMainSlots: [4, 5, 6] },
+    23203: { subValue: 9 },
+    23103: { mainValue: 600, allowedMainSlots: [5] },
+    31402: { mainValue: 750, allowedMainSlots: [6] },
+    31203: { mainValue: 23, subValue: 9, allowedMainSlots: [4] },
+    21103: { mainValue: 1200, subValue: 480, allowedMainSlots: [4] },
+    20103: { mainValue: 600, subValue: 240, allowedMainSlots: [4] },
+    30502: { mainValue: 1500, allowedMainSlots: [6] },
+    12202: { mainValue: 450, allowedMainSlots: [6] },
+    31803: { mainValue: 750, allowedMainSlots: [5] },
+    31903: { mainValue: 750, allowedMainSlots: [5] },
+    31603: { mainValue: 750, allowedMainSlots: [5] },
+    31703: { mainValue: 750, allowedMainSlots: [5] },
+    31503: { mainValue: 750, allowedMainSlots: [5] },
+    32303: { mainValue: 750, allowedMainSlots: [5] },
+};
+
+const filterWebsiteCatalog = (catalog: HoyoCatalog): HoyoCatalog => ({
+    ...catalog,
+    characters: catalog.characters.filter((item) => catalogIdSets.characters.has(item.id)).map((item) => ({
+        ...item,
+        imagePath: CHARACTER_IMAGES[item.id]
+            ? `/hoyo/characters/${CHARACTER_IMAGES[item.id]}`
+            : item.imagePath,
+    })),
+    weapons: catalog.weapons.filter((item) => catalogIdSets.weapons.has(item.id)).map((item) => ({
+        ...item,
+        imagePath: WEAPON_IMAGE_OVERRIDES[item.id]
+            ? `/hoyo/weapons/${WEAPON_IMAGE_OVERRIDES[item.id]}`
+            : item.imagePath,
+    })),
+    disks: catalog.disks.filter((item) => catalogIdSets.disks.has(item.id)),
+});
 
 type DiskConfig = {
     setId?: number;
@@ -502,6 +626,40 @@ function CatalogImagePicker({
 }
 
 export default function HoyoPage() {
+    useEffect(() => {
+        const diskStats = Object.entries(DISK_STATS).map(([id, definition]) => ({ id: Number(id), ...definition }));
+        RemielleHoyoService.ConfigureDiskStats(diskStats).then(([ok, error]) => {
+            if (!ok) toast.error(`Could not configure Drive Disc stats: ${error}`);
+        }).catch((error: unknown) => {
+            toast.error(`Could not configure Drive Disc stats: ${error instanceof Error ? error.message : String(error)}`);
+        });
+    }, []);
+    const [hoyoServer, setHoyoServer] = useState<"remielle" | "kafka">(() => {
+        const saved = localStorage.getItem("hoyoControlServerChoice");
+        if (saved === "remielle" || saved === "kafka") return saved;
+        return useSettingStore.getState().serverChoice;
+    });
+    const isKafkaServer = hoyoServer === "kafka";
+    const HoyoService = getHoyoService(hoyoServer);
+    const characterEdit = isKafkaServer
+        ? {
+            deleteCharacterSave: deleteKafkaCharacterSave,
+            deleteAllCharactersSave: deleteAllKafkaCharactersSave,
+            modifyCharacter: modifyKafkaCharacter,
+            unlockCharacter: unlockKafkaCharacter,
+        }
+        : {
+            deleteCharacterSave: deleteRemielleCharacterSave,
+            deleteAllCharactersSave: deleteAllRemielleCharactersSave,
+            modifyCharacter: modifyRemielleCharacter,
+            unlockCharacter: unlockRemielleCharacter,
+        };
+    const disconnectNotice = isKafkaServer
+        ? "Cecilia will be stopped, disconnecting every connected UID. Restart the server after the save update."
+        : "The UID will be disconnected before the save is updated.";
+    useEffect(() => {
+        localStorage.setItem("hoyoControlServerChoice", hoyoServer);
+    }, [hoyoServer]);
     const [catalog, setCatalog] = useState<HoyoCatalog | null>(null);
     const [catalogError, setCatalogError] = useState("");
     const [category, setCategory] = useState<Category>("disks");
@@ -644,7 +802,7 @@ export default function HoyoPage() {
                 setCatalogError(error);
                 return;
             }
-            setCatalog(result);
+            setCatalog(filterWebsiteCatalog(result));
         } catch (error: unknown) {
             setCatalog(null);
             setCatalogError(error instanceof Error ? error.message : String(error));
@@ -653,6 +811,8 @@ export default function HoyoPage() {
 
     useEffect(() => {
         let mounted = true;
+        setCatalog(null);
+        setCatalogError("");
         HoyoService.GetCatalog()
             .then(([result, error]) => {
                 if (!mounted) return;
@@ -660,7 +820,7 @@ export default function HoyoPage() {
                     setCatalogError(error);
                     return;
                 }
-                setCatalog(result);
+                setCatalog(filterWebsiteCatalog(result));
             })
             .catch((error: unknown) => {
                 if (mounted) setCatalogError(error instanceof Error ? error.message : String(error));
@@ -668,7 +828,7 @@ export default function HoyoPage() {
         return () => {
             mounted = false;
         };
-    }, []);
+    }, [hoyoServer]);
 
     const currentItems = useMemo(() => {
         if (!catalog) return [];
@@ -830,7 +990,7 @@ export default function HoyoPage() {
         return () => {
             mounted = false;
         };
-    }, [inventoryRefreshId, uid, validUid]);
+    }, [inventoryRefreshId, uid, validUid, hoyoServer]);
 
     useEffect(() => {
         if (!confirmationDialog) return;
@@ -851,7 +1011,7 @@ export default function HoyoPage() {
             localStorage.setItem("hoyoPlayerUid", String(uid));
             const [ok, message] = await action();
             if (!ok) {
-                toast.error(message || "The Remielle control request failed.");
+                toast.error(message || `The ${isKafkaServer ? "Kafka save edit" : "Remielle control request"} failed.`);
                 return false;
             }
             toast.success(message || successMessage);
@@ -1018,7 +1178,7 @@ export default function HoyoPage() {
                         disk.subStatRolls,
                     );
                     if (!ok) {
-                        return [false, `Added ${created}/${savedSet.disks.length} discs. Slot ${disk.slot} failed: ${message || "The Remielle control request failed."}`];
+                        return [false, `Added ${created}/${savedSet.disks.length} discs. Slot ${disk.slot} failed: ${message || `The ${isKafkaServer ? "Kafka save edit" : "Remielle control request"} failed.`}`];
                     }
                     created += 1;
                 } catch (error: unknown) {
@@ -1046,7 +1206,7 @@ export default function HoyoPage() {
             title: `Equip "${savedSet.name}"?`,
             description: `This equips ${disks.length} Drive Disc${disks.length === 1 ? "" : "s"} to ${agent.name} on UID ${uid}.`,
             details: [
-                "The UID will be disconnected before the save is updated.",
+                disconnectNotice,
                 "Existing equipped discs in the selected slots will be replaced.",
                 "Reconnect after the update completes.",
             ],
@@ -1114,7 +1274,7 @@ export default function HoyoPage() {
                     ? "The Drive Discs and W-Engine are added in one save update."
                     : "New discs are added to the account inventory.",
                 "A single .bin backup is created before the change.",
-                "The UID will be disconnected before the save is updated.",
+                disconnectNotice,
                 "Reconnect after the update completes.",
             ],
             confirmLabel: "CREATE & EQUIP BUILD",
@@ -1161,14 +1321,14 @@ export default function HoyoPage() {
             details: [
                 "Items used by another Agent will be kept.",
                 "A .bin backup is created before the change.",
-                "Remielle will disconnect this UID. This cannot be undone in-game.",
+                `${isKafkaServer ? "Cecilia will stop and disconnect every UID;" : "Remielle will disconnect this UID."} This cannot be undone in-game.`,
             ],
             confirmLabel: "DELETE FROM SAVE",
             danger: true,
             onConfirm: () => {
                 setConfirmationDialog(null);
                 void submitAndRefreshInventory(
-                    () => HoyoService.DeleteCharacterSave(uid, character.id),
+                    () => characterEdit.deleteCharacterSave(uid, character.id),
                     `${character.name} and its equipped items were removed from the game save.`,
                 );
             },
@@ -1183,14 +1343,14 @@ export default function HoyoPage() {
             details: [
                 `Gear used by ${character.name} will be kept; other Agents and their gear will be removed.`,
                 "A single .bin backup is created before the change.",
-                "Remielle will disconnect this UID. This cannot be undone in-game.",
+                `${isKafkaServer ? "Cecilia will stop and disconnect every UID;" : "Remielle will disconnect this UID."} This cannot be undone in-game.`,
             ],
             confirmLabel: "DELETE OTHER AGENTS",
             danger: true,
             onConfirm: () => {
                 setConfirmationDialog(null);
                 void submitAndRefreshInventory(
-                    () => HoyoService.DeleteAllCharactersSave(uid, character.id),
+                    () => characterEdit.deleteAllCharactersSave(uid, character.id),
                     `Deleted all other Agents. ${character.name} was kept in the game save.`,
                 );
             },
@@ -1215,7 +1375,7 @@ export default function HoyoPage() {
                     ? `It will be unequipped from ${equippedNames.join(", ")}.`
                     : "This item is currently unequipped.",
                 "A .bin backup is created before the change.",
-                "Remielle will disconnect this UID. This cannot be undone in-game.",
+                `${isKafkaServer ? "Cecilia will stop and disconnect every UID;" : "Remielle will disconnect this UID."} This cannot be undone in-game.`,
             ],
             confirmLabel: "DELETE ITEM",
             danger: true,
@@ -1253,7 +1413,7 @@ export default function HoyoPage() {
                 equippedAgentIds.size > 0
                     ? `All gear will be unequipped from ${equippedAgentIds.size} Agent(s) before removal.`
                     : "None of these items are currently equipped.",
-                "A single .bin backup is created before the change. Remielle will disconnect this UID.",
+                `A single .bin backup is created before the change. ${disconnectNotice}`,
             ],
             confirmLabel: "DELETE ALL GEAR",
             danger: true,
@@ -1428,7 +1588,7 @@ export default function HoyoPage() {
         setMindscape(0);
         setPotentialLevel(0);
         void submit(
-            () => HoyoService.ModifyCharacter(uid, selectedAgentId, 1, defaultSkills, 0, 0, 0),
+            () => characterEdit.modifyCharacter(uid, selectedAgentId, 1, defaultSkills, 0, 0, 0),
             "Agent set to default values.",
         );
     };
@@ -1466,7 +1626,7 @@ export default function HoyoPage() {
             description: `This adds a ${weapon.name} to UID ${uid}'s account save and equips it to ${agent.name}.`,
             details: [
                 "A .bin backup is created before the change.",
-                "The UID will be disconnected before the save is updated.",
+                disconnectNotice,
                 "Reconnect after the update completes.",
             ],
             confirmLabel: "ADD & EQUIP W-ENGINE",
@@ -1533,7 +1693,7 @@ export default function HoyoPage() {
         <main className="hoyo-page">
             <header className="hoyo-header">
                 <div>
-                    <div className="hoyo-eyebrow"><span /> REMIELLE CONTROL CENTER</div>
+                    <div className="hoyo-eyebrow"><span /> {isKafkaServer ? "KAFKA FILE CONTROL" : "REMIELLE CONTROL CENTER"}</div>
                     <h1>{activePage === "manage" ? "Save Manager" : "Hoyo Workshop"}</h1>
                     <p>{activePage === "manage" ? "Review and remove characters and gear in the selected UID's game save." : "Build Drive Disc loadouts, equip Agents, tune characters, and add W-Engines."}</p>
                 </div>
@@ -1550,9 +1710,31 @@ export default function HoyoPage() {
                 </label>
             </header>
 
+            <div className="hoyo-server-target" role="group" aria-label="Choose Hoyo Control server">
+                <span>ADD / EDIT IN</span>
+                <button
+                    type="button"
+                    className={hoyoServer === "remielle" ? "is-active" : ""}
+                    aria-pressed={hoyoServer === "remielle"}
+                    onClick={() => setHoyoServer("remielle")}
+                >
+                    Remielle server
+                </button>
+                <button
+                    type="button"
+                    className={hoyoServer === "kafka" ? "is-active" : ""}
+                    aria-pressed={hoyoServer === "kafka"}
+                    onClick={() => setHoyoServer("kafka")}
+                >
+                    Kafka server
+                </button>
+            </div>
+
             <div className="hoyo-notice">
                 <ShieldCheck size={17} />
-                <span>Live controls use <strong>127.0.0.1:15810</strong> and require an online UID. Adding W-Engines or equipping saved gear updates the account save, creates a backup, and disconnects that UID if Remielle is running.</span>
+                <span>{isKafkaServer
+                    ? <>Kafka Control edits <strong>server/kafka/cecilia-storage/players/&lt;UID&gt;.bin</strong> using Cecilia&apos;s print/pack tools. Cecilia has no per-UID kick control, so disconnect the game client before editing. The server stays running, and a backup is created.</>
+                    : <>Live controls use <strong>127.0.0.1:15810</strong> and require an online UID. Adding W-Engines or equipping saved gear updates the account save, creates a backup, and disconnects that UID if Remielle is running.</>}</span>
             </div>
             <p className="hoyo-artwork-note">Artwork is loaded from local files in <code>frontend/public/hoyo/</code>; see that folder for the expected image names.</p>
 
@@ -2208,14 +2390,14 @@ export default function HoyoPage() {
                                             description: `This adds the selected Agent to UID ${uid}'s account save.`,
                                             details: [
                                                 "A .bin backup is created before the change.",
-                                                "The UID will be disconnected before the save is updated.",
+                                                disconnectNotice,
                                                 "Reconnect after the update completes.",
                                             ],
                                             confirmLabel: "UNLOCK AGENT",
                                             onConfirm: () => {
                                                 setConfirmationDialog(null);
                                                 void submitAndRefreshInventory(
-                                                    () => HoyoService.UnlockCharacter(uid, selectedCharacter.id),
+                                                    () => characterEdit.unlockCharacter(uid, selectedCharacter.id),
                                                     "Agent unlocked. Reconnect your UID to use it.",
                                                 );
                                             },
@@ -2225,14 +2407,14 @@ export default function HoyoPage() {
                                     {isSubmitting ? "Unlocking…" : "Unlock selected Agent"}
                                 </button>
                                 <div className="hoyo-rank-note">
-                                    If Remielle is running, this disconnects the selected UID before updating its save. A backup is created automatically.
+                                    {isKafkaServer ? "Disconnect the game client before editing. Cecilia stays running; a backup is created automatically." : "If Remielle is running, this disconnects the selected UID before updating its save. A backup is created automatically."}
                                 </div>
                                 <button
                                     type="button"
                                     className="hoyo-button hoyo-button--primary hoyo-button--full"
                                     disabled={isSubmitting || !selectedAgentId}
                                     onClick={() => void submit(
-                                        () => HoyoService.ModifyCharacter(uid, selectedAgentId!, agentLevel, skillLevels, mindscape, potentialLevel, avatarSkinID),
+                                        () => characterEdit.modifyCharacter(uid, selectedAgentId!, agentLevel, skillLevels, mindscape, potentialLevel, avatarSkinID),
                                         "Agent updated.",
                                     )}
                                 >

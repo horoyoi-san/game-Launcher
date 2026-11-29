@@ -1,4 +1,4 @@
-package hoyoService
+package remielle
 
 import (
 	"encoding/json"
@@ -51,115 +51,6 @@ type HoyoCatalog struct {
 }
 
 var avatarSkinEntryPattern = regexp.MustCompile(`\{\s*\.id\s*=\s*(\d+)\s*,\s*\.avatar_id\s*=\s*(\d+)\s*\}`)
-
-var characterIDs = []uint32{
-	1401, 1011, 1111, 1501, 1311, 1471, 1121, 1081,
-	1171, 1071, 1521, 1611, 1061, 1481, 1191, 1321,
-	1181, 1201, 1291, 1261, 1391, 1101, 1161, 1451,
-	1151, 1141, 1441, 1091, 1511, 1021, 1031, 1571,
-	1301, 1421, 1641, 1281, 1541, 1351, 1551, 1251,
-	1581, 1211, 1661, 1621, 1461, 1271, 1631, 1591,
-	1381, 1041, 1131, 1531, 1601, 1491, 1361, 1561,
-	1331, 1221, 1431, 1051, 1371, 1411, 1341, 1241,
-	1651, 1671,
-}
-
-var characterImageFiles = map[uint32]string{
-	1401: "Alice Thymefield.webp",
-	1011: "Anby Demara.webp",
-	1111: "Anton Ivanov.webp",
-	1501: "Aria.webp",
-	1311: "Astra Yao.webp",
-	1471: "Banyue.webp",
-	1121: "Ben Bigger.webp",
-	1081: "Billy Kid.webp",
-	1171: "Burnice White.webp",
-	1071: "Caesar King.webp",
-	1521: "Cissia.webp",
-	1611: "Claret Flint.webp",
-	1061: "Corin Wickes.webp",
-	1481: "Dialyn.webp",
-	1191: "Ellen Joe.webp",
-	1321: "Evelyn Chevalier.webp",
-	1181: "Grace Howard.webp",
-	1201: "Asaba Harumasa.webp",
-	1291: "Hugo Vlad.webp",
-	1261: "Jane Doe.webp",
-	1391: "Ju Fufu.webp",
-	1101: "Koleda Belobog.webp",
-	1161: "Lighter.webp",
-	1451: "Lucia Elowen.webp",
-	1151: "Luciana de Montefio.webp",
-	1141: "Von Lycaon.webp",
-	1441: "Komano Manato.webp",
-	1091: "Hoshimi Miyabi.webp",
-	1511: "Nangong Yu.webp",
-	1021: "Nekomiya Mana.webp",
-	1031: "Nicole Demara.webp",
-	1571: "Norma Hollowell.webp",
-	1301: "Orphie Magnusson & Magus.webp",
-	1421: "Pan Yinhu.webp",
-	1641: "Phoenix Reffaella.webp",
-	1281: "Piper.webp",
-	1541: "Promeia.webp",
-	1351: "Pulchra Fellini.webp",
-	1551: "Pyrois.webp",
-	1251: "Qingyi.webp",
-	1581: "Remielle Dan.webp",
-	1211: "Alexandrina Sebastiane.webp",
-	1661: "Robin.webp",
-	1621: "Roxy Ifrita Pryce.webp",
-	1461: "Seed.webp",
-	1271: "Seth Lowell.webp",
-	1631: "Severian Lowell.webp",
-	1591: "Sigrid de Lazur.webp",
-	1381: "Soldier 0 - Anby.webp",
-	1041: "Soldier 11.webp",
-	1131: "Soukaku.webp",
-	1531: "Starlight - Billy.webp",
-	1601: "Sunbringer.webp",
-	1491: "Sunna.webp",
-	1361: "Trigger.webp",
-	1561: "Velina Airgid.webp",
-	1331: "Vivian Banshee.webp",
-	1221: "Tsukishiro Yanagi.webp",
-	1431: "Ye Shunguang.webp",
-	1051: "Yidhari Murphy.webp",
-	1371: "Yixuan.webp",
-	1411: "Ukinami Yuzuha.webp",
-	1341: "Zhao.webp",
-	1241: "Zhu Yuan.webp",
-	1651: "Kafka.webp",
-	1671: "Secilia.webp",
-}
-
-var weaponIDs = []uint32{
-	12015, 12013, 12014, 12002, 12003, 12001, 12016, 12010,
-	12011, 12012, 12004, 12005, 12006, 12008, 12009, 12007,
-	14150, 13113, 14130, 13112, 14116, 13021, 13018, 13135,
-	13010, 13022, 14001, 13017, 13019, 14157, 14143, 14146,
-	14162, 14161, 14119, 13101, 14145, 13111, 13009, 14131,
-	14117, 14133, 14154, 14118, 13013, 13144, 14109, 14134,
-	14132, 14110, 13106, 14125, 14163, 14156, 13115, 14159,
-	14105, 13015, 14141, 14129, 14151, 14158, 13007, 13127,
-	14164, 14140, 13006, 13012, 14137, 13014, 13003, 13016,
-	14124, 14139, 13128, 14166, 14152, 14138, 14126, 14003,
-	13002, 14155, 14160, 14136, 13011, 13004, 13108, 14153,
-	13005, 14102, 13001, 14104, 14114, 13020, 13103, 14149,
-	14122, 13142, 14107, 14002, 14121, 13008, 14147, 14148,
-	14120, 14165, 14167, 13024,
-}
-
-var weaponImageFileOverrides = map[uint32]string{
-	13112: "Big Cylinde.webp",
-}
-
-var diskSetIDs = []uint32{
-	34300, 34400, 32800, 32700, 33700, 31800, 32300, 33300,
-	32600, 34100, 31300, 31400, 32200, 33200, 33400, 33800,
-	33000, 32500, 31900, 31100, 32900, 33600, 31200, 31500,
-	31600, 34000, 34200, 32400, 33500, 31000, 33900, 33100,
-}
 
 type remoteIcon struct {
 	Icon      string   `json:"icon"`
@@ -320,37 +211,44 @@ func loadCatalogFrom(dataURL string) (HoyoCatalog, error) {
 		}
 	}
 
-	catalog := HoyoCatalog{
-		Characters: make([]CatalogItem, 0, len(characterIDs)),
-		Weapons:    make([]CatalogItem, 0, len(weaponIDs)),
-		Disks:      make([]CatalogItem, 0, len(diskSetIDs)),
-	}
-
-	for _, id := range characterIDs {
-		record := characters[fmt.Sprint(id)]
+	catalog := HoyoCatalog{Characters: make([]CatalogItem, 0, len(characters)), Weapons: make([]CatalogItem, 0, len(weapons)), Disks: make([]CatalogItem, 0, len(disks))}
+	for rawID, record := range characters {
+		id64, err := strconv.ParseUint(rawID, 10, 32)
+		if err != nil || id64 == 0 {
+			continue
+		}
+		id := uint32(id64)
 		item, err := newCatalogItem(id, record.Name, record.Icon)
 		if err != nil {
 			return HoyoCatalog{}, fmt.Errorf("character %d: %w", id, err)
 		}
-		item.ImagePath = characterImagePath(id)
+
 		item.Rank = record.Rank
 		item.Specialty = record.Specialty
 		item.Element = record.Element
 		item.PotentialIDs = append([]uint32(nil), record.Potential...)
 		catalog.Characters = append(catalog.Characters, item)
 	}
-	for _, id := range weaponIDs {
-		record := weapons[fmt.Sprint(id)]
+	for rawID, record := range weapons {
+		id64, err := strconv.ParseUint(rawID, 10, 32)
+		if err != nil || id64 == 0 {
+			continue
+		}
+		id := uint32(id64)
 		item, err := newCatalogItem(id, record.Name, record.Icon)
 		if err != nil {
 			return HoyoCatalog{}, fmt.Errorf("weapon %d: %w", id, err)
 		}
-		item.ImagePath = weaponLocalImagePath(id, record.Name, item.ImagePath)
+		item.ImagePath = weaponLocalImagePath(record.Name, item.ImagePath)
 		item.Rank = record.Rank
 		catalog.Weapons = append(catalog.Weapons, item)
 	}
-	for _, id := range diskSetIDs {
-		record := disks[fmt.Sprint(id)]
+	for rawID, record := range disks {
+		id64, err := strconv.ParseUint(rawID, 10, 32)
+		if err != nil || id64 == 0 {
+			continue
+		}
+		id := uint32(id64)
 		item, err := newCatalogItem(id, record.Name.Name, record.Icon)
 		if err != nil {
 			return HoyoCatalog{}, fmt.Errorf("disk set %d: %w", id, err)
@@ -359,7 +257,6 @@ func loadCatalogFrom(dataURL string) (HoyoCatalog, error) {
 		item.FourPieceEffect = cleanEquipmentDescription(record.Name.Desc4)
 		catalog.Disks = append(catalog.Disks, item)
 	}
-
 	sort.Slice(catalog.Characters, func(i, j int) bool {
 		return catalog.Characters[i].Name < catalog.Characters[j].Name
 	})
@@ -450,32 +347,15 @@ func catalogImagePath(icon string) (string, string, error) {
 	return filename, "/hoyo/" + category + "/" + filename + ".webp", nil
 }
 
-func characterImagePath(id uint32) string {
-	filename, ok := characterImageFiles[id]
-	if !ok {
-		return ""
+func weaponLocalImagePath(name, fallbackPath string) string {
+	filename := strings.TrimSpace(strings.ReplaceAll(name, "'", ""))
+	if filename == "" || filename == "." || filename == ".." || strings.HasPrefix(filename, "Item_") {
+		return fallbackPath
 	}
-	return "/hoyo/characters/" + filename
-}
-
-func weaponLocalImagePath(id uint32, name, fallbackPath string) string {
-	filename, ok := weaponImageFileOverrides[id]
-	if !ok {
-		filename = strings.TrimSpace(strings.ReplaceAll(name, "'", ""))
-		if filename == "" || filename == "." || filename == ".." || strings.HasPrefix(filename, "Item_") {
+	for _, character := range filename {
+		if !(character >= 'a' && character <= 'z') && !(character >= 'A' && character <= 'Z') && !(character >= '0' && character <= '9') && character != ' ' && character != '_' && character != '-' && character != '.' && character != '&' && character != '[' && character != ']' && character != '(' && character != ')' {
 			return fallbackPath
 		}
-		for _, character := range filename {
-			if !(character >= 'a' && character <= 'z') &&
-				!(character >= 'A' && character <= 'Z') &&
-				!(character >= '0' && character <= '9') &&
-				character != ' ' && character != '_' && character != '-' &&
-				character != '.' && character != '&' && character != '[' &&
-				character != ']' && character != '(' && character != ')' {
-				return fallbackPath
-			}
-		}
-		filename += ".webp"
 	}
-	return "/hoyo/weapons/" + filename
+	return "/hoyo/weapons/" + filename + ".webp"
 }

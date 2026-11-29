@@ -11,6 +11,14 @@ import { Call as $Call, CancellablePromise as $CancellablePromise, Create as $Cr
 import * as $models from "./models.js";
 
 /**
+ * @param {$models.DiskStatConfig[]} config
+ * @returns {$CancellablePromise<[boolean, string]>}
+ */
+export function ConfigureDiskStats(config) {
+    return $Call.ByID(2193816517, config);
+}
+
+/**
  * @param {number} playerUID
  * @param {number} setID
  * @param {number} rank
@@ -21,7 +29,7 @@ import * as $models from "./models.js";
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function CreateDisk(playerUID, setID, rank, slot, mainStat, subStatIDs, subRolls) {
-    return $Call.ByID(1907467150, playerUID, setID, rank, slot, mainStat, subStatIDs, subRolls);
+    return $Call.ByID(3440249320, playerUID, setID, rank, slot, mainStat, subStatIDs, subRolls);
 }
 
 /**
@@ -32,7 +40,7 @@ export function CreateDisk(playerUID, setID, rank, slot, mainStat, subStatIDs, s
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function CreateWeapon(playerUID, weaponID, level, refinement) {
-    return $Call.ByID(156298687, playerUID, weaponID, level, refinement);
+    return $Call.ByID(20856269, playerUID, weaponID, level, refinement);
 }
 
 /**
@@ -41,7 +49,7 @@ export function CreateWeapon(playerUID, weaponID, level, refinement) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function DeleteAllCharactersSave(playerUID, keepAvatarID) {
-    return $Call.ByID(3498848442, playerUID, keepAvatarID);
+    return $Call.ByID(106336412, playerUID, keepAvatarID);
 }
 
 /**
@@ -49,7 +57,7 @@ export function DeleteAllCharactersSave(playerUID, keepAvatarID) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function DeleteAllInventoryItems(playerUID) {
-    return $Call.ByID(414744811, playerUID);
+    return $Call.ByID(4198437825, playerUID);
 }
 
 /**
@@ -58,7 +66,7 @@ export function DeleteAllInventoryItems(playerUID) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function DeleteCharacterSave(playerUID, avatarID) {
-    return $Call.ByID(3100998182, playerUID, avatarID);
+    return $Call.ByID(3120204148, playerUID, avatarID);
 }
 
 /**
@@ -68,7 +76,7 @@ export function DeleteCharacterSave(playerUID, avatarID) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function DeleteInventoryItem(playerUID, itemType, itemUID) {
-    return $Call.ByID(1811707391, playerUID, itemType, itemUID);
+    return $Call.ByID(475826553, playerUID, itemType, itemUID);
 }
 
 /**
@@ -86,7 +94,7 @@ export function DeleteInventoryItem(playerUID, itemType, itemUID) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function EquipAgentBuild(playerUID, avatarID, setIDs, ranks, slots, mainStats, subStatIDs, subRolls, weaponID, level, refinement) {
-    return $Call.ByID(1176059890, playerUID, avatarID, setIDs, ranks, slots, mainStats, subStatIDs, subRolls, weaponID, level, refinement);
+    return $Call.ByID(4281281004, playerUID, avatarID, setIDs, ranks, slots, mainStats, subStatIDs, subRolls, weaponID, level, refinement);
 }
 
 /**
@@ -101,7 +109,7 @@ export function EquipAgentBuild(playerUID, avatarID, setIDs, ranks, slots, mainS
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function EquipDiskSet(playerUID, avatarID, setIDs, ranks, slots, mainStats, subStatIDs, subRolls) {
-    return $Call.ByID(346418600, playerUID, avatarID, setIDs, ranks, slots, mainStats, subStatIDs, subRolls);
+    return $Call.ByID(150410702, playerUID, avatarID, setIDs, ranks, slots, mainStats, subStatIDs, subRolls);
 }
 
 /**
@@ -113,14 +121,14 @@ export function EquipDiskSet(playerUID, avatarID, setIDs, ranks, slots, mainStat
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function EquipWeapon(playerUID, avatarID, weaponID, level, refinement) {
-    return $Call.ByID(3948624205, playerUID, avatarID, weaponID, level, refinement);
+    return $Call.ByID(2074006279, playerUID, avatarID, weaponID, level, refinement);
 }
 
 /**
  * @returns {$CancellablePromise<[$models.HoyoCatalog, string]>}
  */
 export function GetCatalog() {
-    return $Call.ByID(2264354252).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(1701226302).then(/** @type {($result: any) => any} */(($result) => {
         $result[0] = $$createType0($result[0]);
         return $result;
     }));
@@ -131,7 +139,7 @@ export function GetCatalog() {
  * @returns {$CancellablePromise<[$models.SaveInventory, string]>}
  */
 export function GetSaveInventory(playerUID) {
-    return $Call.ByID(113584064, playerUID).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(1366990714, playerUID).then(/** @type {($result: any) => any} */(($result) => {
         $result[0] = $$createType1($result[0]);
         return $result;
     }));
@@ -148,7 +156,7 @@ export function GetSaveInventory(playerUID) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function ModifyCharacter(playerUID, avatarID, level, skillLevels, mindscape, potentialLevel, skinID) {
-    return $Call.ByID(1635537928, playerUID, avatarID, level, skillLevels, mindscape, potentialLevel, skinID);
+    return $Call.ByID(423404710, playerUID, avatarID, level, skillLevels, mindscape, potentialLevel, skinID);
 }
 
 /**
@@ -157,7 +165,7 @@ export function ModifyCharacter(playerUID, avatarID, level, skillLevels, mindsca
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function UnlockCharacter(playerUID, avatarID) {
-    return $Call.ByID(1516243702, playerUID, avatarID);
+    return $Call.ByID(1000489908, playerUID, avatarID);
 }
 
 // Private type creation functions

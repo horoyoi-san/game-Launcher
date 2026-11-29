@@ -1,4 +1,4 @@
-package hoyoService
+package remielle
 
 import (
 	"encoding/binary"
@@ -67,9 +67,6 @@ func updateWeaponSave(
 	if playerUID == 0 {
 		return "", 0, errors.New("player UID must be greater than zero")
 	}
-	if avatarID != 0 && !containsID(characterIDs, avatarID) {
-		return "", 0, fmt.Errorf("unknown character ID %d", avatarID)
-	}
 	packet, err := buildCreateWeaponPacket(playerUID, weaponID, level, refinement, 1)
 	if err != nil {
 		return "", 0, err
@@ -113,9 +110,6 @@ func equipAgentBuildSave(
 ) (string, uint32, error) {
 	if playerUID == 0 || avatarID == 0 {
 		return "", 0, errors.New("player UID and character ID must be greater than zero")
-	}
-	if !containsID(characterIDs, avatarID) {
-		return "", 0, fmt.Errorf("unknown character ID %d", avatarID)
 	}
 	if len(disks) == 0 || len(disks) > 6 {
 		return "", 0, errors.New("a Drive Disc loadout must contain between 1 and 6 discs")

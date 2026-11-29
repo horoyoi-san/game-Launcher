@@ -74,6 +74,9 @@ func (g *GitService) BuildKafkaServer() (bool, string) {
 	if err != nil {
 		return false, fmt.Sprintf("build Kafka with Zig 0.17.1: %v\n%s", err, strings.TrimSpace(string(output)))
 	}
+	if !regularFileExists(filepath.Join(constant.KafkaStorageDir, "zig-out", "bin", "cecilia.exe")) {
+		return false, fmt.Sprintf("Kafka build completed without producing %s", filepath.Join(constant.KafkaStorageDir, "zig-out", "bin", "cecilia.exe"))
+	}
 	return true, ""
 }
 

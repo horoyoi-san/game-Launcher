@@ -1,4 +1,4 @@
-package hoyoService
+package remielle
 
 import (
 	"errors"

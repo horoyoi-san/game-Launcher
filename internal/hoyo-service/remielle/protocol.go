@@ -1,4 +1,4 @@
-package hoyoService
+package remielle
 
 import (
 	"crypto/rand"
@@ -53,9 +53,6 @@ func randomUserdata() (uint32, error) {
 }
 
 func buildCreateWeaponPacket(playerUID, weaponID, level, refinement uint32, userdata uint32) ([]byte, error) {
-	if !containsID(weaponIDs, weaponID) {
-		return nil, fmt.Errorf("unknown weapon ID %d", weaponID)
-	}
 	if playerUID == 0 {
 		return nil, errors.New("player UID must be greater than zero")
 	}
@@ -93,11 +90,9 @@ func buildCreateDiskPacket(
 	subStatIDs, subRolls []uint32,
 	userdata uint32,
 ) ([]byte, error) {
+	stats := currentDiskStats()
 	if playerUID == 0 {
 		return nil, errors.New("player UID must be greater than zero")
-	}
-	if !containsID(diskSetIDs, setID) {
-		return nil, fmt.Errorf("unknown disk set ID %d", setID)
 	}
 	if rank < 2 || rank > 4 {
 		return nil, errors.New("disk rank must be between 2 and 4")
@@ -109,7 +104,7 @@ func buildCreateDiskPacket(
 		return nil, errors.New("exactly four disk substats and roll counts are required")
 	}
 
-	main, ok := diskStats[mainStat]
+	main, ok := stats[mainStat]
 	if !ok || !main.allowedMainSlots[slot] {
 		return nil, fmt.Errorf("main stat %d is not available in disk slot %d", mainStat, slot)
 	}
@@ -117,7 +112,7 @@ func buildCreateDiskPacket(
 	usedStats := map[uint32]bool{mainStat: true}
 	var subs [4]diskProperty
 	for i, statID := range subStatIDs {
-		definition, exists := diskStats[statID]
+		definition, exists := stats[statID]
 		if !exists || definition.subValue == 0 {
 			return nil, fmt.Errorf("stat %d cannot be used as a disk substat", statID)
 		}
@@ -142,7 +137,7 @@ func buildCreateDiskPacket(
 	mainEncoded := mainStat | mainValue<<16
 	binary.LittleEndian.PutUint32(packet[16:20], mainEncoded)
 	for i, property := range subs {
-		definition := diskStats[property.statID]
+		definition := stats[property.statID]
 		addValue := property.rolls + 1
 		encoded := property.statID | uint32(definition.subValue)<<16 | addValue<<28
 		binary.LittleEndian.PutUint32(packet[20+i*4:24+i*4], encoded)
@@ -156,9 +151,6 @@ func buildCreateDiskPacket(
 func buildModAvatarPacket(playerUID, avatarID uint32, field uint8, value uint64, userdata uint32) ([]byte, error) {
 	if playerUID == 0 {
 		return nil, errors.New("player UID must be greater than zero")
-	}
-	if !containsID(characterIDs, avatarID) {
-		return nil, fmt.Errorf("unknown character ID %d", avatarID)
 	}
 
 	packet := newControlHeader(modAvatarMetaTag, userdata)

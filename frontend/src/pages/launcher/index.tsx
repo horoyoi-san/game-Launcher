@@ -426,7 +426,9 @@ export default function LauncherPage() {
 
     const {
         isOpenDownloadDataModal,
-        setIsOpenDownloadDataModal
+        setIsOpenDownloadDataModal,
+        isOpenPrepareServerModal,
+        setIsOpenPrepareServerModal
     } = useModalStore()
 
     const {
@@ -563,7 +565,9 @@ export default function LauncherPage() {
             })
             setServerReady(serverData.isExists && !serverData.isUpdate)
             const patchIsInstalled = !restoredGameDir || await CheckPatchInstalled(restoredGameDir, patchInstalledGameDir)
-            if (!serverData.isExists || serverData.isUpdate || !patchIsInstalled) {
+            if (!serverData.isExists || serverData.isUpdate) {
+                setIsOpenPrepareServerModal(true)
+            } else if (!patchIsInstalled) {
                 setIsOpenDownloadDataModal(true)
             }
         }
@@ -660,7 +664,7 @@ export default function LauncherPage() {
 
             setServerReady(serverData.isExists && !serverData.isUpdate)
             if (!serverData.isExists || serverData.isUpdate) {
-                setIsOpenDownloadDataModal(true)
+                setIsOpenPrepareServerModal(true)
                 return
             }
 
@@ -696,33 +700,44 @@ export default function LauncherPage() {
     }
 
 
-    const handlerUpdateData = async () => {
+    const handlerPrepareServer = async () => {
         if (isDownloading) return
-        setIsOpenDownloadDataModal(false)
+        setIsOpenPrepareServerModal(false)
         setIsDownloading(true)
-        const nextUpdateData = { ...updateData }
         try {
-            if (!updateData.server.isExists || updateData.server.isUpdate) {
-                const serverOk = await UpdateServer(serverChoice)
-                if (!serverOk) return
-                nextUpdateData.server = {
+            const serverOk = await UpdateServer(serverChoice)
+            if (!serverOk) return
+            setUpdateData({
+                ...updateData,
+                server: {
                     isUpdate: false,
                     isExists: true,
                     version: serverChoice === "kafka" ? "kafka-latest" : "remielle-0.1.x"
                 }
-                setServerReady(true)
+            })
+            setServerReady(true)
+            if (gameDir && !(await CheckPatchInstalled(gameDir, patchInstalledGameDir))) {
+                setIsOpenDownloadDataModal(true)
             }
-
-            if (gameDir) {
-                if (!(await CheckPatchInstalled(gameDir, patchInstalledGameDir))) {
-                    if (!(await UpdatePatch(gameDir))) return
-                }
-            }
-
-            setIsOpenDownloadDataModal(false)
-            setUpdateData(nextUpdateData)
         } catch (error: unknown) {
-            toast.error(`Could not prepare NAP: ${error instanceof Error ? error.message : String(error)}`)
+            toast.error(`Could not prepare ${serverChoice === "kafka" ? "Kafka" : "Remielle"} server: ${error instanceof Error ? error.message : String(error)}`)
+        } finally {
+            setDownloadType("")
+            useLauncherStore.getState().setDownloadProgressIndeterminate(false)
+            setIsDownloading(false)
+        }
+    }
+
+    const handlerUpdatePatch = async () => {
+        if (isDownloading) return
+        setIsOpenDownloadDataModal(false)
+        setIsDownloading(true)
+        try {
+            if (!(await CheckPatchInstalled(gameDir, patchInstalledGameDir))) {
+                if (!(await UpdatePatch(gameDir))) return
+            }
+        } catch (error: unknown) {
+            toast.error(`Could not update NAP patch: ${error instanceof Error ? error.message : String(error)}`)
         } finally {
             setDownloadType("")
             useLauncherStore.getState().setDownloadProgressIndeterminate(false)
@@ -736,11 +751,12 @@ export default function LauncherPage() {
         const handleEscKey = (event: KeyboardEvent) => {
             if (event.key === 'Escape') {
                 setIsOpenDownloadDataModal(false);
+                setIsOpenPrepareServerModal(false);
             }
         };
         window.addEventListener('keydown', handleEscKey);
         return () => window.removeEventListener('keydown', handleEscKey);
-    }, [isOpenDownloadDataModal]);
+    }, [isOpenDownloadDataModal, isOpenPrepareServerModal]);
 
 
     return (
@@ -1235,20 +1251,33 @@ export default function LauncherPage() {
                 </div>
             )}
             <UpdateModal
+                isOpen={isOpenPrepareServerModal}
+                onClose={() => setIsOpenPrepareServerModal(false)}
+                title={`Prepare ${serverChoice === "kafka" ? "Kafka" : "Remielle"} server`}
+                message={`The ${serverChoice === "kafka" ? "Kafka" : "Remielle"} server source or required Zig compiler is missing or needs an update. Download and build the server to continue.`}
+                buttons={[
+                    {
+                        text: "Install / update server",
+                        onClick: handlerPrepareServer,
+                        variant: "primary",
+                        disabled: isDownloading
+                    }
+                ]}
+            />
+
+            <UpdateModal
                 isOpen={isOpenDownloadDataModal}
                 onClose={() => setIsOpenDownloadDataModal(false)}
-                title="Prepare NAP"
+                title={`Update ${patchChoice === "kafka" ? "Kafka" : "Sunbringer"} patch`}
                 message={
-                    !updateData.server.isExists
-                        ? `The ${serverChoice === "kafka" ? "Kafka" : "Remielle"} server source or Zig compiler is missing. Download and build it to continue.`
-                        : gameDir
-                            ? `The selected ${patchChoice === "kafka" ? "Kafka" : "Sunbringer"} patch must be installed in the chosen game folder. The launcher checks the release manifest, verifies both files, and backs up files it replaces.`
-                            : `Select the game file and folder before installing the ${patchChoice === "kafka" ? "Kafka" : "Sunbringer"} patch.`
+                    gameDir
+                        ? `The ${patchChoice === "kafka" ? "Kafka" : "Sunbringer"} patch is missing or out of date in the selected game folder. The launcher will verify the release files before installing them.`
+                        : `Select the game file and folder before installing the ${patchChoice === "kafka" ? "Kafka" : "Sunbringer"} patch.`
                 }
                 buttons={[
                     {
                         text: "Install / update patch",
-                        onClick: handlerUpdateData,
+                        onClick: handlerUpdatePatch,
                         variant: "primary",
                         disabled: isDownloading
                     }

@@ -13,7 +13,8 @@ import (
 	diffService "sunbringer-launcher/internal/diff-service"
 	fsService "sunbringer-launcher/internal/fs-service"
 	gitService "sunbringer-launcher/internal/git-service"
-	hoyoService "sunbringer-launcher/internal/hoyo-service"
+	kafkaHoyoService "sunbringer-launcher/internal/hoyo-service/kafka"
+	remielleHoyoService "sunbringer-launcher/internal/hoyo-service/remielle"
 	languageService "sunbringer-launcher/internal/language-service"
 	"sunbringer-launcher/pkg/constant"
 
@@ -114,7 +115,8 @@ func main() {
 			application.NewService(&gitService.GitService{}),
 			application.NewService(&diffService.DiffService{}),
 			application.NewService(&appService.AppService{}),
-			application.NewService(&hoyoService.HoyoService{}),
+			application.NewService(&remielleHoyoService.HoyoService{}),
+			application.NewService(&kafkaHoyoService.HoyoService{}),
 		},
 		Assets: application.AssetOptions{
 			Handler: application.AssetFileServerFS(assets),

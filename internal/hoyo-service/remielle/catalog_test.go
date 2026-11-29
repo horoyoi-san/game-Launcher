@@ -1,4 +1,4 @@
-package hoyoService
+package remielle
 
 import (
 	"encoding/json"
@@ -120,43 +120,20 @@ func TestLatestNanokaDataURL(t *testing.T) {
 	}
 }
 
-func TestCharacterImagePathUsesLocalFilenames(t *testing.T) {
-	seen := make(map[string]bool, len(characterImageFiles))
-	for _, id := range characterIDs {
-		filename, ok := characterImageFiles[id]
-		if !ok {
-			t.Errorf("character %d has no local image mapping", id)
-			continue
-		}
-		if seen[filename] {
-			t.Errorf("local character image %q is mapped more than once", filename)
-		}
-		seen[filename] = true
-		if got, want := characterImagePath(id), "/hoyo/characters/"+filename; got != want {
-			t.Errorf("characterImagePath(%d) = %q, want %q", id, got, want)
-		}
-	}
-	if got := characterImagePath(0); got != "" {
-		t.Errorf("characterImagePath(0) = %q, want empty for an unmapped character", got)
-	}
-}
-
 func TestWeaponLocalImagePath(t *testing.T) {
 	tests := []struct {
-		id           uint32
 		name         string
 		fallbackPath string
 		want         string
 	}{
-		{14150, "Angel in the Shell", "/hoyo/weapons/Weapon_S_1501.webp", "/hoyo/weapons/Angel in the Shell.webp"},
-		{14159, "Knight's Extolment", "/hoyo/weapons/Weapon_S_1591.webp", "/hoyo/weapons/Knights Extolment.webp"},
-		{13112, "Big Cylinder", "/hoyo/weapons/Weapon_A_1121.webp", "/hoyo/weapons/Big Cylinde.webp"},
-		{14160, "Item_Weapon_S_1601_Name", "/hoyo/weapons/Weapon_S_1601.webp", "/hoyo/weapons/Weapon_S_1601.webp"},
-		{99999, "../unsafe", "/hoyo/weapons/Weapon_S_Common_01.webp", "/hoyo/weapons/Weapon_S_Common_01.webp"},
+		{"Angel in the Shell", "/hoyo/weapons/Weapon_S_1501.webp", "/hoyo/weapons/Angel in the Shell.webp"},
+		{"Knight's Extolment", "/hoyo/weapons/Weapon_S_1591.webp", "/hoyo/weapons/Knights Extolment.webp"},
+		{"Item_Weapon_S_1601_Name", "/hoyo/weapons/Weapon_S_1601.webp", "/hoyo/weapons/Weapon_S_1601.webp"},
+		{"../unsafe", "/hoyo/weapons/Weapon_S_Common_01.webp", "/hoyo/weapons/Weapon_S_Common_01.webp"},
 	}
 	for _, test := range tests {
-		if got := weaponLocalImagePath(test.id, test.name, test.fallbackPath); got != test.want {
-			t.Errorf("weaponLocalImagePath(%d, %q) = %q, want %q", test.id, test.name, got, test.want)
+		if got := weaponLocalImagePath(test.name, test.fallbackPath); got != test.want {
+			t.Errorf("weaponLocalImagePath(%q) = %q, want %q", test.name, got, test.want)
 		}
 	}
 
@@ -176,6 +153,9 @@ func TestCatalogImagePathRejectsUnsafePaths(t *testing.T) {
 }
 
 func TestLoadCatalog(t *testing.T) {
+	characterIDs := []uint32{1011, 1041, 1311}
+	weaponIDs := []uint32{14150, 13112, 14160}
+	diskSetIDs := []uint32{32800, 34300, 34400}
 	characters := make(map[string]remoteIcon, len(characterIDs))
 	weapons := make(map[string]remoteIcon, len(weaponIDs))
 	disks := make(map[string]remoteEquipment, len(diskSetIDs))
@@ -286,8 +266,8 @@ func TestLoadCatalog(t *testing.T) {
 	}
 
 	for _, item := range catalog.Characters {
-		if want := characterImagePath(item.ID); item.ImagePath != want {
-			t.Errorf("character %d image path = %q, want %q", item.ID, item.ImagePath, want)
+		if item.ImagePath == "" {
+			t.Errorf("character %d image path is empty", item.ID)
 		}
 	}
 	for _, test := range []struct {
