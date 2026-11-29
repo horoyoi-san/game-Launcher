@@ -82,3 +82,34 @@ func TestInventoryFromZONResolvesKafkaInternalAvatarName(t *testing.T) {
 		t.Fatalf("disks = %+v, want one Thunder Metal item in slot 6", inventory.Disks)
 	}
 }
+
+func TestModifyAvatarSettingsUpdatesLevelMindscapeAwakeAndSkin(t *testing.T) {
+	avatar := newDefaultAvatar("Harumasa")
+	root := zonObject(zonField{"avatars", zonArrayOf(avatar)})
+	catalog := HoyoCatalog{Characters: []CatalogItem{{ID: 1281, Name: "Harumasa"}}}
+	changed, err := modifyAvatarSettings(root, catalog, 1281, 60, []uint32{12, 12, 12}, 6, 6, 128101)
+	if err != nil {
+		t.Fatalf("modifyAvatarSettings() error = %v", err)
+	}
+	if !changed {
+		t.Fatal("modifyAvatarSettings() reported no changes")
+	}
+	if got := nodeUint(avatar.field("level")); got != 60 {
+		t.Errorf("level = %d, want 60", got)
+	}
+	if got := nodeUint(avatar.field("rank")); got != 6 {
+		t.Errorf("rank = %d, want 6", got)
+	}
+	if got := nodeUint(avatar.field("unlocked_mindscape")); got != 6 {
+		t.Errorf("mindscape = %d, want 6", got)
+	}
+	if got := nodeUint(avatar.field("awake").field("level")); got != 6 {
+		t.Errorf("Potential/awake level = %d, want 6", got)
+	}
+	if got := nodeString(avatar.field("awake").field("enabled")); got != "true" {
+		t.Error("Potential/awake should be enabled for P6")
+	}
+	if got := nodeUint(avatar.field("skin_id")); got != 128101 {
+		t.Errorf("skin ID = %d, want 128101", got)
+	}
+}

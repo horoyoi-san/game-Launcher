@@ -468,6 +468,7 @@ function NumberField({
     max,
     onChange,
     optional = false,
+    disabled = false,
 }: {
     label: string;
     value: number;
@@ -475,6 +476,7 @@ function NumberField({
     max: number;
     onChange: (value: number) => void;
     optional?: boolean;
+    disabled?: boolean;
 }) {
     return (
         <label className="hoyo-field">
@@ -484,6 +486,7 @@ function NumberField({
                 min={min}
                 max={max}
                 value={value || ""}
+                disabled={disabled}
                 placeholder={optional ? "Leave unchanged" : `${min} - ${max}`}
                 onChange={(event) => onChange(event.target.value === "" ? 0 : Number(event.target.value))}
             />
@@ -655,7 +658,7 @@ export default function HoyoPage() {
             unlockCharacter: unlockRemielleCharacter,
         };
     const disconnectNotice = isKafkaServer
-        ? "Cecilia will be stopped, disconnecting every connected UID. Restart the server after the save update."
+        ? "Disconnect the game client first. Cecilia stays running while the UID save is updated."
         : "The UID will be disconnected before the save is updated.";
     useEffect(() => {
         localStorage.setItem("hoyoControlServerChoice", hoyoServer);
@@ -2303,10 +2306,12 @@ export default function HoyoPage() {
                                             disabled={isSubmitting}
                                             onClick={() => {
                                                 setAgentLevel(60);
-                                                setSkillLevels(SKILLS.reduce((levels, skill) => {
-                                                    levels[skill.id] = skill.max;
-                                                    return levels;
-                                                }, [0, 0, 0, 0, 0, 0, 0]));
+                                                if (!isKafkaServer) {
+                                                    setSkillLevels(SKILLS.reduce((levels, skill) => {
+                                                        levels[skill.id] = skill.max;
+                                                        return levels;
+                                                    }, [0, 0, 0, 0, 0, 0, 0]));
+                                                }
                                                 setMindscape(6);
                                                 setPotentialLevel(potentialIDs.length > 0 ? Math.min(potentialIDs.length, 6) : -1);
                                             }}
@@ -2326,9 +2331,11 @@ export default function HoyoPage() {
                                             max={skill.max}
                                             value={skillLevels[skill.id]}
                                             optional
+                                            disabled={isKafkaServer}
                                             onChange={(value) => setSkillLevels((current) => current.map((level, id) => id === skill.id ? value : level))}
                                         />
                                     ))}
+                                    {isKafkaServer && <small>Cecilia does not store skill levels in the UID file. Level and Mindscape can still be updated.</small>}
                                 </div>
                                 <label className="hoyo-field">
                                     <span>MINDSCAPE <small>OPTIONAL</small></span>
@@ -2356,6 +2363,9 @@ export default function HoyoPage() {
                                             </>
                                         )}
                                     </select>
+                                    {isKafkaServer && potentialIDs.length > 0 && (
+                                        <small>Kafka saves this setting in Cecilia&apos;s per-Agent awakening field; the server template validates the selected P level.</small>
+                                    )}
                                 </label>
                                 <label className="hoyo-field">
                                     <span>CHARACTER SKIN <small>OPTIONAL</small></span>
@@ -2375,7 +2385,7 @@ export default function HoyoPage() {
                                         <small>{catalog.skinDataError}</small>
                                     )}
                                     {!catalog?.skinDataError && selectedAgentId && skinIDs.length === 0 && (
-                                        <small>No skins are listed for this character in the current Remielle data.</small>
+                                        <small>{isKafkaServer ? "No skins are listed for this Agent in the current catalog." : "No skins are listed for this character in the current Remielle data."}</small>
                                     )}
                                 </label>
                                 <button

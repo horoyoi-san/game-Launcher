@@ -26,7 +26,6 @@ func (s *HoyoService) GetCatalog() (HoyoCatalog, string) {
 	catalog.Weapons = make([]CatalogItem, 0, len(source.Weapons))
 	catalog.Disks = make([]CatalogItem, 0, len(source.Disks))
 	for _, item := range source.Characters {
-		item.SkinIDs = nil
 		catalog.Characters = append(catalog.Characters, kafkaCatalogItem(item))
 	}
 	for _, item := range source.Weapons {
@@ -432,49 +431,59 @@ func (s *HoyoService) DeleteAllInventoryItems(playerUID uint32) (bool, string) {
 
 func (s *HoyoService) ModifyCharacter(playerUID, avatarID, level uint32, skillLevels []uint32, mindscape, potentialLevel int32, skinID uint32) (bool, string) {
 	return s.mutate(playerUID, "Agent settings updated", func(root *zonNode, catalog HoyoCatalog) (bool, error) {
-		for index, level := range skillLevels {
-			if level != 0 {
-				return false, fmt.Errorf("Cecilia's player file does not store skill levels; skill %d cannot be edited from Hoyo Control", index)
-			}
-		}
-		if potentialLevel >= 0 {
-			return false, errors.New("Potential Vision is not represented in Cecilia's UID file and cannot be changed without modifying the server")
-		}
-		avatar, _, err := getOrAddAvatar(root, catalog, avatarID)
-		if err != nil {
-			return false, err
-		}
-		changed := false
-		if level > 0 {
-			if level > 60 {
-				return false, errors.New("Agent level must be between 1 and 60")
-			}
-			rank := (level + 9) / 10
-			_ = avatar.setField("level", zonNum(level))
-			_ = avatar.setField("rank", zonNum(rank))
-			changed = true
-		}
-		if mindscape >= 0 {
-			if mindscape > 6 {
-				return false, errors.New("mindscape must be between 0 and 6")
-			}
-			state := make([]*zonNode, 6)
-			for index := range state {
-				state[index] = zonBool(false)
-			}
-			_ = avatar.setField("unlocked_mindscape", zonNum(uint32(mindscape)))
-			_ = avatar.setField("mindscape_tab_state", zonArrayOf(state...))
-			changed = true
-		}
-		if skinID > 0 {
-			_ = avatar.setField("skin_id", zonNum(skinID))
-			changed = true
-		}
-		if !changed {
-			return false, errors.New("choose an Agent level, mindscape, or skin to change")
-		}
-		return true, nil
+		return modifyAvatarSettings(root, catalog, avatarID, level, skillLevels, mindscape, potentialLevel, skinID)
 	})
+}
+
+func modifyAvatarSettings(root *zonNode, catalog HoyoCatalog, avatarID, level uint32, skillLevels []uint32, mindscape, potentialLevel int32, skinID uint32) (bool, error) {
+	// Cecilia's UID format has no per-skill level fields. Ignore values from
+	// the shared UI while still applying the fields this server does store.
+	avatar, _, err := getOrAddAvatar(root, catalog, avatarID)
+	if err != nil {
+		return false, err
+	}
+	changed := false
+	if level > 0 {
+		if level > 60 {
+			return false, errors.New("Agent level must be between 1 and 60")
+		}
+		rank := (level + 9) / 10
+		_ = avatar.setField("level", zonNum(level))
+		_ = avatar.setField("rank", zonNum(rank))
+		changed = true
+	}
+	if mindscape >= 0 {
+		if mindscape > 6 {
+			return false, errors.New("mindscape must be between 0 and 6")
+		}
+		state := make([]*zonNode, 6)
+		for index := range state {
+			state[index] = zonBool(false)
+		}
+		_ = avatar.setField("unlocked_mindscape", zonNum(uint32(mindscape)))
+		_ = avatar.setField("mindscape_tab_state", zonArrayOf(state...))
+		changed = true
+	}
+	if potentialLevel >= 0 {
+		if potentialLevel > 6 {
+			return false, errors.New("Potential Vision level must be between P0 and P6")
+		}
+		awake := avatar.field("awake")
+		if awake == nil || awake.kind != zonStruct {
+			return false, errors.New("Kafka Agent has invalid awake data")
+		}
+		_ = awake.setField("level", zonNum(uint32(potentialLevel)))
+		_ = awake.setField("enabled", zonBool(potentialLevel > 0))
+		changed = true
+	}
+	if skinID > 0 {
+		_ = avatar.setField("skin_id", zonNum(skinID))
+		changed = true
+	}
+	if !changed {
+		return false, errors.New("choose an Agent level, mindscape, Potential Vision, or skin to change")
+	}
+	return true, nil
 }
 
 func addWeaponToAvatar(root, avatar, weapon *zonNode) error {

@@ -14,7 +14,12 @@ export const modifyCharacter = (
     mindscape: number,
     potentialLevel: number,
     skinID: number,
-) => HoyoService.ModifyCharacter(playerUID, avatarID, level, skillLevels, mindscape, potentialLevel, skinID);
+) => {
+    // Cecilia doesn't store skill levels in the UID file. Send an empty update
+    // for them so unsupported values don't cancel the level/M/P/skin edit.
+    void skillLevels;
+    return HoyoService.ModifyCharacter(playerUID, avatarID, level, [0, 0, 0, 0, 0, 0, 0], mindscape, potentialLevel, skinID);
+};
 
 export const unlockCharacter = (playerUID: number, avatarID: number) =>
     HoyoService.UnlockCharacter(playerUID, avatarID);
