@@ -37,7 +37,7 @@ func TestDownloadWritesAndReusesVerifiedFiles(t *testing.T) {
 			}
 			_, _ = writer.Write([]byte(`{"retcode":0,"data":{"game_branches":[{"game":{"id":"game-id"},"main":{"package_id":"package-id","password":"password","tag":"1.0.0"}}]}}`))
 		case "/build":
-			if request.URL.Query().Get("package_id") != "package-id" || request.URL.Query().Get("branch") != "main" {
+			if request.URL.Query().Get("package_id") != "package-id" || request.URL.Query().Get("branch") != "main" || request.URL.Query().Get("tag") != "1.0.0" {
 				t.Errorf("build query = %s", request.URL.RawQuery)
 			}
 			response := map[string]any{
@@ -105,6 +105,101 @@ func TestDownloadWritesAndReusesVerifiedFiles(t *testing.T) {
 	}
 	if chunkRequests.Load() != 2 {
 		t.Fatalf("chunk requests = %d, want 2", chunkRequests.Load())
+	}
+}
+
+func TestFetchBuildOmitsTagForPreDownload(t *testing.T) {
+	server := httptest.NewServer(http.HandlerFunc(func(writer http.ResponseWriter, request *http.Request) {
+		query := request.URL.Query()
+		if query.Get("branch") != "predownload" {
+			t.Errorf("branch = %q, want predownload", query.Get("branch"))
+		}
+		if query.Has("tag") {
+			t.Errorf("pre-download build query must omit tag, got %q", query.Get("tag"))
+		}
+		_, _ = writer.Write([]byte(`{"retcode":0,"data":{"tag":"3.4.0","manifests":[{}]}}`))
+	}))
+	defer server.Close()
+
+	request := Request{
+		Config:  BuildConfig{BuildURL: server.URL, PlatformApp: "platform"},
+		Branch:  "pre_download",
+		Version: "3.4.0",
+	}
+	if _, err := fetchBuild(context.Background(), server.Client(), request, &branchBuild{
+		PackageID: "package-id",
+		Password:  "password",
+	}); err != nil {
+		t.Fatalf("fetchBuild() error = %v", err)
+	}
+}
+
+func TestDiffDownloadUsesSelectedSourceManifestForMovedChunks(t *testing.T) {
+	oldPart := []byte("KEEP")
+	newPart := []byte("NEW!")
+	sourceManifest := testManifestWithChunks("Game/data.bin", 8, []chunk{{name: "old-keep", hash: md5Hex(oldPart), offset: 0, size: 4, expandedSize: 4}, {name: "old-other", hash: md5Hex([]byte("OLD!")), offset: 4, size: 4, expandedSize: 4}})
+	targetManifest := testManifestWithChunks("Game/data.bin", 8, []chunk{{name: "new-part", hash: md5Hex(newPart), offset: 0, size: 4, expandedSize: 4}, {name: "moved-keep", hash: md5Hex(oldPart), offset: 4, size: 4, expandedSize: 4}})
+	var chunkRequests atomic.Int64
+	var server *httptest.Server
+	server = httptest.NewServer(http.HandlerFunc(func(writer http.ResponseWriter, request *http.Request) {
+		switch request.URL.Path {
+		case "/branches":
+			_, _ = writer.Write([]byte(`{"retcode":0,"data":{"game_branches":[{"game":{"id":"game-id"},"main":{"package_id":"package-id","password":"password","tag":"2.0.0","diff_tags":["1.0.0"]}}]}}`))
+		case "/build":
+			manifestID := "target"
+			manifest := targetManifest
+			if request.URL.Query().Get("tag") == "1.0.0" {
+				manifestID = "source"
+				manifest = sourceManifest
+			}
+			response := map[string]any{"retcode": 0, "data": map[string]any{"tag": request.URL.Query().Get("tag"), "manifests": []any{map[string]any{
+				"matching_field":    "game",
+				"manifest":          map[string]any{"id": manifestID, "checksum": md5Hex(manifest)},
+				"manifest_download": map[string]any{"url_prefix": server.URL + "/manifests"},
+				"chunk_download":    map[string]any{"url_prefix": server.URL + "/chunks"},
+			}}}}
+			_ = json.NewEncoder(writer).Encode(response)
+		case "/manifests/source":
+			_, _ = writer.Write(sourceManifest)
+		case "/manifests/target":
+			_, _ = writer.Write(targetManifest)
+		case "/chunks/new-part":
+			chunkRequests.Add(1)
+			_, _ = writer.Write(newPart)
+		default:
+			http.NotFound(writer, request)
+		}
+	}))
+	defer server.Close()
+
+	output := t.TempDir()
+	if err := os.MkdirAll(filepath.Join(output, "Game"), 0755); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(filepath.Join(output, "Game", "data.bin"), append(append([]byte{}, oldPart...), []byte("OLD!")...), 0644); err != nil {
+		t.Fatal(err)
+	}
+	request := Request{
+		Config: BuildConfig{BranchesURL: server.URL + "/branches", BuildURL: server.URL + "/build", PlatformApp: "platform"},
+		GameID: "game-id", Package: "game", Version: "2.0.0", SourceVersion: "1.0.0", Output: output,
+		Region: "OSREL", Branch: "main", Launcher: "launcher-id", Mode: "diff",
+	}
+	var lastProgress Progress
+	if err := Download(context.Background(), request, Controls{}, func(progress Progress) { lastProgress = progress }); err != nil {
+		t.Fatalf("Download() error = %v", err)
+	}
+	got, err := os.ReadFile(filepath.Join(output, "Game", "data.bin"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !bytes.Equal(got, append(append([]byte{}, newPart...), oldPart...)) {
+		t.Fatalf("updated data = %q, want %q", got, append(append([]byte{}, newPart...), oldPart...))
+	}
+	if chunkRequests.Load() != 1 {
+		t.Fatalf("downloaded chunk count = %d, want 1 changed chunk", chunkRequests.Load())
+	}
+	if lastProgress.BytesTotal != 4 || lastProgress.BytesDone != 4 || lastProgress.DownloadedBytes != 4 {
+		t.Fatalf("diff progress = {done:%d total:%d downloaded:%d}, want 4 bytes transferred", lastProgress.BytesDone, lastProgress.BytesTotal, lastProgress.DownloadedBytes)
 	}
 }
 
@@ -198,6 +293,31 @@ func testManifest(name string, data []byte, digest, chunkName string, compressed
 	assetData = protowire.AppendTag(assetData, 5, protowire.BytesType)
 	assetData = protowire.AppendString(assetData, digest)
 
+	manifest := protowire.AppendTag(nil, 1, protowire.BytesType)
+	return protowire.AppendBytes(manifest, assetData)
+}
+
+func testManifestWithChunks(name string, fileSize int64, chunks []chunk) []byte {
+	var assetData []byte
+	assetData = protowire.AppendTag(assetData, 1, protowire.BytesType)
+	assetData = protowire.AppendString(assetData, name)
+	for _, part := range chunks {
+		var chunkData []byte
+		chunkData = protowire.AppendTag(chunkData, 1, protowire.BytesType)
+		chunkData = protowire.AppendString(chunkData, part.name)
+		chunkData = protowire.AppendTag(chunkData, 2, protowire.BytesType)
+		chunkData = protowire.AppendString(chunkData, part.hash)
+		chunkData = protowire.AppendTag(chunkData, 3, protowire.VarintType)
+		chunkData = protowire.AppendVarint(chunkData, uint64(part.offset))
+		chunkData = protowire.AppendTag(chunkData, 4, protowire.VarintType)
+		chunkData = protowire.AppendVarint(chunkData, uint64(part.size))
+		chunkData = protowire.AppendTag(chunkData, 5, protowire.VarintType)
+		chunkData = protowire.AppendVarint(chunkData, uint64(part.expandedSize))
+		assetData = protowire.AppendTag(assetData, 2, protowire.BytesType)
+		assetData = protowire.AppendBytes(assetData, chunkData)
+	}
+	assetData = protowire.AppendTag(assetData, 4, protowire.VarintType)
+	assetData = protowire.AppendVarint(assetData, uint64(fileSize))
 	manifest := protowire.AppendTag(nil, 1, protowire.BytesType)
 	return protowire.AppendBytes(manifest, assetData)
 }

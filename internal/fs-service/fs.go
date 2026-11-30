@@ -180,7 +180,7 @@ func (f *FSService) GetLauncherDir() (string, error) {
 	return filepath.Dir(exePath), nil
 }
 
-func (f *FSService) RunDownloader(gameID string, pkg string, version string, output string, region string, branch string, launcherID string) (bool, error) {
+func (f *FSService) RunDownloader(gameID string, pkg string, version string, output string, region string, branch string, launcherID string, mode string, sourceVersion string) (bool, error) {
 	f.downloadMu.Lock()
 	if f.downloadCancel != nil {
 		f.downloadMu.Unlock()
@@ -237,13 +237,15 @@ func (f *FSService) RunDownloader(gameID string, pkg string, version string, out
 			BuildURL:    config.buildURL,
 			PlatformApp: config.platformApp,
 		},
-		GameID:   gameID,
-		Package:  pkg,
-		Version:  version,
-		Output:   output,
-		Region:   strings.ToUpper(region),
-		Branch:   branch,
-		Launcher: launcherID,
+		GameID:        gameID,
+		Package:       pkg,
+		Version:       version,
+		SourceVersion: sourceVersion,
+		Output:        output,
+		Region:        strings.ToUpper(region),
+		Branch:        branch,
+		Launcher:      launcherID,
+		Mode:          mode,
 	}, controls, func(progress sophon.Progress) {
 		application.Get().Event.Emit("download:progress", progress)
 	})

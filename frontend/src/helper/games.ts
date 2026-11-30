@@ -87,13 +87,13 @@ export const launcherGames: readonly LauncherGame[] = [
 ];
 
 export type LauncherGameArtwork = {
-    backgroundUrl?: string;
+    backgroundUrls: string[];
     thumbnailUrl?: string;
 };
 
 const gameMetadataRegions: Record<GameRegion, { launcherIds: readonly string[] }> = {
     OSREL: {
-        launcherIds: ["VYTpXlbWo8", "dYgxEMpG3U"],
+        launcherIds: ["VYTpXlbWo8", "dYgxEMpG3U", "JMNdqmbl9I"],
     },
     CNREL: {
         launcherIds: ["jGHBHlcOq1"],
@@ -145,9 +145,13 @@ export async function fetchLauncherGameArtwork(signal?: AbortSignal) {
             const game = launcherGames.find((item) => item.apiGameIds[region]?.includes(metadata.gameId));
             if (!game) continue;
 
-            const currentArtwork = artwork[game.id] ?? {};
+            const currentArtwork = artwork[game.id] ?? { backgroundUrls: [] };
+            const backgroundUrls = currentArtwork.backgroundUrls ?? [];
+            if (metadata.backgroundUrl && !backgroundUrls.includes(metadata.backgroundUrl)) {
+                backgroundUrls.push(metadata.backgroundUrl);
+            }
             artwork[game.id] = {
-                backgroundUrl: currentArtwork.backgroundUrl ?? (metadata.backgroundUrl || undefined),
+                backgroundUrls,
                 thumbnailUrl: currentArtwork.thumbnailUrl ?? (metadata.thumbnailUrl || undefined),
             };
         }

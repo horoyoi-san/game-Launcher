@@ -36,14 +36,16 @@ type BuildConfig struct {
 }
 
 type Request struct {
-	Config   BuildConfig
-	GameID   string
-	Package  string
-	Version  string
-	Output   string
-	Region   string
-	Branch   string
-	Launcher string
+	Config        BuildConfig
+	GameID        string
+	Package       string
+	Version       string
+	SourceVersion string
+	Output        string
+	Region        string
+	Branch        string
+	Launcher      string
+	Mode          string
 }
 
 type Progress struct {
@@ -76,9 +78,10 @@ type branchResponse struct {
 }
 
 type branchBuild struct {
-	PackageID string `json:"package_id"`
-	Password  string `json:"password"`
-	Tag       string `json:"tag"`
+	PackageID string   `json:"package_id"`
+	Password  string   `json:"password"`
+	Tag       string   `json:"tag"`
+	DiffTags  []string `json:"diff_tags"`
 }
 
 type buildResponse struct {
@@ -124,19 +127,26 @@ type chunk struct {
 }
 
 type transferState struct {
-	root        string
-	chunkURL    string
-	chunkSuffix string
-	compressed  bool
-	client      *http.Client
-	controls    Controls
-	onProgress  func(Progress)
-	totalBytes  int64
-	totalFiles  int64
-	bytesDone   atomic.Int64
-	downloaded  atomic.Int64
-	filesDone   atomic.Int64
-	started     time.Time
+	root          string
+	reuseExisting bool
+	sourceChunks  map[string][]sourceChunk
+	chunkURL      string
+	chunkSuffix   string
+	compressed    bool
+	client        *http.Client
+	controls      Controls
+	onProgress    func(Progress)
+	totalBytes    int64
+	totalFiles    int64
+	bytesDone     atomic.Int64
+	downloaded    atomic.Int64
+	filesDone     atomic.Int64
+	started       time.Time
+}
+
+type sourceChunk struct {
+	file  string
+	chunk chunk
 }
 
 func Download(ctx context.Context, request Request, controls Controls, onProgress func(Progress)) error {
@@ -148,6 +158,12 @@ func Download(ctx context.Context, request Request, controls Controls, onProgres
 	}
 	if request.Branch != "main" && request.Branch != "pre_download" {
 		return fmt.Errorf("unsupported game branch %q", request.Branch)
+	}
+	if request.Mode == "" {
+		request.Mode = "diff"
+	}
+	if request.Mode != "full" && request.Mode != "diff" {
+		return fmt.Errorf("unsupported download mode %q", request.Mode)
 	}
 
 	root, err := filepath.Abs(request.Output)
@@ -171,17 +187,21 @@ func Download(ctx context.Context, request Request, controls Controls, onProgres
 	defer client.CloseIdleConnections()
 
 	state := &transferState{
-		root:       root,
-		client:     client,
-		controls:   controls,
-		onProgress: onProgress,
-		started:    time.Now(),
+		root:          root,
+		reuseExisting: request.Mode == "diff",
+		client:        client,
+		controls:      controls,
+		onProgress:    onProgress,
+		started:       time.Now(),
 	}
 	state.emit("Resolving build", "")
 
 	branch, err := fetchBranch(ctx, client, request)
 	if err != nil {
 		return err
+	}
+	if request.Mode == "diff" && request.SourceVersion != "" && !containsString(branch.DiffTags, request.SourceVersion) {
+		return fmt.Errorf("source version %s is not available for a diff update", request.SourceVersion)
 	}
 	build, err := fetchBuild(ctx, client, request, branch)
 	if err != nil {
@@ -227,6 +247,12 @@ func Download(ctx context.Context, request Request, controls Controls, onProgres
 	if len(assets) == 0 {
 		return fmt.Errorf("manifest contains no files for package %q", request.Package)
 	}
+	if request.Mode == "diff" && request.SourceVersion != "" {
+		state.sourceChunks, err = fetchSourceChunks(ctx, state, request)
+		if err != nil {
+			return fmt.Errorf("load diff source version %s: %w", request.SourceVersion, err)
+		}
+	}
 
 	chunkPrefix := strings.TrimRight(entry.ChunkDownload.URLPrefix, "/")
 	if chunkPrefix == "" {
@@ -260,11 +286,106 @@ func Download(ctx context.Context, request Request, controls Controls, onProgres
 				return fmt.Errorf("invalid chunk in %q: %w", file.name, err)
 			}
 		}
-		state.totalBytes += file.size
 	}
+	state.totalBytes = estimateDownloadBytes(root, assets, state.sourceChunks, state.reuseExisting)
 	state.totalFiles = int64(len(assets))
 	state.emit("Downloading files", "")
 	return state.downloadAssets(ctx, assets)
+}
+
+func containsString(values []string, want string) bool {
+	for _, value := range values {
+		if value == want {
+			return true
+		}
+	}
+	return false
+}
+
+// fetchSourceChunks loads the selected source version's chunk index. During the
+// target download, matching chunks are copied from these installed source files
+// even when a chunk moved to another file or offset in the target manifest.
+func fetchSourceChunks(ctx context.Context, state *transferState, request Request) (map[string][]sourceChunk, error) {
+	sourceBranchRequest := request
+	sourceBranchRequest.Branch = "main"
+	sourceBranchRequest.Version = ""
+	branch, err := fetchBranch(ctx, state.client, sourceBranchRequest)
+	if err != nil {
+		return nil, err
+	}
+	sourceBuildRequest := sourceBranchRequest
+	sourceBuildRequest.Version = request.SourceVersion
+	build, err := fetchBuild(ctx, state.client, sourceBuildRequest, branch)
+	if err != nil {
+		return nil, err
+	}
+	entry, ok := findManifest(build.Data.Manifests, request.Package)
+	if !ok {
+		return nil, fmt.Errorf("package %q is not available in source version %s", request.Package, request.SourceVersion)
+	}
+	if entry.ManifestDownload.Encryption != 0 {
+		return nil, fmt.Errorf("encrypted source manifests are not supported")
+	}
+	manifestURL, err := joinDownloadURL(entry.ManifestDownload.URLPrefix, entry.Manifest.ID, entry.ManifestDownload.URLSuffix)
+	if err != nil {
+		return nil, err
+	}
+	data, err := state.readURL(ctx, manifestURL, maxManifestSize)
+	if err != nil {
+		return nil, err
+	}
+	if entry.ManifestDownload.Compression == 1 {
+		data, err = decompressZstd(data, maxManifestSize)
+		if err != nil {
+			return nil, err
+		}
+	} else if entry.ManifestDownload.Compression != 0 {
+		return nil, fmt.Errorf("unsupported source manifest compression %d", entry.ManifestDownload.Compression)
+	}
+	if entry.Manifest.Checksum != "" && !matchesMD5(data, entry.Manifest.Checksum) {
+		return nil, fmt.Errorf("source manifest checksum mismatch")
+	}
+	assets, err := parseManifest(data)
+	if err != nil {
+		return nil, err
+	}
+	chunks := make(map[string][]sourceChunk)
+	for _, file := range assets {
+		if file.isDir {
+			continue
+		}
+		for _, part := range file.chunks {
+			if err := validateChunkBounds(file, part); err != nil {
+				continue
+			}
+			if part.hash == "" || !isMD5(part.hash) {
+				continue
+			}
+			key := sourceChunkKey(file.name, part.hash)
+			chunks[key] = append(chunks[key], sourceChunk{file: file.name, chunk: part})
+		}
+	}
+	return chunks, nil
+}
+
+func GetDiffVersions(ctx context.Context, request Request) ([]string, error) {
+	if request.Config.BranchesURL == "" || request.Config.BuildURL == "" || request.Config.PlatformApp == "" {
+		return nil, fmt.Errorf("incomplete Sophon endpoint configuration for region %s", request.Region)
+	}
+	if request.GameID == "" || request.Launcher == "" || request.Package == "" {
+		return nil, fmt.Errorf("game, launcher and package are required")
+	}
+	if request.Branch != "main" && request.Branch != "pre_download" {
+		return nil, fmt.Errorf("unsupported game branch %q", request.Branch)
+	}
+
+	client := &http.Client{Timeout: 30 * time.Second}
+	defer client.CloseIdleConnections()
+	branch, err := fetchBranch(ctx, client, request)
+	if err != nil {
+		return nil, err
+	}
+	return append([]string(nil), branch.DiffTags...), nil
 }
 
 func fetchBranch(ctx context.Context, client *http.Client, request Request) (*branchBuild, error) {
@@ -320,7 +441,7 @@ func fetchBuild(ctx context.Context, client *http.Client, request Request, branc
 	query.Set("package_id", branch.PackageID)
 	query.Set("password", branch.Password)
 	query.Set("plat_app", request.Config.PlatformApp)
-	if request.Branch == "pre_download" && request.Version != "" {
+	if request.Branch == "main" && request.Version != "" {
 		query.Set("tag", request.Version)
 	}
 	buildURL.RawQuery = query.Encode()
@@ -413,29 +534,30 @@ func (s *transferState) downloadAsset(ctx context.Context, file asset) error {
 		return nil
 	}
 
-	if existing, err := os.Open(target); err == nil {
-		info, statErr := existing.Stat()
-		if statErr != nil {
-			_ = existing.Close()
-			return fmt.Errorf("inspect existing file %q: %w", file.name, statErr)
-		}
-		if info.Size() == file.size && file.hash != "" {
-			matches, hashErr := hasherMatches(existing, file.size, file.hash)
-			_ = existing.Close()
-			if hashErr != nil {
-				return fmt.Errorf("verify existing file %q: %w", file.name, hashErr)
+	if s.reuseExisting {
+		if existing, err := os.Open(target); err == nil {
+			info, statErr := existing.Stat()
+			if statErr != nil {
+				_ = existing.Close()
+				return fmt.Errorf("inspect existing file %q: %w", file.name, statErr)
 			}
-			if matches {
-				s.bytesDone.Add(file.size)
-				s.filesDone.Add(1)
-				s.emit("Downloading files", file.name)
-				return nil
+			if info.Size() == file.size && file.hash != "" {
+				matches, hashErr := hasherMatches(existing, file.size, file.hash)
+				_ = existing.Close()
+				if hashErr != nil {
+					return fmt.Errorf("verify existing file %q: %w", file.name, hashErr)
+				}
+				if matches {
+					s.filesDone.Add(1)
+					s.emit("Downloading files", file.name)
+					return nil
+				}
+			} else {
+				_ = existing.Close()
 			}
-		} else {
-			_ = existing.Close()
+		} else if !os.IsNotExist(err) {
+			return fmt.Errorf("open existing file %q: %w", file.name, err)
 		}
-	} else if !os.IsNotExist(err) {
-		return fmt.Errorf("open existing file %q: %w", file.name, err)
 	}
 
 	if len(file.chunks) == 0 && file.size != 0 {
@@ -464,26 +586,28 @@ func (s *transferState) downloadAsset(ctx context.Context, file asset) error {
 		return fmt.Errorf("size temporary file for %q: %w", file.name, err)
 	}
 
-	if old, err := os.Open(target); err == nil {
-		info, statErr := old.Stat()
-		if statErr != nil {
-			_ = old.Close()
-			return fmt.Errorf("inspect existing file %q: %w", file.name, statErr)
+	if s.reuseExisting {
+		if old, err := os.Open(target); err == nil {
+			info, statErr := old.Stat()
+			if statErr != nil {
+				_ = old.Close()
+				return fmt.Errorf("inspect existing file %q: %w", file.name, statErr)
+			}
+			copySize := info.Size()
+			if copySize > file.size {
+				copySize = file.size
+			}
+			_, copyErr := io.CopyN(output, old, copySize)
+			closeErr := old.Close()
+			if copyErr != nil {
+				return fmt.Errorf("reuse existing file %q: %w", file.name, copyErr)
+			}
+			if closeErr != nil {
+				return fmt.Errorf("close existing file %q: %w", file.name, closeErr)
+			}
+		} else if !os.IsNotExist(err) {
+			return fmt.Errorf("open existing file %q for reuse: %w", file.name, err)
 		}
-		copySize := info.Size()
-		if copySize > file.size {
-			copySize = file.size
-		}
-		_, copyErr := io.CopyN(output, old, copySize)
-		closeErr := old.Close()
-		if copyErr != nil {
-			return fmt.Errorf("reuse existing file %q: %w", file.name, copyErr)
-		}
-		if closeErr != nil {
-			return fmt.Errorf("close existing file %q: %w", file.name, closeErr)
-		}
-	} else if !os.IsNotExist(err) {
-		return fmt.Errorf("open existing file %q for reuse: %w", file.name, err)
 	}
 	for _, part := range file.chunks {
 		if err := s.wait(ctx); err != nil {
@@ -492,13 +616,20 @@ func (s *transferState) downloadAsset(ctx context.Context, file asset) error {
 		if err := validateChunkBounds(file, part); err != nil {
 			return fmt.Errorf("invalid chunk in %q: %w", file.name, err)
 		}
-		if part.hash != "" {
+		if s.reuseExisting && part.hash != "" {
 			matches, err := rangeMatches(output, part.offset, part.expandedSize, part.hash)
 			if err != nil {
 				return fmt.Errorf("verify chunk in %q: %w", file.name, err)
 			}
 			if matches {
-				s.bytesDone.Add(part.expandedSize)
+				s.emit("Downloading files", file.name)
+				continue
+			}
+			copied, err := s.copySourceChunk(output, file.name, part)
+			if err != nil {
+				return fmt.Errorf("reuse source chunk for %q: %w", file.name, err)
+			}
+			if copied {
 				s.emit("Downloading files", file.name)
 				continue
 			}
@@ -511,6 +642,7 @@ func (s *transferState) downloadAsset(ctx context.Context, file asset) error {
 		if part.size > 0 && int64(len(payload)) != part.size {
 			return fmt.Errorf("chunk %q downloaded as %d bytes, expected %d", part.name, len(payload), part.size)
 		}
+		downloadedSize := int64(len(payload))
 		if s.compressed {
 			payload, err = decompressZstd(payload, maxChunkSize)
 			if err != nil {
@@ -526,8 +658,8 @@ func (s *transferState) downloadAsset(ctx context.Context, file asset) error {
 		if _, err := output.WriteAt(payload, part.offset); err != nil {
 			return fmt.Errorf("write chunk %q into %q: %w", part.name, file.name, err)
 		}
-		s.bytesDone.Add(part.expandedSize)
-		s.downloaded.Add(part.expandedSize)
+		s.bytesDone.Add(downloadedSize)
+		s.downloaded.Add(downloadedSize)
 		s.emit("Downloading files", file.name)
 	}
 
@@ -552,6 +684,128 @@ func (s *transferState) downloadAsset(ctx context.Context, file asset) error {
 	s.filesDone.Add(1)
 	s.emit("Downloading files", file.name)
 	return nil
+}
+
+func (s *transferState) copySourceChunk(target *os.File, fileName string, wanted chunk) (bool, error) {
+	if wanted.hash == "" || len(s.sourceChunks) == 0 {
+		return false, nil
+	}
+	for _, candidate := range s.sourceChunks[sourceChunkKey(fileName, wanted.hash)] {
+		if wanted.expandedSize < 0 || wanted.expandedSize > maxChunkSize {
+			return false, fmt.Errorf("chunk size %d exceeds reuse limit", wanted.expandedSize)
+		}
+		sourcePath, err := safeAssetPath(s.root, candidate.file)
+		if err != nil {
+			return false, err
+		}
+		if err := ensureNoSymlinkParents(s.root, sourcePath); err != nil {
+			continue
+		}
+		if info, err := os.Lstat(sourcePath); err != nil || info.Mode()&os.ModeSymlink != 0 || !info.Mode().IsRegular() {
+			continue
+		}
+		source, err := os.Open(sourcePath)
+		if err != nil {
+			continue
+		}
+		if candidate.chunk.expandedSize != wanted.expandedSize || candidate.chunk.offset < 0 {
+			_ = source.Close()
+			continue
+		}
+		data := make([]byte, wanted.expandedSize)
+		_, readErr := source.ReadAt(data, candidate.chunk.offset)
+		_ = source.Close()
+		if readErr != nil || !matchesMD5(data, wanted.hash) {
+			continue
+		}
+		if _, err := target.WriteAt(data, wanted.offset); err != nil {
+			return false, err
+		}
+		return true, nil
+	}
+	return false, nil
+}
+
+func sourceChunkKey(fileName, hash string) string {
+	return strings.ToLower(strings.ReplaceAll(fileName, "\\", "/")) + "\x00" + strings.ToLower(hash)
+}
+
+func estimateDownloadBytes(root string, assets []asset, sourceChunks map[string][]sourceChunk, reuse bool) int64 {
+	var total int64
+	for _, file := range assets {
+		if file.isDir {
+			continue
+		}
+		path, err := safeAssetPath(root, file.name)
+		if err != nil {
+			continue
+		}
+		if reuse && ensureNoSymlinkParents(root, path) == nil && file.hash != "" {
+			info, statErr := os.Lstat(path)
+			if statErr == nil && info.Mode().IsRegular() && info.Mode()&os.ModeSymlink == 0 {
+				if existing, err := os.Open(path); err == nil {
+					info, statErr := existing.Stat()
+					matches := false
+					if statErr == nil && info.Mode().IsRegular() && info.Size() == file.size {
+						matches, _ = hasherMatches(existing, file.size, file.hash)
+					}
+					_ = existing.Close()
+					if matches {
+						continue
+					}
+				}
+			}
+		}
+		for _, part := range file.chunks {
+			if reuse && chunkExistsAtSource(root, path, file.name, part, sourceChunks) {
+				continue
+			}
+			total += part.size
+		}
+	}
+	return total
+}
+
+func chunkExistsAtSource(root, targetPath, fileName string, wanted chunk, sourceChunks map[string][]sourceChunk) bool {
+	if wanted.hash == "" {
+		return false
+	}
+	if ensureNoSymlinkParents(root, targetPath) == nil {
+		info, statErr := os.Lstat(targetPath)
+		if statErr == nil && info.Mode().IsRegular() && info.Mode()&os.ModeSymlink == 0 {
+			existing, err := os.Open(targetPath)
+			if err == nil {
+				matches, _ := rangeMatches(existing, wanted.offset, wanted.expandedSize, wanted.hash)
+				_ = existing.Close()
+				if matches {
+					return true
+				}
+			}
+		}
+	}
+	for _, candidate := range sourceChunks[sourceChunkKey(fileName, wanted.hash)] {
+		if candidate.chunk.expandedSize != wanted.expandedSize || candidate.chunk.offset < 0 {
+			continue
+		}
+		path, err := safeAssetPath(root, candidate.file)
+		if err != nil || ensureNoSymlinkParents(root, path) != nil {
+			continue
+		}
+		info, err := os.Lstat(path)
+		if err != nil || !info.Mode().IsRegular() || info.Mode()&os.ModeSymlink != 0 {
+			continue
+		}
+		file, err := os.Open(path)
+		if err != nil {
+			continue
+		}
+		matches, _ := rangeMatches(file, candidate.chunk.offset, candidate.chunk.expandedSize, wanted.hash)
+		_ = file.Close()
+		if matches {
+			return true
+		}
+	}
+	return false
 }
 
 func (s *transferState) emit(stage, currentFile string) {

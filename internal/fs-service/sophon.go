@@ -1,6 +1,7 @@
 package fsService
 
 import (
+	"context"
 	"encoding/json"
 	"fmt"
 	"net/http"
@@ -9,6 +10,8 @@ import (
 	"strconv"
 	"strings"
 	"time"
+
+	"SilverWolf999-launcher/internal/sophon"
 )
 
 type SophonVersion struct {
@@ -156,7 +159,7 @@ func (f *FSService) GetSophonVersions(gameIDs []string, region string) ([]Sophon
 		if firstErr != nil {
 			return nil, firstErr
 		}
-		return nil, fmt.Errorf("no Sophon versions found for region %s", region)
+		return []SophonVersion{}, nil
 	}
 
 	sort.SliceStable(versions, func(i, j int) bool {
@@ -166,6 +169,27 @@ func (f *FSService) GetSophonVersions(gameIDs []string, region string) ([]Sophon
 		return compareVersion(versions[i].Version, versions[j].Version)
 	})
 	return versions, nil
+}
+
+func (f *FSService) GetSophonDiffVersions(gameID string, pkg string, version string, region string, branch string, launcherID string) ([]string, error) {
+	region = strings.ToUpper(region)
+	endpoint, ok := sophonRegionEndpoints[region]
+	if !ok {
+		return nil, fmt.Errorf("unsupported Sophon region: %s", region)
+	}
+	return sophon.GetDiffVersions(context.Background(), sophon.Request{
+		Config: sophon.BuildConfig{
+			BranchesURL: endpoint.url,
+			BuildURL:    endpoint.buildURL,
+			PlatformApp: endpoint.platformApp,
+		},
+		GameID:   gameID,
+		Package:  pkg,
+		Version:  version,
+		Region:   region,
+		Branch:   branch,
+		Launcher: launcherID,
+	})
 }
 
 func compareVersion(left, right string) bool {

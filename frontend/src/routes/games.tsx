@@ -15,9 +15,32 @@ function GameLibraryPage() {
     const [artworkError, setArtworkError] = useState("");
     const selectedGame = launcherGames.find((game) => game.id === selectedGameId) ?? launcherGames[0];
     const selectedArtwork = artwork[selectedGame.id];
-    const heroImage = selectedArtwork?.backgroundUrl || selectedArtwork?.thumbnailUrl || selectedGame.icon;
+    const [selectedHero, setSelectedHero] = useState<{ gameId: string; image: string } | null>(null);
+    const backgroundImages = selectedArtwork?.backgroundUrls ?? [];
+    const fallbackHeroImage = selectedArtwork?.thumbnailUrl || selectedGame.icon;
+    const heroImage = selectedHero?.gameId === selectedGame.id ? selectedHero.image : fallbackHeroImage;
     const [background, setBackground] = useState({ current: heroImage, previous: "" });
     const backgroundCurrent = useRef(heroImage);
+
+    useEffect(() => {
+        const candidates = [...new Set(backgroundImages.filter(Boolean))];
+        if (candidates.length === 0) candidates.push(fallbackHeroImage);
+
+        let currentImage = "";
+        const chooseImage = () => {
+            const alternatives = candidates.filter((image) => image !== currentImage);
+            const pool = alternatives.length > 0 ? alternatives : candidates;
+            currentImage = pool[Math.floor(Math.random() * pool.length)];
+            setSelectedHero({ gameId: selectedGame.id, image: currentImage });
+        };
+
+        const initialImageTimeout = window.setTimeout(chooseImage, 0);
+        const interval = candidates.length > 1 ? window.setInterval(chooseImage, 5000) : undefined;
+        return () => {
+            window.clearTimeout(initialImageTimeout);
+            if (interval !== undefined) window.clearInterval(interval);
+        };
+    }, [selectedGame.id, selectedArtwork, fallbackHeroImage]);
 
     useEffect(() => {
         if (heroImage === backgroundCurrent.current) return;

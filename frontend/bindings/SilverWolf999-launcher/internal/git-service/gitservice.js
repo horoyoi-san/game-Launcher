@@ -10,7 +10,7 @@ import { Call as $Call, CancellablePromise as $CancellablePromise, Create as $Cr
  * @returns {$CancellablePromise<[boolean, string, string]>}
  */
 export function GetLatestLauncherVersion() {
-    return $Call.ByID(39258444);
+    return $Call.ByID(2484564337);
 }
 
 /**
@@ -18,5 +18,5 @@ export function GetLatestLauncherVersion() {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function UpdateLauncherProgress(version) {
-    return $Call.ByID(1206045187, version);
+    return $Call.ByID(450294142, version);
 }

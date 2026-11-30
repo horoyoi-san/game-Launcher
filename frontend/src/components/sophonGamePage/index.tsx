@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import {
   CheckCircle2,
   ChevronRight,
@@ -13,7 +14,7 @@ import {
 } from "lucide-react";
 import { toast } from "react-toastify";
 import { FSService } from "@bindings/SilverWolf999-launcher/internal/fs-service";
-import { launcherGames } from "@/helper/games";
+import { fetchLauncherGameArtwork, launcherGames } from "@/helper/games";
 import type { SophonBuild } from "@/components/sophonBuildSelector";
 import SophonDownloadStatus from "@/components/sophonDownloadStatus";
 import useLauncherStore from "@/stores/launcherStore";
@@ -34,9 +35,10 @@ type SophonGamePageProps = {
 };
 
 type DownloadKind = "game" | "voice";
+type DownloadMode = "full" | "diff";
 
 type GameIdVersion = {
-  build: SophonBuild | null;
+  builds: SophonBuild[];
   loading: boolean;
   error?: string;
 };
@@ -46,6 +48,7 @@ function isAbsolutePath(path: string) {
 }
 
 export default function SophonGamePage({ gameId }: SophonGamePageProps) {
+  const prefersReducedMotion = useReducedMotion() ?? false;
   const { gameRunning, setGameRunning } = useLauncherStore();
   const activeDownload = useSophonDownloadStore((state) => state.activeDownload);
   const startGlobalDownload = useSophonDownloadStore((state) => state.startDownload);
@@ -55,14 +58,22 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
   const [game, setGame] = useState<GameConfig | undefined>();
   const [gameConfigError, setGameConfigError] = useState("");
   const gameShortcut = launcherGames.find((item) => item.id === gameId);
+  const [gameBackgrounds, setGameBackgrounds] = useState<{ gameId: string; urls: string[] } | null>(null);
+  const [activeGameBackground, setActiveGameBackground] = useState<{ gameId: string; url: string } | null>(null);
+  const backgroundUrls = gameBackgrounds?.gameId === gameId ? gameBackgrounds.urls : [];
   const [selectedBuild, setSelectedBuild] = useState<SophonBuild | null>(null);
   const [isDownloadMenuOpen, setIsDownloadMenuOpen] = useState(false);
   const [isActionsMenuOpen, setIsActionsMenuOpen] = useState(false);
   const [isDownloadStatusHovered, setIsDownloadStatusHovered] = useState(false);
   const [downloadKind, setDownloadKind] = useState<DownloadKind>("game");
+  const [downloadMode, setDownloadMode] = useState<DownloadMode>("full");
+  const [diffVersions, setDiffVersions] = useState<string[]>([]);
+  const [diffFromVersion, setDiffFromVersion] = useState("");
+  const [loadingDiffVersions, setLoadingDiffVersions] = useState(false);
+  const [diffVersionsError, setDiffVersionsError] = useState("");
   const [voiceLanguage, setVoiceLanguage] = useState("en-us");
-  const [selectingGameId, setSelectingGameId] = useState("");
   const [gameIdVersions, setGameIdVersions] = useState<Record<string, GameIdVersion>>({});
+  const [selectedBuildKeys, setSelectedBuildKeys] = useState<Record<string, string>>({});
   const [isInstallDialogOpen, setIsInstallDialogOpen] = useState(false);
   const [installPath, setInstallPath] = useState(() => game?.output ?? "");
   const [launchPath, setLaunchPath] = useState("");
@@ -71,6 +82,48 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
   const [selectingFolder, setSelectingFolder] = useState(false);
   const [selectingExecutable, setSelectingExecutable] = useState(false);
   const [isChangingDownloadState, setIsChangingDownloadState] = useState(false);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetchLauncherGameArtwork(controller.signal)
+      .then((result) => {
+        if (controller.signal.aborted) return;
+        setGameBackgrounds({ gameId, urls: result.artwork[gameId]?.backgroundUrls ?? [] });
+      })
+      .catch(() => {
+        // Keep the built-in video background if live artwork is unavailable.
+      });
+
+    return () => controller.abort();
+  }, [gameId]);
+
+  useEffect(() => {
+    const candidates = [...new Set(backgroundUrls.filter(Boolean))];
+    if (candidates.length === 0) return;
+
+    let active = true;
+    let currentUrl = "";
+    const showRandomBackground = () => {
+      const alternatives = candidates.filter((url) => url !== currentUrl);
+      const pool = alternatives.length > 0 ? alternatives : candidates;
+      const nextUrl = pool[Math.floor(Math.random() * pool.length)];
+      const image = new Image();
+      image.onload = () => {
+        if (!active) return;
+        currentUrl = nextUrl;
+        setActiveGameBackground({ gameId, url: nextUrl });
+      };
+      image.src = nextUrl;
+    };
+
+    const initialTimeout = window.setTimeout(showRandomBackground, 0);
+    const interval = candidates.length > 1 ? window.setInterval(showRandomBackground, 5000) : undefined;
+    return () => {
+      active = false;
+      window.clearTimeout(initialTimeout);
+      if (interval !== undefined) window.clearInterval(interval);
+    };
+  }, [backgroundUrls, gameId]);
 
   useEffect(() => {
     let active = true;
@@ -91,6 +144,7 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
   useEffect(() => {
     setInstallPath(localStorage.getItem(`installPath:${gameId}`) || game?.output || "");
     setSelectedBuild(null);
+    setSelectedBuildKeys({});
     setIsInstallDialogOpen(false);
     setIsDownloadMenuOpen(false);
     setIsActionsMenuOpen(false);
@@ -116,7 +170,7 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
     const initialVersions: Record<string, GameIdVersion> = {};
     for (const { regionLabel, ids } of groups) {
       for (const id of ids) {
-        initialVersions[`${regionLabel}:${id}`] = { build: null, loading: true };
+        initialVersions[`${regionLabel}:${id}`] = { builds: [], loading: true };
       }
     }
     setGameIdVersions(initialVersions);
@@ -129,11 +183,10 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
           const next = { ...current };
           for (const id of ids) {
             const candidates = builds.filter((build) => build.gameId === id);
-            const build = candidates.find((candidate) => candidate.branch === "main") ?? candidates[0] ?? null;
             next[`${regionLabel}:${id}`] = {
-              build: build ? { ...build, regionLabel } : null,
+              builds: candidates.map((build) => ({ ...build, regionLabel })),
               loading: false,
-              ...(build ? {} : { error: "No version available" }),
+              ...(candidates.length > 0 ? {} : { error: "No version available" }),
             };
           }
           return next;
@@ -144,7 +197,7 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
         setGameIdVersions((current) => {
           const next = { ...current };
           for (const id of ids) {
-            next[`${regionLabel}:${id}`] = { build: null, loading: false, error: message };
+            next[`${regionLabel}:${id}`] = { builds: [], loading: false, error: message };
           }
           return next;
         });
@@ -155,6 +208,44 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
       active = false;
     };
   }, [game, isDownloadMenuOpen]);
+
+  useEffect(() => {
+    if (!isInstallDialogOpen || downloadMode !== "diff" || !selectedBuild || !game) {
+      return;
+    }
+
+    let active = true;
+    const packageName = downloadKind === "voice" ? voiceLanguage : game.package;
+    setLoadingDiffVersions(true);
+    setDiffVersions([]);
+    setDiffFromVersion("");
+    setDiffVersionsError("");
+    FSService.GetSophonDiffVersions(
+      selectedBuild.gameId,
+      packageName,
+      selectedBuild.version,
+      selectedBuild.region,
+      selectedBuild.branch,
+      selectedBuild.launcherId,
+    )
+      .then((result) => {
+        if (!active) return;
+        const available = (result as unknown as string[]).filter(Boolean);
+        setDiffVersions(available);
+        if (available.length === 0) setDiffVersionsError("No source versions are available for diff updates.");
+      })
+      .catch((error: unknown) => {
+        if (!active) return;
+        setDiffVersionsError(error instanceof Error ? error.message : "Could not load diff versions.");
+      })
+      .finally(() => {
+        if (active) setLoadingDiffVersions(false);
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [downloadKind, downloadMode, game, isInstallDialogOpen, selectedBuild, voiceLanguage]);
 
   useEffect(() => {
     let active = true;
@@ -289,32 +380,13 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
     }
   };
 
-  const chooseGameId = async (id: string, regionLabel: string) => {
-    const region = regionLabel.match(/^(OSREL|CNREL|OSBETA|CNBETA)(?:\s|$)/i)?.[1].toUpperCase();
-    if (!region) {
-      toast.error(`Could not determine the game region for ${regionLabel}`);
-      return;
-    }
-
-    setSelectingGameId(id);
-    try {
-      const cachedBuild = gameIdVersions[`${regionLabel}:${id}`]?.build;
-      const versions = cachedBuild
-        ? [cachedBuild]
-        : (await FSService.GetSophonVersions([id], region)) as unknown as SophonBuild[];
-      const build = versions.find((item) => item.branch === "main") ?? versions[0];
-      if (!build) {
-        throw new Error(`No downloadable versions found for game ID ${id}`);
-      }
-
-      setSelectedBuild({ ...build, regionLabel });
-      setIsDownloadMenuOpen(false);
-      setIsInstallDialogOpen(true);
-    } catch (error) {
-      toast.error(error instanceof Error ? error.message : "Could not load versions for this game ID");
-    } finally {
-      setSelectingGameId("");
-    }
+  const chooseBuild = (build: SophonBuild) => {
+    setSelectedBuild(build);
+    setDownloadMode("full");
+    setDiffVersions([]);
+    setDiffFromVersion("");
+    setIsDownloadMenuOpen(false);
+    setIsInstallDialogOpen(true);
   };
 
   const startDownload = async () => {
@@ -329,6 +401,10 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
     const output = installPath.trim();
     if (!output) {
       toast.error("Choose an installation folder first");
+      return;
+    }
+    if (downloadMode === "diff" && !diffFromVersion) {
+      toast.error("Choose the installed source version for the diff update.");
       return;
     }
 
@@ -352,7 +428,9 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
         output,
         selectedBuild.region,
         selectedBuild.branch,
-        selectedBuild.launcherId
+        selectedBuild.launcherId,
+        downloadMode,
+        downloadMode === "diff" ? diffFromVersion : ""
       );
       if (!success) {
         if (useSophonDownloadStore.getState().activeDownload?.status === "canceling") {
@@ -438,11 +516,45 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
     : launchAvailable
       ? <Play size={16} fill="currentColor" />
       : <Download size={18} />;
+  const regionGroups = new Map<string, { ids: string[]; labels: Map<string, string> }>();
+  for (const [regionLabel, configuredIds] of Object.entries(game?.gameIds ?? {})) {
+    const region = regionLabel.match(/^(CNREL|CNBETA|OSREL|OSBETA)(?:\s|$)/i)?.[1].toUpperCase();
+    const ids = (configuredIds ?? []).filter((id) => id && id !== "gameid");
+    if (!region || ids.length === 0) continue;
+    const group = regionGroups.get(region) ?? { ids: [], labels: new Map<string, string>() };
+    for (const id of ids) {
+      if (!group.ids.includes(id)) group.ids.push(id);
+      group.labels.set(id, regionLabel);
+    }
+    regionGroups.set(region, group);
+  }
+  const regionOrder = ["CNREL", "CNBETA", "OSREL", "OSBETA"];
+  const availableRegions = [...regionGroups.entries()].sort(
+    ([left], [right]) => regionOrder.indexOf(left) - regionOrder.indexOf(right),
+  );
   return (
     <div className="fixed inset-0 z-0 overflow-hidden text-white">
       <video className="absolute inset-0 h-full w-full object-cover" autoPlay loop muted playsInline>
         <source src="/video3.mp4" type="video/mp4" />
       </video>
+      <AnimatePresence>
+        {activeGameBackground?.gameId === gameId && (
+          <motion.img
+            key={activeGameBackground.url}
+            src={activeGameBackground.url}
+            alt=""
+            aria-hidden="true"
+            initial={{ opacity: 0, scale: prefersReducedMotion ? 1 : 1.045 }}
+            animate={{ opacity: 1, scale: 1.025 }}
+            exit={{ opacity: 0, scale: prefersReducedMotion ? 1 : 1.015 }}
+            transition={{
+              duration: prefersReducedMotion ? 0 : 1.35,
+              ease: [0.22, 1, 0.36, 1],
+            }}
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+        )}
+      </AnimatePresence>
       <div className="absolute inset-0 bg-gradient-to-r from-[#080a12]/95 via-[#111427]/70 to-[#17102c]/40" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#080a12]/90 via-transparent to-[#111427]/30" />
 
@@ -638,9 +750,9 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
               <div>
                 <p className="arcade-kicker text-[9px]">{downloadKind === "voice" ? "Additional content" : "Game download"} · {game?.name}</p>
                 <h2 id="download-menu-title" className="mt-1 text-xl font-black uppercase tracking-wide sm:text-2xl">
-                  {downloadKind === "voice" ? "Select voice pack source" : "Choose game ID"}
+                  {downloadKind === "voice" ? "Select voice pack source" : "Choose region and version"}
                 </h2>
-                <p className="mt-1 text-[11px] text-white/45">Select a region and build source to continue.</p>
+                <p className="mt-1 text-[11px] text-white/45">Choose a region, then select the version to download.</p>
               </div>
               <button
                 type="button"
@@ -661,7 +773,6 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
                     className="select select-bordered h-11 min-h-11 w-full rounded-none border-cyan-200/25 bg-[#090b15] text-white focus:border-cyan-200"
                     value={voiceLanguage}
                     onChange={(event) => setVoiceLanguage(event.target.value)}
-                    disabled={Boolean(selectingGameId)}
                   >
                     <option value="zh-cn">Chinese</option>
                     <option value="en-us">English</option>
@@ -670,64 +781,87 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
                   </select>
                 </label>
               )}
-              {Object.entries(game?.gameIds ?? {})
-                .filter(([region]) => region !== "gameid" && /^(OSREL|CNREL|OSBETA|CNBETA)/i.test(region))
-                .flatMap(([regionName, ids]) =>
-                  (ids ?? [])
-                    .filter((id) => id && id !== "gameid")
-                    .map((id) => ({ id, regionName })),
-                )
-                .map(({ id, regionName }) => {
-                  const versionInfo = gameIdVersions[`${regionName}:${id}`];
+              {availableRegions.map(([regionName, group]) => {
+                  const versionInfos = group.ids.map((id) => gameIdVersions[`${group.labels.get(id)}:${id}`]);
+                  const builds = versionInfos.flatMap((info) => info?.builds ?? []);
+                  const buildMap = new Map<string, SophonBuild>();
+                  for (const build of builds) {
+                    buildMap.set([build.gameId, build.launcherId, build.version, build.branch].join(":"), build);
+                  }
+                  const uniqueBuilds = [...buildMap.values()].sort((left, right) =>
+                    right.version.localeCompare(left.version, undefined, { numeric: true }),
+                  );
+                  const uniqueVersionCount = new Set(uniqueBuilds.map((build) => `${build.version}:${build.branch}`)).size;
+                  const serverLabels = new Set(uniqueBuilds.map((build) => group.labels.get(build.gameId) ?? regionName));
+                  const hasNamedServers = [...serverLabels].some((label) => label !== regionName);
+                  const isLoading = versionInfos.some((info) => !info || info.loading);
+                  const selectedKey = selectedBuildKeys[regionName] ?? (uniqueBuilds[0]
+                    ? [uniqueBuilds[0].gameId, uniqueBuilds[0].launcherId, uniqueBuilds[0].version, uniqueBuilds[0].branch].join(":")
+                    : "");
+                  const selectedRegionBuild = uniqueBuilds.find((build) =>
+                    [build.gameId, build.launcherId, build.version, build.branch].join(":") === selectedKey,
+                  );
+                  const regionError = versionInfos.find((info) => info?.error)?.error;
                   return (
-                    <button
-                      key={`${regionName}:${id}`}
-                      type="button"
-                      disabled={Boolean(selectingGameId)}
-                      onClick={() => void chooseGameId(id, regionName)}
-                      className="group relative flex w-full items-center justify-between gap-4 border border-white/10 bg-gradient-to-r from-white/[0.045] to-transparent px-4 py-3.5 text-left transition duration-200 hover:border-cyan-200/55 hover:from-cyan-200/[0.09] hover:to-fuchsia-200/[0.035] disabled:cursor-wait disabled:opacity-55 motion-reduce:duration-0"
+                    <div
+                      key={regionName}
+                      className="border border-white/10 bg-gradient-to-r from-white/[0.045] to-transparent p-4 transition hover:border-cyan-200/35 hover:from-cyan-200/[0.06]"
                     >
-                      <span className="grid size-10 shrink-0 place-items-center border border-cyan-200/20 bg-cyan-200/[0.06] font-mono text-xs font-black text-cyan-100 transition group-hover:border-cyan-200/55">
-                        {regionName.slice(0, 2).toUpperCase()}
-                      </span>
-                      <span className="min-w-0 flex-1">
-                        <span className="flex flex-wrap items-center gap-2">
-                          <span className="truncate text-sm font-bold text-white">{regionName.replace(/&/g, "and")}</span>
-                          <span className={`border px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wider ${/BETA/i.test(regionName) ? "border-fuchsia-200/25 bg-fuchsia-300/[0.06] text-fuchsia-100/80" : "border-emerald-200/20 bg-emerald-300/[0.05] text-emerald-100/75"}`}>
-                            {/BETA/i.test(regionName) ? "Beta" : "Release"}
+                      <div className="mb-3 flex items-center gap-3">
+                        <span className="grid size-10 shrink-0 place-items-center border border-cyan-200/20 bg-cyan-200/[0.06] font-mono text-[10px] font-black text-cyan-100">
+                          {regionName.slice(0, 2)}
+                        </span>
+                        <div className="min-w-0 flex-1">
+                          <div className="flex items-center gap-2">
+                            <span className="text-sm font-bold text-white">{regionName}</span>
+                            <span className={`border px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wider ${regionName.includes("BETA") ? "border-fuchsia-200/25 bg-fuchsia-300/[0.06] text-fuchsia-100/80" : "border-emerald-200/20 bg-emerald-300/[0.05] text-emerald-100/75"}`}>
+                              {regionName.includes("BETA") ? "Beta" : "Release"}
+                            </span>
+                          </div>
+                          <span className="text-[10px] text-white/40">
+                            {isLoading
+                              ? "Loading versions..."
+                              : `${hasNamedServers ? `${serverLabels.size} server${serverLabels.size === 1 ? "" : "s"} · ` : ""}${uniqueVersionCount} version${uniqueVersionCount === 1 ? "" : "s"} available`}
                           </span>
-                        </span>
-                        <span className="mt-1 block truncate font-mono text-[10px] text-white/40">{id}</span>
-                        <span className="mt-1.5 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
-                          <span className="text-[8px] font-bold uppercase tracking-[0.16em] text-white/35">Version</span>
-                          {versionInfo?.loading ? (
-                            <span className="inline-flex items-center gap-1.5 text-[10px] text-cyan-100/60">
-                              <span className="size-2 animate-spin rounded-full border border-cyan-100/30 border-t-cyan-100" />
-                              Checking...
-                            </span>
-                          ) : versionInfo?.build ? (
-                            <span className="font-mono text-xs font-bold tracking-wide text-cyan-100">
-                              {versionInfo.build.version}
-                            </span>
-                          ) : (
-                            <span className="text-[10px] text-amber-100/55">
-                              {versionInfo?.error || "Waiting for version"}
-                            </span>
-                          )}
-                        </span>
-                      </span>
-                      <span className="flex shrink-0 items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-cyan-100">
-                        {selectingGameId === id ? "Checking..." : "Select"}
-                        {selectingGameId === id
-                          ? <span className="size-3 animate-spin rounded-full border border-cyan-100/30 border-t-cyan-100" />
-                          : <ChevronRight size={15} className="transition group-hover:translate-x-0.5" />}
-                      </span>
-                    </button>
+                        </div>
+                      </div>
+                      {uniqueBuilds.length > 0 ? (
+                        <div className="flex gap-2">
+                          <select
+                            aria-label={`${regionName} version`}
+                            value={selectedKey}
+                            onChange={(event) => setSelectedBuildKeys((current) => ({ ...current, [regionName]: event.target.value }))}
+                            className="select select-bordered h-10 min-h-10 min-w-0 flex-1 rounded-none border-cyan-200/25 bg-[#090b15] text-white"
+                          >
+                            {uniqueBuilds.map((build) => {
+                              const key = [build.gameId, build.launcherId, build.version, build.branch].join(":");
+                              const configuredServerLabel = group.labels.get(build.gameId) ?? "";
+                              const serverName = configuredServerLabel.replace(/^(OSREL|CNREL|OSBETA|CNBETA)\s*/i, "").trim();
+                              return (
+                                <option key={key} value={key}>
+                                  {serverName ? `${serverName} · ` : ""}{build.version} · {build.branch === "pre_download" ? "Pre-download" : "Main"}
+                                </option>
+                              );
+                            })}
+                          </select>
+                          <button
+                            type="button"
+                            disabled={!selectedRegionBuild}
+                            onClick={() => selectedRegionBuild && chooseBuild(selectedRegionBuild)}
+                            className="arcade-button inline-flex shrink-0 items-center gap-1 px-3 text-[9px] disabled:opacity-50"
+                          >
+                            Select <ChevronRight size={13} />
+                          </button>
+                        </div>
+                      ) : (
+                        <p className="text-[10px] text-amber-100/55">
+                          {isLoading ? "Checking available versions..." : regionError || "No versions available"}
+                        </p>
+                      )}
+                    </div>
                   );
                 })}
-              {Object.entries(game?.gameIds ?? {}).every(([region, ids]) =>
-                region === "gameid" || !/^(OSREL|CNREL|OSBETA|CNBETA)/i.test(region) || !ids?.some((id) => id && id !== "gameid"),
-              ) && (
+              {availableRegions.length === 0 && (
                 <p className="border border-amber-200/15 bg-amber-300/[0.04] px-4 py-6 text-center text-sm text-amber-100/70">No game IDs are configured for this game.</p>
               )}
             </div>
@@ -760,6 +894,59 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
 
             <div className="space-y-5 px-6 py-5">
               <div>
+                <p className="mb-2 text-sm font-semibold text-white/80">Download method</p>
+                <div className="grid grid-cols-2 gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setDownloadMode("full");
+                      setDiffFromVersion("");
+                    }}
+                    disabled={downloading}
+                    aria-pressed={downloadMode === "full"}
+                    className={`border px-3 py-2.5 text-left transition ${downloadMode === "full" ? "border-cyan-200/60 bg-cyan-200/10 text-cyan-50" : "border-white/10 bg-black/20 text-white/60 hover:border-white/25"}`}
+                  >
+                    <span className="block text-xs font-bold uppercase">Full download</span>
+                    <span className="mt-1 block text-[10px] text-white/45">Download all files for this version</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setDownloadMode("diff")}
+                    disabled={downloading}
+                    aria-pressed={downloadMode === "diff"}
+                    title="Download only chunks that differ from the selected source version"
+                    className={`border px-3 py-2.5 text-left transition disabled:cursor-not-allowed disabled:opacity-40 ${downloadMode === "diff" ? "border-cyan-200/60 bg-cyan-200/10 text-cyan-50" : "border-white/10 bg-black/20 text-white/60 hover:border-white/25"}`}
+                  >
+                    <span className="block text-xs font-bold uppercase">Diff update</span>
+                    <span className="mt-1 block text-[10px] text-white/45">Download changed chunks from the selected source version</span>
+                  </button>
+                </div>
+                {downloadMode === "diff" && (
+                  <div className="mt-3">
+                    <label htmlFor="diff-source-version" className="mb-2 block text-xs font-semibold text-white/70">
+                      {downloadKind === "voice" ? "Voice pack diff range" : "Diff version range"}
+                    </label>
+                    <select
+                      id="diff-source-version"
+                      value={diffFromVersion}
+                      onChange={(event) => setDiffFromVersion(event.target.value)}
+                      disabled={loadingDiffVersions || diffVersions.length === 0}
+                      className="select select-bordered h-10 min-h-10 w-full rounded-none border-cyan-200/25 bg-[#090b15] text-white disabled:text-white/40"
+                    >
+                      <option value="">
+                        {loadingDiffVersions ? "Loading available diff ranges..." : "Choose diff range"}
+                      </option>
+                      {diffVersions.map((sourceVersion) => (
+                        <option key={sourceVersion} value={sourceVersion}>
+                          {`${sourceVersion}-${selectedBuild?.version ?? ""}`}
+                        </option>
+                      ))}
+                    </select>
+                    {diffVersionsError && <p className="mt-2 text-[10px] text-amber-100/70">{diffVersionsError}</p>}
+                  </div>
+                )}
+              </div>
+              <div>
                 <label htmlFor="install-path" className="mb-2 block text-sm font-semibold text-white/80">
                   Game installation path
                 </label>
@@ -786,7 +973,9 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
                   </button>
                 </div>
                 <p className="mt-2 text-xs leading-relaxed text-white/45">
-                  Choose a folder with enough free space. The launcher will create it if it does not exist.
+                  {downloadMode === "diff"
+                    ? "Select the folder containing the installed source version. Missing or changed chunks will be downloaded."
+                    : "Choose a folder with enough free space. The launcher will create it if it does not exist."}
                 </p>
               </div>
 
@@ -834,7 +1023,7 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
               <button
                 type="button"
                 onClick={startDownload}
-                disabled={!selectedBuild || !installPath.trim() || downloading}
+                disabled={!selectedBuild || !installPath.trim() || downloading || (downloadMode === "diff" && (!diffFromVersion || loadingDiffVersions))}
                 className="arcade-button arcade-button--primary flex items-center gap-2 px-5 py-2.5 text-[10px] disabled:cursor-not-allowed"
               >
                 <Download size={16} />

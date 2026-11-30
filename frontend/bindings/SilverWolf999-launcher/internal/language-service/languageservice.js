@@ -11,7 +11,7 @@ import { Call as $Call, CancellablePromise as $CancellablePromise, Create as $Cr
  * @returns {$CancellablePromise<[boolean, string, string, string]>}
  */
 export function GetLanguage(path) {
-    return $Call.ByID(434905661, path);
+    return $Call.ByID(3430389462, path);
 }
 
 /**
@@ -21,5 +21,5 @@ export function GetLanguage(path) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function SetLanguage(path, text, voice) {
-    return $Call.ByID(2073189121, path, text, voice);
+    return $Call.ByID(3285632458, path, text, voice);
 }

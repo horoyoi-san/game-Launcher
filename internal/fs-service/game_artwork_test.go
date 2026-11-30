@@ -2,43 +2,42 @@ package fsService
 
 import (
 	"net/url"
-	"reflect"
 	"testing"
 )
 
 func TestGameArtworkURL(t *testing.T) {
 	tests := []struct {
-		name        string
-		region      string
-		launcherID  string
-		gameIDs     []string
-		wantHost    string
-		wantGameIDs []string
-		wantErr     bool
+		name         string
+		region       string
+		launcherID   string
+		gameIDs      []string
+		wantHost     string
+		wantLanguage string
+		wantErr      bool
 	}{
 		{
-			name:        "global release",
-			region:      "OSREL",
-			launcherID:  "VYTpXlbWo8",
-			gameIDs:     []string{"viiywh5G2H", "U5hbdsT9W7"},
-			wantHost:    "sg-hyp-api.hoyoverse.com",
-			wantGameIDs: []string{"viiywh5G2H", "U5hbdsT9W7"},
+			name:         "global release",
+			region:       "OSREL",
+			launcherID:   "VYTpXlbWo8",
+			gameIDs:      []string{"viiywh5G2H", "U5hbdsT9W7"},
+			wantHost:     "sg-hyp-api.hoyoverse.com",
+			wantLanguage: "en-us",
 		},
 		{
-			name:        "China beta",
-			region:      "CNBETA",
-			launcherID:  "TATUNXLuIq",
-			gameIDs:     []string{"pkMBmK7jxJ"},
-			wantHost:    "hyp-api-beta.mihoyo.com",
-			wantGameIDs: []string{"pkMBmK7jxJ"},
+			name:         "China beta",
+			region:       "CNBETA",
+			launcherID:   "TATUNXLuIq",
+			gameIDs:      []string{"pkMBmK7jxJ"},
+			wantHost:     "hyp-api-beta.mihoyo.com",
+			wantLanguage: "zh-cn",
 		},
 		{
-			name:        "global beta",
-			region:      "OSBETA",
-			launcherID:  "95ODRGH3xC",
-			gameIDs:     []string{"4qvmDrMwKS"},
-			wantHost:    "sg-hyp-api-beta.hoyoverse.com",
-			wantGameIDs: []string{"4qvmDrMwKS"},
+			name:         "global beta",
+			region:       "OSBETA",
+			launcherID:   "95ODRGH3xC",
+			gameIDs:      []string{"4qvmDrMwKS"},
+			wantHost:     "sg-hyp-api-beta.hoyoverse.com",
+			wantLanguage: "en-us",
 		},
 		{
 			name:       "unsupported launcher",
@@ -85,8 +84,11 @@ func TestGameArtworkURL(t *testing.T) {
 			if parsedURL.Query().Get("launcher_id") != test.launcherID {
 				t.Errorf("launcher_id = %q, want %q", parsedURL.Query().Get("launcher_id"), test.launcherID)
 			}
-			if gotGameIDs := parsedURL.Query()["game_ids[]"]; !reflect.DeepEqual(gotGameIDs, test.wantGameIDs) {
-				t.Errorf("game_ids[] = %v, want %v", gotGameIDs, test.wantGameIDs)
+			if gotLanguage := parsedURL.Query().Get("language"); gotLanguage != test.wantLanguage {
+				t.Errorf("language = %q, want %q", gotLanguage, test.wantLanguage)
+			}
+			if parsedURL.Query().Has("game_ids[]") {
+				t.Errorf("getGames URL should not include game_ids[]")
 			}
 		})
 	}

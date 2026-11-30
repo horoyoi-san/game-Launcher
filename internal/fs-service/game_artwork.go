@@ -25,9 +25,9 @@ type gameArtworkResponse struct {
 				Background *struct {
 					URL string `json:"url"`
 				} `json:"background"`
-				Thumbnail *struct {
+				Icon *struct {
 					URL string `json:"url"`
-				} `json:"thumbnail"`
+				} `json:"icon"`
 			} `json:"display"`
 		} `json:"games"`
 	} `json:"data"`
@@ -53,18 +53,18 @@ func gameArtworkURL(gameIDs []string, region, launcherID string) (string, error)
 		return "", fmt.Errorf("unsupported launcher ID %s for region %s", launcherID, region)
 	}
 
+	region = strings.ToUpper(region)
 	apiURL, err := url.Parse(strings.TrimSuffix(endpoint.url, "getGameBranches") + "getGames")
 	if err != nil {
 		return "", fmt.Errorf("invalid game artwork endpoint: %w", err)
 	}
 	query := apiURL.Query()
-	for _, gameID := range gameIDs {
-		if gameID == "" {
-			return "", fmt.Errorf("empty game ID for region %s", region)
-		}
-		query.Add("game_ids[]", gameID)
-	}
 	query.Set("launcher_id", launcherID)
+	if strings.HasPrefix(region, "CN") {
+		query.Set("language", "zh-cn")
+	} else {
+		query.Set("language", "en-us")
+	}
 	apiURL.RawQuery = query.Encode()
 	return apiURL.String(), nil
 }
@@ -99,8 +99,8 @@ func (f *FSService) GetGameArtwork(gameIDs []string, region, launcherID string) 
 		if game.Display.Background != nil {
 			item.BackgroundURL = game.Display.Background.URL
 		}
-		if game.Display.Thumbnail != nil {
-			item.ThumbnailURL = game.Display.Thumbnail.URL
+		if game.Display.Icon != nil {
+			item.ThumbnailURL = game.Display.Icon.URL
 		}
 		artwork = append(artwork, item)
 	}

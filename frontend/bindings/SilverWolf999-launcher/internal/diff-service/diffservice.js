@@ -12,7 +12,7 @@ import { Call as $Call, CancellablePromise as $CancellablePromise, Create as $Cr
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function ApplyDiffZip(gamePath, patchPath) {
-    return $Call.ByID(3732594501, gamePath, patchPath);
+    return $Call.ByID(2577761372, gamePath, patchPath);
 }
 
 /**
@@ -20,7 +20,7 @@ export function ApplyDiffZip(gamePath, patchPath) {
  * @returns {$CancellablePromise<[boolean, string, string]>}
  */
 export function CheckTypeHDiff(patchPath) {
-    return $Call.ByID(2080569272, patchPath);
+    return $Call.ByID(2702385841, patchPath);
 }
 
 /**
@@ -28,7 +28,7 @@ export function CheckTypeHDiff(patchPath) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function CutData(gamePath) {
-    return $Call.ByID(4258209693, gamePath);
+    return $Call.ByID(65073774, gamePath);
 }
 
 /**
@@ -37,7 +37,7 @@ export function CutData(gamePath) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function DataExtract(gamePath, patchPath) {
-    return $Call.ByID(2606077484, gamePath, patchPath);
+    return $Call.ByID(3813817963, gamePath, patchPath);
 }
 
 /**
@@ -45,7 +45,7 @@ export function DataExtract(gamePath, patchPath) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function DeleteFiles(gamePath) {
-    return $Call.ByID(3232002755, gamePath);
+    return $Call.ByID(2533034252, gamePath);
 }
 
 /**
@@ -53,7 +53,7 @@ export function DeleteFiles(gamePath) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function HDiffPatchData(gamePath) {
-    return $Call.ByID(1438811696, gamePath);
+    return $Call.ByID(1355834725, gamePath);
 }
 
 /**
@@ -61,7 +61,7 @@ export function HDiffPatchData(gamePath) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function LDiffPatchData(gamePath) {
-    return $Call.ByID(2729141228, gamePath);
+    return $Call.ByID(1909798801, gamePath);
 }
 
 /**
@@ -70,5 +70,5 @@ export function LDiffPatchData(gamePath) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function VersionValidate(gamePath, patchPath) {
-    return $Call.ByID(2399382903, gamePath, patchPath);
+    return $Call.ByID(3090291220, gamePath, patchPath);
 }

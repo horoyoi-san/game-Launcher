@@ -10,7 +10,7 @@ import { Call as $Call, CancellablePromise as $CancellablePromise, Create as $Cr
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function CloseApp() {
-    return $Call.ByID(3089952202);
+    return $Call.ByID(827454575);
 }
 
 /**
@@ -18,42 +18,42 @@ export function CloseApp() {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function CloseAppAfterTimeout(timeout) {
-    return $Call.ByID(3461485987, timeout);
+    return $Call.ByID(3161310202, timeout);
 }
 
 /**
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function GetCurrentLauncherVersion() {
-    return $Call.ByID(3475795024);
+    return $Call.ByID(2802294895);
 }
 
 /**
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function HideApp() {
-    return $Call.ByID(2412730616);
+    return $Call.ByID(1831305075);
 }
 
 /**
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function MaximizeApp() {
-    return $Call.ByID(2899219270);
+    return $Call.ByID(958793265);
 }
 
 /**
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function MinimizeApp() {
-    return $Call.ByID(3507844888);
+    return $Call.ByID(1718697059);
 }
 
 /**
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function RestoreApp() {
-    return $Call.ByID(4050673740);
+    return $Call.ByID(715182793);
 }
 
 /**
@@ -62,5 +62,5 @@ export function RestoreApp() {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function SetWindowSize(width, height) {
-    return $Call.ByID(3945719902, width, height);
+    return $Call.ByID(2843194877, width, height);
 }

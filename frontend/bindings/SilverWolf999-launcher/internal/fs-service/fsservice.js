@@ -14,7 +14,7 @@ import * as $models from "./models.js";
  * @returns {$CancellablePromise<boolean>}
  */
 export function CancelDownloader() {
-    return $Call.ByID(697520046);
+    return $Call.ByID(1918411891);
 }
 
 /**
@@ -22,7 +22,7 @@ export function CancelDownloader() {
  * @returns {$CancellablePromise<boolean>}
  */
 export function DirExists(path) {
-    return $Call.ByID(1033750750, path);
+    return $Call.ByID(1428033141, path);
 }
 
 /**
@@ -30,7 +30,7 @@ export function DirExists(path) {
  * @returns {$CancellablePromise<boolean>}
  */
 export function FileExists(path) {
-    return $Call.ByID(2423613713, path);
+    return $Call.ByID(812823904, path);
 }
 
 /**
@@ -39,7 +39,7 @@ export function FileExists(path) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function FileExistsInZip(archivePath, fileInside) {
-    return $Call.ByID(2090288553, archivePath, fileInside);
+    return $Call.ByID(1208549974, archivePath, fileInside);
 }
 
 /**
@@ -47,7 +47,7 @@ export function FileExistsInZip(archivePath, fileInside) {
  * @returns {$CancellablePromise<string>}
  */
 export function GetDir(path) {
-    return $Call.ByID(4129528336, path);
+    return $Call.ByID(897717897, path);
 }
 
 /**
@@ -57,7 +57,7 @@ export function GetDir(path) {
  * @returns {$CancellablePromise<$models.GameArtwork[]>}
  */
 export function GetGameArtwork(gameIDs, region, launcherID) {
-    return $Call.ByID(909452541, gameIDs, region, launcherID).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(633854800, gameIDs, region, launcherID).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType1($result);
     }));
 }
@@ -67,7 +67,7 @@ export function GetGameArtwork(gameIDs, region, launcherID) {
  * @returns {$CancellablePromise<$models.GameConfig>}
  */
 export function GetGameConfig(gameID) {
-    return $Call.ByID(3722410457, gameID).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(1159186526, gameID).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType2($result);
     }));
 }
@@ -76,7 +76,22 @@ export function GetGameConfig(gameID) {
  * @returns {$CancellablePromise<string>}
  */
 export function GetLauncherDir() {
-    return $Call.ByID(1772893036);
+    return $Call.ByID(3506709661);
+}
+
+/**
+ * @param {string} gameID
+ * @param {string} pkg
+ * @param {string} version
+ * @param {string} region
+ * @param {string} branch
+ * @param {string} launcherID
+ * @returns {$CancellablePromise<string[]>}
+ */
+export function GetSophonDiffVersions(gameID, pkg, version, region, branch, launcherID) {
+    return $Call.ByID(151030095, gameID, pkg, version, region, branch, launcherID).then(/** @type {($result: any) => any} */(($result) => {
+        return $$createType3($result);
+    }));
 }
 
 /**
@@ -85,8 +100,8 @@ export function GetLauncherDir() {
  * @returns {$CancellablePromise<$models.SophonVersion[]>}
  */
 export function GetSophonVersions(gameIDs, region) {
-    return $Call.ByID(737472939, gameIDs, region).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType4($result);
+    return $Call.ByID(1240692204, gameIDs, region).then(/** @type {($result: any) => any} */(($result) => {
+        return $$createType5($result);
     }));
 }
 
@@ -95,7 +110,7 @@ export function GetSophonVersions(gameIDs, region) {
  * @returns {$CancellablePromise<string>}
  */
 export function Join(...paths) {
-    return $Call.ByID(3626794327, paths);
+    return $Call.ByID(1363496178, paths);
 }
 
 /**
@@ -103,14 +118,14 @@ export function Join(...paths) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function OpenFolder(path) {
-    return $Call.ByID(3607094079, path);
+    return $Call.ByID(2081461078, path);
 }
 
 /**
  * @returns {$CancellablePromise<boolean>}
  */
 export function PauseDownloader() {
-    return $Call.ByID(2061348624);
+    return $Call.ByID(2474290295);
 }
 
 /**
@@ -118,14 +133,14 @@ export function PauseDownloader() {
  * @returns {$CancellablePromise<string>}
  */
 export function PickFile(filter) {
-    return $Call.ByID(2058553420, filter);
+    return $Call.ByID(890777209, filter);
 }
 
 /**
  * @returns {$CancellablePromise<string>}
  */
 export function PickFolder() {
-    return $Call.ByID(1227184466);
+    return $Call.ByID(826600627);
 }
 
 /**
@@ -133,14 +148,14 @@ export function PickFolder() {
  * @returns {$CancellablePromise<void>}
  */
 export function RemoveFile(path) {
-    return $Call.ByID(2233966485, path);
+    return $Call.ByID(1422117188, path);
 }
 
 /**
  * @returns {$CancellablePromise<boolean>}
  */
 export function ResumeDownloader() {
-    return $Call.ByID(3796624739);
+    return $Call.ByID(2389252590);
 }
 
 /**
@@ -151,10 +166,12 @@ export function ResumeDownloader() {
  * @param {string} region
  * @param {string} branch
  * @param {string} launcherID
+ * @param {string} mode
+ * @param {string} sourceVersion
  * @returns {$CancellablePromise<boolean>}
  */
-export function RunDownloader(gameID, pkg, version, output, region, branch, launcherID) {
-    return $Call.ByID(2108586039, gameID, pkg, version, output, region, branch, launcherID);
+export function RunDownloader(gameID, pkg, version, output, region, branch, launcherID, mode, sourceVersion) {
+    return $Call.ByID(2028788904, gameID, pkg, version, output, region, branch, launcherID, mode, sourceVersion);
 }
 
 /**
@@ -162,7 +179,7 @@ export function RunDownloader(gameID, pkg, version, output, region, branch, laun
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function StartApp(path) {
-    return $Call.ByID(849726548, path);
+    return $Call.ByID(2587694125, path);
 }
 
 /**
@@ -170,12 +187,13 @@ export function StartApp(path) {
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function StartWithConsole(path) {
-    return $Call.ByID(333959942, path);
+    return $Call.ByID(3332168347, path);
 }
 
 // Private type creation functions
 const $$createType0 = $models.GameArtwork.createFrom;
 const $$createType1 = $Create.Array($$createType0);
 const $$createType2 = $models.GameConfig.createFrom;
-const $$createType3 = $models.SophonVersion.createFrom;
-const $$createType4 = $Create.Array($$createType3);
+const $$createType3 = $Create.Array($Create.Any);
+const $$createType4 = $models.SophonVersion.createFrom;
+const $$createType5 = $Create.Array($$createType4);
