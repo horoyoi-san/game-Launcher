@@ -385,8 +385,8 @@ export default function LauncherPage() {
     }, []);
 
     const videos = [
-        { name: "Sunbringer Galaxy", src: "/video1.mp4", icon: "/appicon.png" },
-        { name: "Nebula Drift", src: "/video1.mp4", icon: "/icon.png" },
+        { name: "Nebula", src: "/video1.mp4", icon: "/appicon.png" },
+        { name: "Sunbringer", src: "/video2.mp4", icon: "/icon.png" },
     ];
 
     // 🎬 News Video (ไม่มีข้อความ)
