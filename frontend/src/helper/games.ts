@@ -91,6 +91,37 @@ export type LauncherGameArtwork = {
     thumbnailUrl?: string;
 };
 
+type GameArtworkRecord = {
+    gameId: string;
+    biz: string;
+    backgroundUrl?: string;
+    thumbnailUrl?: string;
+};
+
+export type LauncherGameBackgroundMedia = {
+    videoUrls: string[];
+    imageUrls: string[];
+    themeUrls: string[];
+};
+
+export type GameBackgroundRegion = "ALL" | "OS" | "CN";
+
+export const gameBackgroundLanguages = [
+    { value: "en-us", label: "English" },
+    { value: "zh-cn", label: "简体中文" },
+    { value: "zh-tw", label: "繁體中文" },
+    { value: "ja-jp", label: "日本語" },
+    { value: "ko-kr", label: "한국어" },
+    { value: "fr-fr", label: "Français" },
+    { value: "de-de", label: "Deutsch" },
+    { value: "es-es", label: "Español" },
+    { value: "pt-pt", label: "Português" },
+    { value: "ru-ru", label: "Русский" },
+    { value: "id-id", label: "Bahasa Indonesia" },
+    { value: "vi-vn", label: "Tiếng Việt" },
+    { value: "th-th", label: "ไทย" },
+] as const;
+
 const gameMetadataRegions: Record<GameRegion, { launcherIds: readonly string[] }> = {
     OSREL: {
         launcherIds: ["VYTpXlbWo8", "dYgxEMpG3U", "JMNdqmbl9I"],
@@ -122,6 +153,126 @@ function getGameMetadataRequests() {
 }
 
 const gameMetadataRequests = getGameMetadataRequests();
+
+async function mapSettledWithConcurrency<T, R>(
+    items: readonly T[],
+    concurrency: number,
+    mapper: (item: T) => Promise<R>,
+): Promise<PromiseSettledResult<R>[]> {
+    const results: PromiseSettledResult<R>[] = new Array(items.length);
+    let nextIndex = 0;
+    await Promise.all(
+        Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+            while (nextIndex < items.length) {
+                const index = nextIndex++;
+                try {
+                    results[index] = { status: "fulfilled", value: await mapper(items[index]) };
+                } catch (reason) {
+                    results[index] = { status: "rejected", reason };
+                }
+            }
+        }),
+    );
+    return results;
+}
+
+export async function fetchGameBackgroundMedia(
+    gameId: string,
+    signal?: AbortSignal,
+    options: { region?: GameBackgroundRegion; language?: string } = {},
+) {
+    const game = launcherGames.find((item) => item.id === gameId);
+    if (!game) throw new Error(`Unknown game: ${gameId}`);
+
+    const gameRegions = (Object.entries(game.apiGameIds) as [GameRegion, readonly string[]][])
+        .filter(([region, gameIds]) =>
+            gameIds.length > 0 &&
+            (options.region === undefined || options.region === "ALL" || region.startsWith(options.region)),
+        );
+    const catalogRequests = gameRegions.flatMap(([region, gameIds]) =>
+        gameMetadataRegions[region].launcherIds.map((launcherId, launcherIndex) => ({
+            region,
+            gameIds,
+            launcherId,
+            launcherIndex,
+        })),
+    );
+    const catalogResults = await mapSettledWithConcurrency<typeof catalogRequests[number], GameArtworkRecord[]>(catalogRequests, 4, ({ region, gameIds, launcherId }) =>
+        FSService.GetGameArtwork([...gameIds], region, launcherId) as unknown as Promise<GameArtworkRecord[]>,
+    );
+    if (signal?.aborted) {
+        throw new DOMException("Game background request was cancelled", "AbortError");
+    }
+
+    const backgroundRequests: Array<{
+        region: GameRegion;
+        gameIds: readonly string[];
+        bizIds: string[];
+        launcherId: string;
+        language: string;
+    }> = [];
+    for (let index = 0; index < catalogResults.length; index += 1) {
+        const result = catalogResults[index];
+        const request = catalogRequests[index];
+        if (result.status === "rejected" && request.launcherIndex !== 0) continue;
+        const matchingGames = result.status === "fulfilled"
+            ? result.value.filter((entry) => request.gameIds.includes(entry.gameId))
+            : [];
+        if (request.launcherIndex !== 0 && matchingGames.length === 0) continue;
+
+        backgroundRequests.push({
+            region: request.region,
+            gameIds: request.gameIds,
+            bizIds: matchingGames.map((entry) => entry.biz).filter(Boolean),
+            launcherId: request.launcherId,
+            language: options.language ?? "en-us",
+        });
+    }
+
+    const results = await mapSettledWithConcurrency<typeof backgroundRequests[number], Array<{ gameId: string; biz: string; videoUrls: string[]; imageUrls: string[]; themeUrls?: string[] }>>(backgroundRequests, 4, ({ region, launcherId, language }) =>
+        FSService.GetAllGameBackgroundMedia(region, launcherId, language) as unknown as Promise<Array<{ gameId: string; biz: string; videoUrls: string[]; imageUrls: string[]; themeUrls?: string[] }>>,
+    );
+    if (signal?.aborted) {
+        throw new DOMException("Game background request was cancelled", "AbortError");
+    }
+
+    const videoUrls: string[] = [];
+    const imageUrls: string[] = [];
+    const themeUrls: string[] = [];
+    let successfulEndpoints = 0;
+    for (let index = 0; index < results.length; index += 1) {
+        const result = results[index];
+        if (result.status !== "fulfilled") continue;
+        successfulEndpoints += 1;
+        const request = backgroundRequests[index];
+        for (const gameMedia of result.value) {
+            const matchesGameId = gameMedia.gameId && request.gameIds.includes(gameMedia.gameId);
+            const matchesBiz = gameMedia.biz && request.bizIds.includes(gameMedia.biz);
+            if (!matchesGameId && !matchesBiz) continue;
+
+            for (const videoUrl of gameMedia.videoUrls) {
+                if (videoUrl && !videoUrls.includes(videoUrl)) videoUrls.push(videoUrl);
+            }
+            for (const imageUrl of gameMedia.imageUrls) {
+                if (imageUrl && !imageUrls.includes(imageUrl)) imageUrls.push(imageUrl);
+            }
+            for (const themeUrl of gameMedia.themeUrls ?? []) {
+                if (themeUrl && !themeUrls.includes(themeUrl)) themeUrls.push(themeUrl);
+            }
+        }
+    }
+
+    if (successfulEndpoints === 0 && backgroundRequests.length > 0) {
+        throw new Error(`Could not load ${game.name} backgrounds from HoYoverse API.`);
+    }
+
+    return {
+        videoUrls,
+        imageUrls,
+        themeUrls,
+        hasUnavailableEndpoints: successfulEndpoints < backgroundRequests.length,
+    } satisfies LauncherGameBackgroundMedia & { hasUnavailableEndpoints: boolean };
+}
 
 export async function fetchLauncherGameArtwork(signal?: AbortSignal) {
     const results = await Promise.allSettled(

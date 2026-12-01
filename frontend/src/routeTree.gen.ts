@@ -20,6 +20,7 @@ import { Route as Hk4eRouteImport } from './routes/hk4e'
 import { Route as GamesRouteImport } from './routes/games'
 import { Route as DiffRouteImport } from './routes/diff'
 import { Route as Bh3RouteImport } from './routes/bh3'
+import { Route as BackgroundsRouteImport } from './routes/backgrounds'
 import { Route as AbcRouteImport } from './routes/abc'
 import { Route as IndexRouteImport } from './routes/index'
 
@@ -78,6 +79,11 @@ const Bh3Route = Bh3RouteImport.update({
   path: '/bh3',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BackgroundsRoute = BackgroundsRouteImport.update({
+  id: '/backgrounds',
+  path: '/backgrounds',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AbcRoute = AbcRouteImport.update({
   id: '/abc',
   path: '/abc',
@@ -92,6 +98,7 @@ const IndexRoute = IndexRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/abc': typeof AbcRoute
+  '/backgrounds': typeof BackgroundsRoute
   '/bh3': typeof Bh3Route
   '/diff': typeof DiffRoute
   '/games': typeof GamesRoute
@@ -107,6 +114,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/abc': typeof AbcRoute
+  '/backgrounds': typeof BackgroundsRoute
   '/bh3': typeof Bh3Route
   '/diff': typeof DiffRoute
   '/games': typeof GamesRoute
@@ -123,6 +131,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/abc': typeof AbcRoute
+  '/backgrounds': typeof BackgroundsRoute
   '/bh3': typeof Bh3Route
   '/diff': typeof DiffRoute
   '/games': typeof GamesRoute
@@ -140,6 +149,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/abc'
+    | '/backgrounds'
     | '/bh3'
     | '/diff'
     | '/games'
@@ -155,6 +165,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/abc'
+    | '/backgrounds'
     | '/bh3'
     | '/diff'
     | '/games'
@@ -170,6 +181,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/abc'
+    | '/backgrounds'
     | '/bh3'
     | '/diff'
     | '/games'
@@ -186,6 +198,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AbcRoute: typeof AbcRoute
+  BackgroundsRoute: typeof BackgroundsRoute
   Bh3Route: typeof Bh3Route
   DiffRoute: typeof DiffRoute
   GamesRoute: typeof GamesRoute
@@ -278,6 +291,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Bh3RouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/backgrounds': {
+      id: '/backgrounds'
+      path: '/backgrounds'
+      fullPath: '/backgrounds'
+      preLoaderRoute: typeof BackgroundsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/abc': {
       id: '/abc'
       path: '/abc'
@@ -298,6 +318,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AbcRoute: AbcRoute,
+  BackgroundsRoute: BackgroundsRoute,
   Bh3Route: Bh3Route,
   DiffRoute: DiffRoute,
   GamesRoute: GamesRoute,

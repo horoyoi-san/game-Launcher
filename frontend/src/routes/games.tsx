@@ -3,6 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Check, Gamepad2 } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { fetchLauncherGameArtwork, launcherGames, type LauncherGameArtwork } from "@/helper/games";
+import { bindHorizontalWheelScroll } from "@/helper/horizontalWheelScroll";
 
 export const Route = createFileRoute("/games")({
     component: GameLibraryPage,
@@ -21,6 +22,13 @@ function GameLibraryPage() {
     const heroImage = selectedHero?.gameId === selectedGame.id ? selectedHero.image : fallbackHeroImage;
     const [background, setBackground] = useState({ current: heroImage, previous: "" });
     const backgroundCurrent = useRef(heroImage);
+    const gameCarouselRef = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        const carousel = gameCarouselRef.current;
+        if (!carousel) return;
+        return bindHorizontalWheelScroll(carousel);
+    }, []);
 
     useEffect(() => {
         const candidates = [...new Set(backgroundImages.filter(Boolean))];
@@ -145,7 +153,10 @@ function GameLibraryPage() {
                                 </p>
                             )}
                         </div>
-                        <div className="game-library-scrollbar -mt-2 flex gap-2.5 overflow-x-auto px-1 pb-2 pt-2 sm:gap-3">
+                        <div
+                            ref={gameCarouselRef}
+                            className="background-game-carousel -mt-2 flex gap-2.5 overflow-x-auto px-1 pb-2 pt-2 sm:gap-3"
+                        >
                             {launcherGames.map((game) => {
                                 const isSelected = game.id === selectedGame.id;
                                 const cardImage = artwork[game.id]?.thumbnailUrl || game.icon;

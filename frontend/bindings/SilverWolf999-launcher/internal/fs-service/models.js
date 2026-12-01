@@ -6,6 +6,157 @@
 // @ts-ignore: Unused imports
 import { Create as $Create } from "@wailsio/runtime";
 
+export class ArchivedBackgroundMetadata {
+    /**
+     * Creates a new ArchivedBackgroundMetadata instance.
+     * @param {Partial<ArchivedBackgroundMetadata>} [$$source = {}] - The source object to create the ArchivedBackgroundMetadata.
+     */
+    constructor($$source = {}) {
+        if (!("format" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["format"] = "";
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * @member
+             * @type {number | undefined}
+             */
+            this["width"] = undefined;
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * @member
+             * @type {number | undefined}
+             */
+            this["height"] = undefined;
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * @member
+             * @type {string | undefined}
+             */
+            this["mode"] = undefined;
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * @member
+             * @type {number | undefined}
+             */
+            this["size"] = undefined;
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * @member
+             * @type {number | undefined}
+             */
+            this["framerate"] = undefined;
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * @member
+             * @type {string | undefined}
+             */
+            this["codec"] = undefined;
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * @member
+             * @type {number | undefined}
+             */
+            this["duration"] = undefined;
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * @member
+             * @type {number | undefined}
+             */
+            this["bitrate"] = undefined;
+        }
+
+        Object.assign(this, $$source);
+    }
+
+    /**
+     * Creates a new ArchivedBackgroundMetadata instance from a string or object.
+     * @param {any} [$$source = {}]
+     * @returns {ArchivedBackgroundMetadata}
+     */
+    static createFrom($$source = {}) {
+        let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
+        return new ArchivedBackgroundMetadata(/** @type {Partial<ArchivedBackgroundMetadata>} */($$parsedSource));
+    }
+}
+
+export class ArchivedGameBackground {
+    /**
+     * Creates a new ArchivedGameBackground instance.
+     * @param {Partial<ArchivedGameBackground>} [$$source = {}] - The source object to create the ArchivedGameBackground.
+     */
+    constructor($$source = {}) {
+        if (!("type" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["type"] = "";
+        }
+        if (!("category" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["category"] = "";
+        }
+        if (!("url" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["url"] = "";
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * @member
+             * @type {string | undefined}
+             */
+            this["cover_url"] = undefined;
+        }
+        if (!("metadata" in $$source)) {
+            /**
+             * @member
+             * @type {ArchivedBackgroundMetadata}
+             */
+            this["metadata"] = (new ArchivedBackgroundMetadata());
+        }
+        if (!("time" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["time"] = "";
+        }
+
+        Object.assign(this, $$source);
+    }
+
+    /**
+     * Creates a new ArchivedGameBackground instance from a string or object.
+     * @param {any} [$$source = {}]
+     * @returns {ArchivedGameBackground}
+     */
+    static createFrom($$source = {}) {
+        const $$createField4_0 = $$createType0;
+        let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
+        if ("metadata" in $$parsedSource) {
+            $$parsedSource["metadata"] = $$createField4_0($$parsedSource["metadata"]);
+        }
+        return new ArchivedGameBackground(/** @type {Partial<ArchivedGameBackground>} */($$parsedSource));
+    }
+}
+
 export class GameArtwork {
     /**
      * Creates a new GameArtwork instance.
@@ -18,6 +169,13 @@ export class GameArtwork {
              * @type {string}
              */
             this["gameId"] = "";
+        }
+        if (!("biz" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["biz"] = "";
         }
         if (!("backgroundUrl" in $$source)) {
             /**
@@ -45,6 +203,74 @@ export class GameArtwork {
     static createFrom($$source = {}) {
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         return new GameArtwork(/** @type {Partial<GameArtwork>} */($$parsedSource));
+    }
+}
+
+export class GameBackgroundMedia {
+    /**
+     * Creates a new GameBackgroundMedia instance.
+     * @param {Partial<GameBackgroundMedia>} [$$source = {}] - The source object to create the GameBackgroundMedia.
+     */
+    constructor($$source = {}) {
+        if (!("gameId" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["gameId"] = "";
+        }
+        if (!("biz" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["biz"] = "";
+        }
+        if (!("videoUrls" in $$source)) {
+            /**
+             * @member
+             * @type {string[]}
+             */
+            this["videoUrls"] = [];
+        }
+        if (!("imageUrls" in $$source)) {
+            /**
+             * @member
+             * @type {string[]}
+             */
+            this["imageUrls"] = [];
+        }
+        if (!("themeUrls" in $$source)) {
+            /**
+             * @member
+             * @type {string[]}
+             */
+            this["themeUrls"] = [];
+        }
+
+        Object.assign(this, $$source);
+    }
+
+    /**
+     * Creates a new GameBackgroundMedia instance from a string or object.
+     * @param {any} [$$source = {}]
+     * @returns {GameBackgroundMedia}
+     */
+    static createFrom($$source = {}) {
+        const $$createField2_0 = $$createType1;
+        const $$createField3_0 = $$createType1;
+        const $$createField4_0 = $$createType1;
+        let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
+        if ("videoUrls" in $$parsedSource) {
+            $$parsedSource["videoUrls"] = $$createField2_0($$parsedSource["videoUrls"]);
+        }
+        if ("imageUrls" in $$parsedSource) {
+            $$parsedSource["imageUrls"] = $$createField3_0($$parsedSource["imageUrls"]);
+        }
+        if ("themeUrls" in $$parsedSource) {
+            $$parsedSource["themeUrls"] = $$createField4_0($$parsedSource["themeUrls"]);
+        }
+        return new GameBackgroundMedia(/** @type {Partial<GameBackgroundMedia>} */($$parsedSource));
     }
 }
 
@@ -113,7 +339,7 @@ export class GameConfig {
      * @returns {GameConfig}
      */
     static createFrom($$source = {}) {
-        const $$createField4_0 = $$createType1;
+        const $$createField4_0 = $$createType2;
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         if ("gameIds" in $$parsedSource) {
             $$parsedSource["gameIds"] = $$createField4_0($$parsedSource["gameIds"]);
@@ -179,5 +405,6 @@ export class SophonVersion {
 }
 
 // Private type creation functions
-const $$createType0 = $Create.Array($Create.Any);
-const $$createType1 = $Create.Map($Create.Any, $$createType0);
+const $$createType0 = ArchivedBackgroundMetadata.createFrom;
+const $$createType1 = $Create.Array($Create.Any);
+const $$createType2 = $Create.Map($Create.Any, $$createType1);

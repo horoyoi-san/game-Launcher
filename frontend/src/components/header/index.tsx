@@ -76,18 +76,14 @@ export default function Header() {
                         />
                     </button>
 
-                    <button
-                        onClick={() => {
-                            setActiveUrl("https://hoyogame-background.vercel.app");
-                            setShowPanel(true);
-                            setIsMinimized(false);
-                        }}
+                    <Link
+                        to="/backgrounds"
                         title="Background gallery"
                         aria-label="Background gallery"
-                        className="grid size-11 place-items-center border border-transparent text-white/65 transition hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"
+                        className={`grid size-11 place-items-center border transition-colors ${pathname === "/backgrounds" ? "border-cyan-200 bg-cyan-300/15 text-cyan-100 shadow-[2px_2px_0_rgba(250,77,255,0.45)]" : "border-transparent text-white/65 hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"}`}
                     >
                         <Images size={20} />
-                    </button>
+                    </Link>
 
                     <Link to="/howto" title="How to" aria-label="How to" className={`grid size-11 place-items-center border transition-colors ${pathname === "/howto" ? "border-cyan-200 bg-cyan-300/15 text-cyan-100 shadow-[2px_2px_0_rgba(250,77,255,0.45)]" : "border-transparent text-white/65 hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"}`}><BookOpen size={20} /></Link>
                 </div>

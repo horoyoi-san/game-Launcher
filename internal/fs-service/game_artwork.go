@@ -11,6 +11,7 @@ import (
 
 type GameArtwork struct {
 	GameID        string `json:"gameId"`
+	Biz           string `json:"biz"`
 	BackgroundURL string `json:"backgroundUrl"`
 	ThumbnailURL  string `json:"thumbnailUrl"`
 }
@@ -21,6 +22,7 @@ type gameArtworkResponse struct {
 	Data    struct {
 		Games []struct {
 			ID      string `json:"id"`
+			Biz     string `json:"biz"`
 			Display struct {
 				Background *struct {
 					URL string `json:"url"`
@@ -95,7 +97,7 @@ func (f *FSService) GetGameArtwork(gameIDs []string, region, launcherID string) 
 
 	artwork := make([]GameArtwork, 0, len(payload.Data.Games))
 	for _, game := range payload.Data.Games {
-		item := GameArtwork{GameID: game.ID}
+		item := GameArtwork{GameID: game.ID, Biz: game.Biz}
 		if game.Display.Background != nil {
 			item.BackgroundURL = game.Display.Background.URL
 		}

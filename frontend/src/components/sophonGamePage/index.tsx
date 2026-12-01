@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import {
   CheckCircle2,
@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import { toast } from "react-toastify";
 import { FSService } from "@bindings/SilverWolf999-launcher/internal/fs-service";
-import { fetchLauncherGameArtwork, launcherGames } from "@/helper/games";
+import { fetchGameBackgroundMedia, fetchLauncherGameArtwork, launcherGames } from "@/helper/games";
 import type { SophonBuild } from "@/components/sophonBuildSelector";
 import SophonDownloadStatus from "@/components/sophonDownloadStatus";
 import useLauncherStore from "@/stores/launcherStore";
@@ -58,9 +58,12 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
   const [game, setGame] = useState<GameConfig | undefined>();
   const [gameConfigError, setGameConfigError] = useState("");
   const gameShortcut = launcherGames.find((item) => item.id === gameId);
-  const [gameBackgrounds, setGameBackgrounds] = useState<{ gameId: string; urls: string[] } | null>(null);
+  const [gameBackgrounds, setGameBackgrounds] = useState<{ gameId: string; videoUrls: string[]; imageUrls: string[] } | null>(null);
   const [activeGameBackground, setActiveGameBackground] = useState<{ gameId: string; url: string } | null>(null);
-  const backgroundUrls = gameBackgrounds?.gameId === gameId ? gameBackgrounds.urls : [];
+  const backgroundUrls = gameBackgrounds?.gameId === gameId ? gameBackgrounds.imageUrls : [];
+  const [introVideoUrl, setIntroVideoUrl] = useState("");
+  const [showIntroVideo, setShowIntroVideo] = useState(false);
+  const previousGameId = useRef(gameId);
   const [selectedBuild, setSelectedBuild] = useState<SophonBuild | null>(null);
   const [isDownloadMenuOpen, setIsDownloadMenuOpen] = useState(false);
   const [isActionsMenuOpen, setIsActionsMenuOpen] = useState(false);
@@ -84,14 +87,48 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
   const [isChangingDownloadState, setIsChangingDownloadState] = useState(false);
 
   useEffect(() => {
+    if (previousGameId.current === gameId) return;
+    previousGameId.current = gameId;
+    setGameBackgrounds(null);
+    setActiveGameBackground(null);
+    setIntroVideoUrl("");
+    setShowIntroVideo(false);
+  }, [gameId]);
+
+  useEffect(() => {
     const controller = new AbortController();
-    fetchLauncherGameArtwork(controller.signal)
-      .then((result) => {
+    fetchGameBackgroundMedia(gameId, controller.signal)
+      .then(async (media) => {
         if (controller.signal.aborted) return;
-        setGameBackgrounds({ gameId, urls: result.artwork[gameId]?.backgroundUrls ?? [] });
+        let imageUrls = media.imageUrls;
+        if (imageUrls.length === 0) {
+          try {
+            const fallback = await fetchLauncherGameArtwork(controller.signal);
+            imageUrls = fallback.artwork[gameId]?.backgroundUrls ?? [];
+          } catch {
+            // The game icon remains the final image fallback.
+          }
+        }
+        if (controller.signal.aborted) return;
+        setGameBackgrounds({ gameId, videoUrls: media.videoUrls, imageUrls });
+        const shouldPlayVideo = media.videoUrls.length > 0 && (imageUrls.length === 0 || Math.random() < 0.5);
+        if (shouldPlayVideo) {
+          setIntroVideoUrl(media.videoUrls[Math.floor(Math.random() * media.videoUrls.length)]);
+          setShowIntroVideo(true);
+        } else {
+          setShowIntroVideo(false);
+        }
       })
-      .catch(() => {
-        // Keep the built-in video background if live artwork is unavailable.
+      .catch(async () => {
+        if (controller.signal.aborted) return;
+        try {
+          const fallback = await fetchLauncherGameArtwork(controller.signal);
+          if (controller.signal.aborted) return;
+          setGameBackgrounds({ gameId, videoUrls: [], imageUrls: fallback.artwork[gameId]?.backgroundUrls ?? [] });
+        } catch {
+          if (!controller.signal.aborted) setGameBackgrounds({ gameId, videoUrls: [], imageUrls: [] });
+        }
+        setShowIntroVideo(false);
       });
 
     return () => controller.abort();
@@ -534,14 +571,27 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
   );
   return (
     <div className="fixed inset-0 z-0 overflow-hidden text-white">
-      <video className="absolute inset-0 h-full w-full object-cover" autoPlay loop muted playsInline>
-        <source src="/video3.mp4" type="video/mp4" />
-      </video>
-      <AnimatePresence>
-        {activeGameBackground?.gameId === gameId && (
+      <AnimatePresence initial={false} mode="sync">
+        {showIntroVideo ? (
+          <motion.video
+            key={`intro-${gameId}-${introVideoUrl}`}
+            src={introVideoUrl}
+            autoPlay
+            muted
+            playsInline
+            preload="auto"
+            onEnded={() => setShowIntroVideo(false)}
+            onError={() => setShowIntroVideo(false)}
+            initial={{ opacity: 0, scale: prefersReducedMotion ? 1 : 1.035 }}
+            animate={{ opacity: 1, scale: 1.025 }}
+            exit={{ opacity: 0, scale: prefersReducedMotion ? 1 : 1.015 }}
+            transition={{ duration: prefersReducedMotion ? 0 : 1.2, ease: [0.22, 1, 0.36, 1] }}
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+        ) : (
           <motion.img
-            key={activeGameBackground.url}
-            src={activeGameBackground.url}
+            key={`artwork-${gameId}-${activeGameBackground?.url ?? gameShortcut?.icon ?? "fallback"}`}
+            src={activeGameBackground?.gameId === gameId ? activeGameBackground.url : gameShortcut?.icon ?? ""}
             alt=""
             aria-hidden="true"
             initial={{ opacity: 0, scale: prefersReducedMotion ? 1 : 1.045 }}
@@ -555,10 +605,10 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
           />
         )}
       </AnimatePresence>
-      <div className="absolute inset-0 bg-gradient-to-r from-[#080a12]/95 via-[#111427]/70 to-[#17102c]/40" />
-      <div className="absolute inset-0 bg-gradient-to-t from-[#080a12]/90 via-transparent to-[#111427]/30" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#080a12]/65 via-[#111427]/35 to-[#17102c]/10" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#080a12]/55 via-transparent to-[#111427]/15" />
 
-      <header className="fixed left-[calc(76px+1.5rem)] top-20 z-30 flex max-w-[calc(100vw-10rem)] items-center gap-3 sm:left-[calc(76px+2.5rem)] sm:top-24">
+      <header className="fixed bottom-24 left-[calc(76px+1rem)] z-30 flex max-w-[calc(100vw-9rem)] items-center gap-3 sm:bottom-8 sm:left-[calc(76px+2.5rem)] sm:max-w-[calc(100vw-30rem)]">
         {gameShortcut && (
           <img
             src={gameShortcut.icon}
