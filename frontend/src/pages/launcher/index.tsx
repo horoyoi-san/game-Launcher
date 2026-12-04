@@ -386,7 +386,9 @@ export default function LauncherPage() {
 
     const videos = [
         { name: "Nebula", src: "/video1.mp4", icon: "/appicon.png" },
-        { name: "Sunbringer", src: "/video2.mp4", icon: "/icon.png" },
+        { name: "Sunbringer PV", src: "/video2.mp4", icon: "/icon.png" },
+        { name: "Sunbringer Cutsen", src: "/video3.mp4", icon: "/icon.png" },
+        { name: "Sunbringer Cutsen loop", src: "/video4.mp4", icon: "/icon.png" },
     ];
 
     // 🎬 News Video (ไม่มีข้อความ)
@@ -476,7 +478,10 @@ export default function LauncherPage() {
             src: v.src,
             onClick: () => {
                 setIsVideoLoading(true);
+                setBgType("video");
                 setVideoSrc(v.src);
+                localStorage.setItem("customBgUrl", v.src);
+                localStorage.setItem("customBgType", "video");
             }
         }))
     ];
@@ -800,15 +805,15 @@ export default function LauncherPage() {
                 <header className="sunbringer-command-deck__masthead">
                     <div className="sunbringer-command-deck__eyebrow"><Sparkles size={13} /> NAP / BETA CLIENT <span>•</span> COMMAND DECK</div>
                     <div className="sunbringer-command-deck__identity">
-                        <div><small>WELCOME, {userName.toUpperCase()}</small><h1>Sunbringer<span>.</span></h1></div>
-                        <p>Enter New Eridu.</p>
+                        <div><small>WELCOME {userName.toUpperCase()}</small><h1>Sunbringer<span></span></h1></div>
+                        <p>Enter New Roscaelifer.</p>
                     </div>
                 </header>
                 <div className="sunbringer-command-deck__art" aria-hidden="true">
                     <div className="sunbringer-command-deck__halo" />
                     <img src="/sunbringer-character.png" alt="" />
                 </div>
-                <div className="sunbringer-command-deck__coordinates" aria-hidden="true"><span>01 / NEW ERIDU</span><i /><span>VOID HUNTERS // SUNBRINGER</span></div>
+                <div className="sunbringer-command-deck__coordinates" aria-hidden="true"><span>001 / NEW Roscaelifer</span><i /><span>VOID HUNTERS // SUNBRINGER</span></div>
             </main>
 
             {/* Footer / Version */}
@@ -971,6 +976,8 @@ export default function LauncherPage() {
                                                 setIsVideoLoading(true);
                                                 setBgType("video");
                                                 setVideoSrc(v.src);
+                                                localStorage.setItem("customBgUrl", v.src);
+                                                localStorage.setItem("customBgType", "video");
                                             }}
                                         >
                                             <Image aria-hidden="true" />
@@ -1061,7 +1068,7 @@ export default function LauncherPage() {
                 <header className="sunbringer-transmission__heading"><span><i /> FIELD TRANSMISSION</span><b>{String(activeNewsIndex + 1).padStart(2, "0")}<em> / {String(newsVideos.length).padStart(2, "0")}</em></b></header>
                 <div className="sunbringer-transmission__screen">
                     <video key={activeNews} src={activeNews} autoPlay muted playsInline onEnded={() => setActiveNewsIndex((prev) => (prev + 1) % newsVideos.length)} />
-                    <div className="sunbringer-transmission__screen-label"><span>NOW PLAYING</span><strong>NEW ERIDU // ARCHIVE</strong></div>
+                    <div className="sunbringer-transmission__screen-label"><span>NOW PLAYING</span><strong>NEW Roscaelifer // ARCHIVE</strong></div>
                     <span className="sunbringer-transmission__live"><i /> SIGNAL</span>
                 </div>
                 <div className="sunbringer-transmission__reel" role="group" aria-label="Choose transmission">
@@ -1381,7 +1388,7 @@ export default function LauncherPage() {
                         <form onSubmit={saveUserName}>
                             <div className="profile-dialog__identity">
                                 <div className="profile-dialog__avatar"><Sparkles size={29} /></div>
-                                <div><span>CALLSIGN PREVIEW</span><strong>{userNameDraft.trim() || "Rookie"}</strong><small>NEW ERIDU / FIELD OPERATIVE</small></div>
+                                <div><span>CALLSIGN PREVIEW</span><strong>{userNameDraft.trim() || "Rookie"}</strong><small>NEW Roscaelifer / FIELD OPERATIVE</small></div>
                                 <div className="profile-dialog__identity-mark">01</div>
                             </div>
                             <div className="profile-dialog__body">
