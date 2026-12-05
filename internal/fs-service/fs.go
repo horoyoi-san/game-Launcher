@@ -20,7 +20,7 @@ import (
 
 type FSService struct{}
 
-const thaumielOffsetsURL = "https://git.xeondev.com/remielle/thaumiel/raw/branch/master/assets/offsets.zon"
+const thaumielOffsetsURL = "https://git.xeondev.com/CovenantOfDayat/storyteller/raw/branch/beta-3.5.1/assets/offsets.zon"
 
 func napConfigFile(gameDir, name string) (string, error) {
 	if strings.TrimSpace(gameDir) == "" {
@@ -302,14 +302,51 @@ func (f *FSService) StartWithConsole(path string) (bool, string) {
 
 	go func() {
 		_ = cmd.Wait()
-		switch strings.ToLower(filepath.Base(absPath)) {
-		case "launcher.exe", "sunbringer.exe":
-			application.Get().Event.Emit("game:exit")
-		case "firefly-go_win.exe", constant.NAPServerExecutable, constant.NAPSDKServerExecutable:
+		if strings.ToLower(filepath.Base(absPath)) == "firefly-go_win.exe" ||
+			strings.EqualFold(filepath.Base(absPath), constant.NAPServerExecutable) ||
+			strings.EqualFold(filepath.Base(absPath), constant.NAPSDKServerExecutable) {
 			application.Get().Event.Emit("server:exit")
 		}
 	}()
+	go monitorLaunchedGame(filepath.Dir(absPath))
 	return true, ""
+}
+
+func monitorLaunchedGame(gameDir string) {
+	if runtime.GOOS != "windows" {
+		return
+	}
+
+	detected := false
+	for {
+		running := gameExecutableRunning(gameDir)
+		if running {
+			detected = true
+		} else if detected {
+			application.Get().Event.Emit("game:exit")
+			return
+		}
+		time.Sleep(500 * time.Millisecond)
+	}
+}
+
+func gameExecutableRunning(gameDir string) bool {
+	absDir, err := filepath.Abs(gameDir)
+	if err != nil {
+		return false
+	}
+	quotedDir := strings.ReplaceAll(absDir, "'", "''")
+	script := `
+$ErrorActionPreference='SilentlyContinue'
+$target='` + quotedDir + `'
+$names=@('ZenlessZoneZeroBeta.exe','ZenlessZoneZero.exe')
+$processes=Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object {
+	$_.ExecutablePath -and $names -contains [System.IO.Path]::GetFileName($_.ExecutablePath)
+} | Where-Object { $_.ExecutablePath.StartsWith($target, [System.StringComparison]::OrdinalIgnoreCase) }
+if ($processes) { 'RUNNING' }
+`
+	output, err := exec.Command("powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-Command", script).CombinedOutput()
+	return err == nil && strings.TrimSpace(string(output)) == "RUNNING"
 }
 
 func (f *FSService) StartNAPServer() (bool, string) {

@@ -97,7 +97,8 @@ const CHARACTER_IMAGES: Record<number, string> = {
     1641: "Phoenix Reffaella.webp",
     1651: "Kafka.webp",
     1661: "Robin.webp",
-    1671: "Secilia.webp"
+    1671: "Secilia.webp",
+    1691: "Hugie.webp"
 };
 
 const WEAPON_IMAGE_OVERRIDES: Record<number, string> = {

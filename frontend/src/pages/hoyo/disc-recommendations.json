@@ -1418,7 +1418,7 @@
     "note": "General starter setup based on Specialty, not a character-specific optimized guide. Replace with signature-set recommendations when available.",
     "guideUpdated": "2026-11-09",
     "source": "https://www.prydwen.gg/zenless/characters",
-    "weaponId": 14158
+    "weaponId": 14143
   },
   "1591": {
     "characterName": "Sigrid de Lazur",
@@ -1595,7 +1595,10 @@
     "role": "Support (starter)",
     "fourPieceSetId": 33700,
     "twoPieceSetId": 33100,
-    "alternativeTwoPieceSetIds": [],
+    "alternativeTwoPieceSetIds": [
+      33100,
+      31600
+    ],
     "mainStats": {
       "4": 11102,
       "5": 11102,
@@ -1618,7 +1621,7 @@
     "role": "Support (starter)",
     "weaponId": 14167,
     "fourPieceSetId": 33400,
-    "twoPieceSetId": 33900,
+    "twoPieceSetId": 31600,
     "alternativeTwoPieceSetIds": [],
     "mainStats": {
       "4": 20103,
@@ -1628,7 +1631,30 @@
     "subStats": [
       21103,
       20103,
-      23203,
+      12102,
+      0,
+      0
+    ],
+    "note": "General starter setup based on Specialty, not a character-specific optimized guide. Replace with signature-set recommendations when available.",
+    "guideUpdated": "2026-11-09",
+    "source": "https://www.prydwen.gg/zenless/characters"
+  },
+  "1691": {
+    "characterName": "Hugie",
+    "role": "Support (starter)",
+    "weaponId": 14169,
+    "fourPieceSetId": 33100,
+    "twoPieceSetId": 33700,
+    "alternativeTwoPieceSetIds": [],
+    "mainStats": {
+      "4": 20103,
+      "5": 31703,
+      "6": 11102
+    },
+    "subStats": [
+      21103,
+      20103,
+      11102,
       0,
       0
     ],

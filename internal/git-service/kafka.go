@@ -87,9 +87,17 @@ func ensureKafkaSource() error {
 	}
 	repositoryDir := constant.KafkaStorageDir
 	if regularFileExists(filepath.Join(repositoryDir, "build.zig")) {
-		gitPull := gitCommand(gitPath, "-C", repositoryDir, "pull", "--ff-only", "--progress")
-		if output, err := runGitWithProgress(gitPull, "Updating Kafka source"); err != nil {
-			return fmt.Errorf("update Kafka source: %w\n%s", err, strings.TrimSpace(string(output)))
+		gitFetch := gitCommand(gitPath, "-C", repositoryDir, "fetch", "--progress", "origin", constant.KafkaBranch)
+		if output, err := runGitWithProgress(gitFetch, "Updating Kafka source"); err != nil {
+			return fmt.Errorf("fetch Kafka branch %s: %w\n%s", constant.KafkaBranch, err, strings.TrimSpace(string(output)))
+		}
+		gitReset := gitCommand(gitPath, "-C", repositoryDir, "reset", "--hard", "FETCH_HEAD")
+		if output, err := gitReset.CombinedOutput(); err != nil {
+			return fmt.Errorf("replace Kafka source with branch %s: %w\n%s", constant.KafkaBranch, err, strings.TrimSpace(string(output)))
+		}
+		gitClean := gitCommand(gitPath, "-C", repositoryDir, "clean", "-fdx")
+		if output, err := gitClean.CombinedOutput(); err != nil {
+			return fmt.Errorf("remove files not in Kafka branch %s: %w\n%s", constant.KafkaBranch, err, strings.TrimSpace(string(output)))
 		}
 		return nil
 	}
@@ -104,7 +112,7 @@ func ensureKafkaSource() error {
 	}
 	defer os.RemoveAll(stagingRoot)
 	stagingRepository := filepath.Join(stagingRoot, "kafka")
-	clone := gitCommand(gitPath, "clone", "--progress", "--single-branch", constant.KafkaRepositoryURL, stagingRepository)
+	clone := gitCommand(gitPath, "clone", "--progress", "--branch", constant.KafkaBranch, "--single-branch", constant.KafkaRepositoryURL, stagingRepository)
 	output, err := runGitWithProgress(clone, "Downloading Kafka source")
 	if err != nil {
 		return fmt.Errorf("clone Kafka source: %w\n%s", err, strings.TrimSpace(string(output)))
