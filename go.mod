@@ -2,17 +2,9 @@ module SilverWolf999-launcher
 
 go 1.25.5
 
-require (
-	github.com/klauspost/compress v1.18.2
-	github.com/minio/selfupdate v0.6.0
-	github.com/wailsapp/wails/v3 v3.0.0-alpha.59
-	golang.org/x/exp v0.0.0-20260112195511-716be5621a96
-	golang.org/x/sys v0.40.0
-	google.golang.org/protobuf v1.36.11
-)
+require github.com/wailsapp/wails/v3 v3.0.0-alpha.59
 
 require (
-	aead.dev/minisign v0.3.0 // indirect
 	dario.cat/mergo v1.0.2 // indirect
 	github.com/Microsoft/go-winio v0.6.2 // indirect
 	github.com/ProtonMail/go-crypto v1.3.0 // indirect
@@ -47,7 +39,9 @@ require (
 	github.com/wailsapp/go-webview2 v1.0.23 // indirect
 	github.com/xanzy/ssh-agent v0.3.3 // indirect
 	golang.org/x/crypto v0.47.0 // indirect
+	golang.org/x/exp v0.0.0-20260112195511-716be5621a96 // indirect
 	golang.org/x/net v0.49.0 // indirect
+	golang.org/x/sys v0.40.0 // indirect
 	golang.org/x/text v0.33.0 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 )

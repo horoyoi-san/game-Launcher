@@ -43,31 +43,6 @@ export function FileExistsInZip(archivePath, fileInside) {
 }
 
 /**
- * @param {string} region
- * @param {string} launcherID
- * @param {string} language
- * @returns {$CancellablePromise<$models.GameBackgroundMedia[]>}
- */
-export function GetAllGameBackgroundMedia(region, launcherID, language) {
-    return $Call.ByID(4194106417, region, launcherID, language).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType1($result);
-    }));
-}
-
-/**
- * GetArchivedGameBackgrounds reads the historic image/video catalog maintained
- * by hoyoplay-background. The archive is split by region and background source.
- * @param {string} region
- * @param {string} source
- * @returns {$CancellablePromise<$models.ArchivedGameBackground[]>}
- */
-export function GetArchivedGameBackgrounds(region, source) {
-    return $Call.ByID(3894933919, region, source).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType3($result);
-    }));
-}
-
-/**
  * @param {string} path
  * @returns {$CancellablePromise<string>}
  */
@@ -83,7 +58,7 @@ export function GetDir(path) {
  */
 export function GetGameArtwork(gameIDs, region, launcherID) {
     return $Call.ByID(633854800, gameIDs, region, launcherID).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType5($result);
+        return $$createType1($result);
     }));
 }
 
@@ -93,7 +68,7 @@ export function GetGameArtwork(gameIDs, region, launcherID) {
  */
 export function GetGameConfig(gameID) {
     return $Call.ByID(1159186526, gameID).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType6($result);
+        return $$createType2($result);
     }));
 }
 
@@ -102,32 +77,6 @@ export function GetGameConfig(gameID) {
  */
 export function GetLauncherDir() {
     return $Call.ByID(3506709661);
-}
-
-/**
- * @param {string} gameID
- * @param {string} pkg
- * @param {string} version
- * @param {string} region
- * @param {string} branch
- * @param {string} launcherID
- * @returns {$CancellablePromise<string[]>}
- */
-export function GetSophonDiffVersions(gameID, pkg, version, region, branch, launcherID) {
-    return $Call.ByID(151030095, gameID, pkg, version, region, branch, launcherID).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType7($result);
-    }));
-}
-
-/**
- * @param {string[]} gameIDs
- * @param {string} region
- * @returns {$CancellablePromise<$models.SophonVersion[]>}
- */
-export function GetSophonVersions(gameIDs, region) {
-    return $Call.ByID(1240692204, gameIDs, region).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType9($result);
-    }));
 }
 
 /**
@@ -216,13 +165,6 @@ export function StartWithConsole(path) {
 }
 
 // Private type creation functions
-const $$createType0 = $models.GameBackgroundMedia.createFrom;
+const $$createType0 = $models.GameArtwork.createFrom;
 const $$createType1 = $Create.Array($$createType0);
-const $$createType2 = $models.ArchivedGameBackground.createFrom;
-const $$createType3 = $Create.Array($$createType2);
-const $$createType4 = $models.GameArtwork.createFrom;
-const $$createType5 = $Create.Array($$createType4);
-const $$createType6 = $models.GameConfig.createFrom;
-const $$createType7 = $Create.Array($Create.Any);
-const $$createType8 = $models.SophonVersion.createFrom;
-const $$createType9 = $Create.Array($$createType8);
+const $$createType2 = $models.GameConfig.createFrom;
