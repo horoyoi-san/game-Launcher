@@ -10,23 +10,36 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as VarsapuraRouteImport } from './routes/varsapura'
+import { Route as UpdateToolsRouteImport } from './routes/update-tools'
 import { Route as NapRouteImport } from './routes/nap'
 import { Route as LegacyDiffRouteImport } from './routes/legacy-diff'
 import { Route as KlRouteImport } from './routes/kl'
 import { Route as HygRouteImport } from './routes/hyg'
 import { Route as HowtoRouteImport } from './routes/howto'
+import { Route as HkrpgSystemsRouteImport } from './routes/hkrpg-systems'
 import { Route as HkrpgRouteImport } from './routes/hkrpg'
 import { Route as Hk4eRouteImport } from './routes/hk4e'
 import { Route as GamesRouteImport } from './routes/games'
+import { Route as GameToolsRouteImport } from './routes/game-tools'
+import { Route as GameSystemsRouteImport } from './routes/game-systems'
 import { Route as DiffRouteImport } from './routes/diff'
 import { Route as Bh3RouteImport } from './routes/bh3'
 import { Route as BackgroundsRouteImport } from './routes/backgrounds'
 import { Route as AbcRouteImport } from './routes/abc'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as GameToolsIndexRouteImport } from './routes/game-tools.index'
+import { Route as GameSystemsIndexRouteImport } from './routes/game-systems.index'
+import { Route as GameToolsGameIdRouteImport } from './routes/game-tools.$gameId'
+import { Route as GameSystemsGameIdRouteImport } from './routes/game-systems.$gameId'
 
 const VarsapuraRoute = VarsapuraRouteImport.update({
   id: '/varsapura',
   path: '/varsapura',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UpdateToolsRoute = UpdateToolsRouteImport.update({
+  id: '/update-tools',
+  path: '/update-tools',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NapRoute = NapRouteImport.update({
@@ -54,6 +67,11 @@ const HowtoRoute = HowtoRouteImport.update({
   path: '/howto',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HkrpgSystemsRoute = HkrpgSystemsRouteImport.update({
+  id: '/hkrpg-systems',
+  path: '/hkrpg-systems',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HkrpgRoute = HkrpgRouteImport.update({
   id: '/hkrpg',
   path: '/hkrpg',
@@ -67,6 +85,16 @@ const Hk4eRoute = Hk4eRouteImport.update({
 const GamesRoute = GamesRouteImport.update({
   id: '/games',
   path: '/games',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GameToolsRoute = GameToolsRouteImport.update({
+  id: '/game-tools',
+  path: '/game-tools',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GameSystemsRoute = GameSystemsRouteImport.update({
+  id: '/game-systems',
+  path: '/game-systems',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DiffRoute = DiffRouteImport.update({
@@ -94,6 +122,26 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GameToolsIndexRoute = GameToolsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => GameToolsRoute,
+} as any)
+const GameSystemsIndexRoute = GameSystemsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => GameSystemsRoute,
+} as any)
+const GameToolsGameIdRoute = GameToolsGameIdRouteImport.update({
+  id: '/$gameId',
+  path: '/$gameId',
+  getParentRoute: () => GameToolsRoute,
+} as any)
+const GameSystemsGameIdRoute = GameSystemsGameIdRouteImport.update({
+  id: '/$gameId',
+  path: '/$gameId',
+  getParentRoute: () => GameSystemsRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -101,15 +149,23 @@ export interface FileRoutesByFullPath {
   '/backgrounds': typeof BackgroundsRoute
   '/bh3': typeof Bh3Route
   '/diff': typeof DiffRoute
+  '/game-systems': typeof GameSystemsRouteWithChildren
+  '/game-tools': typeof GameToolsRouteWithChildren
   '/games': typeof GamesRoute
   '/hk4e': typeof Hk4eRoute
   '/hkrpg': typeof HkrpgRoute
+  '/hkrpg-systems': typeof HkrpgSystemsRoute
   '/howto': typeof HowtoRoute
   '/hyg': typeof HygRoute
   '/kl': typeof KlRoute
   '/legacy-diff': typeof LegacyDiffRoute
   '/nap': typeof NapRoute
+  '/update-tools': typeof UpdateToolsRoute
   '/varsapura': typeof VarsapuraRoute
+  '/game-systems/$gameId': typeof GameSystemsGameIdRoute
+  '/game-tools/$gameId': typeof GameToolsGameIdRoute
+  '/game-systems/': typeof GameSystemsIndexRoute
+  '/game-tools/': typeof GameToolsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -120,12 +176,18 @@ export interface FileRoutesByTo {
   '/games': typeof GamesRoute
   '/hk4e': typeof Hk4eRoute
   '/hkrpg': typeof HkrpgRoute
+  '/hkrpg-systems': typeof HkrpgSystemsRoute
   '/howto': typeof HowtoRoute
   '/hyg': typeof HygRoute
   '/kl': typeof KlRoute
   '/legacy-diff': typeof LegacyDiffRoute
   '/nap': typeof NapRoute
+  '/update-tools': typeof UpdateToolsRoute
   '/varsapura': typeof VarsapuraRoute
+  '/game-systems/$gameId': typeof GameSystemsGameIdRoute
+  '/game-tools/$gameId': typeof GameToolsGameIdRoute
+  '/game-systems': typeof GameSystemsIndexRoute
+  '/game-tools': typeof GameToolsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -134,15 +196,23 @@ export interface FileRoutesById {
   '/backgrounds': typeof BackgroundsRoute
   '/bh3': typeof Bh3Route
   '/diff': typeof DiffRoute
+  '/game-systems': typeof GameSystemsRouteWithChildren
+  '/game-tools': typeof GameToolsRouteWithChildren
   '/games': typeof GamesRoute
   '/hk4e': typeof Hk4eRoute
   '/hkrpg': typeof HkrpgRoute
+  '/hkrpg-systems': typeof HkrpgSystemsRoute
   '/howto': typeof HowtoRoute
   '/hyg': typeof HygRoute
   '/kl': typeof KlRoute
   '/legacy-diff': typeof LegacyDiffRoute
   '/nap': typeof NapRoute
+  '/update-tools': typeof UpdateToolsRoute
   '/varsapura': typeof VarsapuraRoute
+  '/game-systems/$gameId': typeof GameSystemsGameIdRoute
+  '/game-tools/$gameId': typeof GameToolsGameIdRoute
+  '/game-systems/': typeof GameSystemsIndexRoute
+  '/game-tools/': typeof GameToolsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -152,15 +222,23 @@ export interface FileRouteTypes {
     | '/backgrounds'
     | '/bh3'
     | '/diff'
+    | '/game-systems'
+    | '/game-tools'
     | '/games'
     | '/hk4e'
     | '/hkrpg'
+    | '/hkrpg-systems'
     | '/howto'
     | '/hyg'
     | '/kl'
     | '/legacy-diff'
     | '/nap'
+    | '/update-tools'
     | '/varsapura'
+    | '/game-systems/$gameId'
+    | '/game-tools/$gameId'
+    | '/game-systems/'
+    | '/game-tools/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -171,12 +249,18 @@ export interface FileRouteTypes {
     | '/games'
     | '/hk4e'
     | '/hkrpg'
+    | '/hkrpg-systems'
     | '/howto'
     | '/hyg'
     | '/kl'
     | '/legacy-diff'
     | '/nap'
+    | '/update-tools'
     | '/varsapura'
+    | '/game-systems/$gameId'
+    | '/game-tools/$gameId'
+    | '/game-systems'
+    | '/game-tools'
   id:
     | '__root__'
     | '/'
@@ -184,15 +268,23 @@ export interface FileRouteTypes {
     | '/backgrounds'
     | '/bh3'
     | '/diff'
+    | '/game-systems'
+    | '/game-tools'
     | '/games'
     | '/hk4e'
     | '/hkrpg'
+    | '/hkrpg-systems'
     | '/howto'
     | '/hyg'
     | '/kl'
     | '/legacy-diff'
     | '/nap'
+    | '/update-tools'
     | '/varsapura'
+    | '/game-systems/$gameId'
+    | '/game-tools/$gameId'
+    | '/game-systems/'
+    | '/game-tools/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -201,14 +293,18 @@ export interface RootRouteChildren {
   BackgroundsRoute: typeof BackgroundsRoute
   Bh3Route: typeof Bh3Route
   DiffRoute: typeof DiffRoute
+  GameSystemsRoute: typeof GameSystemsRouteWithChildren
+  GameToolsRoute: typeof GameToolsRouteWithChildren
   GamesRoute: typeof GamesRoute
   Hk4eRoute: typeof Hk4eRoute
   HkrpgRoute: typeof HkrpgRoute
+  HkrpgSystemsRoute: typeof HkrpgSystemsRoute
   HowtoRoute: typeof HowtoRoute
   HygRoute: typeof HygRoute
   KlRoute: typeof KlRoute
   LegacyDiffRoute: typeof LegacyDiffRoute
   NapRoute: typeof NapRoute
+  UpdateToolsRoute: typeof UpdateToolsRoute
   VarsapuraRoute: typeof VarsapuraRoute
 }
 
@@ -219,6 +315,13 @@ declare module '@tanstack/react-router' {
       path: '/varsapura'
       fullPath: '/varsapura'
       preLoaderRoute: typeof VarsapuraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/update-tools': {
+      id: '/update-tools'
+      path: '/update-tools'
+      fullPath: '/update-tools'
+      preLoaderRoute: typeof UpdateToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/nap': {
@@ -256,6 +359,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HowtoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/hkrpg-systems': {
+      id: '/hkrpg-systems'
+      path: '/hkrpg-systems'
+      fullPath: '/hkrpg-systems'
+      preLoaderRoute: typeof HkrpgSystemsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/hkrpg': {
       id: '/hkrpg'
       path: '/hkrpg'
@@ -275,6 +385,20 @@ declare module '@tanstack/react-router' {
       path: '/games'
       fullPath: '/games'
       preLoaderRoute: typeof GamesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/game-tools': {
+      id: '/game-tools'
+      path: '/game-tools'
+      fullPath: '/game-tools'
+      preLoaderRoute: typeof GameToolsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/game-systems': {
+      id: '/game-systems'
+      path: '/game-systems'
+      fullPath: '/game-systems'
+      preLoaderRoute: typeof GameSystemsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/diff': {
@@ -312,8 +436,64 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/game-tools/': {
+      id: '/game-tools/'
+      path: '/'
+      fullPath: '/game-tools/'
+      preLoaderRoute: typeof GameToolsIndexRouteImport
+      parentRoute: typeof GameToolsRoute
+    }
+    '/game-systems/': {
+      id: '/game-systems/'
+      path: '/'
+      fullPath: '/game-systems/'
+      preLoaderRoute: typeof GameSystemsIndexRouteImport
+      parentRoute: typeof GameSystemsRoute
+    }
+    '/game-tools/$gameId': {
+      id: '/game-tools/$gameId'
+      path: '/$gameId'
+      fullPath: '/game-tools/$gameId'
+      preLoaderRoute: typeof GameToolsGameIdRouteImport
+      parentRoute: typeof GameToolsRoute
+    }
+    '/game-systems/$gameId': {
+      id: '/game-systems/$gameId'
+      path: '/$gameId'
+      fullPath: '/game-systems/$gameId'
+      preLoaderRoute: typeof GameSystemsGameIdRouteImport
+      parentRoute: typeof GameSystemsRoute
+    }
   }
 }
+
+interface GameSystemsRouteChildren {
+  GameSystemsGameIdRoute: typeof GameSystemsGameIdRoute
+  GameSystemsIndexRoute: typeof GameSystemsIndexRoute
+}
+
+const GameSystemsRouteChildren: GameSystemsRouteChildren = {
+  GameSystemsGameIdRoute: GameSystemsGameIdRoute,
+  GameSystemsIndexRoute: GameSystemsIndexRoute,
+}
+
+const GameSystemsRouteWithChildren = GameSystemsRoute._addFileChildren(
+  GameSystemsRouteChildren,
+)
+
+interface GameToolsRouteChildren {
+  GameToolsGameIdRoute: typeof GameToolsGameIdRoute
+  GameToolsIndexRoute: typeof GameToolsIndexRoute
+}
+
+const GameToolsRouteChildren: GameToolsRouteChildren = {
+  GameToolsGameIdRoute: GameToolsGameIdRoute,
+  GameToolsIndexRoute: GameToolsIndexRoute,
+}
+
+const GameToolsRouteWithChildren = GameToolsRoute._addFileChildren(
+  GameToolsRouteChildren,
+)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
@@ -321,14 +501,18 @@ const rootRouteChildren: RootRouteChildren = {
   BackgroundsRoute: BackgroundsRoute,
   Bh3Route: Bh3Route,
   DiffRoute: DiffRoute,
+  GameSystemsRoute: GameSystemsRouteWithChildren,
+  GameToolsRoute: GameToolsRouteWithChildren,
   GamesRoute: GamesRoute,
   Hk4eRoute: Hk4eRoute,
   HkrpgRoute: HkrpgRoute,
+  HkrpgSystemsRoute: HkrpgSystemsRoute,
   HowtoRoute: HowtoRoute,
   HygRoute: HygRoute,
   KlRoute: KlRoute,
   LegacyDiffRoute: LegacyDiffRoute,
   NapRoute: NapRoute,
+  UpdateToolsRoute: UpdateToolsRoute,
   VarsapuraRoute: VarsapuraRoute,
 }
 export const routeTree = rootRouteImport

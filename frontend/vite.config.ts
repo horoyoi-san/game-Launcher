@@ -20,6 +20,9 @@ export default defineConfig({
     outDir: 'dist',
     chunkSizeWarningLimit: 2000,
   },
+  define: {
+    'process.env.CDN_URL': JSON.stringify('https://cdn.punklorde.org/asbres'),
+  },
   plugins: [
     tanstackRouter({
       target: 'react',
@@ -33,7 +36,12 @@ export default defineConfig({
   resolve: {
     alias: {
       '@bindings': path.resolve(__dirname, 'bindings'),
+      '@hsr': path.resolve(__dirname, 'src/pages/hsr-app'),
       '@': path.resolve(__dirname, 'src'),
+      'next/dynamic': path.resolve(__dirname, 'src/pages/hsr-app/compat/dynamic.tsx'),
+      'next/image': path.resolve(__dirname, 'src/pages/hsr-app/compat/nextImage.tsx'),
+      'next/navigation': path.resolve(__dirname, 'src/pages/hsr-app/compat/navigation.tsx'),
+      'next-intl': path.resolve(__dirname, 'src/pages/hsr-app/compat/nextIntl.tsx'),
     },
   },
 })

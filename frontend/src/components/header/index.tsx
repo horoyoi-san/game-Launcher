@@ -1,14 +1,36 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import useModalStore from "@/stores/modalStore";
-import { BookOpen, Diff, GitCompareArrows, Grid2X2, Home, Images, Minus, Settings, X } from "lucide-react";
+import { BookOpen, Gamepad2, GitCompareArrows, Grid2X2, Home, Images, Minus, Network, Settings, X } from "lucide-react";
 import { AppService } from "@bindings/SilverWolf999-launcher/internal/app-service";
 import { motion } from "motion/react";
 import usePanelStore from "@/stores/panelStore";
+import { launcherGames } from "@/helper/games";
+import useGameSelectionStore from "@/stores/gameSelectionStore";
 
 export default function Header() {
     const { setIsOpenSettingModal } = useModalStore();
     const { setActiveUrl, setShowPanel, setIsMinimized } = usePanelStore();
     const pathname = useRouterState({ select: (state) => state.location.pathname });
+    const selectedLibraryGameId = useGameSelectionStore((state) => state.selectedLibraryGameId);
+    const selectedToolsGameId = useGameSelectionStore((state) => state.selectedToolsGameId);
+    const selectedSystemsGameId = useGameSelectionStore((state) => state.selectedSystemsGameId);
+    const isGameToolsPage = pathname.startsWith("/game-tools");
+    const isGameSystemsPage = pathname.startsWith("/game-systems");
+    const isUpdateToolsPage = ["/update-tools", "/diff", "/legacy-diff"].includes(pathname);
+    const routeGame = launcherGames.find((game) => game.route === pathname);
+    const libraryGame = routeGame ?? launcherGames.find((game) => game.id === selectedLibraryGameId);
+    const isLibraryGamePage = pathname === "/games" || routeGame !== undefined;
+    const activeGameId = isGameToolsPage && pathname !== "/game-tools"
+        ? pathname.slice("/game-tools/".length)
+        : isGameToolsPage
+            ? selectedToolsGameId
+            : isGameSystemsPage && pathname !== "/game-systems"
+                ? pathname.slice("/game-systems/".length)
+                : isGameSystemsPage
+                    ? selectedSystemsGameId
+                    : "";
+    const activeGame = launcherGames.find((game) => game.id.toLowerCase() === activeGameId.toLowerCase());
+    if (pathname === "/hkrpg-systems" || pathname.toLowerCase().startsWith("/game-systems/zenless")) return null;
 
     const controlButtons = [
         {
@@ -49,14 +71,39 @@ export default function Header() {
                         to="/games"
                         title="Game library"
                         aria-label="Game library"
-                        className={`grid size-11 place-items-center border transition-colors ${pathname === "/games" ? "border-cyan-200 bg-cyan-300/15 text-cyan-100 shadow-[2px_2px_0_rgba(250,77,255,0.45)]" : "border-transparent text-white/65 hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"}`}
+                        className={`grid size-11 place-items-center border transition-colors ${isLibraryGamePage ? "border-cyan-200 bg-cyan-300/15 text-cyan-100 shadow-[2px_2px_0_rgba(250,77,255,0.45)]" : "border-transparent text-white/65 hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"}`}
                     >
-                        <Grid2X2 size={24} />
+                        {isLibraryGamePage && libraryGame ? (
+                            <img src={libraryGame.icon} alt="" className="size-7 rounded-sm object-cover" />
+                        ) : (
+                            <Grid2X2 size={24} />
+                        )}
                     </Link>
-                    <Link to="/diff" title="Diff Update" aria-label="Diff Update" className={`grid size-11 place-items-center border transition-colors ${pathname === "/diff" ? "border-cyan-200 bg-cyan-300/15 text-cyan-100 shadow-[2px_2px_0_rgba(250,77,255,0.45)]" : "border-transparent text-white/65 hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"}`}>
-                        <Diff size={20} />
+                    <Link
+                        to="/game-tools"
+                        title="Game tools"
+                        aria-label="Game tools"
+                        className={`grid size-11 place-items-center border transition-colors ${pathname.startsWith("/game-tools") ? "border-cyan-200 bg-cyan-300/15 text-cyan-100 shadow-[2px_2px_0_rgba(250,77,255,0.45)]" : "border-transparent text-white/65 hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"}`}
+                    >
+                        {activeGame ? (
+                            <img src={activeGame.icon} alt="" className="size-7 rounded-sm object-cover" />
+                        ) : (
+                            <Gamepad2 size={20} />
+                        )}
                     </Link>
-                    <Link to="/legacy-diff" title="Legacy Diff" aria-label="Legacy Diff" className={`grid size-11 place-items-center border transition-colors ${pathname === "/legacy-diff" ? "border-cyan-200 bg-cyan-300/15 text-cyan-100 shadow-[2px_2px_0_rgba(250,77,255,0.45)]" : "border-transparent text-white/65 hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"}`}>
+                    <Link
+                        to="/game-systems"
+                        title="Game systems"
+                        aria-label="Game systems"
+                        className={`grid size-11 place-items-center border transition-colors ${isGameSystemsPage ? "border-cyan-200 bg-cyan-300/15 text-cyan-100 shadow-[2px_2px_0_rgba(250,77,255,0.45)]" : "border-transparent text-white/65 hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"}`}
+                    >
+                        {isGameSystemsPage && activeGame ? (
+                            <img src={activeGame.icon} alt="" className="size-7 rounded-sm object-cover" />
+                        ) : (
+                            <Network size={20} />
+                        )}
+                    </Link>
+                    <Link to="/update-tools" title="Game update tools" aria-label="Game update tools" className={`grid size-11 place-items-center border transition-colors ${isUpdateToolsPage ? "border-cyan-200 bg-cyan-300/15 text-cyan-100 shadow-[2px_2px_0_rgba(250,77,255,0.45)]" : "border-transparent text-white/65 hover:border-white/20 hover:bg-white/5 hover:text-cyan-200"}`}>
                         <GitCompareArrows size={20} />
                     </Link>
                     <button
@@ -90,20 +137,22 @@ export default function Header() {
             </div>
 
             {/* ปุ่มควบคุมด้านขวาบน */}
-            <div className={`fixed right-0 top-0 z-[70] flex items-center gap-1 border-b-2 border-l-2 border-cyan-300/40 px-2 py-1.5 shadow-[-3px_3px_0_rgba(250,77,255,0.12)] backdrop-blur-xl ${pathname === "/games" ? "bg-[#090b15]" : "bg-[#090b15]/90"}`}>
-                {controlButtons.map((btn, i) => (
-                    <motion.button
-                        key={i}
-                        whileHover={btn.hover}
-                        transition={{ type: "spring" }}
-                        onClick={btn.action}
-                        className="grid size-9 place-items-center border border-transparent bg-transparent transition hover:border-fuchsia-300/50 hover:bg-fuchsia-300/10"
-                        title={btn.tip}
-                    >
-                        {btn.icon}
-                    </motion.button>
-                ))}
-            </div>
+            {!isGameToolsPage && (
+                <div className={`fixed right-0 top-0 z-[70] flex items-center gap-1 border-b-2 border-l-2 border-cyan-300/40 px-2 py-1.5 shadow-[-3px_3px_0_rgba(250,77,255,0.12)] backdrop-blur-xl ${pathname === "/games" ? "bg-[#090b15]" : "bg-[#090b15]/90"}`}>
+                    {controlButtons.map((btn, i) => (
+                        <motion.button
+                            key={i}
+                            whileHover={btn.hover}
+                            transition={{ type: "spring" }}
+                            onClick={btn.action}
+                            className="grid size-9 place-items-center border border-transparent bg-transparent transition hover:border-fuchsia-300/50 hover:bg-fuchsia-300/10"
+                            title={btn.tip}
+                        >
+                            {btn.icon}
+                        </motion.button>
+                    ))}
+                </div>
+            )}
         </>
     );
 }

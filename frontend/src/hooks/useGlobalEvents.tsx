@@ -42,6 +42,7 @@ export function useGlobalEvents() {
         };
 
         Events.On("download:server", onDownload);
+        Events.On("download:patch", onDownload);
         Events.On("download:proxy", onDownload);
         Events.On("game:exit", onGameExit);
         Events.On("server:exit", onServerExit);
@@ -70,6 +71,7 @@ export function useGlobalEvents() {
 
         return () => {
             Events.Off("download:server");
+            Events.Off("download:patch");
             Events.Off("download:proxy");
             Events.Off("game:exit");
             Events.Off("server:exit");

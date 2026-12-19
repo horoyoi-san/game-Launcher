@@ -29,7 +29,7 @@ const pixelTiles = Array.from({ length: 96 }, (_, index) => {
 function RootLayout() {
     const { setIsOpenCloseModal, isOpenCloseModal, isOpenSettingModal, setIsOpenSettingModal } = useModalStore()
     const pathname = useRouterState({ select: (state) => state.location.pathname })
-    const isSophonGamePage = ['/hk4e', '/hkrpg', '/bh3', '/hyg', '/abc', '/kl', '/nap', '/varsapura'].includes(pathname)
+    const isSophonGamePage = ['/hk4e', '/hkrpg', '/bh3', '/hyg', '/abc', '/kl', '/nap', '/varsapura', '/hkrpg-systems'].includes(pathname)
     const previousPathname = useRef(pathname)
     const [showPixelTransition, setShowPixelTransition] = useState(false)
     const setDownloadProgress = useSophonDownloadStore((state) => state.setDownloadProgress)
@@ -66,19 +66,21 @@ function RootLayout() {
         <>
             <div className="arcade-overlay" aria-hidden="true" />
             <Header />
-            <LauncherUpdateNotice
-                version={launcherUpdate.availableVersion}
-                isUpdating={launcherUpdate.isUpdating}
-                error={launcherUpdate.updateError}
-                onUpdate={() => void launcherUpdate.installUpdate()}
-                onDismiss={launcherUpdate.dismissUpdate}
-            />
+            {pathname !== "/hkrpg-systems" && !pathname.toLowerCase().startsWith("/game-systems/zenless") && (
+                <LauncherUpdateNotice
+                    version={launcherUpdate.availableVersion}
+                    isUpdating={launcherUpdate.isUpdating}
+                    error={launcherUpdate.updateError}
+                    onUpdate={() => void launcherUpdate.installUpdate()}
+                    onDismiss={launcherUpdate.dismissUpdate}
+                />
+            )}
 
             <div className="min-h-[78vh]">
                 <Outlet />
             </div>
 
-            {!isSophonGamePage && (
+            {!isSophonGamePage && !pathname.startsWith("/game-tools") && !pathname.startsWith("/game-systems") && (
                 <div className="fixed bottom-12 right-5 z-[90] w-[min(25rem,calc(100vw-6rem))]">
                     <SophonDownloadStatus />
                 </div>

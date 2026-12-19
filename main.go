@@ -8,6 +8,9 @@ import (
 	diffService "SilverWolf999-launcher/internal/diff-service"
 	fsService "SilverWolf999-launcher/internal/fs-service"
 	gitService "SilverWolf999-launcher/internal/git-service"
+	kafkaHoyoService "SilverWolf999-launcher/internal/hoyo-service/kafka"
+	remielleHoyoService "SilverWolf999-launcher/internal/hoyo-service/remielle"
+	hsrService "SilverWolf999-launcher/internal/hsr-service"
 	languageService "SilverWolf999-launcher/internal/language-service"
 
 	"SilverWolf999-launcher/pkg/constant"
@@ -75,6 +78,9 @@ func main() {
 			application.NewService(&gitService.GitService{}),
 			application.NewService(&diffService.DiffService{}),
 			application.NewService(&appService.AppService{}),
+			application.NewService(&remielleHoyoService.HoyoService{}),
+			application.NewService(&kafkaHoyoService.HoyoService{}),
+			application.NewService(&hsrService.HSRService{}),
 		},
 		Assets: application.AssetOptions{
 			Handler: application.AssetFileServerFS(assets),

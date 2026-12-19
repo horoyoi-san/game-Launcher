@@ -8,6 +8,11 @@ export {
 };
 
 export {
+    ArchivedBackgroundMetadata,
+    ArchivedGameBackground,
     GameArtwork,
-    GameConfig
+    GameBackgroundMedia,
+    GameConfig,
+    HKRPGUIDCustomConfig,
+    SophonVersion
 } from "./models.js";

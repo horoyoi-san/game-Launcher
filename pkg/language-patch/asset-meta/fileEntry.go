@@ -7,20 +7,22 @@ import (
 )
 
 type FileEntry struct {
-	NameHash       int32
-	FileByteName   string
-	Size           int64
-	DataCount      int32
-	DataEntries    []DataEntry
-	Unk            uint8
+	NameHash     int64
+	FileByteName string
+	Size         int64
+	DataCount    int32
+	DataEntries  []DataEntry
+	Unk          uint8
 }
 
 func FileEntryFromBytes(r io.Reader) (*FileEntry, error) {
 	var f FileEntry
 
-	if err := binary.Read(r, binary.BigEndian, &f.NameHash); err != nil {
+	var nameHash int32
+	if err := binary.Read(r, binary.BigEndian, &nameHash); err != nil {
 		return nil, err
 	}
+	f.NameHash = int64(nameHash)
 
 	buf := make([]byte, 16)
 	if _, err := io.ReadFull(r, buf); err != nil {
@@ -45,8 +47,8 @@ func FileEntryFromBytes(r io.Reader) (*FileEntry, error) {
 	}
 
 	// read 1 byte
-	b := make([]byte, 1)
-	if _, err := r.Read(b); err != nil {
+	var b [1]byte
+	if _, err := io.ReadFull(r, b[:]); err != nil {
 		return nil, err
 	}
 	f.Unk = b[0]

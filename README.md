@@ -80,6 +80,18 @@ pass the generated version as `BUILD_VERSION` while building this source, create
 
 ---
 
+## Honkai: Star Rail tools data
+
+HSR tools use the bundled datasets in `frontend/data` and the matching compressed
+assets in `frontend/public/hsr/data`. To refresh the Nanoka-supported game data
+and rebuild the bundled assets, run `npm run hsr:data:update` from `frontend`.
+Use `npm run hsr:data:update -- --version=live` for production data, or add
+`--dry-run` to fetch and preview updates without changing the bundled assets.
+After editing or replacing the source datasets manually, run
+`npm run hsr:data:import` to rebuild the frontend assets.
+
+---
+
 ## 📄 License
 
 MIT License — feel free to use and contribute.
