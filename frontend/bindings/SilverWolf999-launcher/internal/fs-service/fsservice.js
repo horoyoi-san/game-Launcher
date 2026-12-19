@@ -26,6 +26,21 @@ export function DirExists(path) {
 }
 
 /**
+ * @param {string} content
+ * @returns {$CancellablePromise<string>}
+ */
+export function ExportDiscRecommendations(content) {
+    return $Call.ByID(3085615139, content);
+}
+
+/**
+ * @returns {$CancellablePromise<string>}
+ */
+export function FetchUpstreamOffsetsFile() {
+    return $Call.ByID(1836340507);
+}
+
+/**
  * @param {string} path
  * @returns {$CancellablePromise<boolean>}
  */
@@ -76,6 +91,17 @@ export function GetDir(path) {
 }
 
 /**
+ * @param {string} gameDir
+ * @param {string[]} fileNames
+ * @returns {$CancellablePromise<string[]>}
+ */
+export function GetExistingConfigFiles(gameDir, fileNames) {
+    return $Call.ByID(3514313660, gameDir, fileNames).then(/** @type {($result: any) => any} */(($result) => {
+        return $$createType4($result);
+    }));
+}
+
+/**
  * @param {string[]} gameIDs
  * @param {string} region
  * @param {string} launcherID
@@ -83,7 +109,7 @@ export function GetDir(path) {
  */
 export function GetGameArtwork(gameIDs, region, launcherID) {
     return $Call.ByID(633854800, gameIDs, region, launcherID).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType5($result);
+        return $$createType6($result);
     }));
 }
 
@@ -93,7 +119,7 @@ export function GetGameArtwork(gameIDs, region, launcherID) {
  */
 export function GetGameConfig(gameID) {
     return $Call.ByID(1159186526, gameID).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType6($result);
+        return $$createType7($result);
     }));
 }
 
@@ -115,7 +141,7 @@ export function GetLauncherDir() {
  */
 export function GetSophonDiffVersions(gameID, pkg, version, region, branch, launcherID) {
     return $Call.ByID(151030095, gameID, pkg, version, region, branch, launcherID).then(/** @type {($result: any) => any} */(($result) => {
-        return $$createType7($result);
+        return $$createType4($result);
     }));
 }
 
@@ -169,11 +195,45 @@ export function PickFolder() {
 }
 
 /**
+ * @param {string} gameDir
+ * @param {string} target
+ * @returns {$CancellablePromise<string>}
+ */
+export function ReadCustomConfigFile(gameDir, target) {
+    return $Call.ByID(2354311625, gameDir, target);
+}
+
+/**
+ * @returns {$CancellablePromise<$models.HKRPGUIDCustomConfig>}
+ */
+export function ReadHKRPGUIDCustom() {
+    return $Call.ByID(2370117803).then(/** @type {($result: any) => any} */(($result) => {
+        return $$createType10($result);
+    }));
+}
+
+/**
+ * @param {string} gameDir
+ * @returns {$CancellablePromise<string>}
+ */
+export function ReadOffsetsFile(gameDir) {
+    return $Call.ByID(1980268104, gameDir);
+}
+
+/**
  * @param {string} path
  * @returns {$CancellablePromise<void>}
  */
 export function RemoveFile(path) {
     return $Call.ByID(1422117188, path);
+}
+
+/**
+ * @param {string} relative
+ * @returns {$CancellablePromise<string>}
+ */
+export function ResolveLauncherPath(relative) {
+    return $Call.ByID(2320150857, relative);
 }
 
 /**
@@ -200,11 +260,40 @@ export function RunDownloader(gameID, pkg, version, output, region, branch, laun
 }
 
 /**
+ * @param {$models.HKRPGUIDCustomConfig} config
+ * @returns {$CancellablePromise<void>}
+ */
+export function SaveHKRPGUIDCustom(config) {
+    return $Call.ByID(3315901530, config);
+}
+
+/**
  * @param {string} path
  * @returns {$CancellablePromise<[boolean, string]>}
  */
 export function StartApp(path) {
     return $Call.ByID(2587694125, path);
+}
+
+/**
+ * @returns {$CancellablePromise<[boolean, string]>}
+ */
+export function StartHKRPGServer() {
+    return $Call.ByID(2815050573);
+}
+
+/**
+ * @returns {$CancellablePromise<[boolean, string]>}
+ */
+export function StartKafkaServer() {
+    return $Call.ByID(2152049999);
+}
+
+/**
+ * @returns {$CancellablePromise<[boolean, string]>}
+ */
+export function StartNAPServer() {
+    return $Call.ByID(760696214);
 }
 
 /**
@@ -215,14 +304,34 @@ export function StartWithConsole(path) {
     return $Call.ByID(3332168347, path);
 }
 
+/**
+ * @param {string} gameDir
+ * @param {string} target
+ * @param {string} content
+ * @returns {$CancellablePromise<void>}
+ */
+export function WriteCustomConfigFile(gameDir, target, content) {
+    return $Call.ByID(1390117730, gameDir, target, content);
+}
+
+/**
+ * @param {string} gameDir
+ * @param {string} content
+ * @returns {$CancellablePromise<void>}
+ */
+export function WriteOffsetsFile(gameDir, content) {
+    return $Call.ByID(2187701769, gameDir, content);
+}
+
 // Private type creation functions
 const $$createType0 = $models.GameBackgroundMedia.createFrom;
 const $$createType1 = $Create.Array($$createType0);
 const $$createType2 = $models.ArchivedGameBackground.createFrom;
 const $$createType3 = $Create.Array($$createType2);
-const $$createType4 = $models.GameArtwork.createFrom;
-const $$createType5 = $Create.Array($$createType4);
-const $$createType6 = $models.GameConfig.createFrom;
-const $$createType7 = $Create.Array($Create.Any);
+const $$createType4 = $Create.Array($Create.Any);
+const $$createType5 = $models.GameArtwork.createFrom;
+const $$createType6 = $Create.Array($$createType5);
+const $$createType7 = $models.GameConfig.createFrom;
 const $$createType8 = $models.SophonVersion.createFrom;
 const $$createType9 = $Create.Array($$createType8);
+const $$createType10 = $models.HKRPGUIDCustomConfig.createFrom;

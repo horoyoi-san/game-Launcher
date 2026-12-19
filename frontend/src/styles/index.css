@@ -1,6 +1,32 @@
 @import "tailwindcss";
 @plugin "daisyui"{
-    themes: dracula --default;
+    themes: dracula --default, hsr;
+}
+
+@plugin "daisyui/theme" {
+    name: "hsr";
+    default: false;
+    color-scheme: dark;
+    --color-base-100: oklch(0.18 0.035 264 / 0.88);
+    --color-base-200: oklch(0.23 0.04 262 / 0.84);
+    --color-base-300: oklch(0.3 0.04 260 / 0.78);
+    --color-base-content: oklch(0.94 0.025 250);
+    --color-primary: oklch(0.84 0.12 85);
+    --color-primary-content: oklch(0.2 0.035 260);
+    --color-secondary: oklch(0.78 0.09 285);
+    --color-secondary-content: oklch(0.16 0.03 285);
+    --color-accent: oklch(0.78 0.1 245);
+    --color-accent-content: oklch(0.16 0.03 245);
+    --color-neutral: oklch(0.25 0.035 264);
+    --color-neutral-content: oklch(0.92 0.02 250);
+    --color-info: oklch(0.72 0.14 235);
+    --color-success: oklch(0.72 0.15 150);
+    --color-warning: oklch(0.8 0.15 85);
+    --color-error: oklch(0.68 0.2 25);
+}
+
+@plugin "tailwind-scrollbar" {
+    nocompatible: true;
 }
 
 :root {

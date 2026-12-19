@@ -1,8 +1,10 @@
 package fsService
 
 import (
+	"SilverWolf999-launcher/pkg/constant"
 	"SilverWolf999-launcher/pkg/sevenzip"
 	"context"
+	"encoding/json"
 	"fmt"
 	"os"
 	"os/exec"
@@ -13,7 +15,6 @@ import (
 
 	"SilverWolf999-launcher/internal/sophon"
 	"github.com/wailsapp/wails/v3/pkg/application"
-	"golang.org/x/sys/windows"
 )
 
 type FSService struct {
@@ -52,7 +53,10 @@ func (f *FSService) PickFile(filter string) (string, error) {
 	} else if filter == "zip" {
 		dialog.AddFilter("ZIP archives (*.zip)", "*.zip")
 	} else if filter == "patch" {
-		dialog.AddFilter("Patch archives (*.zip;*.7z)", "*.zip;*.7z")
+		dialog.AddFilter("Patch files (*.zip;*.7z;*.ziff)", "*.zip;*.7z;*.ziff")
+	} else if filter == "config" {
+		dialog.AddFilter("Config and text files (*.txt;*.zon;*.json;*.ini;*.cfg)", "*.txt;*.zon;*.json;*.ini;*.cfg")
+		dialog.AddFilter("All files (*.*)", "*.*")
 	}
 	if path, err := dialog.PromptForSingleSelection(); err == nil {
 		return path, nil
@@ -104,43 +108,84 @@ func (f *FSService) StartApp(path string) (bool, string) {
 }
 
 func (f *FSService) StartWithConsole(path string) (bool, string) {
-	absPath, err := filepath.Abs(path)
+	command, absPath, err := startNAPConsoleProcess(path)
 	if err != nil {
 		return false, err.Error()
 	}
-
-	if _, err := os.Stat(absPath); os.IsNotExist(err) {
-		return false, "file not found: " + absPath
-	}
-	cmd := exec.Command(absPath)
-	cmd.Dir = filepath.Dir(absPath)
-	cmd.Stdin = nil
-	cmd.Stdout = nil
-	cmd.Stderr = nil
-
-	cmd.SysProcAttr = &windows.SysProcAttr{
-		CreationFlags: windows.CREATE_NEW_CONSOLE |
-			windows.CREATE_BREAKAWAY_FROM_JOB,
-		NoInheritHandles: true,
-	}
-
-	err = cmd.Start()
-
-	if err != nil {
+	if err := command.Start(); err != nil {
 		return false, err.Error()
+	}
+	launcherDone := make(chan struct{})
+	go func() {
+		_ = command.Wait()
+		close(launcherDone)
+		switch strings.ToLower(filepath.Base(absPath)) {
+		case "firefly-go_win.exe", constant.NAPServerExecutable, constant.NAPSDKServerExecutable:
+			application.Get().Event.Emit("server:exit")
+		}
+	}()
+	starRailLauncher := false
+	if strings.EqualFold(filepath.Base(absPath), "launcher.exe") {
+		if info, statErr := os.Stat(filepath.Join(filepath.Dir(absPath), "StarRail.exe")); statErr == nil && info.Mode().IsRegular() {
+			starRailLauncher = true
+		}
+	}
+	if starRailLauncher {
+		go monitorHKRPGGame(filepath.Dir(absPath), launcherDone)
+	} else {
+		go monitorLaunchedGame(filepath.Dir(absPath), launcherDone)
+	}
+	return true, ""
+}
+
+func (f *FSService) StartHKRPGServer() (bool, string) {
+	serverRoot, err := filepath.Abs(constant.ServerStorageUrl)
+	if err != nil {
+		return false, "resolve server directory: " + err.Error()
+	}
+	designOverrideDir := filepath.Join(serverRoot, "design_override")
+	executables := []string{
+		filepath.Join(constant.ServerStorageUrl, constant.HKRPGSDKServerExecutable),
+		filepath.Join(constant.ServerStorageUrl, constant.HKRPGServerExecutable),
+	}
+
+	commands := make([]*exec.Cmd, 0, len(executables))
+	for _, executable := range executables {
+		command, _, err := startNAPConsoleProcess(executable)
+		if err != nil {
+			stopHKRPGProcesses(commands)
+			return false, fmt.Sprintf("prepare server process %s: %v", executable, err)
+		}
+		command.Env = append(os.Environ(), "HOYO_DESIGN_OVERRIDE_DIR="+designOverrideDir)
+		if err := command.Start(); err != nil {
+			stopHKRPGProcesses(commands)
+			return false, fmt.Sprintf("start server process %s: %v", executable, err)
+		}
+		commands = append(commands, command)
 	}
 
 	go func() {
-		_ = cmd.Wait()
-		if strings.HasSuffix(path, "launcher.exe") {
-			application.Get().Event.Emit("game:exit")
-		} else if strings.HasSuffix(path, "firefly-go_win.exe") {
-			application.Get().Event.Emit("server:exit")
-		} else if strings.HasSuffix(path, "firefly-go-proxy.exe") {
-			application.Get().Event.Emit("proxy:exit")
+		var waitGroup sync.WaitGroup
+		for _, command := range commands {
+			waitGroup.Add(1)
+			go func() {
+				defer waitGroup.Done()
+				_ = command.Wait()
+			}()
 		}
+		waitGroup.Wait()
+		application.Get().Event.Emit("server:exit")
 	}()
 	return true, ""
+}
+
+func stopHKRPGProcesses(commands []*exec.Cmd) {
+	for _, command := range commands {
+		if command.Process != nil {
+			_ = command.Process.Kill()
+			_, _ = command.Process.Wait()
+		}
+	}
 }
 
 func (f *FSService) OpenFolder(path string) (bool, string) {
@@ -172,12 +217,77 @@ func (f *FSService) FileExistsInZip(archivePath, fileInside string) (bool, strin
 	return exists, ""
 }
 
+func (f *FSService) ExportDiscRecommendations(content string) (string, error) {
+	if len(content) == 0 || len(content) > 1<<20 || !json.Valid([]byte(content)) {
+		return "", fmt.Errorf("Drive Disc recommendations must be valid JSON under 1 MiB")
+	}
+
+	dialog := application.Get().Dialog.SaveFile()
+	dialog.SetOptions(&application.SaveFileDialogOptions{
+		Title:    "Save Drive Disc recommendations for build",
+		Filename: "disc-recommendations.json",
+	})
+	dialog.AddFilter("JSON files (*.json)", "*.json")
+	filePath, err := dialog.PromptForSingleSelection()
+	if err != nil {
+		return "", fmt.Errorf("choose a Drive Disc recommendations file: %w", err)
+	}
+	if filePath == "" {
+		return "", nil
+	}
+	if filepath.Ext(filePath) == "" {
+		filePath += ".json"
+	}
+	if err := os.WriteFile(filePath, []byte(content), 0644); err != nil {
+		return "", fmt.Errorf("save Drive Disc recommendations to %s: %w", filePath, err)
+	}
+	return filePath, nil
+}
+
 func (f *FSService) GetLauncherDir() (string, error) {
 	exePath, err := os.Executable()
 	if err != nil {
 		return "", err
 	}
 	return filepath.Dir(exePath), nil
+}
+
+func (f *FSService) ResolveLauncherPath(relative string) (string, error) {
+	relative = strings.TrimSpace(relative)
+	if relative == "" {
+		return "", fmt.Errorf("relative launcher path is required")
+	}
+	if filepath.IsAbs(relative) {
+		if f.FileExists(relative) || f.DirExists(relative) {
+			return filepath.Abs(relative)
+		}
+		return "", fmt.Errorf("path not found: %s", relative)
+	}
+
+	workDir, err := os.Getwd()
+	if err != nil {
+		workDir = ""
+	}
+	executable, _ := os.Executable()
+	executableDir := filepath.Dir(executable)
+	candidates := []string{
+		filepath.Join(workDir, relative),
+		filepath.Join(executableDir, relative),
+		filepath.Join(executableDir, "..", relative),
+		filepath.Join(executableDir, "..", "..", relative),
+		filepath.Join(workDir, "..", relative),
+		filepath.Join(workDir, "..", "..", relative),
+	}
+	for _, candidate := range candidates {
+		cleanCandidate, err := filepath.Abs(candidate)
+		if err != nil {
+			continue
+		}
+		if f.FileExists(cleanCandidate) || f.DirExists(cleanCandidate) {
+			return cleanCandidate, nil
+		}
+	}
+	return "", fmt.Errorf("launcher path not found: %s", relative)
 }
 
 func (f *FSService) RunDownloader(gameID string, pkg string, version string, output string, region string, branch string, launcherID string, mode string, sourceVersion string) (bool, error) {

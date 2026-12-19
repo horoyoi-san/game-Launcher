@@ -348,6 +348,41 @@ export class GameConfig {
     }
 }
 
+export class HKRPGUIDCustomConfig {
+    /**
+     * Creates a new HKRPGUIDCustomConfig instance.
+     * @param {Partial<HKRPGUIDCustomConfig>} [$$source = {}] - The source object to create the HKRPGUIDCustomConfig.
+     */
+    constructor($$source = {}) {
+        if (!("beta_text" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["beta_text"] = "";
+        }
+        if (!("version_text" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["version_text"] = "";
+        }
+
+        Object.assign(this, $$source);
+    }
+
+    /**
+     * Creates a new HKRPGUIDCustomConfig instance from a string or object.
+     * @param {any} [$$source = {}]
+     * @returns {HKRPGUIDCustomConfig}
+     */
+    static createFrom($$source = {}) {
+        let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
+        return new HKRPGUIDCustomConfig(/** @type {Partial<HKRPGUIDCustomConfig>} */($$parsedSource));
+    }
+}
+
 export class SophonVersion {
     /**
      * Creates a new SophonVersion instance.

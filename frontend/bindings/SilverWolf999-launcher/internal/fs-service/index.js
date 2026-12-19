@@ -13,5 +13,6 @@ export {
     GameArtwork,
     GameBackgroundMedia,
     GameConfig,
+    HKRPGUIDCustomConfig,
     SophonVersion
 } from "./models.js";

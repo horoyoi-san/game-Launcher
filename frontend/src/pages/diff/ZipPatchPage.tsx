@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowRight, Check, FileArchive, Folder, HardDrive, Info, LoaderCircle, Play, ShieldCheck, X } from "lucide-react";
 import { toast } from "react-toastify";
+import { Events } from "@wailsio/runtime";
 import { FSService } from "@bindings/SilverWolf999-launcher/internal/fs-service";
 import { DiffService } from "@bindings/SilverWolf999-launcher/internal/diff-service";
 import useSettingStore from "@/stores/settingStore";
@@ -12,6 +13,8 @@ export default function ZipPatchPage() {
   const [isSelectingPatch, setIsSelectingPatch] = useState(false);
   const [isApplying, setIsApplying] = useState(false);
   const [folderValid, setFolderValid] = useState(Boolean(gameDir));
+  const [ziffProgress, setZiffProgress] = useState<{ message: string; percent: number | null }>({ message: "", percent: null });
+  const isZiffPatch = patchFile.toLowerCase().endsWith(".ziff");
   const [bgUrl, setBgUrl] = useState("/video3.mp4");
   const [bgType, setBgType] = useState<"video" | "image">("video");
 
@@ -33,6 +36,22 @@ export default function ZipPatchPage() {
 
     window.addEventListener("launcherBgChanged", handleBackgroundChange);
     return () => window.removeEventListener("launcherBgChanged", handleBackgroundChange);
+  }, []);
+
+  useEffect(() => {
+    const onZiffProgress = (event: { data?: unknown }) => {
+      const data = event.data;
+      if (!data || typeof data !== "object" || !("message" in data) || !("percent" in data)) return;
+      const message = typeof data.message === "string" ? data.message : "";
+      const rawPercent = Number(data.percent);
+      setZiffProgress({
+        message,
+        percent: Number.isFinite(rawPercent) && rawPercent >= 0 && rawPercent <= 100 ? rawPercent : null,
+      });
+    };
+
+    Events.On("diff:ziff-progress", onZiffProgress);
+    return () => Events.Off("diff:ziff-progress");
   }, []);
 
   const pickGameFolder = async () => {
@@ -64,10 +83,11 @@ export default function ZipPatchPage() {
 
   const applyPatch = async () => {
     if (!gameDir || !patchFile) {
-      toast.error("Select a game folder and patch archive first");
+      toast.error("Select a game folder and patch file first");
       return;
     }
 
+    setZiffProgress({ message: isZiffPatch ? "Starting Zift..." : "Starting patch updater...", percent: null });
     setIsApplying(true);
     try {
       const [success, message] = await DiffService.ApplyDiffZip(gameDir, patchFile);
@@ -98,11 +118,11 @@ export default function ZipPatchPage() {
           <header className="mb-7">
             <div className="mb-3 inline-flex items-center gap-2 border-2 border-cyan-400/50 bg-[#101923]/90 px-3 py-1.5 font-mono text-xs font-bold uppercase tracking-[0.18em] text-cyan-200 shadow-[4px_4px_0_rgba(34,211,238,0.16)]">
               <FileArchive size={14} />
-              ZIP Patch Utility
+              ZIP / Ziff Patch Utility
             </div>
             <h1 className="font-mono text-3xl font-black uppercase tracking-tight text-white sm:text-4xl">Apply game patch</h1>
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/60 sm:text-base">
-              Choose the game installation and patch archive to update your local game files.
+              Choose the game installation and a ZIP, 7Z, or Ziff package to update your local game files.
             </p>
           </header>
 
@@ -173,7 +193,7 @@ export default function ZipPatchPage() {
                 )}
               </div>
               <p className="mb-4 text-sm leading-relaxed text-white/55">
-                Choose the patch archive you want to apply (.zip, .7z or .rar).
+                Choose the patch package you want to apply (.zip, .7z or .ziff).
               </p>
               <button
                 type="button"
@@ -182,14 +202,14 @@ export default function ZipPatchPage() {
                 className="flex w-full items-center justify-center gap-2 border-2 border-fuchsia-400/45 bg-[#151d28] px-4 py-3 font-mono text-sm font-bold uppercase tracking-wide transition hover:bg-fuchsia-400/10 hover:shadow-[4px_4px_0_rgba(232,121,249,0.22)] disabled:cursor-wait disabled:opacity-50"
               >
                 {isSelectingPatch ? <LoaderCircle size={17} className="animate-spin" /> : <FileArchive size={17} />}
-                {isSelectingPatch ? "Selecting archive..." : patchFile ? "Change patch archive" : "Choose patch archive"}
+                {isSelectingPatch ? "Selecting patch..." : patchFile ? "Change patch file" : "Choose patch file"}
               </button>
               <div className={`mt-4 flex min-h-[4.5rem] items-start gap-3 border p-3 ${
                 patchFile ? "border-lime-300/40 bg-lime-300/5" : "border-[#394354] bg-[#090d13]"
               }`}>
                 <FileArchive size={16} className="mt-0.5 shrink-0 text-fuchsia-300" />
                 <p className="min-w-0 break-all font-mono text-xs leading-relaxed text-white/75">
-                  {patchFile || "No patch archive selected"}
+                  {patchFile || "No patch file selected"}
                 </p>
               </div>
             </article>
@@ -200,7 +220,7 @@ export default function ZipPatchPage() {
               <ShieldCheck size={20} className="mt-0.5 shrink-0 text-lime-300" />
               <div>
                 <h2 className="font-mono font-bold uppercase">Ready to apply?</h2>
-                <p className="mt-1 text-sm text-white/55">Select both the game folder and patch archive to continue.</p>
+                <p className="mt-1 text-sm text-white/55">Select both the game folder and patch file to continue.</p>
               </div>
             </div>
             <button
@@ -218,7 +238,7 @@ export default function ZipPatchPage() {
           <aside className="mt-4 flex gap-3 border-2 border-cyan-400/30 bg-[#101923]/90 p-4 text-sm text-cyan-50/85">
             <Info size={18} className="mt-0.5 shrink-0 text-cyan-300" />
             <p className="leading-relaxed">
-              Make sure the game is closed and the patch matches your installed version. Keep the launcher open while files are being updated.
+              Make sure the game is closed and the patch matches your installed version. Ziff patches update the selected folder directly. Keep the launcher open while files are being updated.
             </p>
           </aside>
         </div>
@@ -231,7 +251,28 @@ export default function ZipPatchPage() {
               <LoaderCircle size={24} className="animate-spin" />
             </span>
             <h2 className="font-mono text-xl font-black uppercase">Applying patch</h2>
-            <p className="mt-2 text-sm text-white/55">Please keep the launcher open until the operation completes.</p>
+            <p className="mt-2 text-sm text-white/55">{isZiffPatch ? "Ziff applies changes directly to the selected game folder. Keep the launcher open until it completes." : "Please keep the launcher open until the operation completes."}</p>
+            {isZiffPatch && (
+              <>
+                <div className="mt-5 flex items-center justify-between gap-3 text-xs text-white/60">
+                  <span className="truncate">{ziffProgress.message || "Waiting for Zift..."}</span>
+                  <span className="shrink-0 font-mono">{ziffProgress.percent === null ? "Working..." : `${ziffProgress.percent.toFixed(1)}%`}</span>
+                </div>
+                <div
+                  className="mt-2 h-2 overflow-hidden border border-cyan-300/30 bg-black/40"
+                  role="progressbar"
+                  aria-label="Ziff patch progress"
+                  aria-valuemin={0}
+                  aria-valuemax={100}
+                  aria-valuenow={ziffProgress.percent ?? undefined}
+                >
+                  <div
+                    className={`h-full bg-cyan-300 transition-[width] duration-300 ${ziffProgress.percent === null ? "w-1/3 animate-pulse" : ""}`}
+                    style={ziffProgress.percent === null ? undefined : { width: `${ziffProgress.percent}%` }}
+                  />
+                </div>
+              </>
+            )}
           </section>
         </div>
       )}

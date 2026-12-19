@@ -7,11 +7,39 @@
 import { Call as $Call, CancellablePromise as $CancellablePromise, Create as $Create } from "@wailsio/runtime";
 
 /**
+ * @param {string} betaRoot
+ * @param {string} liveRoot
+ * @param {string} dispatchRoot
+ * @returns {$CancellablePromise<[boolean, string]>}
+ */
+export function BuildThaiText(betaRoot, liveRoot, dispatchRoot) {
+    return $Call.ByID(265079953, betaRoot, liveRoot, dispatchRoot);
+}
+
+/**
  * @param {string} path
  * @returns {$CancellablePromise<[boolean, string, string, string]>}
  */
 export function GetLanguage(path) {
     return $Call.ByID(3430389462, path);
+}
+
+/**
+ * @param {string} gameRoot
+ * @param {string} packageRoot
+ * @returns {$CancellablePromise<[boolean, string]>}
+ */
+export function InstallThaiPatch(gameRoot, packageRoot) {
+    return $Call.ByID(563777749, gameRoot, packageRoot);
+}
+
+/**
+ * @param {string} betaRoot
+ * @param {string} dispatchRoot
+ * @returns {$CancellablePromise<[boolean, string]>}
+ */
+export function RestoreThaiText(betaRoot, dispatchRoot) {
+    return $Call.ByID(1789615771, betaRoot, dispatchRoot);
 }
 
 /**

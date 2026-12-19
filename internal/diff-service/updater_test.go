@@ -70,7 +70,7 @@ func TestExtractUpdaterArchiveRejectsPathTraversal(t *testing.T) {
 }
 
 func TestIsSupportedPatchArchive(t *testing.T) {
-	for _, path := range []string{"patch.zip", "patch.ZIP", "patch.7z", "patch.7Z"} {
+	for _, path := range []string{"patch.zip", "patch.ZIP", "patch.7z", "patch.7Z", "patch.ziff", "patch.ZIFF"} {
 		if !isSupportedPatchArchive(path) {
 			t.Errorf("isSupportedPatchArchive(%q) = false, want true", path)
 		}
@@ -79,5 +79,25 @@ func TestIsSupportedPatchArchive(t *testing.T) {
 		if isSupportedPatchArchive(path) {
 			t.Errorf("isSupportedPatchArchive(%q) = true, want false", path)
 		}
+	}
+}
+
+func TestZiftOutputPercent(t *testing.T) {
+	tests := []struct {
+		name string
+		line string
+		want float64
+	}{
+		{name: "integer percent", line: "Applying 42%", want: 42},
+		{name: "decimal percent", line: "progress: 12.5%", want: 12.5},
+		{name: "out of range", line: "progress: 101%", want: -1},
+		{name: "no percent", line: "Applying files", want: -1},
+	}
+	for _, test := range tests {
+		t.Run(test.name, func(t *testing.T) {
+			if got := ziftOutputPercent(test.line); got != test.want {
+				t.Errorf("ziftOutputPercent(%q) = %v, want %v", test.line, got, test.want)
+			}
+		})
 	}
 }
