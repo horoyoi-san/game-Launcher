@@ -29,7 +29,8 @@ export default function GameSelectionPage({ mode = "library" }: GameSelectionPag
     const [selectedGameId, setSelectedGameId] = useState<string>(storedGameId);
     const [artwork, setArtwork] = useState<Record<string, LauncherGameArtwork>>({});
     const [artworkError, setArtworkError] = useState("");
-    const selectedGame = launcherGames.find((game) => game.id === selectedGameId) ?? launcherGames[0];
+    const visibleGames = launcherGames.filter((game) => game.publisher !== "Kuro Games");
+    const selectedGame = visibleGames.find((game) => game.id === selectedGameId) ?? visibleGames[0];
     const selectedArtwork = artwork[selectedGame.id];
     const [selectedHero, setSelectedHero] = useState<{ gameId: string; image: string } | null>(null);
     const backgroundImages = selectedArtwork?.backgroundUrls ?? [];
@@ -43,6 +44,12 @@ export default function GameSelectionPage({ mode = "library" }: GameSelectionPag
         setSelectedGameId(gameId);
         setStoredGameId(gameId);
     };
+
+    useEffect(() => {
+        if (visibleGames.some((game) => game.id === selectedGameId)) return;
+        const fallbackGame = visibleGames[0];
+        if (fallbackGame) selectGame(fallbackGame.id);
+    }, [mode, selectedGameId, visibleGames]);
 
     useEffect(() => {
         const carousel = gameCarouselRef.current;
@@ -141,9 +148,9 @@ export default function GameSelectionPage({ mode = "library" }: GameSelectionPag
                         <div className="mb-3 flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.24em] text-white/75 sm:text-xs">
                             <Gamepad2 size={16} className="text-white" />
                             {mode === "tools"
-                                ? "Silver Wolf System · Game Tools"
+                                ? "HoYoverse · Game Tools"
                                 : mode === "systems"
-                                    ? "Silver Wolf System · Game Systems"
+                                    ? "HoYoverse · Game Systems"
                                     : "HoYoverse · Game Library"}
                         </div>
                         <AnimatePresence mode="wait" initial={false}>
@@ -173,7 +180,7 @@ export default function GameSelectionPage({ mode = "library" }: GameSelectionPag
                     <section aria-label="รายการเกม" className="shrink-0">
                         <div className="mb-3 flex items-center justify-between gap-4">
                             <p className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-white/65 sm:text-xs">
-                                เลือกเกม <span className="ml-1 text-white/40">· {launcherGames.length}</span>
+                                เลือกเกม <span className="ml-1 text-white/40">· {visibleGames.length}</span>
                             </p>
                             {artworkError && (
                                 <p role="status" className="max-w-[65%] text-right font-sans text-[10px] text-white/55 sm:text-xs">
@@ -185,7 +192,7 @@ export default function GameSelectionPage({ mode = "library" }: GameSelectionPag
                             ref={gameCarouselRef}
                             className="background-game-carousel -mt-2 flex gap-2.5 overflow-x-auto px-1 pb-2 pt-2 sm:gap-3"
                         >
-                            {launcherGames.map((game) => {
+                            {visibleGames.map((game) => {
                                 const isSelected = game.id === selectedGame.id;
                                 const cardImage = artwork[game.id]?.thumbnailUrl || game.icon;
                                 const cardClassName = `group relative h-[92px] w-[116px] shrink-0 overflow-hidden rounded-lg border text-left transition-[border-color,box-shadow,transform] duration-500 ease-out motion-reduce:duration-0 sm:h-[106px] sm:w-[142px] ${

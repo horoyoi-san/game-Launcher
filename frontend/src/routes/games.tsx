@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import GameSelectionPage from "@/pages/gameSelection";
+import GameHubPage from "@/pages/gameHub";
 
 export const Route = createFileRoute("/games")({
-    component: () => <GameSelectionPage mode="library" />,
+    component: GameHubPage,
 });

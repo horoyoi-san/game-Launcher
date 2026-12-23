@@ -22,6 +22,7 @@ import { Route as Hk4eRouteImport } from './routes/hk4e'
 import { Route as GamesRouteImport } from './routes/games'
 import { Route as GameToolsRouteImport } from './routes/game-tools'
 import { Route as GameSystemsRouteImport } from './routes/game-systems'
+import { Route as GameLibraryRouteImport } from './routes/game-library'
 import { Route as DiffRouteImport } from './routes/diff'
 import { Route as Bh3RouteImport } from './routes/bh3'
 import { Route as BackgroundsRouteImport } from './routes/backgrounds'
@@ -97,6 +98,11 @@ const GameSystemsRoute = GameSystemsRouteImport.update({
   path: '/game-systems',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GameLibraryRoute = GameLibraryRouteImport.update({
+  id: '/game-library',
+  path: '/game-library',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DiffRoute = DiffRouteImport.update({
   id: '/diff',
   path: '/diff',
@@ -149,6 +155,7 @@ export interface FileRoutesByFullPath {
   '/backgrounds': typeof BackgroundsRoute
   '/bh3': typeof Bh3Route
   '/diff': typeof DiffRoute
+  '/game-library': typeof GameLibraryRoute
   '/game-systems': typeof GameSystemsRouteWithChildren
   '/game-tools': typeof GameToolsRouteWithChildren
   '/games': typeof GamesRoute
@@ -173,6 +180,7 @@ export interface FileRoutesByTo {
   '/backgrounds': typeof BackgroundsRoute
   '/bh3': typeof Bh3Route
   '/diff': typeof DiffRoute
+  '/game-library': typeof GameLibraryRoute
   '/games': typeof GamesRoute
   '/hk4e': typeof Hk4eRoute
   '/hkrpg': typeof HkrpgRoute
@@ -196,6 +204,7 @@ export interface FileRoutesById {
   '/backgrounds': typeof BackgroundsRoute
   '/bh3': typeof Bh3Route
   '/diff': typeof DiffRoute
+  '/game-library': typeof GameLibraryRoute
   '/game-systems': typeof GameSystemsRouteWithChildren
   '/game-tools': typeof GameToolsRouteWithChildren
   '/games': typeof GamesRoute
@@ -222,6 +231,7 @@ export interface FileRouteTypes {
     | '/backgrounds'
     | '/bh3'
     | '/diff'
+    | '/game-library'
     | '/game-systems'
     | '/game-tools'
     | '/games'
@@ -246,6 +256,7 @@ export interface FileRouteTypes {
     | '/backgrounds'
     | '/bh3'
     | '/diff'
+    | '/game-library'
     | '/games'
     | '/hk4e'
     | '/hkrpg'
@@ -268,6 +279,7 @@ export interface FileRouteTypes {
     | '/backgrounds'
     | '/bh3'
     | '/diff'
+    | '/game-library'
     | '/game-systems'
     | '/game-tools'
     | '/games'
@@ -293,6 +305,7 @@ export interface RootRouteChildren {
   BackgroundsRoute: typeof BackgroundsRoute
   Bh3Route: typeof Bh3Route
   DiffRoute: typeof DiffRoute
+  GameLibraryRoute: typeof GameLibraryRoute
   GameSystemsRoute: typeof GameSystemsRouteWithChildren
   GameToolsRoute: typeof GameToolsRouteWithChildren
   GamesRoute: typeof GamesRoute
@@ -401,6 +414,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GameSystemsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/game-library': {
+      id: '/game-library'
+      path: '/game-library'
+      fullPath: '/game-library'
+      preLoaderRoute: typeof GameLibraryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/diff': {
       id: '/diff'
       path: '/diff'
@@ -501,6 +521,7 @@ const rootRouteChildren: RootRouteChildren = {
   BackgroundsRoute: BackgroundsRoute,
   Bh3Route: Bh3Route,
   DiffRoute: DiffRoute,
+  GameLibraryRoute: GameLibraryRoute,
   GameSystemsRoute: GameSystemsRouteWithChildren,
   GameToolsRoute: GameToolsRouteWithChildren,
   GamesRoute: GamesRoute,

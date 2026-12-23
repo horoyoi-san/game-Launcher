@@ -1,0 +1,36 @@
+{
+  "name": "Loyal Dreamward Empressguard",
+  "icon": "SpriteOutput/ItemIcon/71064.png",
+  "parts": {
+    "31351": {
+      "name": "Empressguard's Wingcrest Cap",
+      "desc": null,
+      "story": null
+    },
+    "31352": {
+      "name": "Empressguard's Polearm Gauntlets",
+      "desc": null,
+      "story": null
+    },
+    "31353": {
+      "name": "Empressguard's Bestowed Regalia",
+      "desc": null,
+      "story": null
+    },
+    "31354": {
+      "name": "Empressguard's High Court Boots",
+      "desc": null,
+      "story": null
+    }
+  },
+  "require_num": {
+    "2": {
+      "desc": null,
+      "param_list": []
+    },
+    "4": {
+      "desc": null,
+      "param_list": []
+    }
+  }
+}

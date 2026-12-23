@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { launcherGames } from "@/helper/games";
 import HoyoPage from "@/pages/hoyo";
 import HsrApp from "@/pages/hsr-app";
+import WuwaToolsPage from "@/pages/wuwa-tools";
 
 export const Route = createFileRoute("/game-tools/$gameId")({
     component: GameToolsPage,
@@ -16,6 +17,9 @@ function GameToolsPage() {
     }
     if (game?.id === "StarRail") {
         return <HsrApp />;
+    }
+    if (game?.id === "Wuwa") {
+        return <WuwaToolsPage />;
     }
 
     return (

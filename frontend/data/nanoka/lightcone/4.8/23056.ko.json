@@ -1,0 +1,240 @@
+{
+  "name": "거짓말의 종막",
+  "desc": "<i>「≪탐정 추리 입문≫에서 뭐라고 했더라? 정말 부득이한 경우가 아니라면……」</i>\\n붉은색과 검은색이 뒤엉킨 송곳니가, 어깨 위로 조금씩 타고 오른다.\\n\\n밤빛이 깊게 잠긴 곳에 의구심이 피어오르고, 어둑한 숲속에는 사나운 짐승이 숨어 있다.\\n<i>「쫓고 쫓기는 이 게임, 이제 끝낼 때가 됐어」</i>\\n핏빛이 가시고, 하늘 위 달빛은 여전히 교결하며, 별들은 고이 잠들어 있다.\\n\\n이것은 진상을 향한 그의 또 한 번의 탐색이다. 하지만 과거의 그림자가 그의 어깨를 두드리더니, 이내 흩어져 사라졌다.\\n지금 이 순간의 대치는, 계속 이어질 것이다——\\n\\n<i>「……죄악에 징벌을 내리는, 그날까지」</i>",
+  "rarity": "CombatPowerLightconeRarity5",
+  "base_type": "Rogue",
+  "refinements": {
+    "name": "잠식",
+    "desc": "장착한 캐릭터의 치명타 확률이 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다. 전투 시작 시 또는 장착한 캐릭터가 추가 공격을 누적 <unbreak>#2[i]</unbreak>회 발동할 때마다 장착한 캐릭터는 [그림자 포식]을 획득한다, 지속 시간: <unbreak>#3[i]</unbreak>턴. 장착한 캐릭터가 [그림자 포식] 보유 시, 공격력이 <color=#f29e38ff><unbreak>#4[i]%</unbreak></color> 증가하고, 모든 적이 받는 피해를 <color=#f29e38ff><unbreak>#5[i]%</unbreak></color> 증가시키며, 같은 유형의 효과는 중첩되지 않는다",
+    "level": {
+      "1": {
+        "param_list": [
+          0.18,
+          4,
+          3,
+          0.4,
+          0.2
+        ]
+      },
+      "2": {
+        "param_list": [
+          0.21,
+          4,
+          3,
+          0.5,
+          0.225
+        ]
+      },
+      "3": {
+        "param_list": [
+          0.24,
+          4,
+          3,
+          0.6,
+          0.25
+        ]
+      },
+      "4": {
+        "param_list": [
+          0.27,
+          4,
+          3,
+          0.7,
+          0.275
+        ]
+      },
+      "5": {
+        "param_list": [
+          0.3,
+          4,
+          3,
+          0.8,
+          0.3
+        ]
+      }
+    }
+  },
+  "stats": [
+    {
+      "equipment_id": 23056,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 5000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116001,
+          "item_num": 8,
+          "rarity": "NotNormal"
+        }
+      ],
+      "player_level_require": 15,
+      "max_level": 20,
+      "base_hp": 38.4,
+      "base_hp_add": 5.76,
+      "base_attack": 28.8,
+      "base_attack_add": 4.32,
+      "base_defence": 24,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23056,
+      "promotion": 1,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 10000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110271,
+          "item_num": 4,
+          "rarity": "NotNormal"
+        },
+        {
+          "item_id": 116001,
+          "item_num": 12,
+          "rarity": "NotNormal"
+        }
+      ],
+      "world_level_require": 1,
+      "max_level": 30,
+      "base_hp": 84.48,
+      "base_hp_add": 5.76,
+      "base_attack": 63.36,
+      "base_attack_add": 4.32,
+      "base_defence": 52.8,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23056,
+      "promotion": 2,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 20000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110272,
+          "item_num": 4,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116002,
+          "item_num": 8,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 2,
+      "max_level": 40,
+      "base_hp": 145.92,
+      "base_hp_add": 5.76,
+      "base_attack": 109.44,
+      "base_attack_add": 4.32,
+      "base_defence": 91.2,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23056,
+      "promotion": 3,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 50000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110272,
+          "item_num": 8,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116002,
+          "item_num": 12,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 3,
+      "max_level": 50,
+      "base_hp": 207.36,
+      "base_hp_add": 5.76,
+      "base_attack": 155.52,
+      "base_attack_add": 4.32,
+      "base_defence": 129.6,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23056,
+      "promotion": 4,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 100000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110273,
+          "item_num": 5,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 116003,
+          "item_num": 6,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 4,
+      "max_level": 60,
+      "base_hp": 268.8,
+      "base_hp_add": 5.76,
+      "base_attack": 201.6,
+      "base_attack_add": 4.32,
+      "base_defence": 168,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23056,
+      "promotion": 5,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 200000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110273,
+          "item_num": 10,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 116003,
+          "item_num": 8,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 5,
+      "max_level": 70,
+      "base_hp": 330.24,
+      "base_hp_add": 5.76,
+      "base_attack": 247.68,
+      "base_attack_add": 4.32,
+      "base_defence": 206.4,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23056,
+      "promotion": 6,
+      "promotion_cost_list": [],
+      "world_level_require": 5,
+      "max_level": 80,
+      "base_hp": 391.68,
+      "base_hp_add": 5.76,
+      "base_attack": 293.76,
+      "base_attack_add": 4.32,
+      "base_defence": 244.8,
+      "base_defence_add": 3.6
+    }
+  ]
+}

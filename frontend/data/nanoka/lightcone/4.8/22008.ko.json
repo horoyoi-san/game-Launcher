@@ -1,0 +1,235 @@
+{
+  "name": "지평선의 끝을 향해",
+  "desc": "<i>「개척자 팀, 선두를 달리고 있습니다! 결승선이 코앞인데, 과연 개척자 팀이 최후의 승리를 차지할 수 있을까요?」</i>\\n수많은 사람의 이목이 집중된 코스 위, 엔진의 굉음과 환호성이 한데 얽힌다.\\n\\n<i>「속도를 유지하면서 계속 가는 거야, 야구 방망이 라쿤! 넌 할 수 있어!」</i>\\n단호하고 힘찬 마음의 소리가 스스로를 다독인다.\\n\\n결승선을 돌파하기 직전의 순간, 심장 박동, 바람, 외침, 가속하며 질주하는 소리가 하나로 공명하며 정적에 빠져든다.\\n레이서의 눈에는 하늘 끝까지 이어진 넓은 코스만이 남아 있다.\\n\\n문득, 번개 같은 박수갈채가 쏟아지며 축포가 일제히 울린다.\\n<i>「내가… 이겼어! 개척자 팀이, 이겼다고!」</i>\\n지평선 끝으로 석양빛이 쏟아지고, 승리의 광연이 마침내 찾아왔다",
+  "rarity": "CombatPowerLightconeRarity4",
+  "base_type": "Rogue",
+  "refinements": {
+    "name": "초월",
+    "desc": "장착한 캐릭터의 공격력이 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다. 장착한 캐릭터가 추가 공격 발동 후 장착한 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#2[f1]%</unbreak></color> 증가한다, 지속 시간: <unbreak>#3[i]</unbreak>턴, 해당 효과 최대 중첩수: <unbreak>#4[i]</unbreak>스택",
+    "level": {
+      "1": {
+        "param_list": [
+          0.12,
+          0.03,
+          2,
+          10
+        ]
+      },
+      "2": {
+        "param_list": [
+          0.15,
+          0.035,
+          2,
+          10
+        ]
+      },
+      "3": {
+        "param_list": [
+          0.18,
+          0.04,
+          2,
+          10
+        ]
+      },
+      "4": {
+        "param_list": [
+          0.21,
+          0.045,
+          2,
+          10
+        ]
+      },
+      "5": {
+        "param_list": [
+          0.24,
+          0.05,
+          2,
+          10
+        ]
+      }
+    }
+  },
+  "stats": [
+    {
+      "equipment_id": 22008,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 4000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116001,
+          "item_num": 5,
+          "rarity": "NotNormal"
+        }
+      ],
+      "player_level_require": 15,
+      "max_level": 20,
+      "base_hp": 38.4,
+      "base_hp_add": 5.76,
+      "base_attack": 21.6,
+      "base_attack_add": 3.24,
+      "base_defence": 18,
+      "base_defence_add": 2.7
+    },
+    {
+      "equipment_id": 22008,
+      "promotion": 1,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 8000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110191,
+          "item_num": 3,
+          "rarity": "NotNormal"
+        },
+        {
+          "item_id": 116001,
+          "item_num": 10,
+          "rarity": "NotNormal"
+        }
+      ],
+      "world_level_require": 1,
+      "max_level": 30,
+      "base_hp": 84.48,
+      "base_hp_add": 5.76,
+      "base_attack": 47.52,
+      "base_attack_add": 3.24,
+      "base_defence": 39.6,
+      "base_defence_add": 2.7
+    },
+    {
+      "equipment_id": 22008,
+      "promotion": 2,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 16000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110192,
+          "item_num": 3,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116002,
+          "item_num": 6,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 2,
+      "max_level": 40,
+      "base_hp": 145.92,
+      "base_hp_add": 5.76,
+      "base_attack": 82.08,
+      "base_attack_add": 3.24,
+      "base_defence": 68.4,
+      "base_defence_add": 2.7
+    },
+    {
+      "equipment_id": 22008,
+      "promotion": 3,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 40000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110192,
+          "item_num": 6,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116002,
+          "item_num": 9,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 3,
+      "max_level": 50,
+      "base_hp": 207.36,
+      "base_hp_add": 5.76,
+      "base_attack": 116.64,
+      "base_attack_add": 3.24,
+      "base_defence": 97.2,
+      "base_defence_add": 2.7
+    },
+    {
+      "equipment_id": 22008,
+      "promotion": 4,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 80000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110193,
+          "item_num": 4,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 116003,
+          "item_num": 5,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 4,
+      "max_level": 60,
+      "base_hp": 268.8,
+      "base_hp_add": 5.76,
+      "base_attack": 151.2,
+      "base_attack_add": 3.24,
+      "base_defence": 126,
+      "base_defence_add": 2.7
+    },
+    {
+      "equipment_id": 22008,
+      "promotion": 5,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 160000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110193,
+          "item_num": 8,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 116003,
+          "item_num": 7,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 5,
+      "max_level": 70,
+      "base_hp": 330.24,
+      "base_hp_add": 5.76,
+      "base_attack": 185.76,
+      "base_attack_add": 3.24,
+      "base_defence": 154.8,
+      "base_defence_add": 2.7
+    },
+    {
+      "equipment_id": 22008,
+      "promotion": 6,
+      "promotion_cost_list": [],
+      "world_level_require": 5,
+      "max_level": 80,
+      "base_hp": 391.68,
+      "base_hp_add": 5.76,
+      "base_attack": 220.32,
+      "base_attack_add": 3.24,
+      "base_defence": 183.6,
+      "base_defence_add": 2.7
+    }
+  ]
+}

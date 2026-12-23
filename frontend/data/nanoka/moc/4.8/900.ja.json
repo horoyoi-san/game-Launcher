@@ -1,0 +1,820 @@
+[
+  {
+    "id": 21,
+    "name": "仙舟の記憶・1",
+    "group_name": "天艟求仙放浪記",
+    "desc": "敵が受けるダメージは、<color=#f29e38ff>敵全体で分担する</color>。味方が<color=#f29e38ff>全体攻撃または拡散攻撃</color>を行った時、与ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。",
+    "param": [
+      0.5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 6
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Physical",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Wind",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      8002010
+    ],
+    "npc_monster_id_list2": [
+      2002010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30002011,
+        "stage_type": "Challenge",
+        "stage_name": 13239057092691714000,
+        "hard_level_group": 1,
+        "level": 50,
+        "elite_group": 93,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "3"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30036"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8001010,
+            "monster1": 8001050,
+            "monster2": 8001010,
+            "monster3": 8001050,
+            "monster4": 8001050
+          },
+          {
+            "monster0": 2012010,
+            "monster1": 2012010,
+            "monster2": 2012010,
+            "monster3": 2012010
+          },
+          {
+            "monster0": 8002010,
+            "monster1": 8002010,
+            "monster2": 8002010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30002012,
+        "stage_type": "Challenge",
+        "stage_name": 7544704172865367000,
+        "hard_level_group": 1,
+        "level": 50,
+        "elite_group": 93,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "3"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30036"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8001020,
+            "monster1": 8001020,
+            "monster2": 8001040,
+            "monster3": 8001020,
+            "monster4": 8001040
+          },
+          {
+            "monster0": 2022050,
+            "monster1": 2022050
+          },
+          {
+            "monster0": 2002010,
+            "monster1": 2002010,
+            "monster2": 2002010,
+            "monster3": 2002010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 22,
+    "name": "仙舟の記憶・2",
+    "group_name": "天艟求仙放浪記",
+    "desc": "敵全体の<color=#f29e38ff>持続被ダメージ</color>+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。\\n各ラウンド開始時、高確率で敵全体に<color=#f29e38ff>裂創</color>、<color=#f29e38ff>感電</color>、<color=#f29e38ff>燃焼</color>、<color=#f29e38ff>風化</color>状態を付与する、<color=#f29e38ff><unbreak>#3[i]</unbreak></color>ターン継続。",
+    "param": [
+      0.5,
+      1,
+      2,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 6
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Thunder",
+      "Wind",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Wind",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      2013010
+    ],
+    "npc_monster_id_list2": [
+      2004020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30002021,
+        "stage_type": "Challenge",
+        "stage_name": 6099984704558275000,
+        "hard_level_group": 1,
+        "level": 60,
+        "elite_group": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30032"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2012010,
+            "monster1": 2022060,
+            "monster2": 2012010,
+            "monster3": 2022060
+          },
+          {
+            "monster0": 2013010,
+            "monster1": 2013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30002022,
+        "stage_type": "Challenge",
+        "stage_name": 13535529983749532000,
+        "hard_level_group": 1,
+        "level": 60,
+        "elite_group": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30032"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002010,
+            "monster1": 2002010,
+            "monster2": 2002010
+          },
+          {
+            "monster0": 2004020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 23,
+    "name": "仙舟の記憶・3",
+    "group_name": "天艟求仙放浪記",
+    "desc": "味方が<color=#f29e38ff>通常攻撃</color>を行った後、自身及び隣接する味方の与ダメージ+<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>、被ダメージ-<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、<color=#f29e38ff><unbreak>#2[i]</unbreak></color>ターン継続。",
+    "param": [
+      0.5,
+      1,
+      0.5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 6
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Physical",
+      "Thunder",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Wind"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      2013010
+    ],
+    "npc_monster_id_list2": [
+      8013010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30002031,
+        "stage_type": "Challenge",
+        "stage_name": 6099984704558275000,
+        "hard_level_group": 1,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30033"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 202202003,
+            "monster1": 202202003,
+            "monster2": 202202003
+          },
+          {
+            "monster0": 201301002
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30002032,
+        "stage_type": "Challenge",
+        "stage_name": 7287667153632342000,
+        "hard_level_group": 1,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30033"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8012030,
+            "monster1": 8012020,
+            "monster2": 8012030,
+            "monster3": 8012010
+          },
+          {
+            "monster0": 8013010,
+            "monster1": 202302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 24,
+    "name": "仙舟の記憶・4",
+    "group_name": "天艟求仙放浪記",
+    "desc": "味方が<color=#f29e38ff>必殺技</color>または<color=#f29e38ff>追加攻撃</color>を行った後、攻撃を受けた敵に<color=#f29e38ff>固定ダメージ</color>を与える。",
+    "param": [
+      1.2
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 6
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Ice",
+      "Quantum"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      8003010
+    ],
+    "npc_monster_id_list2": [
+      2024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30002041,
+        "stage_type": "Challenge",
+        "stage_name": 18403122387849568000,
+        "hard_level_group": 1,
+        "level": 80,
+        "elite_group": 83,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "3"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30034"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 800101006,
+            "monster1": 800105001,
+            "monster2": 800105001,
+            "monster3": 800101006,
+            "monster4": 800105001
+          },
+          {
+            "monster0": 800104001,
+            "monster1": 800102008,
+            "monster2": 800102008,
+            "monster3": 800104001,
+            "monster4": 800104001
+          },
+          {
+            "monster0": 8003010,
+            "monster1": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30002042,
+        "stage_type": "Challenge",
+        "stage_name": 15606630685968003000,
+        "hard_level_group": 1,
+        "level": 80,
+        "elite_group": 81,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30034"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022070,
+            "monster1": 2022090,
+            "monster2": 2022090,
+            "monster3": 2022070
+          },
+          {
+            "monster0": 2024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 25,
+    "name": "仙舟の記憶・5",
+    "group_name": "天艟求仙放浪記",
+    "desc": "各ラウンド開始時、<color=#f29e38ff>魔陰の身・兵卒</color>または<color=#f29e38ff>豊穣の霊獣・婁金</color>を2体召喚する。\\n敵が倒された後、敵全体に<color=#f29e38ff>固定ダメージ</color>を与える。",
+    "param": [
+      0.5,
+      0.6
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 6
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Ice",
+      "Wind",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Ice",
+      "Wind"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      2023010
+    ],
+    "npc_monster_id_list2": [
+      2023020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30002051,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 1,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30031"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022010,
+            "monster1": 2022010,
+            "monster2": 2022010
+          },
+          {
+            "monster0": 202301008
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30002052,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 1,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30031"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022050,
+            "monster1": 2022040,
+            "monster2": 2022050
+          },
+          {
+            "monster0": 2022040,
+            "monster1": 2023020,
+            "monster2": 2022040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 26,
+    "name": "仙舟の記憶・6",
+    "group_name": "天艟求仙放浪記",
+    "desc": "味方が、任意の味方に対して<color=#f29e38ff>戦闘スキル</color>を発動した後、戦闘スキルのターゲットとなった味方の<color=#f29e38ff>デバフ</color>を1つ解除する。味方の<color=#f29e38ff>デバフ</color>を1つ解除するたびに、味方全体の与ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、この効果は最大で<color=#f29e38ff><unbreak>#2[i]</unbreak></color>層累積できる。\\n最終ウエーブで<color=#f29e38ff>精鋭およびそれ以上の敵</color>を倒すことで直接勝利できる。",
+    "param": [
+      0.2,
+      10
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 6
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Physical",
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Wind",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      2023030
+    ],
+    "npc_monster_id_list2": [
+      2004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30002061,
+        "stage_type": "Challenge",
+        "stage_name": 7086853316639385000,
+        "hard_level_group": 1,
+        "level": 90,
+        "elite_group": 82,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30035"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2012010,
+            "monster1": 2022010,
+            "monster2": 2012010,
+            "monster3": 2022010
+          },
+          {
+            "monster0": 201201003,
+            "monster1": 202303001,
+            "monster2": 201201003
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [
+          "[CDT_MonsterDie:202303001]"
+        ],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30002062,
+        "stage_type": "Challenge",
+        "stage_name": 17021160864080100000,
+        "hard_level_group": 1,
+        "level": 90,
+        "elite_group": 82,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30035"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002010,
+            "monster1": 2012010,
+            "monster2": 2002010,
+            "monster3": 2012010
+          },
+          {
+            "monster0": 201102001,
+            "monster1": 200401003,
+            "monster2": 201101001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [
+          "[CDT_MonsterDie:200401003]"
+        ],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  }
+]

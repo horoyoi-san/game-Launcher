@@ -1,0 +1,235 @@
+{
+  "name": "{RUBY_B#あい}愛{RUBY_E#}はいま{RUBY_B#えいえん}永遠{RUBY_E#}に",
+  "desc": "抜けるような青空にまぶしく輝く明日が映っている。\\n1歩、また1歩…そうして少女が歩んできた道のりはあまりに長いものだった。だが、大切にしまっていた物語たちが歳月に忘れ去られなかったのは幸いだったと言えるだろう。\\nそして今、皆で紡いできた叙事詩はついに完結を迎えた。\\n\\n群星、咲き乱れる花々、飛び交う鳥たち、そして——美しい新世界。\\nベールに花冠にドレス、そして風が運ぶ祝福。\\n3千万の輪廻を越えて追い続けた想いがひと時の幸福となったのだ。このひと時の幸福は、永遠を紡ぐ何万の言葉よりも価値がある。\\n\\n<i>「ふふ、約束よ……」</i>\\n少女は振り返って、優しく微笑んだ。\\n<i>「1人は過去に留まり、1人は未来へと歩み出す…でも、あたしたちの心はいつまでも、ずっと一緒よ♪」</i>\\n\\n少女はそう言って、そっと過去へと歩み出した——\\n記憶は過去のさざ波となり、明日へ向かって広がっていった。",
+  "rarity": "CombatPowerLightconeRarity5",
+  "base_type": "Memory",
+  "refinements": {
+    "name": "{RUBY_B#やくそく}約束{RUBY_E#}",
+    "desc": "装備キャラの速度+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。\\n装備キャラの記憶の精霊は、味方単体に精霊スキルを発動する時に「空白」を獲得する。「空白」の効果：敵全体の受けるダメージ+<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>。\\n装備キャラの記憶の精霊は、敵に精霊スキルを発動する時に「詩句」を獲得する。「詩句」の効果：味方全体の会心ダメージ+<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。\\n装備キャラの記憶の精霊が「空白」と「詩句」を同時に所持している時、「空白」と「詩句」の効果が元の<color=#f29e38ff><unbreak>#4[i]%</unbreak></color>分アップする。",
+    "level": {
+      "1": {
+        "param_list": [
+          0.18,
+          0.16,
+          0.1,
+          0.6
+        ]
+      },
+      "2": {
+        "param_list": [
+          0.21,
+          0.19,
+          0.12,
+          0.65
+        ]
+      },
+      "3": {
+        "param_list": [
+          0.24,
+          0.22,
+          0.14,
+          0.7
+        ]
+      },
+      "4": {
+        "param_list": [
+          0.27,
+          0.25,
+          0.16,
+          0.75
+        ]
+      },
+      "5": {
+        "param_list": [
+          0.3,
+          0.28,
+          0.18,
+          0.8
+        ]
+      }
+    }
+  },
+  "stats": [
+    {
+      "equipment_id": 23052,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 5000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 115001,
+          "item_num": 8,
+          "rarity": "NotNormal"
+        }
+      ],
+      "player_level_require": 15,
+      "max_level": 20,
+      "base_hp": 57.6,
+      "base_hp_add": 8.64,
+      "base_attack": 21.6,
+      "base_attack_add": 3.24,
+      "base_defence": 21,
+      "base_defence_add": 3.15
+    },
+    {
+      "equipment_id": 23052,
+      "promotion": 1,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 10000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110251,
+          "item_num": 4,
+          "rarity": "NotNormal"
+        },
+        {
+          "item_id": 115001,
+          "item_num": 12,
+          "rarity": "NotNormal"
+        }
+      ],
+      "world_level_require": 1,
+      "max_level": 30,
+      "base_hp": 126.72,
+      "base_hp_add": 8.64,
+      "base_attack": 47.52,
+      "base_attack_add": 3.24,
+      "base_defence": 46.2,
+      "base_defence_add": 3.15
+    },
+    {
+      "equipment_id": 23052,
+      "promotion": 2,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 20000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110252,
+          "item_num": 4,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 115002,
+          "item_num": 8,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 2,
+      "max_level": 40,
+      "base_hp": 218.88,
+      "base_hp_add": 8.64,
+      "base_attack": 82.08,
+      "base_attack_add": 3.24,
+      "base_defence": 79.8,
+      "base_defence_add": 3.15
+    },
+    {
+      "equipment_id": 23052,
+      "promotion": 3,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 50000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110252,
+          "item_num": 8,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 115002,
+          "item_num": 12,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 3,
+      "max_level": 50,
+      "base_hp": 311.04,
+      "base_hp_add": 8.64,
+      "base_attack": 116.64,
+      "base_attack_add": 3.24,
+      "base_defence": 113.4,
+      "base_defence_add": 3.15
+    },
+    {
+      "equipment_id": 23052,
+      "promotion": 4,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 100000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110253,
+          "item_num": 5,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 115003,
+          "item_num": 6,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 4,
+      "max_level": 60,
+      "base_hp": 403.2,
+      "base_hp_add": 8.64,
+      "base_attack": 151.2,
+      "base_attack_add": 3.24,
+      "base_defence": 147,
+      "base_defence_add": 3.15
+    },
+    {
+      "equipment_id": 23052,
+      "promotion": 5,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 200000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110253,
+          "item_num": 10,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 115003,
+          "item_num": 8,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 5,
+      "max_level": 70,
+      "base_hp": 495.36,
+      "base_hp_add": 8.64,
+      "base_attack": 185.76,
+      "base_attack_add": 3.24,
+      "base_defence": 180.6,
+      "base_defence_add": 3.15
+    },
+    {
+      "equipment_id": 23052,
+      "promotion": 6,
+      "promotion_cost_list": [],
+      "world_level_require": 5,
+      "max_level": 80,
+      "base_hp": 587.52,
+      "base_hp_add": 8.64,
+      "base_attack": 220.32,
+      "base_attack_add": 3.24,
+      "base_defence": 214.2,
+      "base_defence_add": 3.15
+    }
+  ]
+}

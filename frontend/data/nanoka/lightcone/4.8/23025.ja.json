@@ -1,0 +1,235 @@
+{
+  "name": "{RUBY_B#ゆめ}夢{RUBY_E#}が{RUBY_B#かえ}帰{RUBY_E#}り{RUBY_B#つ}着{RUBY_E#}く{RUBY_B#ばしょ}場所{RUBY_E#}",
+  "desc": "アスデナ星系の果て。記憶の海の激しい波に揺られ、1粒の火の粉のような彼女は、今にも嵐の中に消えてしまいそうだった。\\n<i>「夢を見ることができない人が共感覚夢境に入るには、『死』に匹敵する代償が必要だって聞いた」</i>\\n仲間の心配そうな声が耳元で響いている。彼女は深く息を吸い込むと、記憶域の中に潜り込んだ。\\n潜水具が静かに底へ沈んでいくにつれ、隙間から星のような小さな光が漏れ、すぐに無限の暗闇に呑み込まれていく。\\n\\n<i>「なぜ死に向かう？」</i>\\nますます深くなる記憶の海の中で、記憶域の生物が放つ微かな光が見える。それはまるで、遠くから彼女を淡々と見つめる目のようだった。\\n\\n夢は彼女にとってあまりにも遠いものだ。果てしない暗闇を虚しく見つめながら、その体と魂はとっくに憶質の重圧によって潰されそうになっていた。意識が徐々に薄れていく自覚はあったが、頭の中では僅かに残った記憶が何度も繰り返されている――\\n空を覆わんばかりのスウォームに前線を突破された直後、彼女は炎を纏いながらスウォームに向かって飛び立った。大地は騎士たちの漆黒の残骸で埋め尽くされ、その上にはスウォームの灰が雪のように降り積もっている。\\n彼女は花束を手に取る間もなく、犠牲となった勇猛な騎士たちに最後の祈りを捧げた。彼らの命は瞬く間に花開き、儚く散ってしまったのだ。まるで一連の遺伝子コードのように、彼らに与えられたのは数字だけで、自分の名前を持つことは生涯なかった。\\n\\n<i>「なぜ生きる？」</i>\\n死のような静寂の中、炎が海に溶けるように、彼女は1粒の火の粉となって、ひたすらに光に向かって進み続ける……\\nどのくらいの時間が経っただろうか。目を覚ました彼女は、真珠のように淡く光る「未来」を見た気がした。涙が頬を伝って零れ落ちる——\\n<i>「あたしだけの…『夢』を見つけるため……」</i>",
+  "rarity": "CombatPowerLightconeRarity5",
+  "base_type": "Warrior",
+  "refinements": {
+    "name": "{RUBY_B#さなぎ}蛹{RUBY_E#}を{RUBY_B#やぶ}破{RUBY_E#}り{RUBY_B#ほたる}蛍{RUBY_E#}は{RUBY_B#ま}舞{RUBY_E#}う",
+    "desc": "装備キャラの撃破特効+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。装備キャラが敵に弱点撃破ダメージを与える時、敵に「敗走」状態を付与する、<unbreak>#4[i]</unbreak>ターン継続。「敗走」状態の敵は速度-<unbreak>#3[i]%</unbreak>、装備キャラから受ける弱点撃破ダメージ+<color=#f29e38ff><unbreak>#2[f1]%</unbreak></color>。同系統のスキルは累積できない。",
+    "level": {
+      "1": {
+        "param_list": [
+          0.6,
+          0.24,
+          0.2,
+          2
+        ]
+      },
+      "2": {
+        "param_list": [
+          0.7,
+          0.28,
+          0.2,
+          2
+        ]
+      },
+      "3": {
+        "param_list": [
+          0.8,
+          0.32,
+          0.2,
+          2
+        ]
+      },
+      "4": {
+        "param_list": [
+          0.9,
+          0.36,
+          0.2,
+          2
+        ]
+      },
+      "5": {
+        "param_list": [
+          1,
+          0.4,
+          0.2,
+          2
+        ]
+      }
+    }
+  },
+  "stats": [
+    {
+      "equipment_id": 23025,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 5000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 114011,
+          "item_num": 8,
+          "rarity": "NotNormal"
+        }
+      ],
+      "player_level_require": 15,
+      "max_level": 20,
+      "base_hp": 52.8,
+      "base_hp_add": 7.92,
+      "base_attack": 21.6,
+      "base_attack_add": 3.24,
+      "base_defence": 24,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23025,
+      "promotion": 1,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 10000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110181,
+          "item_num": 4,
+          "rarity": "NotNormal"
+        },
+        {
+          "item_id": 114011,
+          "item_num": 12,
+          "rarity": "NotNormal"
+        }
+      ],
+      "world_level_require": 1,
+      "max_level": 30,
+      "base_hp": 116.16,
+      "base_hp_add": 7.92,
+      "base_attack": 47.52,
+      "base_attack_add": 3.24,
+      "base_defence": 52.8,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23025,
+      "promotion": 2,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 20000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110182,
+          "item_num": 4,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 114012,
+          "item_num": 8,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 2,
+      "max_level": 40,
+      "base_hp": 200.64,
+      "base_hp_add": 7.92,
+      "base_attack": 82.08,
+      "base_attack_add": 3.24,
+      "base_defence": 91.2,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23025,
+      "promotion": 3,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 50000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110182,
+          "item_num": 8,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 114012,
+          "item_num": 12,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 3,
+      "max_level": 50,
+      "base_hp": 285.12,
+      "base_hp_add": 7.92,
+      "base_attack": 116.64,
+      "base_attack_add": 3.24,
+      "base_defence": 129.6,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23025,
+      "promotion": 4,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 100000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110183,
+          "item_num": 5,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 114013,
+          "item_num": 6,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 4,
+      "max_level": 60,
+      "base_hp": 369.6,
+      "base_hp_add": 7.92,
+      "base_attack": 151.2,
+      "base_attack_add": 3.24,
+      "base_defence": 168,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23025,
+      "promotion": 5,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 200000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110183,
+          "item_num": 10,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 114013,
+          "item_num": 8,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 5,
+      "max_level": 70,
+      "base_hp": 454.08,
+      "base_hp_add": 7.92,
+      "base_attack": 185.76,
+      "base_attack_add": 3.24,
+      "base_defence": 206.4,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23025,
+      "promotion": 6,
+      "promotion_cost_list": [],
+      "world_level_require": 5,
+      "max_level": 80,
+      "base_hp": 538.56,
+      "base_hp_add": 7.92,
+      "base_attack": 220.32,
+      "base_attack_add": 3.24,
+      "base_defence": 244.8,
+      "base_defence_add": 3.6
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "name": "はじめの「アッハ」が{RUBY_B#ひび}響{RUBY_E#}く{RUBY_B#とき}時{RUBY_E#}",
+  "desc": "かつて、其はステージで最もまばゆい輝きを放つ主演であった。\\n群星はメリーゴーランドとともに昼夜を巡り、其はマジックで薄暗い黄昏に明かりを灯した。\\nはじめの「アッハ」という声が響くと、すべての命が笑い声をあげた。\\n\\n其は、舞台の裏側から最高の夢を作り上げる者でもあった。詭計をもって銀河を翻弄し、ユーモアをもって悪獣を愚弄してみせた。\\n其の演出のもと、いくつもの公演が幻月の下でひっそりと幕を開け、それぞれの願いに希望をもたらしていく。\\n\\n人々が観客席に座って新たな刺激を待つことに慣れきる頃になると、もはや「愉悦」には模範解答が用意されているに等しい有り様となっていた。\\n最後のゲームが始まり、幕が上がった時、舞台上に残っていたのは神の仮面が1枚だけ。\\nある者は静寂を破ることを選び、ある者はステージへ上がろうと試みた。其は忠実な観客を演じ、一人ひとりの「アッハタイム」に喝采を送る——\\n\\n<i>「アッハっていうのは、愉悦の名前なんかじゃない。愉悦とは、誰もが自分の手で見つけ出すべき答えなんだよ」</i>\\n\\n其はいつそこを去ったのか。それに気づく者はなく、どこへ行ったのかを知る者もいない。\\nけれど、どこかで命が誕生する瞬間や、夜空に花火が咲く時、そしてまだ明かりの1つも灯らぬ舞台、その袖幕の陰で——\\n無数の人々の中に、ふと小さな笑い声が聞こえることがある。それはまるで、つい今しがた通り過ぎたばかりのように、あるいは決して遠く離れたことがないかのように。",
+  "rarity": "CombatPowerLightconeRarity5",
+  "base_type": "Elation",
+  "refinements": {
+    "name": "{RUBY_B#そっきょうしばい}即興芝居{RUBY_E#}",
+    "desc": "装備キャラの基礎速度+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>。自身以外の味方単体に戦闘スキルを発動する時、「爆笑ネタ」を<color=#f29e38ff><unbreak>#2[i]</unbreak></color>個獲得する。この効果は<unbreak>#3[i]</unbreak>ターンおきに、最大1回まで発動できる。その後、味方全体が今回の戦闘で敵にダメージを与える時、敵の防御力を<color=#f29e38ff><unbreak>#4[i]%</unbreak></color>無視する。この効果は累積できない。",
+    "level": {
+      "1": {
+        "param_list": [
+          12,
+          10,
+          1,
+          0.16
+        ]
+      },
+      "2": {
+        "param_list": [
+          14,
+          12,
+          1,
+          0.18
+        ]
+      },
+      "3": {
+        "param_list": [
+          16,
+          14,
+          1,
+          0.2
+        ]
+      },
+      "4": {
+        "param_list": [
+          18,
+          16,
+          1,
+          0.22
+        ]
+      },
+      "5": {
+        "param_list": [
+          20,
+          18,
+          1,
+          0.24
+        ]
+      }
+    }
+  },
+  "stats": [
+    {
+      "equipment_id": 23065,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 5000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116001,
+          "item_num": 8,
+          "rarity": "NotNormal"
+        }
+      ],
+      "player_level_require": 15,
+      "max_level": 20,
+      "base_hp": 43.2,
+      "base_hp_add": 6.48,
+      "base_attack": 26.4,
+      "base_attack_add": 3.96,
+      "base_defence": 24,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23065,
+      "promotion": 1,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 10000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110261,
+          "item_num": 4,
+          "rarity": "NotNormal"
+        },
+        {
+          "item_id": 116001,
+          "item_num": 12,
+          "rarity": "NotNormal"
+        }
+      ],
+      "world_level_require": 1,
+      "max_level": 30,
+      "base_hp": 95.04,
+      "base_hp_add": 6.48,
+      "base_attack": 58.08,
+      "base_attack_add": 3.96,
+      "base_defence": 52.8,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23065,
+      "promotion": 2,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 20000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110262,
+          "item_num": 4,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116002,
+          "item_num": 8,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 2,
+      "max_level": 40,
+      "base_hp": 164.16,
+      "base_hp_add": 6.48,
+      "base_attack": 100.32,
+      "base_attack_add": 3.96,
+      "base_defence": 91.2,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23065,
+      "promotion": 3,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 50000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110262,
+          "item_num": 8,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116002,
+          "item_num": 12,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 3,
+      "max_level": 50,
+      "base_hp": 233.28,
+      "base_hp_add": 6.48,
+      "base_attack": 142.56,
+      "base_attack_add": 3.96,
+      "base_defence": 129.6,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23065,
+      "promotion": 4,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 100000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110263,
+          "item_num": 5,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 116003,
+          "item_num": 6,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 4,
+      "max_level": 60,
+      "base_hp": 302.4,
+      "base_hp_add": 6.48,
+      "base_attack": 184.8,
+      "base_attack_add": 3.96,
+      "base_defence": 168,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23065,
+      "promotion": 5,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 200000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110263,
+          "item_num": 10,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 116003,
+          "item_num": 8,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 5,
+      "max_level": 70,
+      "base_hp": 371.52,
+      "base_hp_add": 6.48,
+      "base_attack": 227.04,
+      "base_attack_add": 3.96,
+      "base_defence": 206.4,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23065,
+      "promotion": 6,
+      "promotion_cost_list": [],
+      "world_level_require": 5,
+      "max_level": 80,
+      "base_hp": 440.64,
+      "base_hp_add": 6.48,
+      "base_attack": 269.28,
+      "base_attack_add": 3.96,
+      "base_defence": 244.8,
+      "base_defence_add": 3.6
+    }
+  ]
+}

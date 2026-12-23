@@ -1,0 +1,36 @@
+{
+  "name": "夢守る忠誠の女皇親衛隊",
+  "icon": "SpriteOutput/ItemIcon/71064.png",
+  "parts": {
+    "31351": {
+      "name": "女皇親衛隊の金翼制帽",
+      "desc": null,
+      "story": null
+    },
+    "31352": {
+      "name": "女皇親衛隊の儀礼用手袋",
+      "desc": null,
+      "story": null
+    },
+    "31353": {
+      "name": "女皇親衛隊の特賜礼服",
+      "desc": null,
+      "story": null
+    },
+    "31354": {
+      "name": "女皇親衛隊の宮廷用長靴",
+      "desc": null,
+      "story": null
+    }
+  },
+  "require_num": {
+    "2": {
+      "desc": null,
+      "param_list": []
+    },
+    "4": {
+      "desc": null,
+      "param_list": []
+    }
+  }
+}

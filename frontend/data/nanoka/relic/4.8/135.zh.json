@@ -1,0 +1,36 @@
+{
+  "name": "赤心护梦的女皇卫队",
+  "icon": "SpriteOutput/ItemIcon/71064.png",
+  "parts": {
+    "31351": {
+      "name": "女皇卫队的金翼檐帽",
+      "desc": null,
+      "story": null
+    },
+    "31352": {
+      "name": "女皇卫队的执戈手套",
+      "desc": null,
+      "story": null
+    },
+    "31353": {
+      "name": "女皇卫队的殊赐礼装",
+      "desc": null,
+      "story": null
+    },
+    "31354": {
+      "name": "女皇卫队的宫廷筒靴",
+      "desc": null,
+      "story": null
+    }
+  },
+  "require_num": {
+    "2": {
+      "desc": "",
+      "param_list": []
+    },
+    "4": {
+      "desc": "",
+      "param_list": []
+    }
+  }
+}

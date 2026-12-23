@@ -1,0 +1,235 @@
+{
+  "name": "{RUBY_B#ぎんが}銀河{RUBY_E#}シティへようこそ",
+  "desc": "街の上空——転送ゲートから少女の影が鮮やかに躍り出た。\\n絶え間なく行き交う車と人の波、その喧騒は相変わらずだ。\\n<i>「たしかに賑やかだけど——」</i>\\n\\n目の前のスクリーンが輝き、人々の喜怒哀楽が光の粒となって流れ込んでいく。\\n<i>「あーあ、NPCまで疲労値がカンスト寸前じゃん……」</i>\\n<i>「こんな退屈なステージ、パスしたいんだけど」</i>\\n\\n指先の動きに合わせて、街の灯りがちらちらと瞬く。\\n誰も知らない街の片隅から驚きの声が上がり、やがて歓声が空を震わせた。\\n<i>「全プレイヤーの運のステータスを2倍にして、特別天賦はランダム、報酬はマックスっと…」</i>\\n<i>「ロード完了！さあ、ゲームに飛び込もう！」</i>\\n\\n少女が飛び降りると、その耳元に聞き慣れた通知音が響き渡る。\\n彼女だけのゲームが、いま始まった。",
+  "rarity": "CombatPowerLightconeRarity5",
+  "base_type": "Elation",
+  "refinements": {
+    "name": "{RUBY_B#ひっしょう}必勝{RUBY_E#}",
+    "desc": "装備キャラの速度+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。装備キャラが与える愉悦ダメージはターゲットの防御力を<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>無視する。装備キャラが自身単体に必殺技を発動する時、「爆笑ネタ」を<color=#f29e38ff><unbreak>#3[i]</unbreak></color>個獲得する。この効果は最大1回発動でき、通常攻撃を<unbreak>#4[i]</unbreak>回発動した後に発動可能回数がリセットされる。",
+    "level": {
+      "1": {
+        "param_list": [
+          0.18,
+          0.2,
+          20,
+          3
+        ]
+      },
+      "2": {
+        "param_list": [
+          0.21,
+          0.24,
+          25,
+          3
+        ]
+      },
+      "3": {
+        "param_list": [
+          0.24,
+          0.28,
+          30,
+          3
+        ]
+      },
+      "4": {
+        "param_list": [
+          0.27,
+          0.32,
+          35,
+          3
+        ]
+      },
+      "5": {
+        "param_list": [
+          0.3,
+          0.36,
+          40,
+          3
+        ]
+      }
+    }
+  },
+  "stats": [
+    {
+      "equipment_id": 23057,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 5000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116001,
+          "item_num": 8,
+          "rarity": "NotNormal"
+        }
+      ],
+      "player_level_require": 15,
+      "max_level": 20,
+      "base_hp": 52.8,
+      "base_hp_add": 7.92,
+      "base_attack": 21.6,
+      "base_attack_add": 3.24,
+      "base_defence": 24,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23057,
+      "promotion": 1,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 10000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110261,
+          "item_num": 4,
+          "rarity": "NotNormal"
+        },
+        {
+          "item_id": 116001,
+          "item_num": 12,
+          "rarity": "NotNormal"
+        }
+      ],
+      "world_level_require": 1,
+      "max_level": 30,
+      "base_hp": 116.16,
+      "base_hp_add": 7.92,
+      "base_attack": 47.52,
+      "base_attack_add": 3.24,
+      "base_defence": 52.8,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23057,
+      "promotion": 2,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 20000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110262,
+          "item_num": 4,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116002,
+          "item_num": 8,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 2,
+      "max_level": 40,
+      "base_hp": 200.64,
+      "base_hp_add": 7.92,
+      "base_attack": 82.08,
+      "base_attack_add": 3.24,
+      "base_defence": 91.2,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23057,
+      "promotion": 3,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 50000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110262,
+          "item_num": 8,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 116002,
+          "item_num": 12,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 3,
+      "max_level": 50,
+      "base_hp": 285.12,
+      "base_hp_add": 7.92,
+      "base_attack": 116.64,
+      "base_attack_add": 3.24,
+      "base_defence": 129.6,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23057,
+      "promotion": 4,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 100000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110263,
+          "item_num": 5,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 116003,
+          "item_num": 6,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 4,
+      "max_level": 60,
+      "base_hp": 369.6,
+      "base_hp_add": 7.92,
+      "base_attack": 151.2,
+      "base_attack_add": 3.24,
+      "base_defence": 168,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23057,
+      "promotion": 5,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 200000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110263,
+          "item_num": 10,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 116003,
+          "item_num": 8,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 5,
+      "max_level": 70,
+      "base_hp": 454.08,
+      "base_hp_add": 7.92,
+      "base_attack": 185.76,
+      "base_attack_add": 3.24,
+      "base_defence": 206.4,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23057,
+      "promotion": 6,
+      "promotion_cost_list": [],
+      "world_level_require": 5,
+      "max_level": 80,
+      "base_hp": 538.56,
+      "base_hp_add": 7.92,
+      "base_attack": 220.32,
+      "base_attack_add": 3.24,
+      "base_defence": 244.8,
+      "base_defence_add": 3.6
+    }
+  ]
+}

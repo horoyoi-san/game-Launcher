@@ -1,0 +1,1671 @@
+[
+  {
+    "id": 1,
+    "name": "記憶・1",
+    "group_name": "永屹の城の秘密",
+    "desc": "味方全体の風属性ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>",
+    "param": [
+      0.5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 14
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Physical",
+      "Wind",
+      "Imaginary"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 2,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      8013010
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001011,
+        "stage_type": "Challenge",
+        "stage_name": 7287667153632342000,
+        "hard_level_group": 1,
+        "level": 32,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30001"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8012010,
+            "monster1": 8012020,
+            "monster2": 8012010,
+            "monster3": 8011020
+          },
+          {
+            "monster0": 8012010,
+            "monster1": 8013010,
+            "monster2": 8012010,
+            "monster3": 8011010,
+            "monster4": 8011010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 2,
+    "name": "記憶・2",
+    "group_name": "永屹の城の秘密",
+    "desc": "味方全体の氷属性ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>",
+    "param": [
+      0.5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 14
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Ice",
+      "Thunder",
+      "Imaginary"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 2,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      1013020
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001021,
+        "stage_type": "Challenge",
+        "stage_name": 16229653902150898000,
+        "hard_level_group": 1,
+        "level": 36,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30002"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012020,
+            "monster1": 1012010,
+            "monster2": 1012010,
+            "monster3": 1002050
+          },
+          {
+            "monster0": 1012010,
+            "monster1": 1013020,
+            "monster2": 1012010,
+            "monster3": 1002050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 3,
+    "name": "記憶・3",
+    "group_name": "永屹の城の秘密",
+    "desc": "味方全体の炎属性ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>",
+    "param": [
+      0.5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 14
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Fire",
+      "Wind",
+      "Quantum"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 2,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      8003010
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001031,
+        "stage_type": "Challenge",
+        "stage_name": 18403122387849568000,
+        "hard_level_group": 1,
+        "level": 39,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30003"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8001010,
+            "monster1": 1022010,
+            "monster2": 1022010,
+            "monster3": 8001020
+          },
+          {
+            "monster0": 8001020,
+            "monster1": 8003010,
+            "monster2": 8001020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 4,
+    "name": "記憶・4",
+    "group_name": "永屹の城の秘密",
+    "desc": "味方全体の物理属性ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。",
+    "param": [
+      0.5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 14
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Physical",
+      "Fire",
+      "Imaginary"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 2,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      1004030
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001041,
+        "stage_type": "Challenge",
+        "stage_name": 10421477324829753000,
+        "hard_level_group": 1,
+        "level": 42,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30004"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 1002050,
+            "monster2": 1002040,
+            "monster3": 1012010,
+            "monster4": 1002050
+          },
+          {
+            "monster0": 1004030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 5,
+    "name": "記憶・5",
+    "group_name": "永屹の城の秘密",
+    "desc": "味方全体の雷属性ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>",
+    "param": [
+      0.5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 14
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Fire",
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 2,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001051,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 1,
+        "level": 44,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30005"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012020,
+            "monster1": 1012030,
+            "monster2": 1012030,
+            "monster3": 1012020
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 1012030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 6,
+    "name": "記憶・6",
+    "group_name": "永屹の城の秘密",
+    "desc": "味方全体の戦闘スキルの与ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。各ラウンド開始時、SPを<color=#f29e38ff><unbreak>#2[i]</unbreak></color>回復する。",
+    "param": [
+      0.25,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 8
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Ice"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 4,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      1023010,
+      8003020
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001061,
+        "stage_type": "Challenge",
+        "stage_name": 3319612321481484300,
+        "hard_level_group": 1,
+        "level": 45,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30019"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 1023010,
+            "monster2": 1022020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30001062,
+        "stage_type": "Challenge",
+        "stage_name": 11380886388086495000,
+        "hard_level_group": 1,
+        "level": 45,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30019"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8001010,
+            "monster1": 8003020,
+            "monster2": 8001010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 7,
+    "name": "記憶・7",
+    "group_name": "永屹の城の秘密",
+    "desc": "味方全体の必殺技の与ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。各ラウンド開始時、味方全体のEPを<color=#f29e38ff><unbreak>#2[i]</unbreak></color>回復する。",
+    "param": [
+      0.25,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 8
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 4,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      1003010,
+      8003030
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001071,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 1,
+        "level": 47,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30018"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 1003010,
+            "monster2": 1002050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30001072,
+        "stage_type": "Challenge",
+        "stage_name": 3834759294727865000,
+        "hard_level_group": 1,
+        "level": 47,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30018"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 8003030,
+            "monster2": 8002010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 8,
+    "name": "記憶・8",
+    "group_name": "永屹の城の秘密",
+    "desc": "各ラウンド開始時、攻撃力が最も高い味方の与ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、<color=#f29e38ff><unbreak>#2[i]</unbreak></color>ターン継続。",
+    "param": [
+      0.6,
+      1
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 8
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 4,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      1013020,
+      1013010
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001081,
+        "stage_type": "Challenge",
+        "stage_name": 16229653902150898000,
+        "hard_level_group": 1,
+        "level": 50,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30022"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013020,
+            "monster2": 1012010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30001082,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 1,
+        "level": 50,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30022"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013010,
+            "monster2": 1012010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 9,
+    "name": "記憶・9",
+    "group_name": "永屹の城の秘密",
+    "desc": "各ラウンド開始時、味方それぞれの次の攻撃の弱点撃破効率+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。",
+    "param": [
+      0.5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 8
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Physical"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 4,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      1003010,
+      8013010
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001091,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 1,
+        "level": 52,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30020"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 1003010,
+            "monster2": 1002030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30001092,
+        "stage_type": "Challenge",
+        "stage_name": 7287667153632342000,
+        "hard_level_group": 1,
+        "level": 52,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30020"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8012010,
+            "monster1": 8013010,
+            "monster2": 8012030,
+            "monster3": 8012010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 10,
+    "name": "記憶・<unbreak>10</unbreak>",
+    "group_name": "永屹の城の秘密",
+    "desc": "各ラウンド開始時、味方全体の会心率+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、この効果は最大で<color=#f29e38ff><unbreak>#2[i]</unbreak></color>層累積できる。",
+    "param": [
+      0.08,
+      5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 8
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 20,
+    "damage_type1": [
+      "Physical",
+      "Wind"
+    ],
+    "damage_type2": [],
+    "maze_group_id1": 4,
+    "maze_group_id2": null,
+    "npc_monster_id_list1": [
+      8003030,
+      8013010
+    ],
+    "npc_monster_id_list2": [],
+    "event_id_list1": [
+      {
+        "stage_id": 30001101,
+        "stage_type": "Challenge",
+        "stage_name": 3834759294727865000,
+        "hard_level_group": 1,
+        "level": 54,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30011"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 8003030,
+            "monster2": 1022010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30001102,
+        "stage_type": "Challenge",
+        "stage_name": 7287667153632342000,
+        "hard_level_group": 1,
+        "level": 54,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30011"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8011020,
+            "monster1": 8012030,
+            "monster2": 8013010,
+            "monster3": 8012010,
+            "monster4": 8012030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 11,
+    "name": "記憶・<unbreak>11</unbreak>",
+    "group_name": "永屹の城の秘密",
+    "desc": "各ラウンド開始時、残りHPが最も少ない味方のHPを最大HP<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>分回復する。",
+    "param": [
+      0.6
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 18
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Ice",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder",
+      "Quantum"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      8003020
+    ],
+    "npc_monster_id_list2": [
+      1023020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30001111,
+        "stage_type": "Challenge",
+        "stage_name": 11380886388086495000,
+        "hard_level_group": 1,
+        "level": 55,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30021"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8001010,
+            "monster1": 8001010,
+            "monster2": 8001010,
+            "monster3": 8001010,
+            "monster4": 8001010
+          },
+          {
+            "monster0": 8001010,
+            "monster1": 8003020,
+            "monster2": 8001010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30001112,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 1,
+        "level": 55,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30021"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022010,
+            "monster1": 1012020,
+            "monster2": 1022010,
+            "monster3": 1012020,
+            "monster4": 1022010
+          },
+          {
+            "monster0": 8001020,
+            "monster1": 1023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 12,
+    "name": "記憶・<unbreak>12</unbreak>",
+    "group_name": "永屹の城の秘密",
+    "desc": "各ラウンド開始時、味方それぞれの次の攻撃の与ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。",
+    "param": [
+      0.5
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 18
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Ice",
+      "Quantum"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      1023010
+    ],
+    "npc_monster_id_list2": [
+      1003010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30001121,
+        "stage_type": "Challenge",
+        "stage_name": 3319612321481484300,
+        "hard_level_group": 1,
+        "level": 57,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30016"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012020,
+            "monster1": 1012010,
+            "monster2": 1022020,
+            "monster3": 1012020
+          },
+          {
+            "monster0": 1022020,
+            "monster1": 1023010,
+            "monster2": 1022020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30001122,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 1,
+        "level": 57,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30016"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 1002030,
+            "monster2": 1002040,
+            "monster3": 1002050
+          },
+          {
+            "monster0": 1002040,
+            "monster1": 1003010,
+            "monster2": 1002040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 13,
+    "name": "記憶・<unbreak>13</unbreak>",
+    "group_name": "永屹の城の秘密",
+    "desc": "各ラウンド開始時、味方全体にそれぞれの最大HP<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>分の耐久値を持つバリアを付与する。",
+    "param": [
+      0.25
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 18
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Wind",
+      "Quantum"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      8003010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30001131,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 1,
+        "level": 60,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30024"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002020,
+            "monster1": 1012020,
+            "monster2": 1012020,
+            "monster3": 1012010,
+            "monster4": 1002020
+          },
+          {
+            "monster0": 1002020,
+            "monster1": 1013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30001132,
+        "stage_type": "Challenge",
+        "stage_name": 18403122387849568000,
+        "hard_level_group": 1,
+        "level": 60,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30024"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8001020,
+            "monster1": 8002010,
+            "monster2": 8002010,
+            "monster3": 1012010
+          },
+          {
+            "monster0": 1012010,
+            "monster1": 8003010,
+            "monster2": 1012020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 14,
+    "name": "記憶・<unbreak>14</unbreak>",
+    "group_name": "永屹の城の秘密",
+    "desc": "各ラウンド開始時、残りHPが<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>を超える味方の会心率+<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>、会心ダメージ+<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>、<color=#f29e38ff><unbreak>#4[i]</unbreak></color>ターン継続。",
+    "param": [
+      0.8,
+      0.2,
+      0.4,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 18
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder",
+      "Wind"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      1004030
+    ],
+    "npc_monster_id_list2": [
+      1014010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30001141,
+        "stage_type": "Challenge",
+        "stage_name": 10421477324829753000,
+        "hard_level_group": 1,
+        "level": 63,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30023"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 1002050,
+            "monster2": 1002050,
+            "monster3": 1002030,
+            "monster4": 1002040
+          },
+          {
+            "monster0": 1004030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30001142,
+        "stage_type": "Challenge",
+        "stage_name": 7306112122138119000,
+        "hard_level_group": 1,
+        "level": 63,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30023"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1012030,
+            "monster2": 1012030
+          },
+          {
+            "monster0": 1014010,
+            "monster1": 1012010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  },
+  {
+    "id": 15,
+    "name": "記憶・<unbreak>15</unbreak>",
+    "group_name": "永屹の城の秘密",
+    "desc": "各ラウンド開始時、敵全体の被ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、各敵の次の行動開始まで継続。",
+    "param": [
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 12
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 18
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない",
+        "param": 1
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Thunder",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder",
+      "Quantum"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      1004020
+    ],
+    "npc_monster_id_list2": [
+      1004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30001151,
+        "stage_type": "Challenge",
+        "stage_name": 3927571639738102000,
+        "hard_level_group": 1,
+        "level": 65,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30017"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002050,
+            "monster1": 1002030,
+            "monster2": 1002030,
+            "monster3": 1002040
+          },
+          {
+            "monster0": 1002050,
+            "monster1": 1004020,
+            "monster2": 1002030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30001152,
+        "stage_type": "Challenge",
+        "stage_name": 14813692740671814000,
+        "hard_level_group": 1,
+        "level": 65,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "jdkamoanicm": "_Wave",
+            "mojjbfbkbnc": "2"
+          },
+          {
+            "jdkamoanicm": "_IsEliteBattle",
+            "mojjbfbkbnc": "1"
+          },
+          {
+            "jdkamoanicm": "_CreateBattleEvent",
+            "mojjbfbkbnc": "30017"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022010,
+            "monster1": 1022010,
+            "monster2": 1022010
+          },
+          {
+            "monster0": 1004010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "",
+    "end_time": ""
+  }
+]

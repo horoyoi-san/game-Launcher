@@ -1,6 +1,16 @@
-bun run update:characters:nanoka
-bun run fetch:lightcone:nanoka
-bun run update:relic:nanoka
-bun run fetch:moc:nanoka
-bun run update:aa:nanoka
-bun run update:as:nanoka
+@echo off
+cd /d "%~dp0.."
+
+call npm run update:characters:nanoka
+if errorlevel 1 exit /b %errorlevel%
+call npm run fetch:lightcone:nanoka
+if errorlevel 1 exit /b %errorlevel%
+call npm run update:relic:nanoka
+if errorlevel 1 exit /b %errorlevel%
+call npm run fetch:moc:nanoka
+if errorlevel 1 exit /b %errorlevel%
+call npm run update:aa:nanoka
+if errorlevel 1 exit /b %errorlevel%
+call npm run update:as:nanoka
+if errorlevel 1 exit /b %errorlevel%
+call npm run wuwa:data:update -- --version=latest

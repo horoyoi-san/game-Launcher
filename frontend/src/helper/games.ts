@@ -7,6 +7,7 @@ type LauncherGame = {
     name: string;
     route: string;
     icon: string;
+    publisher?: string;
     apiGameIds: Partial<Record<GameRegion, readonly string[]>>;
 };
 
@@ -48,6 +49,14 @@ export const launcherGames: readonly LauncherGame[] = [
         route: "/hkrpg",
         icon: "/icon/hkrpg.png",
         apiGameIds: { OSREL: ["4ziysqXOQ8"], CNREL: ["64kMb5iAWu"] },
+    },
+    {
+        id: "Wuwa",
+        name: "Wuthering Waves",
+        route: "/ww",
+        icon: "/wuwa/SP_FuncIconRole.webp",
+        publisher: "Kuro Games",
+        apiGameIds: {},
     },
     {
         id: "Genshin",

@@ -1,0 +1,240 @@
+{
+  "name": "생명은 불태워야 하는 것",
+  "desc": "그윽한 실험 속, 여러 솟구치는 환상이 늘 그의 발걸음을 멈추게 했다.\\n\\n유혹의 속삭임이 말했다. 그 위험한 과제를 포기해, 굳이 자신의 일생을 걸 필요는 없잖아?\\n차가운 위협의 목소리가 말했다. 생사의 경계를 걷는 자는 결국 생명을 불태우게 될 것이다.\\n그리고 분노에 찬 고발의 목소리는 신을 모독하는 죄인은 잔혹한 형벌로 내몰아야 한다고 외쳤다.\\n\\n<i>「인생을 넘나드는 공연에 마침내 피날레가 도래했군」</i>\\n\\n그는 두 눈을 감은 채 신의 불씨를 움켜쥐고는 고통이 죽어가는 혼령을 집어삼키게 두었다.\\n단호한 눈동자부터 뛰는 심장, 그리고 온전한 영혼까지… 그는 자기 자신을 가장 순수하고 뜨거운 정련 속에 던졌다——\\n\\n여러 소리가 끓어오르다 결국 고요로 바뀌었다.\\n그렇게 어둠 속에서, 찬란한 진리가 그의 손에서 완성됐다",
+  "rarity": "CombatPowerLightconeRarity5",
+  "base_type": "Mage",
+  "refinements": {
+    "name": "정련",
+    "desc": "장착한 캐릭터 턴 시작 시 에너지를 <unbreak>#5[i]</unbreak>pt 회복한다. 적이 장착한 캐릭터가 부여한 약점을 보유했을 경우 장착한 캐릭터가 대상에게 가하는 피해가 <color=#f29e38ff><unbreak>#3[i]%</unbreak></color> 증가한다.\\n적이 장착한 캐릭터의 공격을 받을 시 장착한 캐릭터가 대상의 방어력을 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소시킨다, 지속 시간: <unbreak>#4[i]</unbreak>턴. 같은 유형의 효과는 중첩되지 않는다",
+    "level": {
+      "1": {
+        "param_list": [
+          0,
+          0.12,
+          0.6,
+          2,
+          10
+        ]
+      },
+      "2": {
+        "param_list": [
+          0,
+          0.15,
+          0.7,
+          2,
+          10
+        ]
+      },
+      "3": {
+        "param_list": [
+          0,
+          0.18,
+          0.8,
+          2,
+          10
+        ]
+      },
+      "4": {
+        "param_list": [
+          0,
+          0.21,
+          0.9,
+          2,
+          10
+        ]
+      },
+      "5": {
+        "param_list": [
+          0,
+          0.24,
+          1,
+          2,
+          10
+        ]
+      }
+    }
+  },
+  "stats": [
+    {
+      "equipment_id": 23041,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 5000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 115011,
+          "item_num": 8,
+          "rarity": "NotNormal"
+        }
+      ],
+      "player_level_require": 15,
+      "max_level": 20,
+      "base_hp": 43.2,
+      "base_hp_add": 6.48,
+      "base_attack": 26.4,
+      "base_attack_add": 3.96,
+      "base_defence": 24,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23041,
+      "promotion": 1,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 10000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110201,
+          "item_num": 4,
+          "rarity": "NotNormal"
+        },
+        {
+          "item_id": 115011,
+          "item_num": 12,
+          "rarity": "NotNormal"
+        }
+      ],
+      "world_level_require": 1,
+      "max_level": 30,
+      "base_hp": 95.04,
+      "base_hp_add": 6.48,
+      "base_attack": 58.08,
+      "base_attack_add": 3.96,
+      "base_defence": 52.8,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23041,
+      "promotion": 2,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 20000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110202,
+          "item_num": 4,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 115012,
+          "item_num": 8,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 2,
+      "max_level": 40,
+      "base_hp": 164.16,
+      "base_hp_add": 6.48,
+      "base_attack": 100.32,
+      "base_attack_add": 3.96,
+      "base_defence": 91.2,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23041,
+      "promotion": 3,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 50000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110202,
+          "item_num": 8,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 115012,
+          "item_num": 12,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 3,
+      "max_level": 50,
+      "base_hp": 233.28,
+      "base_hp_add": 6.48,
+      "base_attack": 142.56,
+      "base_attack_add": 3.96,
+      "base_defence": 129.6,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23041,
+      "promotion": 4,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 100000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110203,
+          "item_num": 5,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 115013,
+          "item_num": 6,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 4,
+      "max_level": 60,
+      "base_hp": 302.4,
+      "base_hp_add": 6.48,
+      "base_attack": 184.8,
+      "base_attack_add": 3.96,
+      "base_defence": 168,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23041,
+      "promotion": 5,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 200000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110203,
+          "item_num": 10,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 115013,
+          "item_num": 8,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 5,
+      "max_level": 70,
+      "base_hp": 371.52,
+      "base_hp_add": 6.48,
+      "base_attack": 227.04,
+      "base_attack_add": 3.96,
+      "base_defence": 206.4,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 23041,
+      "promotion": 6,
+      "promotion_cost_list": [],
+      "world_level_require": 5,
+      "max_level": 80,
+      "base_hp": 440.64,
+      "base_hp_add": 6.48,
+      "base_attack": 269.28,
+      "base_attack_add": 3.96,
+      "base_defence": 244.8,
+      "base_defence_add": 3.6
+    }
+  ]
+}

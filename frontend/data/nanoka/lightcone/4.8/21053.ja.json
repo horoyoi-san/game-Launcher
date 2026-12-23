@@ -1,0 +1,225 @@
+{
+  "name": "{RUBY_B#たび}旅{RUBY_E#}が{RUBY_B#へいおん}平穏{RUBY_E#}であるように",
+  "desc": "長い干ばつの後、星のような雨が降り注ぎ、少年は走りながら恵みの雨に歓声を上げた。\\n\\n雨は長い間降り続け、キャラバンは緑に覆われた大地にしばし腰を下ろす。\\n<i>「お母さん、お姉ちゃん、これでもうお腹が減ったり、寒くなったりしないね！」\\n</i>エヴィキン人の焚火が長い夜を温める中、少年は姉の物語を聞きながら夜明けを待っていた。\\n\\n<i>「カカワーシャ、あなたは地母神から授かった幸運をもって、私たちにできなかったことを成し遂げて…あなたの旅がいつまでも平穏で、その計略が決して露見しませんように……」</i>\\n\\n金色の陽光が夢の中から現実の住まいへと差し込み、再び取引と数字が目に飛び込んでくる。\\n彼は握りしめていた手を静かに緩めた——\\n\\n何も掴めなかったように開かれたそこには、まだ微かなぬくもりが残っていた。",
+  "rarity": "CombatPowerLightconeRarity4",
+  "base_type": "Knight",
+  "refinements": {
+    "name": "{RUBY_B#あま}甘{RUBY_E#}い{RUBY_B#ゆめ}夢{RUBY_E#}",
+    "desc": "装備キャラが付与するバリアの耐久値+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。味方がバリアを持つ時、与ダメージ+<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。",
+    "level": {
+      "1": {
+        "param_list": [
+          0.12,
+          0.12
+        ]
+      },
+      "2": {
+        "param_list": [
+          0.15,
+          0.14
+        ]
+      },
+      "3": {
+        "param_list": [
+          0.18,
+          0.16
+        ]
+      },
+      "4": {
+        "param_list": [
+          0.21,
+          0.18
+        ]
+      },
+      "5": {
+        "param_list": [
+          0.24,
+          0.2
+        ]
+      }
+    }
+  },
+  "stats": [
+    {
+      "equipment_id": 21053,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 4000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 114011,
+          "item_num": 5,
+          "rarity": "NotNormal"
+        }
+      ],
+      "player_level_require": 15,
+      "max_level": 20,
+      "base_hp": 48,
+      "base_hp_add": 7.2,
+      "base_attack": 16.8,
+      "base_attack_add": 2.52,
+      "base_defence": 24,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 21053,
+      "promotion": 1,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 8000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110211,
+          "item_num": 3,
+          "rarity": "NotNormal"
+        },
+        {
+          "item_id": 114011,
+          "item_num": 10,
+          "rarity": "NotNormal"
+        }
+      ],
+      "world_level_require": 1,
+      "max_level": 30,
+      "base_hp": 105.6,
+      "base_hp_add": 7.2,
+      "base_attack": 36.96,
+      "base_attack_add": 2.52,
+      "base_defence": 52.8,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 21053,
+      "promotion": 2,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 16000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110212,
+          "item_num": 3,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 114012,
+          "item_num": 6,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 2,
+      "max_level": 40,
+      "base_hp": 182.4,
+      "base_hp_add": 7.2,
+      "base_attack": 63.84,
+      "base_attack_add": 2.52,
+      "base_defence": 91.2,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 21053,
+      "promotion": 3,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 40000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110212,
+          "item_num": 6,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 114012,
+          "item_num": 9,
+          "rarity": "Rare"
+        }
+      ],
+      "world_level_require": 3,
+      "max_level": 50,
+      "base_hp": 259.2,
+      "base_hp_add": 7.2,
+      "base_attack": 90.72,
+      "base_attack_add": 2.52,
+      "base_defence": 129.6,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 21053,
+      "promotion": 4,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 80000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110213,
+          "item_num": 4,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 114013,
+          "item_num": 5,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 4,
+      "max_level": 60,
+      "base_hp": 336,
+      "base_hp_add": 7.2,
+      "base_attack": 117.6,
+      "base_attack_add": 2.52,
+      "base_defence": 168,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 21053,
+      "promotion": 5,
+      "promotion_cost_list": [
+        {
+          "item_id": 2,
+          "item_num": 160000,
+          "rarity": "Rare"
+        },
+        {
+          "item_id": 110213,
+          "item_num": 8,
+          "rarity": "VeryRare"
+        },
+        {
+          "item_id": 114013,
+          "item_num": 7,
+          "rarity": "VeryRare"
+        }
+      ],
+      "world_level_require": 5,
+      "max_level": 70,
+      "base_hp": 412.8,
+      "base_hp_add": 7.2,
+      "base_attack": 144.48,
+      "base_attack_add": 2.52,
+      "base_defence": 206.4,
+      "base_defence_add": 3.6
+    },
+    {
+      "equipment_id": 21053,
+      "promotion": 6,
+      "promotion_cost_list": [],
+      "world_level_require": 5,
+      "max_level": 80,
+      "base_hp": 489.6,
+      "base_hp_add": 7.2,
+      "base_attack": 171.36,
+      "base_attack_add": 2.52,
+      "base_defence": 244.8,
+      "base_defence_add": 3.6
+    }
+  ]
+}
