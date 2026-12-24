@@ -1,6 +1,6 @@
 "use client";
 
-import { getLocaleName } from '@hsr/helper';
+import { getHsrImageUrl, getLocaleName } from '@hsr/helper';
 import useLocaleStore from '@hsr/stores/localeStore';
 import { useShallow } from 'zustand/react/shallow';
 import ParseText from '../parseText';
@@ -32,7 +32,7 @@ function LightconeCard({ data }: LightconeCardProps) {
             >
                 <Image
                     loading="lazy"
-                    src={`${process.env.CDN_URL}/${data?.Image?.ThumbnailPath}`}
+                    src={getHsrImageUrl(data?.Image?.ThumbnailPath)}
                     unoptimized
                     width={348}
                     height={408}

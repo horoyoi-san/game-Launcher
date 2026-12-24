@@ -1,0 +1,390 @@
+{
+  "id": 8003051,
+  "name": "바람 소환사(오류)",
+  "desc": "코드가 영향을 받아 오류가 난 홀로그램. 원본 레퍼런스는 열계가 펼쳐지는 중 침식된 괴물. 힘의 근원이 일그러진 후 더욱 유연한 전투 방식을 갖게 되었다.\\n바람 소환사는 풍향을 이용하여 더 사나운 화살을 발사하며 전투 중 자신과 협력해 전투하는 바람 조물을 소환한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8003050.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 8003051,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800305101,
+          "skill_name": "회오리 광선",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며, 높은 확률로 풍화 상태에 빠진다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800305102,
+          "skill_name": "바람을 걷다",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 바람 속성 피해를 가하며, 피격된 아군은 일정 확률로 풍화 상태에 빠진다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800305103,
+          "skill_name": "바람을 잡는 활시위",
+          "skill_desc": "차지 상태에 진입하고 풍화 상태에 빠진 모든 아군을 고정한다. 다음번 행동은 [떨어지는 폭풍]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800305104,
+          "skill_name": "떨어지는 폭풍",
+          "skill_desc": "풍화 상태에 빠진 아군에게 바람 속성 피해를 가한다. 피격된 아군은 일정 확률로 다시 풍화 상태에 빠진다. 필드 위에 풍화 상태에 빠진 아군이 없을 경우 해당 스킬은 발동에 실패한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800305105,
+          "skill_name": "폭풍 사이클론",
+          "skill_desc": "풍화 상태에 빠진 아군을 공격한 후 자신의 공격력이 소폭 증가한다. 약점 격파 시 해당 효과는 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800305106,
+          "skill_name": "떨어지는 폭풍",
+          "skill_desc": "풍화 상태에 진입한 아군에게 바람 속성 피해를 가한다. 필드에 풍화 상태에 진입한 아군이 없을 경우 해당 스킬은 발동에 실패한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800305107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800305108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800305109,
+          "skill_name": "다가오는 바람",
+          "skill_desc": "[바람 조물]을 소환한다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 800305101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800305101,
+          "skill_name": "회오리 광선",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며, 높은 확률로 풍화 상태에 빠진다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800305102,
+          "skill_name": "바람을 걷다",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 바람 속성 피해를 가하며, 피격된 아군은 일정 확률로 풍화 상태에 빠진다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800305103,
+          "skill_name": "바람을 잡는 활시위",
+          "skill_desc": "차지 상태에 진입하고 풍화 상태에 빠진 모든 아군을 고정한다. 다음번 행동은 [떨어지는 폭풍]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800305104,
+          "skill_name": "떨어지는 폭풍",
+          "skill_desc": "풍화 상태에 빠진 아군에게 바람 속성 피해를 가한다. 피격된 아군은 일정 확률로 다시 풍화 상태에 빠진다. 필드 위에 풍화 상태에 빠진 아군이 없을 경우 해당 스킬은 발동에 실패한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800305105,
+          "skill_name": "폭풍 사이클론",
+          "skill_desc": "풍화 상태에 빠진 아군을 공격한 후 자신의 공격력이 소폭 증가한다. 약점 격파 시 해당 효과는 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800305106,
+          "skill_name": "떨어지는 폭풍",
+          "skill_desc": "풍화 상태에 진입한 아군에게 바람 속성 피해를 가한다. 필드에 풍화 상태에 진입한 아군이 없을 경우 해당 스킬은 발동에 실패한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800305107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800305108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800305109,
+          "skill_name": "다가오는 바람",
+          "skill_desc": "[바람 조물]을 소환한다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8003051,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111001
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003051,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111001
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003051,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111001
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003051,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111001
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003051,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 111003
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003051,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 111003
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003051,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 111003
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    }
+  ]
+}

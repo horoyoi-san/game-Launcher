@@ -1,0 +1,992 @@
+{
+  "id": 2035012,
+  "name": "業火焚心の影将軍",
+  "desc": "「紅月」の影響を受けた飛霄は巨獣を従え、その神々しい姿の一挙手一投足に恐ろしい力が滲み出ている。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 35805,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2033020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 144,
+  "stance_base": 840,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2035012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203501201,
+          "skill_name": "銃剣・刃",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203501202,
+          "skill_name": "巨斧・爪",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、高確率で攻撃を受けた味方を<u>虚弱</u>状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501203,
+          "skill_name": "束縛の天梯",
+          "skill_desc": "自身を強化し、追加ターンを獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501204,
+          "skill_name": "風雷の鎧",
+          "skill_desc": "蝕月心獣のすべての部位と共鳴し、その弱点撃破状態を解除する。次の行動まで攻撃されず、次の行動で味方全体に「乾坤呑噬」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501205,
+          "skill_name": "乾坤呑噬",
+          "skill_desc": "味方全体に大量の風属性ダメージを与え、残りの弱点撃破されていない部位の数に応じて強化する。弱点撃破されていない部位1つにつき、このスキルの与ダメージがアップし、対応する部位の強化効果を得る。",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 203501206,
+          "skill_name": "蝕心の呪詛",
+          "skill_desc": "味方キャラを1名指定できる。指定された味方キャラに風属性ダメージを与え、「呪詛」状態にする。「呪詛」状態の味方キャラおよびその召喚物は<u>一時離脱</u>する。同時に「血まみれの人狼」を召喚し、一時離脱した味方キャラの代わりに戦闘を継続させる、「血まみれの人狼」は味方キャラとして扱われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000016": {
+              "name": "一時離脱",
+              "desc": "一時離脱状態のターゲットはスキルのターゲットにはならず、アクションバーにも表示されない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501207,
+          "skill_name": "心念統一",
+          "skill_desc": "「業火焚心の影将軍」は追加ターンの行動で「呪言妄念の蝕心獣」の部位と共鳴する。共鳴すると、「呪言妄念の蝕心獣」の部位の弱点撃破状態が解除される。次の行動が強化行動になり、「星雲を喰らう頭」との共鳴は高確率で味方全体を<u>怒噪</u>状態にし、「天地を裂く爪」との共鳴は自身の与ダメージを大幅にアップし、「塵を払う尾」との共鳴は高確率で味方全体を<u>虚弱</u>状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220350101": {
+              "name": "怒噪",
+              "desc": "操作不能になり、自動でランダムな敵を攻撃する。スキルを受けデバフが解除される時、「怒噪」状態の解除が優先される。",
+              "param": []
+            },
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501210,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501211,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501212,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501213,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 203501201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203501201,
+          "skill_name": "銃剣・刃",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203501202,
+          "skill_name": "巨斧・爪",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、高確率で攻撃を受けた味方を<u>虚弱</u>状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501203,
+          "skill_name": "束縛の天梯",
+          "skill_desc": "自身を強化し、追加ターンを獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501204,
+          "skill_name": "風雷の鎧",
+          "skill_desc": "蝕月心獣のすべての部位と共鳴し、その弱点撃破状態を解除する。次の行動まで攻撃されず、次の行動で味方全体に「乾坤呑噬」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501205,
+          "skill_name": "乾坤呑噬",
+          "skill_desc": "味方全体に大量の風属性ダメージを与え、残りの弱点撃破されていない部位の数に応じて強化する。弱点撃破されていない部位1つにつき、このスキルの与ダメージがアップし、対応する部位の強化効果を得る。",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 203501206,
+          "skill_name": "蝕心の呪詛",
+          "skill_desc": "味方キャラを1名指定できる。指定された味方キャラに風属性ダメージを与え、「呪詛」状態にする。「呪詛」状態の味方キャラおよびその召喚物は<u>一時離脱</u>する。同時に「血まみれの人狼」を召喚し、一時離脱した味方キャラの代わりに戦闘を継続させる、「血まみれの人狼」は味方キャラとして扱われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000016": {
+              "name": "一時離脱",
+              "desc": "一時離脱状態のターゲットはスキルのターゲットにはならず、アクションバーにも表示されない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501207,
+          "skill_name": "心念統一",
+          "skill_desc": "「業火焚心の影将軍」は追加ターンの行動で「呪言妄念の蝕心獣」の部位と共鳴する。共鳴すると、「呪言妄念の蝕心獣」の部位の弱点撃破状態が解除される。次の行動が強化行動になり、「星雲を喰らう頭」との共鳴は高確率で味方全体を<u>怒噪</u>状態にし、「天地を裂く爪」との共鳴は自身の与ダメージを大幅にアップし、「塵を払う尾」との共鳴は高確率で味方全体を<u>虚弱</u>状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220350101": {
+              "name": "怒噪",
+              "desc": "操作不能になり、自動でランダムな敵を攻撃する。スキルを受けデバフが解除される時、「怒噪」状態の解除が優先される。",
+              "param": []
+            },
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501210,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501211,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501212,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501213,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 203501202,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203501201,
+          "skill_name": "銃剣・刃",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203501202,
+          "skill_name": "巨斧・爪",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、高確率で攻撃を受けた味方を<u>虚弱</u>状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501203,
+          "skill_name": "束縛の天梯",
+          "skill_desc": "自身を強化し、追加ターンを獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501204,
+          "skill_name": "風雷の鎧",
+          "skill_desc": "蝕月心獣のすべての部位と共鳴し、その弱点撃破状態を解除する。次の行動まで攻撃されず、次の行動で味方全体に「乾坤呑噬」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501205,
+          "skill_name": "乾坤呑噬",
+          "skill_desc": "味方全体に大量の風属性ダメージを与え、残りの弱点撃破されていない部位の数に応じて強化する。弱点撃破されていない部位1つにつき、このスキルの与ダメージがアップし、対応する部位の強化効果を得る。",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 203501206,
+          "skill_name": "蝕心の呪詛",
+          "skill_desc": "味方キャラを1名指定できる。指定された味方キャラに風属性ダメージを与え、「呪詛」状態にする。「呪詛」状態の味方キャラおよびその召喚物は<u>一時離脱</u>する。同時に「血まみれの人狼」を召喚し、一時離脱した味方キャラの代わりに戦闘を継続させる、「血まみれの人狼」は味方キャラとして扱われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000016": {
+              "name": "一時離脱",
+              "desc": "一時離脱状態のターゲットはスキルのターゲットにはならず、アクションバーにも表示されない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501207,
+          "skill_name": "心念統一",
+          "skill_desc": "「業火焚心の影将軍」は追加ターンの行動で「呪言妄念の蝕心獣」の部位と共鳴する。共鳴すると、「呪言妄念の蝕心獣」の部位の弱点撃破状態が解除される。次の行動が強化行動になり、「星雲を喰らう頭」との共鳴は高確率で味方全体を<u>怒噪</u>状態にし、「天地を裂く爪」との共鳴は自身の与ダメージを大幅にアップし、「塵を払う尾」との共鳴は高確率で味方全体を<u>虚弱</u>状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220350101": {
+              "name": "怒噪",
+              "desc": "操作不能になり、自動でランダムな敵を攻撃する。スキルを受けデバフが解除される時、「怒噪」状態の解除が優先される。",
+              "param": []
+            },
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501210,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501211,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501212,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501213,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 203501203,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203501201,
+          "skill_name": "銃剣・刃",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203501202,
+          "skill_name": "巨斧・爪",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、高確率で攻撃を受けた味方を<u>虚弱</u>状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501203,
+          "skill_name": "束縛の天梯",
+          "skill_desc": "自身を強化し、追加ターンを獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501204,
+          "skill_name": "風雷の鎧",
+          "skill_desc": "蝕月心獣のすべての部位と共鳴し、その弱点撃破状態を解除する。次の行動まで攻撃されず、次の行動で味方全体に「乾坤呑噬」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501205,
+          "skill_name": "乾坤呑噬",
+          "skill_desc": "味方全体に大量の風属性ダメージを与え、残りの弱点撃破されていない部位の数に応じて強化する。弱点撃破されていない部位1つにつき、このスキルの与ダメージがアップし、対応する部位の強化効果を得る。",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 203501206,
+          "skill_name": "蝕心の呪詛",
+          "skill_desc": "味方キャラを1名指定できる。指定された味方キャラに風属性ダメージを与え、「呪詛」状態にする。「呪詛」状態の味方キャラおよびその召喚物は<u>一時離脱</u>する。同時に「血まみれの人狼」を召喚し、一時離脱した味方キャラの代わりに戦闘を継続させる、「血まみれの人狼」は味方キャラとして扱われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000016": {
+              "name": "一時離脱",
+              "desc": "一時離脱状態のターゲットはスキルのターゲットにはならず、アクションバーにも表示されない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501207,
+          "skill_name": "心念統一",
+          "skill_desc": "「業火焚心の影将軍」は追加ターンの行動で「呪言妄念の蝕心獣」の部位と共鳴する。共鳴すると、「呪言妄念の蝕心獣」の部位の弱点撃破状態が解除される。次の行動が強化行動になり、「星雲を喰らう頭」との共鳴は高確率で味方全体を<u>怒噪</u>状態にし、「天地を裂く爪」との共鳴は自身の与ダメージを大幅にアップし、「塵を払う尾」との共鳴は高確率で味方全体を<u>虚弱</u>状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220350101": {
+              "name": "怒噪",
+              "desc": "操作不能になり、自動でランダムな敵を攻撃する。スキルを受けデバフが解除される時、「怒噪」状態の解除が優先される。",
+              "param": []
+            },
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501210,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501211,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501212,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501213,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 203501204,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203501201,
+          "skill_name": "銃剣・刃",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203501202,
+          "skill_name": "巨斧・爪",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、高確率で攻撃を受けた味方を<u>虚弱</u>状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501203,
+          "skill_name": "束縛の天梯",
+          "skill_desc": "自身を強化し、追加ターンを獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501204,
+          "skill_name": "風雷の鎧",
+          "skill_desc": "蝕月心獣のすべての部位と共鳴し、その弱点撃破状態を解除する。次の行動まで攻撃されず、次の行動で味方全体に「乾坤呑噬」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501205,
+          "skill_name": "乾坤呑噬",
+          "skill_desc": "味方全体に大量の風属性ダメージを与え、残りの弱点撃破されていない部位の数に応じて強化する。弱点撃破されていない部位1つにつき、このスキルの与ダメージがアップし、対応する部位の強化効果を得る。",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 203501206,
+          "skill_name": "蝕心の呪詛",
+          "skill_desc": "味方キャラを1名指定できる。指定された味方キャラに風属性ダメージを与え、「呪詛」状態にする。「呪詛」状態の味方キャラおよびその召喚物は<u>一時離脱</u>する。同時に「血まみれの人狼」を召喚し、一時離脱した味方キャラの代わりに戦闘を継続させる、「血まみれの人狼」は味方キャラとして扱われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000016": {
+              "name": "一時離脱",
+              "desc": "一時離脱状態のターゲットはスキルのターゲットにはならず、アクションバーにも表示されない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501207,
+          "skill_name": "心念統一",
+          "skill_desc": "「業火焚心の影将軍」は追加ターンの行動で「呪言妄念の蝕心獣」の部位と共鳴する。共鳴すると、「呪言妄念の蝕心獣」の部位の弱点撃破状態が解除される。次の行動が強化行動になり、「星雲を喰らう頭」との共鳴は高確率で味方全体を<u>怒噪</u>状態にし、「天地を裂く爪」との共鳴は自身の与ダメージを大幅にアップし、「塵を払う尾」との共鳴は高確率で味方全体を<u>虚弱</u>状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220350101": {
+              "name": "怒噪",
+              "desc": "操作不能になり、自動でランダムな敵を攻撃する。スキルを受けデバフが解除される時、「怒噪」状態の解除が優先される。",
+              "param": []
+            },
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501210,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501211,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501212,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501213,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2035012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

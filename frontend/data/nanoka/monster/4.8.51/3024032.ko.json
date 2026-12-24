@@ -1,0 +1,188 @@
+{
+  "id": 3024032,
+  "name": "죽음을 시현하는 재앙의 근원: 악몽의 곤충 재난",
+  "desc": "「번식」에 침식당한 듯한 그라모스 기갑. 이질적인 물질로 뒤덮인 껍데기 아래에 숨겨져 있는 건 스텔라론에 의해 왜곡된 염원뿐이다. 꿈세계 깊은 곳에서, 곤충 떼 재난은 이런 모습으로 다시 한번 세상에 모습을 드러냈다",
+  "monster_camp_id": 8,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1302,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024032,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302403201,
+          "skill_name": "악변한 날개",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403202,
+          "skill_name": "포악한 외지",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403203,
+          "skill_name": "침범, 파쇄, 포식",
+          "skill_desc": "지정된 단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403204,
+          "skill_name": "분열, 부패, 탐식",
+          "skill_desc": "[유전자 복제] 상태에 진입하고 자신의 속도를 증가시키며, [미성숙 칩충]을 소환하고 대상에게 [빠른 진화] 상태를 부여한다. 아군 캐릭터 1명과 해당 캐릭터가 소환한 목표를 선택해 즉시 행동하게 할 수 있으며, [천적] 상태에 진입하게 하고 대상의 격파 특수효과를 증가시킨다. [천적] 상태가 아닌 아군은 [빠른 진화] 상태의 적에게 치명타 효과를 가할 수 없다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403205,
+          "skill_name": "밀려오는 격랑, 죽음을 시현하는 곤충 재앙",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403206,
+          "skill_name": "원시적 허기",
+          "skill_desc": "자신이 소환한 [미성숙 칩충]의 속도를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403207,
+          "skill_name": "회전하는 갑각",
+          "skill_desc": "[죽음을 시현하는 재앙의 근원: 악몽의 곤충 재난]이 피격되면 감소한 HP의 일부를 [침식]으로 전환한다. [죽음을 시현하는 재앙의 근원: 악몽의 곤충 재난]이 [밀려오는 격랑, 죽음을 시현하는 곤충 재앙] 발동 시, 침식된 부분의 HP를 회복한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403208,
+          "skill_name": "공생, 군집, 잠식",
+          "skill_desc": "[유전자 복제] 상태 진입 후 필드가 불타오른다. 소환한 [미성숙 칩충]이 전부 처치될 시 [유전자 복제]가 해제된다. [유전자 복제] 해제 시 [죽음을 시현하는 재앙의 근원: 악몽의 곤충 재난]이 받는 피해가 증가하고 [침식] 상태를 해제하며, 아군의 모든 전투 스킬 포인트를 회복한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403209,
+          "skill_name": "악의 징조, 생명을 잠식하는 벌레의 울음",
+          "skill_desc": "[유전자 복제] 상태 진입 후 자신이 공격을 발동할 때마다 남은 [미성숙 칩충] 수에 따라 추가로 소량의 화염 속성 피해를 가한다. [미성숙 칩충]이 공격을 발동할 때마다 [죽음을 시현하는 재앙의 근원: 악몽의 곤충 재난]에게 [사멸 본능]을 1스택 부여하며, [사멸 본능]이 일정 스택까지 중첩되면 [죽음을 시현하는 재앙의 근원: 악몽의 곤충 재난]이 즉시 행동하고 [밀려오는 격랑, 죽음을 시현하는 곤충 재앙]을 발동하며, 모든 [사멸 본능] 스택을 제거한다. [미성숙 칩충]은 [천적] 상태의 아군 캐릭터를 우선 공격한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403210,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024032,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

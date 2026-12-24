@@ -1,0 +1,254 @@
+{
+  "id": 4053014,
+  "name": "파도 부인(오류)",
+  "desc": "코드가 영향을 받아 오류가 난 홀로그램. 원본 레퍼런스는 파도 부인으로, 바다의 딸들, 「파멸」의 죄악에 영혼과 육신이 갉아 먹혀, 공허하고 일그러진 형체만이 남아 다가올 검은 태양을 위해 춤추고 노래한다.\\n지난 세상에서 흘러온 검은 물결이 이번 세상의 파도에 스며든다.\\n매혹적인 파도여, 그대는 군왕을 위해 재앙을 들이켰고, 술의 얼룩은 부서진 진주로 장식한 치장을 물들였다——\\n그대는 광기 어린 도살장에서 취해 쓰러져, 피와 꿀 음료의 무덤에서 자신을 위한 만가를 부른다",
+  "monster_camp_id": 15,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4053010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 144,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4053014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405301401,
+          "skill_name": "소매에 흩날리는 취기",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301402,
+          "skill_name": "별처럼 쏟아지는 꿀 음료",
+          "skill_desc": "모든 아군에게 소량의 얼음 속성 피해를 가하고, 높은 확률로 목표의 방어력과 모든 속성 저항을 감소시킨다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301403,
+          "skill_name": "과객을 초대하는 선율",
+          "skill_desc": "[물보라 시녀]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405301404,
+          "skill_name": "바다의 선물에 귀를 기울여",
+          "skill_desc": "[함께 춤추고픈 갈망] 상태에 진입하고 행동할 때마다 [파도의 품에 안겨]를 발동한다. [<u>파멸 속의 광란</u>] 상태가 아닐 경우 <u>[파멸 속의 광란] 상태에 진입할 수 있는 적 유닛</u>을 [<u>파멸 속의 광란</u>] 상태에 진입하게 하고, 대상이 받는 피해의 일부를 일정 턴 동안 지속 피해 형식으로 차감한다.\\n행동 서열에 [파멸 속의 광란] 카운트다운이 나타나며, 카운트다운 턴 시작 시 모든 적 유닛의 [<u>파멸 속의 광란</u>] 상태가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "파멸 속의 광란",
+              "desc": "행동 게이지 증가 발동에 필요한 피격 횟수가 감소하며, 피해를 받거나 특정 스킬로 피해를 가할 시 일부 피해가 [검은 물결의 열기] 형식으로 일정 턴 동안 차감된다. [파멸 속의 광란] 카운트다운 턴 시작 시 모든 적 유닛의 [파멸 속의 광란] 상태가 해제된다",
+              "param": []
+            },
+            "405301003": {
+              "name": "[파멸 속의 광란] 상태에 진입할 수 있는 적 유닛",
+              "desc": "[파멸 속의 광란] 상태에 진입할 수 있는 적 유닛: 물보라 시녀, 파도 부인, 포영의 아이, 태풍의 어머니",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301405,
+          "skill_name": "파도의 품에 안겨",
+          "skill_desc": "모든 아군에게 소량의 얼음 속성 피해를 가하고, [<u>파멸 속의 광란</u>] 상태일 시 피격된 아군에게 [<u>검은 물결의 열기</u>]를 부여하며, 가하는 일부 피해를 일정 턴 동안 지속 피해 형태로 차감한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "파멸 속의 광란",
+              "desc": "행동 게이지 증가 발동에 필요한 피격 횟수가 감소하며, 피해를 받거나 특정 스킬로 피해를 가할 시 일부 피해가 [검은 물결의 열기] 형식으로 일정 턴 동안 차감된다. [파멸 속의 광란] 카운트다운 턴 시작 시 모든 적 유닛의 [파멸 속의 광란] 상태가 해제된다",
+              "param": []
+            },
+            "405301002": {
+              "name": "검은 물결의 열기",
+              "desc": "[검은 물결의 열기]는 지속 피해류 디버프 상태에 속하며, 지속 피해는 목표가 받은 피해의 일부에서 비롯되고, 중첩 시 [검은 물결의 열기] 지속 턴이 갱신된다. [검은 물결의 열기] 상태일 때 목표는 턴이 시작될 때마다 풍화, 연소, 감전, 열상 지속 피해를 받는다. 적의 [검은 물결의 열기] 상태는 [파멸 속의 광란] 상태 종료 시 즉시 해제되고, 아군의 [검은 물결의 열기] 상태는 자신의 HP가 최대치까지 회복될 시 즉시 해제되며, 해당 지속 피해를 받지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301406,
+          "skill_name": "정박하고 쉬어가시길",
+          "skill_desc": "일정 횟수의 일반 공격, 전투 스킬, 필살기 또는 기억 정령 스킬 공격을 받은 후 행동 게이지가 증가하고, [<u>파멸 속의 광란</u>] 상태일 시 행동 게이지 증가 발동에 필요한 피격 횟수가 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "파멸 속의 광란",
+              "desc": "행동 게이지 증가 발동에 필요한 피격 횟수가 감소하며, 피해를 받거나 특정 스킬로 피해를 가할 시 일부 피해가 [검은 물결의 열기] 형식으로 일정 턴 동안 차감된다. [파멸 속의 광란] 카운트다운 턴 시작 시 모든 적 유닛의 [파멸 속의 광란] 상태가 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301407,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4053014,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053014,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053014,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053014,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053014,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053014,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053014,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

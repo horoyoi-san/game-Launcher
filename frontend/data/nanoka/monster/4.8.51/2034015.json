@@ -1,0 +1,176 @@
+{
+  "id": 2034015,
+  "name": "Borisin Warhead: Hoolay (Corrupted)",
+  "desc": "A borisin leader who committed the Ten Unpardonable Sins, eternally imprisoned at the bottom of The Shackling Prison.\\nBearing the hatred of seven centuries of bitter confinement, the Lord of Wolves challenges the entire Xianzhou Luofu upon breaking free from his cage. Yet, there seems to be another objective hidden behind his maddened actions...",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 930,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 200,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 2034015,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203401501,
+          "skill_name": "Broken Blades as Fang",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401502,
+          "skill_name": "Severed Iron as Claws",
+          "skill_desc": "Deals Lightning DMG to one designated target and adjacent targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401503,
+          "skill_name": "Barrenness of Earth Gouged",
+          "skill_desc": "Causes all targets (except this unit) to have their action delayed and deals minor Lightning DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401504,
+          "skill_name": "Decimation of Roaring Storms",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401505,
+          "skill_name": "Lupine Chase Calls Bloody Gleam",
+          "skill_desc": "Deals massive Lightning DMG to one designated target, with a high chance of inflicting \"<u>Terror Grip</u>.\"",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401506,
+          "skill_name": "Warhead Moon Rage",
+          "skill_desc": "After any friendly unit launches an attack, apply 1 stack of \"<u>Bloodlust</u>\" to <u>friendly units that can enter the \"Moon Rage\" state</u>. When \"<u>Bloodlust</u>\" reaches a certain number of stacks, the friendly unit enters the \"<u>Moon Rage</u>\" state.\\nA \"Moon Rage\" countdown icon appears on the Action Order. When the countdown's turn begins, \"<u>Moon Rage</u>\" is dispelled across all friendly units.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401507,
+          "skill_name": "Moonhowl Lupus",
+          "skill_desc": "While Hoolay is in the \"<u>Moon Rage</u>\" state, applies 1 stack of \"Irate\" to Hoolay after every attack launched by a friendly unit. If Hoolay uses an attack, additionally applies 1 stack of \"Irate.\" After every attack used by a target, reduce 1 stack of \"Irate.\" \"Irate\" will have an initial set of stacks. When a certain number of \"Irate\" stacks is reached, Hoolay will release \"Lupine Chase Calls Bloody Gleam\" and remove all \"Irate\" stacks. Whenever \"Irate\" stacks are reduced to 0 due to attacks from characters, Hoolay's Toughness will be reduced and reset \"Irate\" to a set number of stacks.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401508,
+          "skill_name": "To My Howls the Pack Obeys",
+          "skill_desc": "Adds \"Summon the Pack\" to the Action Order. Whenever \"Summon the Pack\" takes action, summons \"Sableclaw Wolftrooper\" or \"Eclipse Wolftrooper.\" When a friendly unit enters the \"<u>Moon Rage</u>\" state, the action of \"Summon the Pack\" is delayed.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401509,
+          "skill_name": "Moonhowl Lupine",
+          "skill_desc": "Black Mud will appear in battle to enhance the Boss. After enhancement, \"Borisin Warhead: Hoolay (Corrupted)\" will immediately enter the \"Moon Rage\" state and use \"Barrenness of Earth Gouged.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2034015,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034015,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034015,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034015,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034015,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034015,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034015,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

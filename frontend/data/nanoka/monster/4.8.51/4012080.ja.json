@@ -1,0 +1,241 @@
+{
+  "id": 4012080,
+  "name": "陽雷の鴉",
+  "desc": "融合神の周りを取り囲む鴉の群れ。それらは天候を極端に変化させる能力を持っているため、放置すれば危険を招くおそれがある。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 697.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4012080.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 120,
+  "stance_base": 180,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 4012080,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401208001,
+          "skill_name": "放電",
+          "skill_desc": "指定した味方単体に少量の雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401208002,
+          "skill_name": "昇温",
+          "skill_desc": "現在の「<u>温度</u>」をアップさせ、自身が弱点撃破された時、現在の「<u>温度</u>」をダウンさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150101": {
+              "name": "温度",
+              "desc": "現在の戦場の環境温度に応じて、味方は持続的に燃焼ダメージを受ける。味方の与ダメージは温度に応じてアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401208003,
+          "skill_name": "偏極",
+          "skill_desc": "「<u>雷雲</u>」の数を増加させ、自身が弱点撃破された時、「<u>雷雲</u>」の数を減らす。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150103": {
+              "name": "雷雲",
+              "desc": "現在の戦場環境で雷雲が蓄積される。「至高、極陽、天空の化身」が「憤り、昼夜の天空を破る」を発動した後、「雷雲」の層数に応じた回数分、味方に少量の雷属性ダメージを与える。その後、味方が奪い取った「雷雲」の数に応じて、自身に少量の雷属性ダメージを与える。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4012080,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4012080,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4012080,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4012080,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4012080,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4012080,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4012080,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

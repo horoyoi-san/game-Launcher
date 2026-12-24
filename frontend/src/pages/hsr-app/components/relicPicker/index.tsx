@@ -5,7 +5,7 @@ import { useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { ArrowDownWideNarrow, Copy, Filter, Pencil, Plus, Trash2 } from "lucide-react";
-import { calcAffixBonus, calcMainAffixBonus, getLocaleName } from "@hsr/helper";
+import { calcAffixBonus, calcMainAffixBonus, getHsrImageUrl, getLocaleName } from "@hsr/helper";
 import { replaceByParam } from "@hsr/helper/replaceByParam";
 import { mappingRelicSlot } from "@hsr/constant/constant";
 import { mappingStats } from "@hsr/constant/constant";
@@ -379,7 +379,7 @@ export default function RelicPickerPage() {
                                     <span className="absolute inset-x-0 bottom-[3px] text-center text-[16px] font-bold leading-none text-white drop-shadow-[0_1px_2px_rgba(0,0,0,1)]">Lv. {item.level}</span>
                                     {wearerIcon && (
                                         <span className="absolute right-1 top-1 z-20 h-7 w-7 overflow-hidden rounded-full border-2 border-white/90 bg-black shadow-md">
-                                            <Image src={`${process.env.CDN_URL}/${wearerIcon}`} alt="" fill unoptimized sizes="28px" className="object-cover" />
+                                            <Image src={getHsrImageUrl(wearerIcon)} alt="" fill unoptimized sizes="28px" className="object-cover" />
                                         </span>
                                     )}
                                 </button>

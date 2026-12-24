@@ -1,0 +1,176 @@
+{
+  "id": 1005010,
+  "name": "カカリア・{RUBY_B#きょもう}虚妄{RUBY_E#}の{RUBY_B#はは}母{RUBY_E#}",
+  "desc": "「星核」から溢れる裂界エネルギーに同化され、大守護者は虚数エネルギーを操る歌者に幻化した、そしてそれこそ彼女が約束した「新世界」の代弁者である。",
+  "monster_camp_id": 1,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1767,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1005010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 120,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 1005010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501001,
+          "skill_name": "砕骨の寒流",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501002,
+          "skill_name": "裂魂の寒流",
+          "skill_desc": "指定した味方単体に大量の氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501003,
+          "skill_name": "滅世の氷雨",
+          "skill_desc": "味方全体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501004,
+          "skill_name": "冷酷なる滅世者の呼喚",
+          "skill_desc": "「無尽なる冬の槊」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501005,
+          "skill_name": "創世のコード",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与え、高確率で攻撃を受けた味方を禁錮状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501006,
+          "skill_name": "創世紀のプレリュード",
+          "skill_desc": "チャージ状態に入る。次の行動で味方全体に「創世の絶唱」を発動。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501007,
+          "skill_name": "創世の絶唱",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501008,
+          "skill_name": "滅世紀の兆し",
+          "skill_desc": "指定した味方単体をロックオンし、次の行動でこのターゲットに「裂魂の寒流」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501009,
+          "skill_name": "創世者の決意",
+          "skill_desc": "段階進行後に速度小アップ、攻撃が虚数属性に変化。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1005010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 0.6
+    }
+  ]
+}

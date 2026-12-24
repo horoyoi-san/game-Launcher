@@ -1,0 +1,149 @@
+{
+  "id": 5024020,
+  "name": "Finale: God-Devourer Offspring",
+  "desc": "A monstrous legion born from Asat Pramad's splitting of the power of the Voracity — the prototype of what would become the imagenae. From Ahatopia's slumbering core, he sensed the Voracity's relentless, insatiable hunger, its power pulsing in perfect harmony with the Path of Destruction. Intrigued by this restless force, he began his own dark creation — erasing human heads, leaving only grinning, devouring maws that roar, demand, and consume endlessly, never satisfied.",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3022.5,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5024020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 960,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5024020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502402001,
+          "skill_name": "Rite of Gorging",
+          "skill_desc": "Deals minor Fire DMG to one designated target, with a high chance to reduce the attacked target's DEF.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502402002,
+          "skill_name": "Feast of the Living Offering",
+          "skill_desc": "Gains \"Frenzied Devouring\" and inflicts \"Devour\" on all target characters, lowering their Maximum Restorable HP and summoning \"God-Devourer Scion.\" If there is an active \"God-Devourer Scion\" on the field, fully restores its HP and recovers all of its Toughness. \"Well-Fed\" is added to the Action Order. When it takes action, \"Finale: God-Devourer Offspring\" releases \"Beckoning of the Feast\" and exits the \"Frenzied Devouring\" state, while also clearing \"Devour\" from all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502402003,
+          "skill_name": "Rite of Expiation",
+          "skill_desc": "When the \"Frenzied Devouring\" state is dispelled, causes all target characters to gain All-Type PEN and delays this unit's action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502402004,
+          "skill_name": "Banquet of Beasts",
+          "skill_desc": "Deals minor Fire DMG to all targets.",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 502402007,
+          "skill_name": "Sacred Regurgitation",
+          "skill_desc": "While in the \"Frenzied Devouring\" state, ATK increases and DMG taken greatly decreases. Each time after receiving an attack from an ally unit, increases the Maximum Restorable HP of all ally characters inflicted with the \"Devour\" state by this unit. After receiving a certain number of attacks from ally units, dispels the \"Frenzied Devouring\" state and the \"Devour\" state applied by this unit, and receives DMG equal to a certain percentage of the DMG received during the \"Frenzied Devouring\" state, with Fire DMG taken into account at a higher proportion.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502402011,
+          "skill_name": "Beckoning of the Feast",
+          "skill_desc": "\"Finale: God-Devourer Offspring\" attacks together with \"God-Devourer Scion,\" dealing massive Fire DMG to all targets, then \"God-Devourer Scion\" is defeated.",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 502402008,
+          "skill_name": "Bone-Gnawing Hunger",
+          "skill_desc": "When HP drops to a certain threshold, uses \"Feast of the Living Offering.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5024020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

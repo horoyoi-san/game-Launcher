@@ -1,0 +1,381 @@
+{
+  "id": 4023011,
+  "name": "地を震わす獅子・炎の如き飛翼獣",
+  "desc": "遥か遠い昔、造物紀だった頃、エーグルは黎明のミハニを造り上げた後、ケファレの協力のもとタイタンたちを代表する奇獣を創造した。今では、あの偉大なる巨獣たちの魂はすでに混沌と化している。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6510,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4023010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 100,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4023011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301101,
+          "skill_name": "暗闇を突き破って",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 402301102,
+          "skill_name": "夜明けの訪れ",
+          "skill_desc": "味方パーティの左側から3ターゲットを薙ぎ払い、少量の炎属性ダメージを与え、高確率で命中したターゲットを燃焼状態にする。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 402301103,
+          "skill_name": "灯された未来",
+          "skill_desc": "味方全体をロックオンし、「灯された未来」状態に入る。次の行動で「エーグルへの賛美」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 402301104,
+          "skill_name": "エーグルへの賛美",
+          "skill_desc": "味方全体に炎属性ダメージを与え、高確率で命中したターゲットを燃焼状態にする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 402301105,
+          "skill_name": "天地を照らす光",
+          "skill_desc": "<u>「後方ターゲット」</u>が倒された時、「地を震わす獅子」の受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000217": {
+              "name": "後方",
+              "desc": "「後方ターゲット」はフィールドの後方に位置し、「単体攻撃」と「拡散攻撃」タイプのスキルによって選択されることはない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 402301107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301101,
+      "attack_modify_ratio": 1.25,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.142857,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301101,
+          "skill_name": "暗闇を突き破って",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 402301102,
+          "skill_name": "夜明けの訪れ",
+          "skill_desc": "味方パーティの左側から3ターゲットを薙ぎ払い、少量の炎属性ダメージを与え、高確率で命中したターゲットを燃焼状態にする。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 402301103,
+          "skill_name": "灯された未来",
+          "skill_desc": "味方全体をロックオンし、「灯された未来」状態に入る。次の行動で「エーグルへの賛美」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 402301104,
+          "skill_name": "エーグルへの賛美",
+          "skill_desc": "味方全体に炎属性ダメージを与え、高確率で命中したターゲットを燃焼状態にする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 402301105,
+          "skill_name": "天地を照らす光",
+          "skill_desc": "<u>「後方ターゲット」</u>が倒された時、「地を震わす獅子」の受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000217": {
+              "name": "後方",
+              "desc": "「後方ターゲット」はフィールドの後方に位置し、「単体攻撃」と「拡散攻撃」タイプのスキルによって選択されることはない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 402301107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4023011,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 0.5
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

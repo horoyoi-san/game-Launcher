@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { Lock, Plus, Search, Trash2, X } from "lucide-react";
 import { mappingStats } from "@hsr/constant/constant";
-import { calcRarity, getLocaleName, getNameChar } from "@hsr/helper";
+import { calcRarity, getHsrImageUrl, getLocaleName, getNameChar } from "@hsr/helper";
 import { replaceByParam } from "@hsr/helper/replaceByParam";
 import useCurrentDataStore from "@hsr/stores/currentDataStore";
 import useDetailDataStore from "@hsr/stores/detailDataStore";
@@ -273,7 +273,7 @@ export default function LightconePickerPage() {
                                 />
                                 <span className="absolute inset-x-[3px] top-[3px] bottom-[25px] z-10 overflow-hidden">
                                     <Image
-                                        src={`${process.env.CDN_URL}/${detail.Image.ThumbnailPath || detail.Image.ImagePath}`}
+                                        src={getHsrImageUrl(detail.Image.ThumbnailPath || detail.Image.ImagePath)}
                                         alt={getLocaleName(locale, detail.Name)}
                                         fill
                                         unoptimized
@@ -303,7 +303,7 @@ export default function LightconePickerPage() {
                                     return wearerIcon ? (
                                         <>
                                             <span className="absolute right-1 top-1 z-20 h-6 w-6 overflow-hidden rounded-full border-2 border-white/90 bg-black shadow-md">
-                                                <Image src={`${process.env.CDN_URL}/${wearerIcon}`} alt="" fill unoptimized sizes="24px" className="object-cover" />
+                                                <Image src={getHsrImageUrl(wearerIcon)} alt="" fill unoptimized sizes="24px" className="object-cover" />
                                             </span>
                                             <span className="absolute bottom-[20px] right-1 z-30 grid h-5 w-5 place-items-center rounded-full bg-black/85 text-white shadow-md">
                                                 <Lock className="h-3 w-3" />
@@ -616,7 +616,7 @@ export default function LightconePickerPage() {
                                             >
                                                 <div className="relative aspect-[0.84] w-full overflow-hidden">
                                                     <Image
-                                                        src={`${process.env.CDN_URL}/${art}`}
+                                                        src={getHsrImageUrl(art)}
                                                         alt={getLocaleName(locale, item.Name)}
                                                         fill
                                                         unoptimized

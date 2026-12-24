@@ -8,7 +8,7 @@ import useLocaleStore from "@hsr/stores/localeStore"
 import { useTranslations } from "next-intl"
 import useDetailDataStore from "@hsr/stores/detailDataStore"
 import useCurrentDataStore from '@hsr/stores/currentDataStore';
-import { calcRarity, getDamageTypeIconPath, getNameChar } from "@hsr/helper"
+import { calcRarity, getDamageTypeIconPath, getHsrImageUrl, getNameChar } from "@hsr/helper"
 import { useShallow } from "zustand/react/shallow";
 import { ArrowDownWideNarrow, ArrowUpWideNarrow, Search, X } from "lucide-react"
 
@@ -255,7 +255,7 @@ export default function AvatarBar({ onClose, layout = "grid", compact = false }:
                             }`}
                         >
                             <Image
-                                src={`${process.env.CDN_URL}/${item.Image.AvatarSideIconPath || item.Image.DefaultAvatarHeadIconPath}`}
+                                src={getHsrImageUrl(item.Image.AvatarSideIconPath || item.Image.DefaultAvatarHeadIconPath)}
                                 alt=""
                                 unoptimized
                                 width={64}

@@ -1,0 +1,189 @@
+{
+  "id": 8034023,
+  "name": "「十の石心」搾取の蛋白石",
+  "desc": "戦略投資部の高級幹部、「十の石心」の1人。基石から分け与えられた権能を使い、「存護」に関連する資産を私物化し、好き勝手に浪費している。\\nその素性は謎に包まれており、「終焉」の道を歩む中で、その外見も次第に子供へと近づいている。かつて星核ハンターに勧誘されたが、今は運命を改変すべくあなたと死闘を繰り広げている。",
+  "monster_camp_id": 9,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1162.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8034020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8034023,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803402308,
+          "skill_name": "リスク遮断",
+          "skill_desc": "オパールは「タックスシールド」を持ち、弱点撃破状態ではない場合、受けるダメージがダウンする。オパールが「再編完了」状態に入ると、「優秀社員」を召喚し、「寵愛を受けし者」と「琥珀の光」を付与し、自身を選択不可状態にする。フィールド上に「優秀社員」がいない場合、オパールは再びターゲット選択可能状態になり、行動順が早まる。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402307,
+          "skill_name": "税収ザクザク",
+          "skill_desc": "「平社員」を召喚し、「課税ベース」と「琥珀の光」を付与する。「再編中」状態にある時、フィールド上に「平社員」がいない場合、即座に「ポートフォリオ再編」を発動する。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402303,
+          "skill_name": "違法な資金調達",
+          "skill_desc": "吸収した「平社員」の数に応じて、自身の靭性の層数を増やす。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402305,
+          "skill_name": "僭越を裁く鉄槌",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402304,
+          "skill_name": "ポートフォリオ再編",
+          "skill_desc": "オパールは「再編中」状態を解除し、「再編完了」状態になり、速度がアップする。この状態は弱点撃破されると解除される。「再編完了」状態が解除されると、オパールのHPを減らし「平社員」と「優秀社員」を退場させる。なお、オパールの受けるダメージがアップする。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402302,
+          "skill_name": "強制決済",
+          "skill_desc": "味方全体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402301,
+          "skill_name": "投資の手腕",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402309,
+          "skill_name": "税収ザクザク",
+          "skill_desc": "「平社員」を召喚し、「課税ベース」と「琥珀の光」を付与する。「再編中」状態にある時、フィールド上に「平社員」がいない場合、即座に「完全形態」を発動する。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402306,
+          "skill_name": "血税の徴収",
+          "skill_desc": "吸収した「平社員」の数に応じて、自身の靭性の層数を増やす。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402310,
+          "skill_name": "鉄腕の制裁",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402311,
+          "skill_name": "死の螺旋",
+          "skill_desc": "味方全体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402312,
+          "skill_name": "完全形態",
+          "skill_desc": "オパールは「再編中」状態を解除し、「再編完了」状態になり、速度がアップする。この状態は弱点撃破されると解除される。「再編完了」状態が解除されると、オパールのHPを減らし「平社員」と「優秀社員」を退場させる。なお、オパールの受けるダメージがアップする。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8034023,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034023,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034023,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034023,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034023,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034023,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034023,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

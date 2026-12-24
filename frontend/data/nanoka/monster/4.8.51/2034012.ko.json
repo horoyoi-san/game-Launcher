@@ -1,0 +1,393 @@
+{
+  "id": 2034012,
+  "name": "보리인 수장•호뢰(완벽)",
+  "desc": "코드가 영향을 받은 완벽한 홀로그램. 원본 레퍼런스는 <unbreak>10</unbreak>대 죄악을 저질러 유폐옥 최하층에 영구적으로 수감된 보리인 수장.\\n<unbreak>700</unbreak>년 동안의 고통과 원한을 몸에 지고 감옥에서 탈출한 후, 늑대 무리의 주인은 나부 선주에 도전장을 내밀었다. 그러나 이러한 광기 가득한 행동 뒤에는 또 다른 목적이 숨겨져 있는 것 같다……",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2034012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203401201,
+          "skill_name": "검을 부숴 이빨로",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401202,
+          "skill_name": "쇠를 잘라 발톱으로",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401203,
+          "skill_name": "갈라진 땅, 흔적 없이 사라진 풀",
+          "skill_desc": "자신을 제외한 모든 목표의 행동 게이지를 감소시키고 소량의 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401204,
+          "skill_name": "뇌동의 바람, 파죽의 기세",
+          "skill_desc": "모든 아군에게 번개 속성 피해를 가하고, 일정 확률로 모든 아군에게 [<u>맴도는 공포</u>]를 부여한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {
+            "220330102": {
+              "name": "맴도는 공포",
+              "desc": "두 번째 턴 시작 시 [공포] 상태에 빠진다. 그전에 상태 부여자에게 공격을 1회 발동하면 [맴도는 공포]를 해제할 수 있다",
+              "param": []
+            },
+            "220330103": {
+              "name": "공포",
+              "desc": "자신의 다음 턴이 시작될 때까지 행동할 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401205,
+          "skill_name": "질주하는 탐랑, 드리우는 핏빛",
+          "skill_desc": "지정된 단일 아군에게 대량의 번개 속성 피해를 가하고, 높은 확률로 [<u>맴도는 공포</u>]를 부여한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {
+            "220330102": {
+              "name": "맴도는 공포",
+              "desc": "두 번째 턴 시작 시 [공포] 상태에 빠진다. 그전에 상태 부여자에게 공격을 1회 발동하면 [맴도는 공포]를 해제할 수 있다",
+              "param": []
+            },
+            "220330103": {
+              "name": "공포",
+              "desc": "자신의 다음 턴이 시작될 때까지 행동할 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401206,
+          "skill_name": "달의 광기",
+          "skill_desc": "적이 공격 발동 후 <u>[달의 광기] 상태에 진입할 수 있는 적 유닛</u>에게 [<u>피의 굶주림</u>]을 1스택 부여한다. [<u>피의 굶주림</u>]이 일정 스택에 도달하면 대상이 [<u>달의 광기</u>] 상태에 진입한다.\\n행동 서열에 [달의 광기] 카운트다운이 나타나고, 카운트다운 턴 시작 시 모든 적 유닛이 [<u>달의 광기</u>] 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220320101": {
+              "name": "[달의 광기] 상태에 진입할 수 있는 적 유닛",
+              "desc": "[달의 광기] 상태에 진입할 수 있는 적 유닛: 검은 발톱 늑대 병사, 식월 늑대 병사, 포효의 영구, 포효의 영구(오류), 보리인 수장•호뢰, 보리인 수장•호뢰(완벽)",
+              "param": []
+            },
+            "220320103": {
+              "name": "피의 굶주림",
+              "desc": "[달의 광기]에 진입할 수 있는 모든 적 유닛이 [피의 굶주림] 스택 수를 공유한다. [달의 광기]에 진입할 수 있는 적이 전투 진입 시 같은 스택의 [피의 굶주림]을 부여한다. 턴 종료 시 필드 위에 [달의 광기]에 진입할 수 있는 적 유닛이 모두 처치됐을 경우 모든 [피의 굶주림] 스택 수가 제거된다",
+              "param": []
+            },
+            "220340101": {
+              "name": "달의 광기",
+              "desc": "해당 상태에서 호뢰는 속도가 증가하고 추가 스킬을 발동한다. 호뢰가 필드에 있으면 [검은 발톱 늑대 병사]와 [식월 늑대 병사]의 달의 광기 효과가 강화되며, 호뢰의 약점이 격파되면 해당 상태는 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401207,
+          "skill_name": "달을 향해 우는 늑대",
+          "skill_desc": "호뢰가 [<u>달의 광기</u>] 상태 진입 시 적이 공격을 발동할 때마다 호뢰에게 [분노]를 1스택 부여하며, 호뢰가 공격하면 추가로 [분노]를 1스택 부여한다. 적 외의 목표가 공격을 발동할 때마다 [분노]가 1스택 감소한다. [분노]는 초기 스택을 보유하며, [분노]가 일정 스택 수에 도달하면 호뢰가 [질주하는 탐랑, 드리우는 핏빛]을 발동하고 모든 [분노] 스택을 제거한다. 아군 캐릭터의 공격으로 [분노] 스택 수가 소진될 때마다 호뢰의 강인성이 감소하고 [분노] 스택이 지정된 스택 수로 초기화된다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "220340101": {
+              "name": "달의 광기",
+              "desc": "해당 상태에서 호뢰는 속도가 증가하고 추가 스킬을 발동한다. 호뢰가 필드에 있으면 [검은 발톱 늑대 병사]와 [식월 늑대 병사]의 달의 광기 효과가 강화되며, 호뢰의 약점이 격파되면 해당 상태는 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401208,
+          "skill_name": "고독한 포효, 뒤따르는 늑대 무리",
+          "skill_desc": "행동 서열에 [소집된 늑대 무리]가 추가되고, [소집된 늑대 무리]가 행동할 때마다 [검은 발톱 늑대 병사] 또는 [식월 늑대 병사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401209,
+          "skill_name": "소집",
+          "skill_desc": "3단계 진입 후 [소집된 늑대 무리]의 속도가 증가하며, 3단계 진입 후 즉시 [<u>달의 광기</u>] 상태에 진입한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401210,
+          "skill_name": "붉은 달의 힘",
+          "skill_desc": "호뢰가 [뇌동의 바람, 파죽의 기세]를 발동할 때마다 자신이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 203401201,
+      "attack_modify_ratio": 1.111111,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203401201,
+          "skill_name": "검을 부숴 이빨로",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401202,
+          "skill_name": "쇠를 잘라 발톱으로",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401203,
+          "skill_name": "갈라진 땅, 흔적 없이 사라진 풀",
+          "skill_desc": "자신을 제외한 모든 목표의 행동 게이지를 감소시키고 소량의 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401204,
+          "skill_name": "뇌동의 바람, 파죽의 기세",
+          "skill_desc": "모든 아군에게 번개 속성 피해를 가하고, 일정 확률로 모든 아군에게 [<u>맴도는 공포</u>]를 부여한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {
+            "220330102": {
+              "name": "맴도는 공포",
+              "desc": "두 번째 턴 시작 시 [공포] 상태에 빠진다. 그전에 상태 부여자에게 공격을 1회 발동하면 [맴도는 공포]를 해제할 수 있다",
+              "param": []
+            },
+            "220330103": {
+              "name": "공포",
+              "desc": "자신의 다음 턴이 시작될 때까지 행동할 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401205,
+          "skill_name": "질주하는 탐랑, 드리우는 핏빛",
+          "skill_desc": "지정된 단일 아군에게 대량의 번개 속성 피해를 가하고, 높은 확률로 [<u>맴도는 공포</u>]를 부여한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {
+            "220330102": {
+              "name": "맴도는 공포",
+              "desc": "두 번째 턴 시작 시 [공포] 상태에 빠진다. 그전에 상태 부여자에게 공격을 1회 발동하면 [맴도는 공포]를 해제할 수 있다",
+              "param": []
+            },
+            "220330103": {
+              "name": "공포",
+              "desc": "자신의 다음 턴이 시작될 때까지 행동할 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401206,
+          "skill_name": "달의 광기",
+          "skill_desc": "적이 공격 발동 후 <u>[달의 광기] 상태에 진입할 수 있는 적 유닛</u>에게 [<u>피의 굶주림</u>]을 1스택 부여한다. [<u>피의 굶주림</u>]이 일정 스택에 도달하면 대상이 [<u>달의 광기</u>] 상태에 진입한다.\\n행동 서열에 [달의 광기] 카운트다운이 나타나고, 카운트다운 턴 시작 시 모든 적 유닛이 [<u>달의 광기</u>] 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220320101": {
+              "name": "[달의 광기] 상태에 진입할 수 있는 적 유닛",
+              "desc": "[달의 광기] 상태에 진입할 수 있는 적 유닛: 검은 발톱 늑대 병사, 식월 늑대 병사, 포효의 영구, 포효의 영구(오류), 보리인 수장•호뢰, 보리인 수장•호뢰(완벽)",
+              "param": []
+            },
+            "220320103": {
+              "name": "피의 굶주림",
+              "desc": "[달의 광기]에 진입할 수 있는 모든 적 유닛이 [피의 굶주림] 스택 수를 공유한다. [달의 광기]에 진입할 수 있는 적이 전투 진입 시 같은 스택의 [피의 굶주림]을 부여한다. 턴 종료 시 필드 위에 [달의 광기]에 진입할 수 있는 적 유닛이 모두 처치됐을 경우 모든 [피의 굶주림] 스택 수가 제거된다",
+              "param": []
+            },
+            "220340101": {
+              "name": "달의 광기",
+              "desc": "해당 상태에서 호뢰는 속도가 증가하고 추가 스킬을 발동한다. 호뢰가 필드에 있으면 [검은 발톱 늑대 병사]와 [식월 늑대 병사]의 달의 광기 효과가 강화되며, 호뢰의 약점이 격파되면 해당 상태는 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401207,
+          "skill_name": "달을 향해 우는 늑대",
+          "skill_desc": "호뢰가 [<u>달의 광기</u>] 상태 진입 시 적이 공격을 발동할 때마다 호뢰에게 [분노]를 1스택 부여하며, 호뢰가 공격하면 추가로 [분노]를 1스택 부여한다. 적 외의 목표가 공격을 발동할 때마다 [분노]가 1스택 감소한다. [분노]는 초기 스택을 보유하며, [분노]가 일정 스택 수에 도달하면 호뢰가 [질주하는 탐랑, 드리우는 핏빛]을 발동하고 모든 [분노] 스택을 제거한다. 아군 캐릭터의 공격으로 [분노] 스택 수가 소진될 때마다 호뢰의 강인성이 감소하고 [분노] 스택이 지정된 스택 수로 초기화된다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "220340101": {
+              "name": "달의 광기",
+              "desc": "해당 상태에서 호뢰는 속도가 증가하고 추가 스킬을 발동한다. 호뢰가 필드에 있으면 [검은 발톱 늑대 병사]와 [식월 늑대 병사]의 달의 광기 효과가 강화되며, 호뢰의 약점이 격파되면 해당 상태는 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401208,
+          "skill_name": "고독한 포효, 뒤따르는 늑대 무리",
+          "skill_desc": "행동 서열에 [소집된 늑대 무리]가 추가되고, [소집된 늑대 무리]가 행동할 때마다 [검은 발톱 늑대 병사] 또는 [식월 늑대 병사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401209,
+          "skill_name": "소집",
+          "skill_desc": "3단계 진입 후 [소집된 늑대 무리]의 속도가 증가하며, 3단계 진입 후 즉시 [<u>달의 광기</u>] 상태에 진입한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401210,
+          "skill_name": "붉은 달의 힘",
+          "skill_desc": "호뢰가 [뇌동의 바람, 파죽의 기세]를 발동할 때마다 자신이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2034012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

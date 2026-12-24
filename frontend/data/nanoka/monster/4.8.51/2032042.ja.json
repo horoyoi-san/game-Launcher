@@ -1,0 +1,112 @@
+{
+  "id": 2032042,
+  "name": "星雲を喰らう頭",
+  "desc": "心獣の頭。星の輝きを飲み、星雲の塵を喰らう。",
+  "monster_camp_id": null,
+  "attack_base": 15,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 4650,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/BossIconTemporary.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 86,
+  "stance_base": 660,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2032042,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203204201,
+          "skill_name": "星雲喰らい",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203204202,
+          "skill_name": "太虚吐納",
+          "skill_desc": "共鳴状態の時に発動する。味方全体に風属性ダメージを与え、高確率で攻撃を受けた味方を<u>怒噪</u>状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350101": {
+              "name": "怒噪",
+              "desc": "操作不能になり、自動でランダムな敵を攻撃する。スキルを受けデバフが解除される時、「怒噪」状態の解除が優先される。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2032042,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032042,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032042,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032042,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032042,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032042,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032042,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

@@ -1,0 +1,1042 @@
+{
+  "id": 2034014,
+  "name": "Fulminating Wolflord",
+  "desc": "A borisin leader who committed the Ten Unpardonable Sins, eternally imprisoned at the bottom of The Shackling Prison.\\nBearing the hatred of seven centuries of bitter confinement, the Lord of Wolves challenges the entire Xianzhou Luofu upon breaking free from his cage. Yet, there seems to be another objective hidden behind his maddened actions...",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 10230,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 160,
+  "stance_base": 1140,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 2034014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203401401,
+          "skill_name": "Broken Blades as Fang",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401402,
+          "skill_name": "Severed Iron as Claws",
+          "skill_desc": "Deals Lightning DMG to one designated target and adjacent targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401403,
+          "skill_name": "Barrenness of Earth Gouged",
+          "skill_desc": "Deals Lightning DMG to all targets except this unit.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401404,
+          "skill_name": "Decimation of Roaring Storms",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401405,
+          "skill_name": "Lupine Chase Calls Bloody Gleam",
+          "skill_desc": "Deals massive Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401406,
+          "skill_name": "Sanguine Hunger Howls",
+          "skill_desc": "Hoolay's Toughness cannot be reduced before entering the \"Lunar Devourer\" state. After a friendly unit launches an attack, applies 1 stack of \"<u>Bloodlust</u>\" to <u>friendly units that can enter the \"Lunar Devourer\" state</u>. When \"<u>Bloodlust</u>\" reaches a certain stack, Hoolay will enter the \"<u>Lunar Devourer</u>\" state and use \"Going Solo.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            },
+            "220340142": {
+              "name": "Enemy units that can enter \"Lunar Devourer\"",
+              "desc": "Enemy units that can enter \"Lunar Devourer\": Sableclaw Wolftrooper, Eclipse Wolftrooper, Fulminating Wolflord.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401407,
+          "skill_name": "Surrounded by Lupine Shrieks",
+          "skill_desc": "When Hoolay enters the \"<u>Lunar Devourer</u>\" state, DMG taken decreases, their Toughness can be reduced, and they apply \"Irate\" to themselves. \"Irate\" has a starting stack number that decreases by 1 after every target's turn ends. This unit will exit the \"Lunar Devourer\" state whenever \"Irate\" reduces to 0 stacks.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401408,
+          "skill_name": "Pack's Edict, Followed by Lightning",
+          "skill_desc": "Whenever a target deals a killing blow to other friendly units, deals DMG and reduces Hoolay's Toughness and adds \"<u>Blood Surge</u>\" to all target characters. Also, applies 1 stack of \"<u>Bloodlust</u>\" to <u>all friendly units that can enter the \"Lunar Devourer\" state</u> and summon \"Sableclaw Wolftrooper\" or \"Eclipse Wolftrooper.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401409,
+          "skill_name": "Going Solo",
+          "skill_desc": "Enters the \"Going Solo\" state. Increases Hoolay's DMG dealt. Targets can select one character and their summon to enter the \"Going Solo\" state. After the selection, deals Lightning DMG to one designated target, and all targets and friendly units will become <u>Departed</u> until \"Irate\" is completely expended. After the target enters the \"Going Solo\" state, causes the target's team to recover Skill Points, and increases this unit's Max HP and ATK based on the total Max HP and ATK of all target characters, as well as activating \"<u>Blood Surge</u>.\" This unit also gains \"<u>Rising War Spirits</u>\" based on the number of \"<u>Blood Surge</u>\" stacks. The \"<u>Blood Surge</u>\" stacks of all target characters will be removed after the \"Going Solo\" state ends.",
+          "damage_type": "Thunder",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "Departed",
+              "desc": "Targets in the Departed state cannot be designated as ability targets and will not appear in the Action Order.",
+              "param": []
+            },
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340144": {
+              "name": "Rising War Spirits",
+              "desc": "Increases DMG dealt and Break Effect. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 203401401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203401401,
+          "skill_name": "Broken Blades as Fang",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401402,
+          "skill_name": "Severed Iron as Claws",
+          "skill_desc": "Deals Lightning DMG to one designated target and adjacent targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401403,
+          "skill_name": "Barrenness of Earth Gouged",
+          "skill_desc": "Deals Lightning DMG to all targets except this unit.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401404,
+          "skill_name": "Decimation of Roaring Storms",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401405,
+          "skill_name": "Lupine Chase Calls Bloody Gleam",
+          "skill_desc": "Deals massive Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401406,
+          "skill_name": "Sanguine Hunger Howls",
+          "skill_desc": "Hoolay's Toughness cannot be reduced before entering the \"Lunar Devourer\" state. After a friendly unit launches an attack, applies 1 stack of \"<u>Bloodlust</u>\" to <u>friendly units that can enter the \"Lunar Devourer\" state</u>. When \"<u>Bloodlust</u>\" reaches a certain stack, Hoolay will enter the \"<u>Lunar Devourer</u>\" state and use \"Going Solo.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            },
+            "220340142": {
+              "name": "Enemy units that can enter \"Lunar Devourer\"",
+              "desc": "Enemy units that can enter \"Lunar Devourer\": Sableclaw Wolftrooper, Eclipse Wolftrooper, Fulminating Wolflord.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401407,
+          "skill_name": "Surrounded by Lupine Shrieks",
+          "skill_desc": "When Hoolay enters the \"<u>Lunar Devourer</u>\" state, DMG taken decreases, their Toughness can be reduced, and they apply \"Irate\" to themselves. \"Irate\" has a starting stack number that decreases by 1 after every target's turn ends. This unit will exit the \"Lunar Devourer\" state whenever \"Irate\" reduces to 0 stacks.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401408,
+          "skill_name": "Pack's Edict, Followed by Lightning",
+          "skill_desc": "Whenever a target deals a killing blow to other friendly units, deals DMG and reduces Hoolay's Toughness and adds \"<u>Blood Surge</u>\" to all target characters. Also, applies 1 stack of \"<u>Bloodlust</u>\" to <u>all friendly units that can enter the \"Lunar Devourer\" state</u> and summon \"Sableclaw Wolftrooper\" or \"Eclipse Wolftrooper.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401409,
+          "skill_name": "Going Solo",
+          "skill_desc": "Enters the \"Going Solo\" state. Increases Hoolay's DMG dealt. Targets can select one character and their summon to enter the \"Going Solo\" state. After the selection, deals Lightning DMG to one designated target, and all targets and friendly units will become <u>Departed</u> until \"Irate\" is completely expended. After the target enters the \"Going Solo\" state, causes the target's team to recover Skill Points, and increases this unit's Max HP and ATK based on the total Max HP and ATK of all target characters, as well as activating \"<u>Blood Surge</u>.\" This unit also gains \"<u>Rising War Spirits</u>\" based on the number of \"<u>Blood Surge</u>\" stacks. The \"<u>Blood Surge</u>\" stacks of all target characters will be removed after the \"Going Solo\" state ends.",
+          "damage_type": "Thunder",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "Departed",
+              "desc": "Targets in the Departed state cannot be designated as ability targets and will not appear in the Action Order.",
+              "param": []
+            },
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340144": {
+              "name": "Rising War Spirits",
+              "desc": "Increases DMG dealt and Break Effect. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 203401402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203401401,
+          "skill_name": "Broken Blades as Fang",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401402,
+          "skill_name": "Severed Iron as Claws",
+          "skill_desc": "Deals Lightning DMG to one designated target and adjacent targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401403,
+          "skill_name": "Barrenness of Earth Gouged",
+          "skill_desc": "Deals Lightning DMG to all targets except this unit.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401404,
+          "skill_name": "Decimation of Roaring Storms",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401405,
+          "skill_name": "Lupine Chase Calls Bloody Gleam",
+          "skill_desc": "Deals massive Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401406,
+          "skill_name": "Sanguine Hunger Howls",
+          "skill_desc": "Hoolay's Toughness cannot be reduced before entering the \"Lunar Devourer\" state. After a friendly unit launches an attack, applies 1 stack of \"<u>Bloodlust</u>\" to <u>friendly units that can enter the \"Lunar Devourer\" state</u>. When \"<u>Bloodlust</u>\" reaches a certain stack, Hoolay will enter the \"<u>Lunar Devourer</u>\" state and use \"Going Solo.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            },
+            "220340142": {
+              "name": "Enemy units that can enter \"Lunar Devourer\"",
+              "desc": "Enemy units that can enter \"Lunar Devourer\": Sableclaw Wolftrooper, Eclipse Wolftrooper, Fulminating Wolflord.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401407,
+          "skill_name": "Surrounded by Lupine Shrieks",
+          "skill_desc": "When Hoolay enters the \"<u>Lunar Devourer</u>\" state, DMG taken decreases, their Toughness can be reduced, and they apply \"Irate\" to themselves. \"Irate\" has a starting stack number that decreases by 1 after every target's turn ends. This unit will exit the \"Lunar Devourer\" state whenever \"Irate\" reduces to 0 stacks.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401408,
+          "skill_name": "Pack's Edict, Followed by Lightning",
+          "skill_desc": "Whenever a target deals a killing blow to other friendly units, deals DMG and reduces Hoolay's Toughness and adds \"<u>Blood Surge</u>\" to all target characters. Also, applies 1 stack of \"<u>Bloodlust</u>\" to <u>all friendly units that can enter the \"Lunar Devourer\" state</u> and summon \"Sableclaw Wolftrooper\" or \"Eclipse Wolftrooper.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401409,
+          "skill_name": "Going Solo",
+          "skill_desc": "Enters the \"Going Solo\" state. Increases Hoolay's DMG dealt. Targets can select one character and their summon to enter the \"Going Solo\" state. After the selection, deals Lightning DMG to one designated target, and all targets and friendly units will become <u>Departed</u> until \"Irate\" is completely expended. After the target enters the \"Going Solo\" state, causes the target's team to recover Skill Points, and increases this unit's Max HP and ATK based on the total Max HP and ATK of all target characters, as well as activating \"<u>Blood Surge</u>.\" This unit also gains \"<u>Rising War Spirits</u>\" based on the number of \"<u>Blood Surge</u>\" stacks. The \"<u>Blood Surge</u>\" stacks of all target characters will be removed after the \"Going Solo\" state ends.",
+          "damage_type": "Thunder",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "Departed",
+              "desc": "Targets in the Departed state cannot be designated as ability targets and will not appear in the Action Order.",
+              "param": []
+            },
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340144": {
+              "name": "Rising War Spirits",
+              "desc": "Increases DMG dealt and Break Effect. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 203401403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203401401,
+          "skill_name": "Broken Blades as Fang",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401402,
+          "skill_name": "Severed Iron as Claws",
+          "skill_desc": "Deals Lightning DMG to one designated target and adjacent targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401403,
+          "skill_name": "Barrenness of Earth Gouged",
+          "skill_desc": "Deals Lightning DMG to all targets except this unit.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401404,
+          "skill_name": "Decimation of Roaring Storms",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401405,
+          "skill_name": "Lupine Chase Calls Bloody Gleam",
+          "skill_desc": "Deals massive Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401406,
+          "skill_name": "Sanguine Hunger Howls",
+          "skill_desc": "Hoolay's Toughness cannot be reduced before entering the \"Lunar Devourer\" state. After a friendly unit launches an attack, applies 1 stack of \"<u>Bloodlust</u>\" to <u>friendly units that can enter the \"Lunar Devourer\" state</u>. When \"<u>Bloodlust</u>\" reaches a certain stack, Hoolay will enter the \"<u>Lunar Devourer</u>\" state and use \"Going Solo.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            },
+            "220340142": {
+              "name": "Enemy units that can enter \"Lunar Devourer\"",
+              "desc": "Enemy units that can enter \"Lunar Devourer\": Sableclaw Wolftrooper, Eclipse Wolftrooper, Fulminating Wolflord.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401407,
+          "skill_name": "Surrounded by Lupine Shrieks",
+          "skill_desc": "When Hoolay enters the \"<u>Lunar Devourer</u>\" state, DMG taken decreases, their Toughness can be reduced, and they apply \"Irate\" to themselves. \"Irate\" has a starting stack number that decreases by 1 after every target's turn ends. This unit will exit the \"Lunar Devourer\" state whenever \"Irate\" reduces to 0 stacks.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401408,
+          "skill_name": "Pack's Edict, Followed by Lightning",
+          "skill_desc": "Whenever a target deals a killing blow to other friendly units, deals DMG and reduces Hoolay's Toughness and adds \"<u>Blood Surge</u>\" to all target characters. Also, applies 1 stack of \"<u>Bloodlust</u>\" to <u>all friendly units that can enter the \"Lunar Devourer\" state</u> and summon \"Sableclaw Wolftrooper\" or \"Eclipse Wolftrooper.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401409,
+          "skill_name": "Going Solo",
+          "skill_desc": "Enters the \"Going Solo\" state. Increases Hoolay's DMG dealt. Targets can select one character and their summon to enter the \"Going Solo\" state. After the selection, deals Lightning DMG to one designated target, and all targets and friendly units will become <u>Departed</u> until \"Irate\" is completely expended. After the target enters the \"Going Solo\" state, causes the target's team to recover Skill Points, and increases this unit's Max HP and ATK based on the total Max HP and ATK of all target characters, as well as activating \"<u>Blood Surge</u>.\" This unit also gains \"<u>Rising War Spirits</u>\" based on the number of \"<u>Blood Surge</u>\" stacks. The \"<u>Blood Surge</u>\" stacks of all target characters will be removed after the \"Going Solo\" state ends.",
+          "damage_type": "Thunder",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "Departed",
+              "desc": "Targets in the Departed state cannot be designated as ability targets and will not appear in the Action Order.",
+              "param": []
+            },
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340144": {
+              "name": "Rising War Spirits",
+              "desc": "Increases DMG dealt and Break Effect. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 203401404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203401401,
+          "skill_name": "Broken Blades as Fang",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401402,
+          "skill_name": "Severed Iron as Claws",
+          "skill_desc": "Deals Lightning DMG to one designated target and adjacent targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401403,
+          "skill_name": "Barrenness of Earth Gouged",
+          "skill_desc": "Deals Lightning DMG to all targets except this unit.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401404,
+          "skill_name": "Decimation of Roaring Storms",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203401405,
+          "skill_name": "Lupine Chase Calls Bloody Gleam",
+          "skill_desc": "Deals massive Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 203401406,
+          "skill_name": "Sanguine Hunger Howls",
+          "skill_desc": "Hoolay's Toughness cannot be reduced before entering the \"Lunar Devourer\" state. After a friendly unit launches an attack, applies 1 stack of \"<u>Bloodlust</u>\" to <u>friendly units that can enter the \"Lunar Devourer\" state</u>. When \"<u>Bloodlust</u>\" reaches a certain stack, Hoolay will enter the \"<u>Lunar Devourer</u>\" state and use \"Going Solo.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            },
+            "220340142": {
+              "name": "Enemy units that can enter \"Lunar Devourer\"",
+              "desc": "Enemy units that can enter \"Lunar Devourer\": Sableclaw Wolftrooper, Eclipse Wolftrooper, Fulminating Wolflord.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401407,
+          "skill_name": "Surrounded by Lupine Shrieks",
+          "skill_desc": "When Hoolay enters the \"<u>Lunar Devourer</u>\" state, DMG taken decreases, their Toughness can be reduced, and they apply \"Irate\" to themselves. \"Irate\" has a starting stack number that decreases by 1 after every target's turn ends. This unit will exit the \"Lunar Devourer\" state whenever \"Irate\" reduces to 0 stacks.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "70000317": {
+              "name": "Lunar Devourer",
+              "desc": "While in this state, the Boss Mirage will use \"Going Solo,\" and an ally character must be selected to engage in \"Going Solo\" against Boss Mirage. During \"Going Solo,\" apart from the selected character and their summoned target, all other ally targets will become Departed. This state is dispelled when the Boss Mirage becomes Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401408,
+          "skill_name": "Pack's Edict, Followed by Lightning",
+          "skill_desc": "Whenever a target deals a killing blow to other friendly units, deals DMG and reduces Hoolay's Toughness and adds \"<u>Blood Surge</u>\" to all target characters. Also, applies 1 stack of \"<u>Bloodlust</u>\" to <u>all friendly units that can enter the \"Lunar Devourer\" state</u> and summon \"Sableclaw Wolftrooper\" or \"Eclipse Wolftrooper.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340143": {
+              "name": "Bloodlust",
+              "desc": "All enemies that can enter \"Lunar Devourer\" will share \"Bloodlust\" stacks. When enemy units that can enter \"Lunar Devourer\" join the battle, they will apply the same number of \"Bloodlust\" stacks. At the end of the turn, if all enemies that can enter \"Lunar Devourer\" have been defeated, clears all \"Bloodlust\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401409,
+          "skill_name": "Going Solo",
+          "skill_desc": "Enters the \"Going Solo\" state. Increases Hoolay's DMG dealt. Targets can select one character and their summon to enter the \"Going Solo\" state. After the selection, deals Lightning DMG to one designated target, and all targets and friendly units will become <u>Departed</u> until \"Irate\" is completely expended. After the target enters the \"Going Solo\" state, causes the target's team to recover Skill Points, and increases this unit's Max HP and ATK based on the total Max HP and ATK of all target characters, as well as activating \"<u>Blood Surge</u>.\" This unit also gains \"<u>Rising War Spirits</u>\" based on the number of \"<u>Blood Surge</u>\" stacks. The \"<u>Blood Surge</u>\" stacks of all target characters will be removed after the \"Going Solo\" state ends.",
+          "damage_type": "Thunder",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "Departed",
+              "desc": "Targets in the Departed state cannot be designated as ability targets and will not appear in the Action Order.",
+              "param": []
+            },
+            "220340141": {
+              "name": "Blood Surge",
+              "desc": "When a target character with \"Blood Surge\" and their summon enters \"Going Solo,\" they will additionally reduce enemy Toughness and restore HP after attacking. This effect is stackable and is removed when \"Going Solo\" ends.",
+              "param": []
+            },
+            "220340144": {
+              "name": "Rising War Spirits",
+              "desc": "Increases DMG dealt and Break Effect. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2034014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2034014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

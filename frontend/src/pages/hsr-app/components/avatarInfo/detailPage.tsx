@@ -11,7 +11,7 @@ import useCurrentDataStore from "@hsr/stores/currentDataStore"
 import useDetailDataStore from "@hsr/stores/detailDataStore"
 import useLocaleStore from "@hsr/stores/localeStore"
 import useUserDataStore from "@hsr/stores/userDataStore"
-import { calcCharacterTotalStats, calcPromotion, calcRarity, getDamageTypeIconPath } from "@hsr/helper"
+import { calcCharacterTotalStats, calcPromotion, calcRarity, getDamageTypeIconPath, getHsrImageUrl } from "@hsr/helper"
 import { getLocaleName, getNameChar } from "@hsr/helper/getName"
 import { getSkillTree } from "@hsr/helper/getSkillTree"
 import { useShallow } from "zustand/react/shallow"
@@ -178,7 +178,7 @@ export default function DetailPage() {
                 : artType === "portrait"
                     ? avatarSelected.Image.AvatarIconPath
                     : avatarSelected.Image.AvatarGachaResultImgPath || avatarSelected.Image.AvatarIconPath
-    const artImageSrc = `${process.env.CDN_URL}/${artImagePath}`
+    const artImageSrc = getHsrImageUrl(artImagePath)
 
     return (
         <div className="w-full">
@@ -190,7 +190,7 @@ export default function DetailPage() {
                     <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(63,91,157,0.2),transparent_68%)]" />
                     {avatarSelected.Image.AvatarCutinBgImgPath && (
                         <Image
-                            src={`${process.env.CDN_URL}/${avatarSelected.Image.AvatarCutinBgImgPath}`}
+                            src={getHsrImageUrl(avatarSelected.Image.AvatarCutinBgImgPath)}
                             alt=""
                             fill
                             unoptimized
@@ -200,7 +200,7 @@ export default function DetailPage() {
                     )}
                     {avatarSelected.Image.AvatarCutinImgPath ? (
                         <Image
-                            src={`${process.env.CDN_URL}/${avatarSelected.Image.AvatarCutinImgPath}`}
+                            src={getHsrImageUrl(avatarSelected.Image.AvatarCutinImgPath)}
                             alt={getNameChar(locale, transI18n, avatarSelected)}
                             fill
                             unoptimized
@@ -210,7 +210,7 @@ export default function DetailPage() {
                         />
                     ) : (
                         <Image
-                            src={`${process.env.CDN_URL}/${avatarSelected.Image.AvatarGachaResultImgPath || avatarSelected.Image.AvatarIconPath}`}
+                            src={getHsrImageUrl(avatarSelected.Image.AvatarGachaResultImgPath || avatarSelected.Image.AvatarIconPath)}
                             alt={getNameChar(locale, transI18n, avatarSelected)}
                             fill
                             unoptimized
@@ -453,7 +453,7 @@ export default function DetailPage() {
                         >
                             {lightconeDetail?.Image?.ImagePath && (
                                 <Image
-                                    src={`${process.env.CDN_URL}/${lightconeDetail.Image.ImagePath}`}
+                                    src={getHsrImageUrl(lightconeDetail.Image.ImagePath)}
                                     alt=""
                                     fill
                                     unoptimized
@@ -552,7 +552,7 @@ export default function DetailPage() {
                             <div className="flex min-w-0 items-center gap-3">
                                 <span className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl border border-black/20 bg-white/60">
                                     <Image
-                                        src={`${process.env.CDN_URL}/${avatarSelected.Image.AvatarIconPath}`}
+                                        src={getHsrImageUrl(avatarSelected.Image.AvatarIconPath)}
                                         alt=""
                                         fill
                                         unoptimized

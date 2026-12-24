@@ -1,0 +1,389 @@
+{
+  "id": 4014015,
+  "name": "야만신, 미치광이 왕, 분쟁의 화신(완벽)",
+  "desc": "코드가 영향을 받은 완벽한 홀로그램. 원본 레퍼런스는 「분쟁」의 티탄. 광기 속에서 끊임없이 이어지는 전쟁은 앰포리어스 전역에 떨쳐버릴 수 없는 공포를 안겨준다.\\n한때 영광의 명성을 지녔고 모든 국가와 신들로부터 경외를 받았으나, 그를 경외하던 도시 국가는 짓밟혔고 그를 찬송하는 시들은 불에 타 사라졌다. 이제는 악명만이 빛이 사라진 종말의 시대에 메아리치며, 세상의 왕좌가 짊어진 광휘를 더럽힌다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1860,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4014010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4014015,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401401501,
+          "skill_name": "창공의 번개 창",
+          "skill_desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401502,
+          "skill_name": "대지를 찢는 척수",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401503,
+          "skill_name": "저승의 강을 가르는 격류",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401504,
+          "skill_name": "생자를 끌어들이는 사수",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401505,
+          "skill_name": "끝없이 펼쳐지는 전쟁의 불길",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401506,
+          "skill_name": "높은 무덤의 불꽃",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401507,
+          "skill_name": "장막을 꿰뚫는 창끝",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401508,
+          "skill_name": "낮과 밤의 파멸",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401509,
+          "skill_name": "불멸의 재앙",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 <u>[영광]</u>을 부여하며, 동시에 자신은 [티탄 성체]를 획득한다. [티탄 성체] 스택이 소진되면 행동 게이지가 감소하며, 자신에게 대량의 허수 속성 피해를 가하고 모든 아군의 에너지를 회복한다. [티탄 성체] 보유 시 다음번 공격으로 가하는 피해가 대폭 증가하며, 높은 확률로 공격한 모든 목표를 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {
+            "240140101": {
+              "name": "영광",
+              "desc": "[영광] 스택마다 피해와 에너지 회복효율이 증가하며, 전투 스킬 또는 필살기 사용 시 [영광]이 1스택 증가한다. 공격 시 대응하는 [영광] 스택 수의 [티탄 성체]를 해제한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401510,
+          "skill_name": "만방 평정, 천군 소탕",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가하고, 목표가 피해를 <u>균등 분담</u>한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401511,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401401512,
+          "skill_name": "명예 없이 돌아오느니, 싸우다 죽겠노라",
+          "skill_desc": "[불멸의 재앙] 발동 시 모든 아군에게 <u>[영광]</u>을 부여한다. <u>[영광]</u> 스택마다 목표가 가하는 피해와 에너지 회복효율이 증가하며, 전투 스킬 또는 필살기 발동 시 <u>[영광]</u>이 중첩된다. [야만신, 미치광이 왕, 분쟁의 화신]이 다음 행동을 한 후 모든 아군의 <u>[영광]</u> 상태가 해제된다. <u>[영광]</u>이 최대 스택일 시 제어류 디버프 상태에 면역된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240140101": {
+              "name": "영광",
+              "desc": "[영광] 스택마다 피해와 에너지 회복효율이 증가하며, 전투 스킬 또는 필살기 사용 시 [영광]이 1스택 증가한다. 공격 시 대응하는 [영광] 스택 수의 [티탄 성체]를 해제한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401513,
+          "skill_name": "타인의 눈치를 살피는 약자",
+          "skill_desc": "아군이 속박 상태에 빠질 때마다 자신이 가하는 피해가 소폭 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401401501,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401401501,
+          "skill_name": "창공의 번개 창",
+          "skill_desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401502,
+          "skill_name": "대지를 찢는 척수",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401503,
+          "skill_name": "저승의 강을 가르는 격류",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401504,
+          "skill_name": "생자를 끌어들이는 사수",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401505,
+          "skill_name": "끝없이 펼쳐지는 전쟁의 불길",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401506,
+          "skill_name": "높은 무덤의 불꽃",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401507,
+          "skill_name": "장막을 꿰뚫는 창끝",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401508,
+          "skill_name": "낮과 밤의 파멸",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401509,
+          "skill_name": "불멸의 재앙",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 <u>[영광]</u>을 부여하며, 동시에 자신은 [티탄 성체]를 획득한다. [티탄 성체] 스택이 소진되면 행동 게이지가 감소하며, 자신에게 대량의 허수 속성 피해를 가하고 모든 아군의 에너지를 회복한다. [티탄 성체] 보유 시 다음번 공격으로 가하는 피해가 대폭 증가하며, 높은 확률로 공격한 모든 목표를 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {
+            "240140101": {
+              "name": "영광",
+              "desc": "[영광] 스택마다 피해와 에너지 회복효율이 증가하며, 전투 스킬 또는 필살기 사용 시 [영광]이 1스택 증가한다. 공격 시 대응하는 [영광] 스택 수의 [티탄 성체]를 해제한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401510,
+          "skill_name": "만방 평정, 천군 소탕",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가하고, 목표가 피해를 <u>균등 분담</u>한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401511,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401401512,
+          "skill_name": "명예 없이 돌아오느니, 싸우다 죽겠노라",
+          "skill_desc": "[불멸의 재앙] 발동 시 모든 아군에게 <u>[영광]</u>을 부여한다. <u>[영광]</u> 스택마다 목표가 가하는 피해와 에너지 회복효율이 증가하며, 전투 스킬 또는 필살기 발동 시 <u>[영광]</u>이 중첩된다. [야만신, 미치광이 왕, 분쟁의 화신]이 다음 행동을 한 후 모든 아군의 <u>[영광]</u> 상태가 해제된다. <u>[영광]</u>이 최대 스택일 시 제어류 디버프 상태에 면역된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240140101": {
+              "name": "영광",
+              "desc": "[영광] 스택마다 피해와 에너지 회복효율이 증가하며, 전투 스킬 또는 필살기 사용 시 [영광]이 1스택 증가한다. 공격 시 대응하는 [영광] 스택 수의 [티탄 성체]를 해제한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401513,
+          "skill_name": "타인의 눈치를 살피는 약자",
+          "skill_desc": "아군이 속박 상태에 빠질 때마다 자신이 가하는 피해가 소폭 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4014015,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014015,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014015,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014015,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014015,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014015,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014015,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

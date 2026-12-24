@@ -1,0 +1,781 @@
+{
+  "id": 5013010,
+  "name": "Rocking Rebel",
+  "desc": "A die-hard rock music fan. In pursuit of his musical dreams, he ventured down a dark path. But at the end of the day, he's still just a fan.\\nHates \"bassist jokes\" with a passion.\\nSome third-rate media outlets speculated that \"the bass is his true form\" based on his design, but that's pure rumor... the bass is actually being coerced.",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 0.25,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5013010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 132,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5013010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "Sweep the Left!",
+          "skill_desc": "Starting from the leftmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "Sweep the Right!",
+          "skill_desc": "Starting from the rightmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "Performance Rehearsal",
+          "skill_desc": "Enters Charging state. On its next action, uses \"Time to Rock!\" When Aha Instant triggers, immediately dispels the Charging state, grants the target team <u>Punchline</u>, and increases DMG taken by this unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "Time to Rock!",
+          "skill_desc": "Deals massive Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "Get Hyped!",
+          "skill_desc": "If this unit is not in \"Frenzied Rendition\" state, increases SPD of friendly units other than this unit. If this unit is in the \"Frenzied Rendition\" state, deals Imaginary DMG to friendly units other than this unit, with a chance to inflict the \"<u>Revelry</u>\" state to them, and grants the target team <u>Punchline</u>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "501301001": {
+              "name": "Revelry",
+              "desc": "Cannot take action. At the start of the turn, if the inflictor is not in a Charging state, they will initiate a Sweep attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "Music Madness",
+          "skill_desc": "When Aha Instant is activated, this unit gains the \"Frenzied Rendition\" state, making the effects of \"Get Hyped!\" more Elated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.555556,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "Sweep the Left!",
+          "skill_desc": "Starting from the leftmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "Sweep the Right!",
+          "skill_desc": "Starting from the rightmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "Performance Rehearsal",
+          "skill_desc": "Enters Charging state. On its next action, uses \"Time to Rock!\" When Aha Instant triggers, immediately dispels the Charging state, grants the target team <u>Punchline</u>, and increases DMG taken by this unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "Time to Rock!",
+          "skill_desc": "Deals massive Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "Get Hyped!",
+          "skill_desc": "If this unit is not in \"Frenzied Rendition\" state, increases SPD of friendly units other than this unit. If this unit is in the \"Frenzied Rendition\" state, deals Imaginary DMG to friendly units other than this unit, with a chance to inflict the \"<u>Revelry</u>\" state to them, and grants the target team <u>Punchline</u>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "501301001": {
+              "name": "Revelry",
+              "desc": "Cannot take action. At the start of the turn, if the inflictor is not in a Charging state, they will initiate a Sweep attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "Music Madness",
+          "skill_desc": "When Aha Instant is activated, this unit gains the \"Frenzied Rendition\" state, making the effects of \"Get Hyped!\" more Elated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 4.583333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "Sweep the Left!",
+          "skill_desc": "Starting from the leftmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "Sweep the Right!",
+          "skill_desc": "Starting from the rightmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "Performance Rehearsal",
+          "skill_desc": "Enters Charging state. On its next action, uses \"Time to Rock!\" When Aha Instant triggers, immediately dispels the Charging state, grants the target team <u>Punchline</u>, and increases DMG taken by this unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "Time to Rock!",
+          "skill_desc": "Deals massive Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "Get Hyped!",
+          "skill_desc": "If this unit is not in \"Frenzied Rendition\" state, increases SPD of friendly units other than this unit. If this unit is in the \"Frenzied Rendition\" state, deals Imaginary DMG to friendly units other than this unit, with a chance to inflict the \"<u>Revelry</u>\" state to them, and grants the target team <u>Punchline</u>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "501301001": {
+              "name": "Revelry",
+              "desc": "Cannot take action. At the start of the turn, if the inflictor is not in a Charging state, they will initiate a Sweep attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "Music Madness",
+          "skill_desc": "When Aha Instant is activated, this unit gains the \"Frenzied Rendition\" state, making the effects of \"Get Hyped!\" more Elated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301003,
+      "attack_modify_ratio": 0.666667,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "Sweep the Left!",
+          "skill_desc": "Starting from the leftmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "Sweep the Right!",
+          "skill_desc": "Starting from the rightmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "Performance Rehearsal",
+          "skill_desc": "Enters Charging state. On its next action, uses \"Time to Rock!\" When Aha Instant triggers, immediately dispels the Charging state, grants the target team <u>Punchline</u>, and increases DMG taken by this unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "Time to Rock!",
+          "skill_desc": "Deals massive Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "Get Hyped!",
+          "skill_desc": "If this unit is not in \"Frenzied Rendition\" state, increases SPD of friendly units other than this unit. If this unit is in the \"Frenzied Rendition\" state, deals Imaginary DMG to friendly units other than this unit, with a chance to inflict the \"<u>Revelry</u>\" state to them, and grants the target team <u>Punchline</u>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "501301001": {
+              "name": "Revelry",
+              "desc": "Cannot take action. At the start of the turn, if the inflictor is not in a Charging state, they will initiate a Sweep attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "Music Madness",
+          "skill_desc": "When Aha Instant is activated, this unit gains the \"Frenzied Rendition\" state, making the effects of \"Get Hyped!\" more Elated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301004,
+      "attack_modify_ratio": 2.222716,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.238972,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "Sweep the Left!",
+          "skill_desc": "Starting from the leftmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "Sweep the Right!",
+          "skill_desc": "Starting from the rightmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "Performance Rehearsal",
+          "skill_desc": "Enters Charging state. On its next action, uses \"Time to Rock!\" When Aha Instant triggers, immediately dispels the Charging state, grants the target team <u>Punchline</u>, and increases DMG taken by this unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "Time to Rock!",
+          "skill_desc": "Deals massive Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "Get Hyped!",
+          "skill_desc": "If this unit is not in \"Frenzied Rendition\" state, increases SPD of friendly units other than this unit. If this unit is in the \"Frenzied Rendition\" state, deals Imaginary DMG to friendly units other than this unit, with a chance to inflict the \"<u>Revelry</u>\" state to them, and grants the target team <u>Punchline</u>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "501301001": {
+              "name": "Revelry",
+              "desc": "Cannot take action. At the start of the turn, if the inflictor is not in a Charging state, they will initiate a Sweep attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "Music Madness",
+          "skill_desc": "When Aha Instant is activated, this unit gains the \"Frenzied Rendition\" state, making the effects of \"Get Hyped!\" more Elated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 3.75,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 5,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "Sweep the Left!",
+          "skill_desc": "Starting from the leftmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "Sweep the Right!",
+          "skill_desc": "Starting from the rightmost target, uses a sweeping attack on 3 consecutive targets, dealing minor Imaginary DMG.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "Performance Rehearsal",
+          "skill_desc": "Enters Charging state. On its next action, uses \"Time to Rock!\" When Aha Instant triggers, immediately dispels the Charging state, grants the target team <u>Punchline</u>, and increases DMG taken by this unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "Time to Rock!",
+          "skill_desc": "Deals massive Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "Get Hyped!",
+          "skill_desc": "If this unit is not in \"Frenzied Rendition\" state, increases SPD of friendly units other than this unit. If this unit is in the \"Frenzied Rendition\" state, deals Imaginary DMG to friendly units other than this unit, with a chance to inflict the \"<u>Revelry</u>\" state to them, and grants the target team <u>Punchline</u>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "501301001": {
+              "name": "Revelry",
+              "desc": "Cannot take action. At the start of the turn, if the inflictor is not in a Charging state, they will initiate a Sweep attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "Music Madness",
+          "skill_desc": "When Aha Instant is activated, this unit gains the \"Frenzied Rendition\" state, making the effects of \"Get Hyped!\" more Elated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5013010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

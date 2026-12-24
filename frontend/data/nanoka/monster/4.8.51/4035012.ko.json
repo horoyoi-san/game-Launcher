@@ -1,0 +1,165 @@
+{
+  "id": 4035012,
+  "name": "반조물주, 넘치는 증오",
+  "desc": "오래된 「셉터」의 코어이자, 앰포리어스의 형상화된 「증오」. 수억 개의 영혼의 고난이 전부 기록되어 있고, 수많은 어린 양의 피가 모여 칠흑 같은 어둠을 이뤘다. 무한한 어둠이 부서진 육체로부터 흘러나와 머리 없는 거인을 나아가게 한다.\\n이 육체는 끊임없이 흐르는 「증오」로 만들어졌고, 그 깊은 곳에는 혼돈의 화염에 휩싸인 마음이 있는 듯하다",
+  "monster_camp_id": 14,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6975,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4035010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 240,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4035012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403501201,
+          "skill_name": "피와 상처를 쏟아내며",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501202,
+          "skill_name": "고통과 죽음을 엮어",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501205,
+          "skill_name": "신의 왕관은 부서질 테니",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501206,
+          "skill_name": "영혼의 감옥은 반드시 소각되리",
+          "skill_desc": "고정된 목표에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 403501207,
+          "skill_name": "저항하고, 파멸하라",
+          "skill_desc": "[저항하고, 파멸하라] 상태에 진입한다. 동시에 [미소스]와 [로고스]의 모든 HP를 회복하고, 다음 행동 전까지 공격받지 않으며, 다음 행동 시 모든 아군에게 [신국을 불태우고, 세계를 버려라]를 발동한다. 모든 [미소스]와 [로고스]를 [깊은 상처] 상태에 빠트리면 [저항하고, 파멸하라] 상태가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501208,
+          "skill_name": "신국을 불태우고, 세계를 버려라",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가하고, [로고스]가 [깊은 상처] 상태에 빠지지 않았다면 모든 아군의 에너지를 감소시킨다",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 403501210,
+          "skill_name": "삼천만 번의 윤회, 죄업의 순환",
+          "skill_desc": "[미소스]와 [로고스]가 피해를 받을 시 [반조물주]도 피해를 받는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501213,
+          "skill_name": "반발",
+          "skill_desc": "[저항하고, 파멸하라] 발동 후, 자신은 [반발]을 획득하고, 강인성이 감소하지 않으며, 자신이 받는 모든 피해가 대폭 감소한다. [미소스]와 [로고스]는 [비존재]를 획득하고, 기억 정령 외의 대상에게 받는 피해가 대폭 감소하며, 기억 정령에게 받는 피해가 소폭 감소하고, 기억 정령이 가하는 피해가 [비존재]에 대한 파괴 효율이 대폭 증가한다. [미소스]와 [로고스]의 [비존재]가 해제될 시, 자신의 [반발]이 해제되며 대량의 피해를 받고, 받는 피해가 증가한다. [저항하고, 파멸하라]를 발동하기 전에 HP가 일정 수치까지 감소하면 즉시 [저항하고, 파멸하라]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501212,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4035012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

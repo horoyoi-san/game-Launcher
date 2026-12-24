@@ -1,0 +1,1221 @@
+{
+  "id": 3024024,
+  "name": "재가 가시지 않은 야광충",
+  "desc": "「스텔라론 헌터」 멤버로, 무거운 장갑을 장착한 신비한 전사다. 그의 철갑은 화염을 내뿜어 전장을 불태우고 열화와 같은 공격을 퍼부을 수 있다",
+  "monster_camp_id": 5,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 27435,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 1200,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024024,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "악변한 날개",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "포악한 외지",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "침범, 파쇄, 포식",
+          "skill_desc": "지정된 단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "집결, 탈피, 장갑화",
+          "skill_desc": "[<u>군갑의 장벽</u>] 상태에 진입하며, 자신의 강인성이 감소하지 않는다. 모든 적이 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가하며, 강인성 최대치가 증가하고 모든 강인성을 회복한다. 적이 격파되면 자신의 [<u>군갑의 장벽</u>]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "역격파 피해",
+              "desc": "격파 특수효과, 이번 공격의 강인성 감소 수치, 캐릭터 레벨이 높을수록 가하는 역격파 피해가 증가한다.\\n역격파 피해는 치명타를 발동할 수 있으며, 피해 증가류 효과의 영향을 받지 않는다.\\n역격파 피해 역시 격파 피해와 시간 역행 피해에 속한다",
+              "param": []
+            },
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "밀려오는 격랑, 죽음을 시현하는 곤충 재앙",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "원시적 갈망",
+          "skill_desc": "자신이 소환한 [미성숙 칩충]의 속도를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "회전하는 갑각",
+          "skill_desc": "[사멸과 방황 속에 여름에 닿지 못한 자] 또는 [미성숙 칩충]은 피격 후 손실한 HP의 일부를 [침식]으로 전환한다. [밀려오는 격랑, 죽음을 시현하는 곤충 재앙] 발동 시 [침식]만큼 HP를 회복한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "공명하는 날개, 하나로 모이는 생명",
+          "skill_desc": "전투 시작 시 [미성숙 칩충]을 4마리 소환한다. [미성숙 칩충]은 [사멸과 방황 속에 여름에 닿지 못한 자]와 HP를 공유한다. 아군이 [미성숙 칩충]을 공격할 시 공격의 강인성 감소 수치가 [사멸과 방황 속에 여름에 닿지 못한 자]에게 전달되며, [미성숙 칩충]이 격파되거나 역격파될 시 [사멸과 방황 속에 여름에 닿지 못한 자]에게 대량의 강인성 피해를 가한다. [<u>군갑의 장벽</u>]에 진입한 후 자신이 공격을 발동할 때마다 [미성숙 칩충]의 수에 따라 추가로 소량의 화염 속성 피해를 가한다. [미성숙 칩충]이 공격을 발동할 때마다 자신은 [사멸 본능]을 1스택 획득한다. [사멸 본능]이 일정 스택 수까지 중첩될 시 자신은 즉시 행동해 [밀려오는 격랑, 죽음을 시현하는 곤충 재앙]을 발동하고, 모든 [사멸 본능] 스택 수를 제거한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "곤충 재앙의 잔불",
+          "skill_desc": "전투 진입 시 [불완전 칩충]을 4마리 소환하고, 행동 서열에 [덮쳐오는 곤충 파도]를 추가하며, [덮쳐오는 곤충 파도]가 행동할 때마다 [불완전 칩충]을 소환한다. 자신이 약점 격파 상태에서 회복될 시 [덮쳐오는 곤충 파도]가 즉시 행동하게 한다. [불완전 칩충]이 처치될 때마다 자신은 [곤충 재앙의 잔불]을 1스택 획득한다. [곤충 재앙의 잔불]이 상한까지 중첩되면 해제되며, 자신이 즉시 행동하고 [2차 연소]를 발동한다. [불완전 칩충]이 격파, 역격파 또는 처치될 시 자신에게 대량의 강인성 피해를 가한다. 자신이 [2차 연소]에 진입하기 전에는 약점이 격파되지 않는다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-굉염 추진",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-천공의 불길",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-초토화 작전",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-2차 연소",
+          "skill_desc": "자신의 HP를 소모하여 [2차 연소] 상태에 진입하고 [약점 무효] 효과를 해제한다. [2차 연소]에 진입하면 대폭 강화되나 모든 공격은 자신의 HP를 소모한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-초신성 과부하",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 아군을 연소 상태에 빠뜨린다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-불꽃 코어",
+          "skill_desc": "[2차 연소] 진입 후 필드를 불태우고 아군의 전투 스킬 포인트를 연소한다. 아군이 연소하는 전투 스킬 포인트를 소모하면 HP를 소모하고 기존 피해의 일정 비율만큼 고정 수치의 화염 속성 피해를 추가로 가하며, 자신 이외의 치유를 받을 시 HP 회복량이 대폭 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-불꽃 엔진",
+          "skill_desc": "약점 격파 시 [2차 연소]를 해제한다. [2차 연소] 해제 시 아군 전투 스킬 포인트를 모두 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "소각, 확산, 잠식",
+          "skill_desc": "[<u>군갑의 장벽</u>]에 진입한 후 필드를 불태운다. [<u>군갑의 장벽</u>] 해제 시 [침식]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302402401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "악변한 날개",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "포악한 외지",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "침범, 파쇄, 포식",
+          "skill_desc": "지정된 단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "집결, 탈피, 장갑화",
+          "skill_desc": "[<u>군갑의 장벽</u>] 상태에 진입하며, 자신의 강인성이 감소하지 않는다. 모든 적이 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가하며, 강인성 최대치가 증가하고 모든 강인성을 회복한다. 적이 격파되면 자신의 [<u>군갑의 장벽</u>]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "역격파 피해",
+              "desc": "격파 특수효과, 이번 공격의 강인성 감소 수치, 캐릭터 레벨이 높을수록 가하는 역격파 피해가 증가한다.\\n역격파 피해는 치명타를 발동할 수 있으며, 피해 증가류 효과의 영향을 받지 않는다.\\n역격파 피해 역시 격파 피해와 시간 역행 피해에 속한다",
+              "param": []
+            },
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "밀려오는 격랑, 죽음을 시현하는 곤충 재앙",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "원시적 갈망",
+          "skill_desc": "자신이 소환한 [미성숙 칩충]의 속도를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "회전하는 갑각",
+          "skill_desc": "[사멸과 방황 속에 여름에 닿지 못한 자] 또는 [미성숙 칩충]은 피격 후 손실한 HP의 일부를 [침식]으로 전환한다. [밀려오는 격랑, 죽음을 시현하는 곤충 재앙] 발동 시 [침식]만큼 HP를 회복한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "공명하는 날개, 하나로 모이는 생명",
+          "skill_desc": "전투 시작 시 [미성숙 칩충]을 4마리 소환한다. [미성숙 칩충]은 [사멸과 방황 속에 여름에 닿지 못한 자]와 HP를 공유한다. 아군이 [미성숙 칩충]을 공격할 시 공격의 강인성 감소 수치가 [사멸과 방황 속에 여름에 닿지 못한 자]에게 전달되며, [미성숙 칩충]이 격파되거나 역격파될 시 [사멸과 방황 속에 여름에 닿지 못한 자]에게 대량의 강인성 피해를 가한다. [<u>군갑의 장벽</u>]에 진입한 후 자신이 공격을 발동할 때마다 [미성숙 칩충]의 수에 따라 추가로 소량의 화염 속성 피해를 가한다. [미성숙 칩충]이 공격을 발동할 때마다 자신은 [사멸 본능]을 1스택 획득한다. [사멸 본능]이 일정 스택 수까지 중첩될 시 자신은 즉시 행동해 [밀려오는 격랑, 죽음을 시현하는 곤충 재앙]을 발동하고, 모든 [사멸 본능] 스택 수를 제거한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "곤충 재앙의 잔불",
+          "skill_desc": "전투 진입 시 [불완전 칩충]을 4마리 소환하고, 행동 서열에 [덮쳐오는 곤충 파도]를 추가하며, [덮쳐오는 곤충 파도]가 행동할 때마다 [불완전 칩충]을 소환한다. 자신이 약점 격파 상태에서 회복될 시 [덮쳐오는 곤충 파도]가 즉시 행동하게 한다. [불완전 칩충]이 처치될 때마다 자신은 [곤충 재앙의 잔불]을 1스택 획득한다. [곤충 재앙의 잔불]이 상한까지 중첩되면 해제되며, 자신이 즉시 행동하고 [2차 연소]를 발동한다. [불완전 칩충]이 격파, 역격파 또는 처치될 시 자신에게 대량의 강인성 피해를 가한다. 자신이 [2차 연소]에 진입하기 전에는 약점이 격파되지 않는다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-굉염 추진",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-천공의 불길",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-초토화 작전",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-2차 연소",
+          "skill_desc": "자신의 HP를 소모하여 [2차 연소] 상태에 진입하고 [약점 무효] 효과를 해제한다. [2차 연소]에 진입하면 대폭 강화되나 모든 공격은 자신의 HP를 소모한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-초신성 과부하",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 아군을 연소 상태에 빠뜨린다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-불꽃 코어",
+          "skill_desc": "[2차 연소] 진입 후 필드를 불태우고 아군의 전투 스킬 포인트를 연소한다. 아군이 연소하는 전투 스킬 포인트를 소모하면 HP를 소모하고 기존 피해의 일정 비율만큼 고정 수치의 화염 속성 피해를 추가로 가하며, 자신 이외의 치유를 받을 시 HP 회복량이 대폭 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-불꽃 엔진",
+          "skill_desc": "약점 격파 시 [2차 연소]를 해제한다. [2차 연소] 해제 시 아군 전투 스킬 포인트를 모두 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "소각, 확산, 잠식",
+          "skill_desc": "[<u>군갑의 장벽</u>]에 진입한 후 필드를 불태운다. [<u>군갑의 장벽</u>] 해제 시 [침식]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302402402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "악변한 날개",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "포악한 외지",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "침범, 파쇄, 포식",
+          "skill_desc": "지정된 단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "집결, 탈피, 장갑화",
+          "skill_desc": "[<u>군갑의 장벽</u>] 상태에 진입하며, 자신의 강인성이 감소하지 않는다. 모든 적이 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가하며, 강인성 최대치가 증가하고 모든 강인성을 회복한다. 적이 격파되면 자신의 [<u>군갑의 장벽</u>]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "역격파 피해",
+              "desc": "격파 특수효과, 이번 공격의 강인성 감소 수치, 캐릭터 레벨이 높을수록 가하는 역격파 피해가 증가한다.\\n역격파 피해는 치명타를 발동할 수 있으며, 피해 증가류 효과의 영향을 받지 않는다.\\n역격파 피해 역시 격파 피해와 시간 역행 피해에 속한다",
+              "param": []
+            },
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "밀려오는 격랑, 죽음을 시현하는 곤충 재앙",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "원시적 갈망",
+          "skill_desc": "자신이 소환한 [미성숙 칩충]의 속도를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "회전하는 갑각",
+          "skill_desc": "[사멸과 방황 속에 여름에 닿지 못한 자] 또는 [미성숙 칩충]은 피격 후 손실한 HP의 일부를 [침식]으로 전환한다. [밀려오는 격랑, 죽음을 시현하는 곤충 재앙] 발동 시 [침식]만큼 HP를 회복한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "공명하는 날개, 하나로 모이는 생명",
+          "skill_desc": "전투 시작 시 [미성숙 칩충]을 4마리 소환한다. [미성숙 칩충]은 [사멸과 방황 속에 여름에 닿지 못한 자]와 HP를 공유한다. 아군이 [미성숙 칩충]을 공격할 시 공격의 강인성 감소 수치가 [사멸과 방황 속에 여름에 닿지 못한 자]에게 전달되며, [미성숙 칩충]이 격파되거나 역격파될 시 [사멸과 방황 속에 여름에 닿지 못한 자]에게 대량의 강인성 피해를 가한다. [<u>군갑의 장벽</u>]에 진입한 후 자신이 공격을 발동할 때마다 [미성숙 칩충]의 수에 따라 추가로 소량의 화염 속성 피해를 가한다. [미성숙 칩충]이 공격을 발동할 때마다 자신은 [사멸 본능]을 1스택 획득한다. [사멸 본능]이 일정 스택 수까지 중첩될 시 자신은 즉시 행동해 [밀려오는 격랑, 죽음을 시현하는 곤충 재앙]을 발동하고, 모든 [사멸 본능] 스택 수를 제거한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "곤충 재앙의 잔불",
+          "skill_desc": "전투 진입 시 [불완전 칩충]을 4마리 소환하고, 행동 서열에 [덮쳐오는 곤충 파도]를 추가하며, [덮쳐오는 곤충 파도]가 행동할 때마다 [불완전 칩충]을 소환한다. 자신이 약점 격파 상태에서 회복될 시 [덮쳐오는 곤충 파도]가 즉시 행동하게 한다. [불완전 칩충]이 처치될 때마다 자신은 [곤충 재앙의 잔불]을 1스택 획득한다. [곤충 재앙의 잔불]이 상한까지 중첩되면 해제되며, 자신이 즉시 행동하고 [2차 연소]를 발동한다. [불완전 칩충]이 격파, 역격파 또는 처치될 시 자신에게 대량의 강인성 피해를 가한다. 자신이 [2차 연소]에 진입하기 전에는 약점이 격파되지 않는다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-굉염 추진",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-천공의 불길",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-초토화 작전",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-2차 연소",
+          "skill_desc": "자신의 HP를 소모하여 [2차 연소] 상태에 진입하고 [약점 무효] 효과를 해제한다. [2차 연소]에 진입하면 대폭 강화되나 모든 공격은 자신의 HP를 소모한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-초신성 과부하",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 아군을 연소 상태에 빠뜨린다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-불꽃 코어",
+          "skill_desc": "[2차 연소] 진입 후 필드를 불태우고 아군의 전투 스킬 포인트를 연소한다. 아군이 연소하는 전투 스킬 포인트를 소모하면 HP를 소모하고 기존 피해의 일정 비율만큼 고정 수치의 화염 속성 피해를 추가로 가하며, 자신 이외의 치유를 받을 시 HP 회복량이 대폭 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-불꽃 엔진",
+          "skill_desc": "약점 격파 시 [2차 연소]를 해제한다. [2차 연소] 해제 시 아군 전투 스킬 포인트를 모두 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "소각, 확산, 잠식",
+          "skill_desc": "[<u>군갑의 장벽</u>]에 진입한 후 필드를 불태운다. [<u>군갑의 장벽</u>] 해제 시 [침식]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302402403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "악변한 날개",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "포악한 외지",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "침범, 파쇄, 포식",
+          "skill_desc": "지정된 단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "집결, 탈피, 장갑화",
+          "skill_desc": "[<u>군갑의 장벽</u>] 상태에 진입하며, 자신의 강인성이 감소하지 않는다. 모든 적이 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가하며, 강인성 최대치가 증가하고 모든 강인성을 회복한다. 적이 격파되면 자신의 [<u>군갑의 장벽</u>]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "역격파 피해",
+              "desc": "격파 특수효과, 이번 공격의 강인성 감소 수치, 캐릭터 레벨이 높을수록 가하는 역격파 피해가 증가한다.\\n역격파 피해는 치명타를 발동할 수 있으며, 피해 증가류 효과의 영향을 받지 않는다.\\n역격파 피해 역시 격파 피해와 시간 역행 피해에 속한다",
+              "param": []
+            },
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "밀려오는 격랑, 죽음을 시현하는 곤충 재앙",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "원시적 갈망",
+          "skill_desc": "자신이 소환한 [미성숙 칩충]의 속도를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "회전하는 갑각",
+          "skill_desc": "[사멸과 방황 속에 여름에 닿지 못한 자] 또는 [미성숙 칩충]은 피격 후 손실한 HP의 일부를 [침식]으로 전환한다. [밀려오는 격랑, 죽음을 시현하는 곤충 재앙] 발동 시 [침식]만큼 HP를 회복한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "공명하는 날개, 하나로 모이는 생명",
+          "skill_desc": "전투 시작 시 [미성숙 칩충]을 4마리 소환한다. [미성숙 칩충]은 [사멸과 방황 속에 여름에 닿지 못한 자]와 HP를 공유한다. 아군이 [미성숙 칩충]을 공격할 시 공격의 강인성 감소 수치가 [사멸과 방황 속에 여름에 닿지 못한 자]에게 전달되며, [미성숙 칩충]이 격파되거나 역격파될 시 [사멸과 방황 속에 여름에 닿지 못한 자]에게 대량의 강인성 피해를 가한다. [<u>군갑의 장벽</u>]에 진입한 후 자신이 공격을 발동할 때마다 [미성숙 칩충]의 수에 따라 추가로 소량의 화염 속성 피해를 가한다. [미성숙 칩충]이 공격을 발동할 때마다 자신은 [사멸 본능]을 1스택 획득한다. [사멸 본능]이 일정 스택 수까지 중첩될 시 자신은 즉시 행동해 [밀려오는 격랑, 죽음을 시현하는 곤충 재앙]을 발동하고, 모든 [사멸 본능] 스택 수를 제거한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "곤충 재앙의 잔불",
+          "skill_desc": "전투 진입 시 [불완전 칩충]을 4마리 소환하고, 행동 서열에 [덮쳐오는 곤충 파도]를 추가하며, [덮쳐오는 곤충 파도]가 행동할 때마다 [불완전 칩충]을 소환한다. 자신이 약점 격파 상태에서 회복될 시 [덮쳐오는 곤충 파도]가 즉시 행동하게 한다. [불완전 칩충]이 처치될 때마다 자신은 [곤충 재앙의 잔불]을 1스택 획득한다. [곤충 재앙의 잔불]이 상한까지 중첩되면 해제되며, 자신이 즉시 행동하고 [2차 연소]를 발동한다. [불완전 칩충]이 격파, 역격파 또는 처치될 시 자신에게 대량의 강인성 피해를 가한다. 자신이 [2차 연소]에 진입하기 전에는 약점이 격파되지 않는다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-굉염 추진",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-천공의 불길",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-초토화 작전",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-2차 연소",
+          "skill_desc": "자신의 HP를 소모하여 [2차 연소] 상태에 진입하고 [약점 무효] 효과를 해제한다. [2차 연소]에 진입하면 대폭 강화되나 모든 공격은 자신의 HP를 소모한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-초신성 과부하",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 아군을 연소 상태에 빠뜨린다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-불꽃 코어",
+          "skill_desc": "[2차 연소] 진입 후 필드를 불태우고 아군의 전투 스킬 포인트를 연소한다. 아군이 연소하는 전투 스킬 포인트를 소모하면 HP를 소모하고 기존 피해의 일정 비율만큼 고정 수치의 화염 속성 피해를 추가로 가하며, 자신 이외의 치유를 받을 시 HP 회복량이 대폭 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-불꽃 엔진",
+          "skill_desc": "약점 격파 시 [2차 연소]를 해제한다. [2차 연소] 해제 시 아군 전투 스킬 포인트를 모두 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "소각, 확산, 잠식",
+          "skill_desc": "[<u>군갑의 장벽</u>]에 진입한 후 필드를 불태운다. [<u>군갑의 장벽</u>] 해제 시 [침식]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302402404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "악변한 날개",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "포악한 외지",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "침범, 파쇄, 포식",
+          "skill_desc": "지정된 단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "집결, 탈피, 장갑화",
+          "skill_desc": "[<u>군갑의 장벽</u>] 상태에 진입하며, 자신의 강인성이 감소하지 않는다. 모든 적이 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가하며, 강인성 최대치가 증가하고 모든 강인성을 회복한다. 적이 격파되면 자신의 [<u>군갑의 장벽</u>]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "역격파 피해",
+              "desc": "격파 특수효과, 이번 공격의 강인성 감소 수치, 캐릭터 레벨이 높을수록 가하는 역격파 피해가 증가한다.\\n역격파 피해는 치명타를 발동할 수 있으며, 피해 증가류 효과의 영향을 받지 않는다.\\n역격파 피해 역시 격파 피해와 시간 역행 피해에 속한다",
+              "param": []
+            },
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "밀려오는 격랑, 죽음을 시현하는 곤충 재앙",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "원시적 갈망",
+          "skill_desc": "자신이 소환한 [미성숙 칩충]의 속도를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "회전하는 갑각",
+          "skill_desc": "[사멸과 방황 속에 여름에 닿지 못한 자] 또는 [미성숙 칩충]은 피격 후 손실한 HP의 일부를 [침식]으로 전환한다. [밀려오는 격랑, 죽음을 시현하는 곤충 재앙] 발동 시 [침식]만큼 HP를 회복한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "공명하는 날개, 하나로 모이는 생명",
+          "skill_desc": "전투 시작 시 [미성숙 칩충]을 4마리 소환한다. [미성숙 칩충]은 [사멸과 방황 속에 여름에 닿지 못한 자]와 HP를 공유한다. 아군이 [미성숙 칩충]을 공격할 시 공격의 강인성 감소 수치가 [사멸과 방황 속에 여름에 닿지 못한 자]에게 전달되며, [미성숙 칩충]이 격파되거나 역격파될 시 [사멸과 방황 속에 여름에 닿지 못한 자]에게 대량의 강인성 피해를 가한다. [<u>군갑의 장벽</u>]에 진입한 후 자신이 공격을 발동할 때마다 [미성숙 칩충]의 수에 따라 추가로 소량의 화염 속성 피해를 가한다. [미성숙 칩충]이 공격을 발동할 때마다 자신은 [사멸 본능]을 1스택 획득한다. [사멸 본능]이 일정 스택 수까지 중첩될 시 자신은 즉시 행동해 [밀려오는 격랑, 죽음을 시현하는 곤충 재앙]을 발동하고, 모든 [사멸 본능] 스택 수를 제거한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "곤충 재앙의 잔불",
+          "skill_desc": "전투 진입 시 [불완전 칩충]을 4마리 소환하고, 행동 서열에 [덮쳐오는 곤충 파도]를 추가하며, [덮쳐오는 곤충 파도]가 행동할 때마다 [불완전 칩충]을 소환한다. 자신이 약점 격파 상태에서 회복될 시 [덮쳐오는 곤충 파도]가 즉시 행동하게 한다. [불완전 칩충]이 처치될 때마다 자신은 [곤충 재앙의 잔불]을 1스택 획득한다. [곤충 재앙의 잔불]이 상한까지 중첩되면 해제되며, 자신이 즉시 행동하고 [2차 연소]를 발동한다. [불완전 칩충]이 격파, 역격파 또는 처치될 시 자신에게 대량의 강인성 피해를 가한다. 자신이 [2차 연소]에 진입하기 전에는 약점이 격파되지 않는다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-굉염 추진",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-천공의 불길",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-초토화 작전",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-2차 연소",
+          "skill_desc": "자신의 HP를 소모하여 [2차 연소] 상태에 진입하고 [약점 무효] 효과를 해제한다. [2차 연소]에 진입하면 대폭 강화되나 모든 공격은 자신의 HP를 소모한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-초신성 과부하",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 아군을 연소 상태에 빠뜨린다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-불꽃 코어",
+          "skill_desc": "[2차 연소] 진입 후 필드를 불태우고 아군의 전투 스킬 포인트를 연소한다. 아군이 연소하는 전투 스킬 포인트를 소모하면 HP를 소모하고 기존 피해의 일정 비율만큼 고정 수치의 화염 속성 피해를 추가로 가하며, 자신 이외의 치유를 받을 시 HP 회복량이 대폭 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-불꽃 엔진",
+          "skill_desc": "약점 격파 시 [2차 연소]를 해제한다. [2차 연소] 해제 시 아군 전투 스킬 포인트를 모두 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "소각, 확산, 잠식",
+          "skill_desc": "[<u>군갑의 장벽</u>]에 진입한 후 필드를 불태운다. [<u>군갑의 장벽</u>] 해제 시 [침식]을 해제한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "군갑의 장벽",
+              "desc": "해당 상태에서 [사멸과 방황 속에 여름에 닿지 못한 자]의 강인성은 감소하지 않으며, 받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 피해</u></color>의 강인성 감소 수치가 대폭 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024024,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

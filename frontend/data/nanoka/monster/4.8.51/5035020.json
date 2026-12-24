@@ -1,0 +1,187 @@
+{
+  "id": 5035020,
+  "name": "\"Embryo of Philosophy\" Madness",
+  "desc": "A new sprout / blooms in the rotting mud of the past / The universe! The universe shattered into a kaleidoscope! / Its sharp shards fall into \"my\" eyes / Is every piece called \"madness\"?",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 93000,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5035020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 200,
+  "stance_base": 1200,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5035020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503502001,
+          "skill_name": "Sneering of Fallen Arcadia",
+          "skill_desc": "Gains <u>Madness</u>, then deals Quantum DMG to all targets. If this unit is in the \"Power of Impermanence\" state, increases the DMG dealt by this ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503502002,
+          "skill_name": "Cry Born for Death",
+          "skill_desc": "Gains a massive amount of <u>Madness</u>, then this unit enters the \"Power of Impermanence\" state. If this unit is already in the \"Power of Impermanence\" state, this unit enters the \"Primordial Chaos\" state and uses \"Delirious Farce of Universal Folly\" during its next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503502003,
+          "skill_name": "Delirious Farce of Universal Folly",
+          "skill_desc": "Gains <u>Madness</u>, then deals massive Quantum DMG to all targets and reduces all targets' Energy.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503502004,
+          "skill_name": "Measure of Comedy",
+          "skill_desc": "When the number of <u>Madness</u> points exceeds the number of targets' <u>Punchline</u>, this unit's action advances, and it enters the \"<u>Madness</u>\" state. When the number of targets' <u>Punchline</u> exceeds the number of <u>Madness</u> points, all targets' actions advance, and they enter the \"<u>Comedy</u>\" state.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            },
+            "503502003": {
+              "name": "Comedy",
+              "desc": "CRIT Rate increases. When attacking, reduces the Max HP reduction inflicted on all allies by the \"Madness\" state. Dispels the state when the amount of Madness exceeds the amount of Punchline held by allies.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503502005,
+          "skill_name": "Instinct of Unprovoked Clamor",
+          "skill_desc": "Every time a certain percentage of HP is lost, immediately uses \"Cry Born for Death.\" If this unit has entered the \"Primordial Chaos\" state, immediately uses \"Delirious Farce of Universal Folly\" instead.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5035020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

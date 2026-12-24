@@ -1,0 +1,96 @@
+{
+  "id": 8015011,
+  "name": "Doomsday Beast",
+  "desc": "Using fragments of the Dusk Leviathan as the foundation, and the weeping bones of thousands of the dead in the Warforge as the agent, the Antimatter Legion cast the Doomsday Beast. The resentful spirits' senseless obsession turns into a tangible hand, and the shadow of the old disaster conceals the heavens. The Doomsday Beast detains the will of all beings that are not at ease and have yet to die. Anger, mourning, or delusional joy — all is revealed, and all evil eagerly throb. The Doomsday Beast's core is a dark matter engine.",
+  "monster_camp_id": 6,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 697.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8015010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": null,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 1,
+  "child": [
+    {
+      "id": 8015011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 801501101,
+          "skill_name": "Leviathan's Vestige Valor",
+          "skill_desc": "The Doomsday Beast cannot be attacked until the Antimatter Engine, Disaster's Right Hand, and Dawn's Left Hand have all been destroyed.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8015011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

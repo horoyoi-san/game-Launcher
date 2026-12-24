@@ -1,0 +1,196 @@
+{
+  "id": 5034011,
+  "name": "타락한 신의 피•야불리",
+  "desc": "암암리에 지식학회를 장악한 기술개발부 관리자. 오직 고대 괴수의 신비를 엿보기 위해 연약한 인간의 육신을 버리고, 거대한 「나무 형태의 뇌」에 의식을 이식했다.\\n인간의 힘을 초월하려는 야불리의 집념은 결국 그녀를 종국으로 인도했다. 그녀는 「탐식」에 완전히 동화되어 배아 상태로 돌아갔고, 형용할 수 없는 괴물로 탈바꿈했다",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2325,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 150,
+  "stance_base": 1080,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5034011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503401101,
+          "skill_name": "사냥감의 표식",
+          "skill_desc": "지정된 단일 아군 캐릭터에게 소량의 양자 속성 피해를 가하고, <u>[타락한 신의 쇠패]</u> 상태 1스택에 빠트린다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401001": {
+              "name": "타락한 신의 쇠패",
+              "desc": "스킬을 발동할 때마다 1스택 감소하며, 일정 스택 수에 도달하면 캐릭터는 [환신] 상태에 빠지고, 지속 시간이 종료되거나 치명적인 공격을 받으면 [환신] 상태가 해제된다. [환신] 상태의 아군 캐릭터 및 해당 캐릭터의 소환물은 <u>퇴장</u>하고, 동시에 [광수의 배아]를 소환해 해당 캐릭터를 대신하여 전투를 계속하며, [광수의 배아]는 아군 캐릭터로 간주한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401102,
+          "skill_name": "허기의 울림",
+          "skill_desc": "모든 아군에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503401103,
+          "skill_name": "거시 생태계",
+          "skill_desc": "[광수의 배아]를 포식하여 자신이 가하는 피해를 증가시키고, HP를 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401104,
+          "skill_name": "만물이 내 안에 있노라",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가하고, 높은 확률로 모든 아군을 <u>[원질 포식]</u> 상태에 빠트린다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "503401002": {
+              "name": "원질 포식",
+              "desc": "회복 가능한 HP 최대치가 감소한다. 해당 효과는 중첩 가능하다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401105,
+          "skill_name": "군집 연쇄 반응",
+          "skill_desc": "의식 중 피격 시 [광수의 배아]의 행동 게이지를 증가시키며, [타락한 신의 피]는 행동 게이지 증가 효과에 영향받지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401106,
+          "skill_name": "무수한 야수의 눈동자",
+          "skill_desc": "행동할 때마다 「탐식의 눈」이 1개 증가하고, 턴 종료 시 「탐식의 눈」이 일정 개수에 도달하면 즉시 [만물이 내 안에 있노라]를 발동한다. [혈뇌 배리어] 획득 시 속도가 대폭 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401107,
+          "skill_name": "태아의 꿈",
+          "skill_desc": "행동 서열에 [세포 파열 증식]을 추가하며, [세포 파열 증식]이 행동할 때마다 [광수의 배아]를 소환한다. [타락한 신의 피]가 필드에 있을 시, [광수의 배아]의 공격은 추가로 <u>[타락한 신의 쇠패]</u>와 <u>[원질 포식]</u>을 부여하며, [광수의 배아]가 처치된 후 [타락한 신의 피]의 HP가 감소한다. 피격 후 [광수의 배아]가 공격을 발동한 캐릭터를 고정하게 한다. 모든 아군 캐릭터가 [환신] 상태에 빠지면 전투에 패배한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "퇴장",
+              "desc": "퇴장 상태인 목표는 스킬 목표가 될 수 없으며, 행동 서열에 나타나지 않는다",
+              "param": []
+            },
+            "503401001": {
+              "name": "타락한 신의 쇠패",
+              "desc": "스킬을 발동할 때마다 1스택 감소하며, 일정 스택 수에 도달하면 캐릭터는 [환신] 상태에 빠지고, 지속 시간이 종료되거나 치명적인 공격을 받으면 [환신] 상태가 해제된다. [환신] 상태의 아군 캐릭터 및 해당 캐릭터의 소환물은 <u>퇴장</u>하고, 동시에 [광수의 배아]를 소환해 해당 캐릭터를 대신하여 전투를 계속하며, [광수의 배아]는 아군 캐릭터로 간주한다",
+              "param": []
+            },
+            "503401002": {
+              "name": "원질 포식",
+              "desc": "회복 가능한 HP 최대치가 감소한다. 해당 효과는 중첩 가능하다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401108,
+          "skill_name": "혈뇌 배리어",
+          "skill_desc": "HP가 일정 수치까지 감소하면 자신은 [혈뇌 배리어]를 획득하고, 강인성이 소모되지 않으며, 자신이 받는 모든 피해가 대폭 감소하고, 환락 피해가 [혈뇌 배리어]를 파괴하는 효율이 대폭 증가한다. [혈뇌 배리어] 획득 시 행동 서열에 [항상성 균형 상실]을 추가하고, [광수의 배아]를 처치하면 [항상성 균형 상실]의 충전치를 증가시킬 수 있으며, [항상성 균형 상실] 행동 시 획득한 충전치에 따라 [혈뇌 배리어]에 피해를 가한다. [혈뇌 배리어] 해제 시 자신은 대량의 피해를 받는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5034011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 2
+    }
+  ]
+}

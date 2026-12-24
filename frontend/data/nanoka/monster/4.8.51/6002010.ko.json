@@ -1,0 +1,361 @@
+{
+  "id": 6002010,
+  "name": "모닥불 레인저",
+  "desc": "「모닥불 협회」에 등록된 무명객으로, 규격화된 방호복을 착용하고 「종말」에 맞서는 것을 사명으로 삼는다. 협회 밖을 떠도는 일부 독자적인 무명객들도 이 복장을 모방해 지나가는 선박을 속이고, 틈을 노려 급습을 감행한다",
+  "monster_camp_id": 20,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 232.5,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6002010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 120,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 6002010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 600201001,
+          "skill_name": "소리 장벽 구축",
+          "skill_desc": "[<u>공명</u>] 상태에 진입한다. <u>종말의 순회가</u> 동안에는 [<u>불협</u>] 상태에 진입하는 것으로 변경된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "종말의 순회가",
+              "desc": "종말의 지도자가 종말 스킬 발동 시 활성화되는 전체 효과로, 지속되는 동안 행동 서열에 [종언 카운트다운]이 나타나며, [종언 카운트다운] 행동 시 종말의 순회가가 종료된다",
+              "param": []
+            },
+            "600201001": {
+              "name": "공명",
+              "desc": "받는 피해가 감소하고, 피격될 때마다 [공명치]를 획득한다. [공명치]가 최대 스택에 도달하면 즉시 [전방 소탕]을 발동하며, 약점이 격파되면 해당 상태가 해제된다. 종말의 순회가 동안 해당 상태는 효력을 잃는다",
+              "param": []
+            },
+            "600201002": {
+              "name": "불협",
+              "desc": "행동할 수 없다. 피격될 때마다 [공명치]가 감소하고, [공명치]가 0스택까지 감소하면 즉시 격파된다. [공명치]가 0스택까지 감소하거나 약점이 격파되면 해당 상태가 해제되며, 일정 비율의 HP를 잃는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 600201002,
+          "skill_name": "전방 소탕",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가하고, 일정 확률로 피격된 목표를 [기절] 상태에 빠뜨리며, [공명치] 스택 수가 높을수록 가하는 피해가 증가하고, [기절] 상태에 빠뜨릴 확률이 증가하며, 이후 [<u>공명</u>] 상태를 해제한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {
+            "600201001": {
+              "name": "공명",
+              "desc": "받는 피해가 감소하고, 피격될 때마다 [공명치]를 획득한다. [공명치]가 최대 스택에 도달하면 즉시 [전방 소탕]을 발동하며, 약점이 격파되면 해당 상태가 해제된다. 종말의 순회가 동안 해당 상태는 효력을 잃는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 600201003,
+          "skill_name": "순회가 저항",
+          "skill_desc": "<u>종말의 순회가</u> 활성화 시, [<u>공명</u>] 상태가 아닐 경우 <u>종말의 순회가</u> 활성화 후 즉시 [소리 장벽 구축]을 발동하고, 그렇지 않으면 [<u>공명</u>] 상태를 [<u>불협</u>] 상태로 전환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "종말의 순회가",
+              "desc": "종말의 지도자가 종말 스킬 발동 시 활성화되는 전체 효과로, 지속되는 동안 행동 서열에 [종언 카운트다운]이 나타나며, [종언 카운트다운] 행동 시 종말의 순회가가 종료된다",
+              "param": []
+            },
+            "600201001": {
+              "name": "공명",
+              "desc": "받는 피해가 감소하고, 피격될 때마다 [공명치]를 획득한다. [공명치]가 최대 스택에 도달하면 즉시 [전방 소탕]을 발동하며, 약점이 격파되면 해당 상태가 해제된다. 종말의 순회가 동안 해당 상태는 효력을 잃는다",
+              "param": []
+            },
+            "600201002": {
+              "name": "불협",
+              "desc": "행동할 수 없다. 피격될 때마다 [공명치]가 감소하고, [공명치]가 0스택까지 감소하면 즉시 격파된다. [공명치]가 0스택까지 감소하거나 약점이 격파되면 해당 상태가 해제되며, 일정 비율의 HP를 잃는다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 600201001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.8,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 600201001,
+          "skill_name": "소리 장벽 구축",
+          "skill_desc": "[<u>공명</u>] 상태에 진입한다. <u>종말의 순회가</u> 동안에는 [<u>불협</u>] 상태에 진입하는 것으로 변경된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "종말의 순회가",
+              "desc": "종말의 지도자가 종말 스킬 발동 시 활성화되는 전체 효과로, 지속되는 동안 행동 서열에 [종언 카운트다운]이 나타나며, [종언 카운트다운] 행동 시 종말의 순회가가 종료된다",
+              "param": []
+            },
+            "600201001": {
+              "name": "공명",
+              "desc": "받는 피해가 감소하고, 피격될 때마다 [공명치]를 획득한다. [공명치]가 최대 스택에 도달하면 즉시 [전방 소탕]을 발동하며, 약점이 격파되면 해당 상태가 해제된다. 종말의 순회가 동안 해당 상태는 효력을 잃는다",
+              "param": []
+            },
+            "600201002": {
+              "name": "불협",
+              "desc": "행동할 수 없다. 피격될 때마다 [공명치]가 감소하고, [공명치]가 0스택까지 감소하면 즉시 격파된다. [공명치]가 0스택까지 감소하거나 약점이 격파되면 해당 상태가 해제되며, 일정 비율의 HP를 잃는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 600201002,
+          "skill_name": "전방 소탕",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가하고, 일정 확률로 피격된 목표를 [기절] 상태에 빠뜨리며, [공명치] 스택 수가 높을수록 가하는 피해가 증가하고, [기절] 상태에 빠뜨릴 확률이 증가하며, 이후 [<u>공명</u>] 상태를 해제한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {
+            "600201001": {
+              "name": "공명",
+              "desc": "받는 피해가 감소하고, 피격될 때마다 [공명치]를 획득한다. [공명치]가 최대 스택에 도달하면 즉시 [전방 소탕]을 발동하며, 약점이 격파되면 해당 상태가 해제된다. 종말의 순회가 동안 해당 상태는 효력을 잃는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 600201003,
+          "skill_name": "순회가 저항",
+          "skill_desc": "<u>종말의 순회가</u> 활성화 시, [<u>공명</u>] 상태가 아닐 경우 <u>종말의 순회가</u> 활성화 후 즉시 [소리 장벽 구축]을 발동하고, 그렇지 않으면 [<u>공명</u>] 상태를 [<u>불협</u>] 상태로 전환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "종말의 순회가",
+              "desc": "종말의 지도자가 종말 스킬 발동 시 활성화되는 전체 효과로, 지속되는 동안 행동 서열에 [종언 카운트다운]이 나타나며, [종언 카운트다운] 행동 시 종말의 순회가가 종료된다",
+              "param": []
+            },
+            "600201001": {
+              "name": "공명",
+              "desc": "받는 피해가 감소하고, 피격될 때마다 [공명치]를 획득한다. [공명치]가 최대 스택에 도달하면 즉시 [전방 소탕]을 발동하며, 약점이 격파되면 해당 상태가 해제된다. 종말의 순회가 동안 해당 상태는 효력을 잃는다",
+              "param": []
+            },
+            "600201002": {
+              "name": "불협",
+              "desc": "행동할 수 없다. 피격될 때마다 [공명치]가 감소하고, [공명치]가 0스택까지 감소하면 즉시 격파된다. [공명치]가 0스택까지 감소하거나 약점이 격파되면 해당 상태가 해제되며, 일정 비율의 HP를 잃는다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6002010,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6002010,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6002010,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6002010,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6002010,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6002010,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6002010,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    }
+  ]
+}

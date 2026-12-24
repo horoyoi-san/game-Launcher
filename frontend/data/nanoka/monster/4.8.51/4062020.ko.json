@@ -1,0 +1,628 @@
+{
+  "id": 4062020,
+  "name": "황금 피 기억 정령•개 형태",
+  "desc": "기억의 정원의 밈 생명체가 「파멸」의 황금 피와 만나 뒤섞여 만들어진 왜곡된 괴물. 개의 형태를 갖추기 시작했다.\\n공격적이고 집요한 이 괴물은 인간성이 사라진 뒤 「파멸」의 본능을 따를 때 어떤 모습이 되는지를 보여준다",
+  "monster_camp_id": 18,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4062020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 120,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 4062020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "혈죄의 포식",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "혈죄의 오염",
+          "skill_desc": "전투 시작 시 <u>[혈죄의 오염]</u> 상태를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "혈죄 공유",
+          "skill_desc": "치명적인 공격을 받을 시, 인접한 적에게 <u>[혈죄의 오염]</u> 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "혈죄의 포식",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "혈죄의 오염",
+          "skill_desc": "전투 시작 시 <u>[혈죄의 오염]</u> 상태를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "혈죄 공유",
+          "skill_desc": "치명적인 공격을 받을 시, 인접한 적에게 <u>[혈죄의 오염]</u> 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 10,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 210,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "혈죄의 포식",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "혈죄의 오염",
+          "skill_desc": "전투 시작 시 <u>[혈죄의 오염]</u> 상태를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "혈죄 공유",
+          "skill_desc": "치명적인 공격을 받을 시, 인접한 적에게 <u>[혈죄의 오염]</u> 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 10,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 210,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "혈죄의 포식",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "혈죄의 오염",
+          "skill_desc": "전투 시작 시 <u>[혈죄의 오염]</u> 상태를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "혈죄 공유",
+          "skill_desc": "치명적인 공격을 받을 시, 인접한 적에게 <u>[혈죄의 오염]</u> 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 16.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 210,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "혈죄의 포식",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "혈죄의 오염",
+          "skill_desc": "전투 시작 시 <u>[혈죄의 오염]</u> 상태를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "혈죄 공유",
+          "skill_desc": "치명적인 공격을 받을 시, 인접한 적에게 <u>[혈죄의 오염]</u> 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 16.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 210,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "혈죄의 포식",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "혈죄의 오염",
+          "skill_desc": "전투 시작 시 <u>[혈죄의 오염]</u> 상태를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "혈죄 공유",
+          "skill_desc": "치명적인 공격을 받을 시, 인접한 적에게 <u>[혈죄의 오염]</u> 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "혈죄의 오염",
+              "desc": "공격 후 명중한 목표가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 <u>[혈죄의 부식]</u>을 부여한다",
+              "param": []
+            },
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4062020,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import React, { useState, useRef, memo, useMemo } from "react";
+import React, { useState, memo, useMemo } from "react";
+import { FSService } from "@bindings/SilverWolf999-launcher/internal/fs-service";
 import useFreeSRStore from "@hsr/stores/freesrStore";
 import useModelStore from "@hsr/stores/modelStore";
 import useUserDataStore from "@hsr/stores/userDataStore";
@@ -12,6 +13,7 @@ import { toast } from "react-toastify";
 import {
     parseFreeSRProfiles,
     converterFreeSRProfileToAvatarStore,
+    getHsrImageUrl,
     type FreeSRProfileItem,
 } from "@hsr/helper";
 import { getLocaleName } from "@hsr/helper/getName";
@@ -164,13 +166,13 @@ const FreeSRCharacterCard = memo(function FreeSRCharacterCard({
                                     unoptimized
                                     width={376}
                                     height={512}
-                                    src={`${process.env.CDN_URL}/${avatar.Image?.AvatarIconPath}`}
+                                    src={getHsrImageUrl(avatar.Image?.AvatarIconPath)}
                                     alt={getLocaleName(locale, avatar.Name)}
                                     loading="lazy"
                                     className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                                     onError={(e) => {
                                         if (avatar.Image?.DefaultAvatarHeadIconPath) {
-                                            (e.currentTarget as HTMLImageElement).src = `${process.env.CDN_URL}/${avatar.Image.DefaultAvatarHeadIconPath}`;
+                                            (e.currentTarget as HTMLImageElement).src = getHsrImageUrl(avatar.Image.DefaultAvatarHeadIconPath);
                                         }
                                     }}
                                 />
@@ -391,7 +393,7 @@ const FreeSRCharacterCard = memo(function FreeSRCharacterCard({
                                     unoptimized
                                     width={72}
                                     height={96}
-                                    src={`${process.env.CDN_URL}/${activeLc.Image?.ImagePath}`}
+                                    src={getHsrImageUrl(activeLc.Image?.ImagePath)}
                                     alt={transI18n("lightcone")}
                                     loading="lazy"
                                     className="h-full w-auto object-contain"
@@ -449,7 +451,6 @@ export default function FreeSRImport() {
     const [isLoading, setIsLoading] = useState(false);
     const [errorMsg, setErrorMsg] = useState("");
     const [isDragging, setIsDragging] = useState(false);
-    const fileInputRef = useRef<HTMLInputElement>(null);
 
     const {
         freeSRData,
@@ -510,54 +511,56 @@ export default function FreeSRImport() {
         ).length;
     }, [selectedProfiles]);
 
-    const processFile = (file: File) => {
-        setIsLoading(true);
-        if (!file.name.endsWith(".json") && file.type !== "application/json") {
-            reset();
-            setErrorMsg(transI18n("fileMustBeAValidJsonFile"));
-            toast.error(transI18n("fileMustBeAValidJsonFile"));
-            setIsLoading(false);
-            return;
-        }
-
-        const reader = new FileReader();
-        reader.onload = (e) => {
-            try {
-                const raw = JSON.parse(e.target?.result as string);
-                const parsed = freeSrJsonSchema.safeParse(raw);
-                if (!parsed.success) {
-                    reset();
-                    setErrorMsg(transI18n("onlySupportFreeSRJsonFile"));
-                    toast.error(transI18n("onlySupportFreeSRJsonFile"));
-                    return;
-                }
-
-                setFreeSRData(parsed.data);
-                setFileName(file.name);
-                setErrorMsg("");
-
-                const profilesMap = parseFreeSRProfiles(parsed.data);
-                const initialSelectedProfiles: Record<number, string[]> = {};
-                const initialPreviewProfiles: Record<number, string> = {};
-                const validChars = Object.values(parsed.data.avatars).filter((it) => mapAvatar?.[it.avatar_id]);
-
-                validChars.forEach((char) => {
-                    const profs = profilesMap[char.avatar_id] || [];
-                    initialSelectedProfiles[char.avatar_id] = profs.map((p) => p.id);
-                    if (profs.length > 0) {
-                        initialPreviewProfiles[char.avatar_id] = profs[0].id;
-                    }
-                });
-
-                setSelectedProfiles(initialSelectedProfiles);
-                setPreviewProfiles(initialPreviewProfiles);
-            } catch {
+    const processFileContent = (content: string, fileName: string) => {
+        try {
+            const raw = JSON.parse(content);
+            const parsed = freeSrJsonSchema.safeParse(raw);
+            if (!parsed.success) {
                 reset();
                 setErrorMsg(transI18n("onlySupportFreeSRJsonFile"));
                 toast.error(transI18n("onlySupportFreeSRJsonFile"));
-            } finally {
-                setIsLoading(false);
+                return;
             }
+
+            setFreeSRData(parsed.data);
+            setFileName(fileName);
+            setErrorMsg("");
+
+            const profilesMap = parseFreeSRProfiles(parsed.data);
+            const initialSelectedProfiles: Record<number, string[]> = {};
+            const initialPreviewProfiles: Record<number, string> = {};
+            const validChars = Object.values(parsed.data.avatars).filter((it) => mapAvatar?.[it.avatar_id]);
+
+            validChars.forEach((char) => {
+                const profs = profilesMap[char.avatar_id] || [];
+                initialSelectedProfiles[char.avatar_id] = profs.map((p) => p.id);
+                if (profs.length > 0) {
+                    initialPreviewProfiles[char.avatar_id] = profs[0].id;
+                }
+            });
+
+            setSelectedProfiles(initialSelectedProfiles);
+            setPreviewProfiles(initialPreviewProfiles);
+        } catch {
+            reset();
+            setErrorMsg(transI18n("onlySupportFreeSRJsonFile"));
+            toast.error(transI18n("onlySupportFreeSRJsonFile"));
+        }
+    };
+
+    const processFile = (file: File) => {
+        if (!file.name.toLowerCase().endsWith(".json") && file.type !== "application/json") {
+            reset();
+            setErrorMsg(transI18n("fileMustBeAValidJsonFile"));
+            toast.error(transI18n("fileMustBeAValidJsonFile"));
+            return;
+        }
+
+        setIsLoading(true);
+        const reader = new FileReader();
+        reader.onload = (e) => {
+            processFileContent(String(e.target?.result ?? ""), file.name);
+            setIsLoading(false);
         };
 
         reader.onerror = () => {
@@ -570,10 +573,30 @@ export default function FreeSRImport() {
         reader.readAsText(file);
     };
 
-    const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
-        const file = event.target.files?.[0];
-        if (file) {
-            processFile(file);
+    const selectFile = async () => {
+        setIsLoading(true);
+        setErrorMsg("");
+        try {
+            const selectedPath = await FSService.PickFile("json");
+            if (!selectedPath) return;
+            const separatorIndex = Math.max(selectedPath.lastIndexOf("/"), selectedPath.lastIndexOf("\\"));
+            if (separatorIndex < 0) throw new Error("Could not resolve the selected JSON file path.");
+            const fileName = selectedPath.slice(separatorIndex + 1);
+            if (!fileName.toLowerCase().endsWith(".json")) {
+                throw new Error("Select a .json file.");
+            }
+            const gameDir = separatorIndex === 2 && selectedPath[1] === ":"
+                ? selectedPath.slice(0, 3)
+                : selectedPath.slice(0, separatorIndex);
+            const content = await FSService.ReadCustomConfigFile(gameDir, fileName);
+            if (!content) throw new Error("The selected JSON file is empty or could not be read.");
+            processFileContent(content, fileName);
+        } catch (error) {
+            const message = error instanceof Error ? error.message : String(error);
+            setErrorMsg(message);
+            toast.error(`Could not read FreeSR file: ${message}`);
+        } finally {
+            setIsLoading(false);
         }
     };
 
@@ -771,17 +794,11 @@ export default function FreeSRImport() {
                     </h2>
                 </div>
 
-                <input
-                    type="file"
-                    ref={fileInputRef}
-                    accept=".json,application/json"
-                    className="hidden"
-                    onChange={handleFileChange}
-                />
-
                 {!parsedFreeSRData ? (
-                    <div
-                        onClick={() => fileInputRef.current?.click()}
+                    <button
+                        type="button"
+                        onClick={() => void selectFile()}
+                        disabled={isLoading}
                         onDrop={handleDrop}
                         onDragOver={handleDragOver}
                         onDragLeave={handleDragLeave}
@@ -803,7 +820,7 @@ export default function FreeSRImport() {
                                 {transI18n("onlySupportFreeSRJsonFile")}
                             </p>
                         </div>
-                    </div>
+                    </button>
                 ) : (
                     <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full sm:w-auto">
                         <div className="flex items-center justify-between sm:justify-start gap-2 h-10 px-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-semibold">
@@ -817,7 +834,8 @@ export default function FreeSRImport() {
                         </div>
                         <button
                             type="button"
-                            onClick={() => fileInputRef.current?.click()}
+                            onClick={() => void selectFile()}
+                            disabled={isLoading}
                             className="h-10 px-3.5 rounded-xl font-semibold text-xs bg-base-200 hover:bg-base-300 text-base-content border border-base-content/15 transition-all flex items-center justify-center cursor-pointer"
                         >
                             {transI18n("changeFile")}
@@ -925,7 +943,18 @@ export default function FreeSRImport() {
 
             {!isLoading && !parsedFreeSRData && (
                 <div
-                    onClick={() => fileInputRef.current?.click()}
+                    role="button"
+                    tabIndex={isLoading ? -1 : 0}
+                    aria-disabled={isLoading}
+                    onClick={() => {
+                        if (!isLoading) void selectFile();
+                    }}
+                    onKeyDown={(event) => {
+                        if (!isLoading && (event.key === "Enter" || event.key === " ")) {
+                            event.preventDefault();
+                            void selectFile();
+                        }
+                    }}
                     onDrop={handleDrop}
                     onDragOver={handleDragOver}
                     onDragLeave={handleDragLeave}

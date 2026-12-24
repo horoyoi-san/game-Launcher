@@ -1,0 +1,176 @@
+{
+  "id": 1004032,
+  "name": "ブローニャ（幻像）",
+  "desc": "ベロブルグ守護者の後継者、シルバーメインの最高司令官。\\nブローニャは多様な戦略で敵を攻撃し、味方の作戦能力を大アップする。ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3952.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1004030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 119,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 1004032,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403201,
+          "skill_name": "疾風の弾丸",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403202,
+          "skill_name": "作戦再展開",
+          "skill_desc": "ブローニャ以外の指定した敵単体のすべてのデバフを解除し、即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403203,
+          "skill_name": "増援協力",
+          "skill_desc": "「シルバーメイン・砲兵」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403204,
+          "skill_name": "制圧射撃",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、攻撃を受けた味方の行動順を遅らす。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100403205,
+          "skill_name": "行軍命令",
+          "skill_desc": "敵全体の速度をアップ。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403206,
+          "skill_name": "一気呵成",
+          "skill_desc": "ブローニャのターンが回ってきた時、自身の速度と攻撃力をわずかにアップする。この効果は累積できる。この効果はブローニャが撃破された時に解除される。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100403207,
+          "skill_name": "同じ敵に向かって",
+          "skill_desc": "ジェパードが戦闘不能状態になった時、即座に行動し、強化状態に入り、自身の速度をアップする。この状態の時、ブローニャはより多くの「シルバーメイン・砲兵」を召喚する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100403208,
+          "skill_name": "コンビネーション",
+          "skill_desc": "ブローニャとジェパードは交互にメインアタック状態とサポート状態に入る。メインアタック状態の時は、自身の靭性保護を解除し通常通りに攻撃する。サポート状態に入ると、自身の速度をダウンさせ、靭性保護を獲得し「増援協力」または「作戦再展開」を発動する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100403209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1004032,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004032,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004032,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004032,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004032,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004032,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004032,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

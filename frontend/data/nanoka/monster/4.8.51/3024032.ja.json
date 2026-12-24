@@ -1,0 +1,188 @@
+{
+  "id": 3024032,
+  "name": "死を示す禍源：夢魘の蝗害",
+  "desc": "「繁殖」に侵蝕されたようなグラモスの装甲。その異質に包まれた体の中には、星核によって歪められた願いが秘められている——夢境の奥深くに、宇宙の蝗害がこのような姿となって再び現れた。",
+  "monster_camp_id": 8,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1302,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024032,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302403201,
+          "skill_name": "悪変する鞘翅",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403202,
+          "skill_name": "むさぼる外肢",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403203,
+          "skill_name": "侵略、引き裂き、捕食",
+          "skill_desc": "指定した味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403204,
+          "skill_name": "分裂、腐敗、吞み込む",
+          "skill_desc": "「遺伝子複製」状態に入り、自身の速度がアップする。「幼蟄虫」を召喚して「急速進化」状態を付与する。味方キャラから1名を選んで即座に行動させ、「天敵」状態にし、撃破特効をアップさせる。「急速進化」状態の敵ターゲットが「天敵」状態ではない味方の攻撃を受ける時、会心ダメージが発生しない。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403205,
+          "skill_name": "押し寄せる荒波、死を告げる蝗害",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403206,
+          "skill_name": "原始的な飢餓",
+          "skill_desc": "自身が召喚した「幼蟄虫」の速度アップする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403207,
+          "skill_name": "回転する甲殻",
+          "skill_desc": "「死を示す禍源：深淵の蝗害」が攻撃を受けた後、減少したHPの一部が「侵蝕」に転換される。「死を示す禍源：深淵の蝗害」が「押し寄せる荒波、死を告げる蝗害」を発動する時、侵蝕に転換されたHPを回復する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403208,
+          "skill_name": "共生、群れ、噛みつく",
+          "skill_desc": "「遺伝子複製」状態に入った後、フィールドを燃やす。召喚された「幼蟄虫」がすべて倒されると「遺伝子複製」状態が解除される。「遺伝子複製」が解除された時、「死を示す禍源：深淵の蝗害」の受けるダメージがアップし、「侵蝕」状態が解除され、味方全員のSPが回復する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403209,
+          "skill_name": "諸界の凶兆、生命を蝕む虫の音",
+          "skill_desc": "「遺伝子複製」状態に入った後、自身が攻撃を行うたびに、残りの「幼蟄虫」の数に応じて追加で少量の炎属性ダメージを与える。「幼蟄虫」が攻撃を行うたびに、「死を示す禍源：深淵の蝗害」に「死滅の本能」を1層付与する。「死滅の本能」が一定層数に達すると、「死を示す禍源：深淵の蝗害」は即座に行動し、「押し寄せる荒波、死を告げる蝗害」を発動してすべての「死滅の本能」の層数をクリアする。「幼蟄虫」は「天敵」状態の味方キャラを優先的に攻撃する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403210,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024032,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024032,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

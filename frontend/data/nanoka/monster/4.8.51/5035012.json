@@ -1,0 +1,544 @@
+{
+  "id": 5035012,
+  "name": "Divine Skull of Indulgence",
+  "desc": "Once the brain where Aha brewed schemes, once the mouth that laughed aloud and lacerated the universe, once the face that wore infinite visages, it was swallowed whole in a bloody battle with the king of the leviathans. Who could have guessed who feasted on whom? Ah, the unexpected is precisely the most fascinating part of this universe, and Aha was here.",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 16740,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5035010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 160,
+  "stance_base": 960,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5035012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503501201,
+          "skill_name": "Puppet Show of Destiny",
+          "skill_desc": "Deals minor Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503501202,
+          "skill_name": "Sacrament-Chewing Ceremony",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503501203,
+          "skill_name": "A Show of Hand!",
+          "skill_desc": "Summons \"Giant Hand of Destiny (Clenched)\" and hides a designated target character inside it, causing them to be unable to act and be designated as target. Upon the next action, uses \"Sleight of Deathly Hand\" on this target. Defeating the hand that captured the target rescues them, grants targets Punchline, and increases All-Type RES PEN for all targets, but defeating the wrong hand causes all targets to take Quantum DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501204,
+          "skill_name": "Sleight of Deathly Hand",
+          "skill_desc": "Detonates all \"Giant Hand of Destiny (Clenched),\" dealing massive Quantum DMG to the characters within.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503501205,
+          "skill_name": "A Surprising Gift For All",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503501206,
+          "skill_name": "That High-Stakes Roulette Called Destiny",
+          "skill_desc": "Continuously <u>shoots</u> at a designated target character, dealing Quantum DMG to the target with each shot. However, there is a chance to <u>cause a burst barrel</u> and deal Quantum DMG to this unit.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "503502004": {
+              "name": "Shoot",
+              "desc": "Deals DMG to the target. The more shots fired, the higher the DMG multiplier.",
+              "param": []
+            },
+            "503502005": {
+              "name": "Burst Barrel",
+              "desc": "When an enemy causes a burst barrel, deals DMG to the enemy. The more shots fired, the higher the chance of a burst barrel, and the higher the DMG multiplier of the burst barrel. When an ally causes a burst barrel, causes HP loss to the ally. The more shots fired, the higher the chance of a burst barrel, and the greater the HP loss multiplier from the burst barrel. This DMG prioritizes consuming Shield.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501207,
+          "skill_name": "Your Turn!",
+          "skill_desc": "Allows a target to <u>shoot</u> this unit. The target can choose to <u>shoot</u> or pass. Shooting deals Quantum DMG to this unit. However, shooting has a chance to <u>cause a burst barrel</u>, causing ally targets to suffer HP loss and depleting Energy. <u>Punchline</u> reduces the chance of burst barrel being caused.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "503502004": {
+              "name": "Shoot",
+              "desc": "Deals DMG to the target. The more shots fired, the higher the DMG multiplier.",
+              "param": []
+            },
+            "503502005": {
+              "name": "Burst Barrel",
+              "desc": "When an enemy causes a burst barrel, deals DMG to the enemy. The more shots fired, the higher the chance of a burst barrel, and the higher the DMG multiplier of the burst barrel. When an ally causes a burst barrel, causes HP loss to the ally. The more shots fired, the higher the chance of a burst barrel, and the greater the HP loss multiplier from the burst barrel. This DMG prioritizes consuming Shield.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501208,
+          "skill_name": "God's Appetizer",
+          "skill_desc": "Adds \"Instant of Indulgence\" to the Action Order. Every time \"Instant of Indulgence\" takes action, dispels <u>Crowd Control debuffs</u> and the Weakness Broken state from all enemies and deals massive Quantum Elation DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501209,
+          "skill_name": "Assistant Magician's Reminder",
+          "skill_desc": "While a target character is captured, after Aha takes action, targets can choose one \"Giant Hand of Destiny (Clenched)\" to defeat. Even if the wrong one is chosen, Aha will detonate it, dealing Quantum DMG to the remaining \"Giant Hands of Destiny (Clenched).\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501210,
+          "skill_name": "Ravenous Primal Desire",
+          "skill_desc": "Upon taking killing blow for the first time in the second phase, modifies Max HP to a certain percentage of its original value and restores HP in full. Afterward, converts a certain percentage of DMG taken into \"Inglutition\" (overflow DMG is not calculated). If this unit's Maximum Restorable HP is higher than a certain percentage, this unit will not be defeated and will restore HP in full upon taking the killing blow. Each time this effect is triggered, advances \"Instant of Indulgence's\" action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501211,
+          "skill_name": "Sneering of Fallen Arcadia",
+          "skill_desc": "Gains <u>Madness</u>, then deals Quantum DMG to all targets. If this unit is in the \"Power of Impermanence\" state, increases the DMG dealt by this ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501212,
+          "skill_name": "Cry Born for Death",
+          "skill_desc": "Gains a massive amount of <u>Madness</u>, then this unit enters the \"Power of Impermanence\" state. If this unit is already in the \"Power of Impermanence\" state, this unit enters the \"Primordial Chaos\" state and uses \"Delirious Farce of Universal Folly\" during its next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501213,
+          "skill_name": "Delirious Farce of Universal Folly",
+          "skill_desc": "Gains <u>Madness</u>, then deals massive Quantum DMG to all targets and reduces all targets' Energy.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501214,
+          "skill_name": "Measure of Comedy",
+          "skill_desc": "When the number of <u>Madness</u> points exceeds the number of targets' <u>Punchline</u>, this unit's action advances, and it enters the \"<u>Madness</u>\" state. When the number of targets' <u>Punchline</u> exceeds the number of <u>Madness</u> points, all targets' actions advance, and they enter the \"<u>Comedy</u>\" state.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            },
+            "503502003": {
+              "name": "Comedy",
+              "desc": "CRIT Rate increases. When attacking, reduces the Max HP reduction inflicted on all allies by the \"Madness\" state. Dispels the state when the amount of Madness exceeds the amount of Punchline held by allies.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501215,
+          "skill_name": "Instinct of Unprovoked Clamor",
+          "skill_desc": "Every time a certain percentage of HP is lost, immediately uses \"Cry Born for Death.\" If this unit has entered the \"Primordial Chaos\" state, immediately uses \"Delirious Farce of Universal Folly\" instead.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503501202,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.513889,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503501201,
+          "skill_name": "Puppet Show of Destiny",
+          "skill_desc": "Deals minor Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503501202,
+          "skill_name": "Sacrament-Chewing Ceremony",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503501203,
+          "skill_name": "A Show of Hand!",
+          "skill_desc": "Summons \"Giant Hand of Destiny (Clenched)\" and hides a designated target character inside it, causing them to be unable to act and be designated as target. Upon the next action, uses \"Sleight of Deathly Hand\" on this target. Defeating the hand that captured the target rescues them, grants targets Punchline, and increases All-Type RES PEN for all targets, but defeating the wrong hand causes all targets to take Quantum DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501204,
+          "skill_name": "Sleight of Deathly Hand",
+          "skill_desc": "Detonates all \"Giant Hand of Destiny (Clenched),\" dealing massive Quantum DMG to the characters within.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503501205,
+          "skill_name": "A Surprising Gift For All",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503501206,
+          "skill_name": "That High-Stakes Roulette Called Destiny",
+          "skill_desc": "Continuously <u>shoots</u> at a designated target character, dealing Quantum DMG to the target with each shot. However, there is a chance to <u>cause a burst barrel</u> and deal Quantum DMG to this unit.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "503502004": {
+              "name": "Shoot",
+              "desc": "Deals DMG to the target. The more shots fired, the higher the DMG multiplier.",
+              "param": []
+            },
+            "503502005": {
+              "name": "Burst Barrel",
+              "desc": "When an enemy causes a burst barrel, deals DMG to the enemy. The more shots fired, the higher the chance of a burst barrel, and the higher the DMG multiplier of the burst barrel. When an ally causes a burst barrel, causes HP loss to the ally. The more shots fired, the higher the chance of a burst barrel, and the greater the HP loss multiplier from the burst barrel. This DMG prioritizes consuming Shield.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501207,
+          "skill_name": "Your Turn!",
+          "skill_desc": "Allows a target to <u>shoot</u> this unit. The target can choose to <u>shoot</u> or pass. Shooting deals Quantum DMG to this unit. However, shooting has a chance to <u>cause a burst barrel</u>, causing ally targets to suffer HP loss and depleting Energy. <u>Punchline</u> reduces the chance of burst barrel being caused.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "503502004": {
+              "name": "Shoot",
+              "desc": "Deals DMG to the target. The more shots fired, the higher the DMG multiplier.",
+              "param": []
+            },
+            "503502005": {
+              "name": "Burst Barrel",
+              "desc": "When an enemy causes a burst barrel, deals DMG to the enemy. The more shots fired, the higher the chance of a burst barrel, and the higher the DMG multiplier of the burst barrel. When an ally causes a burst barrel, causes HP loss to the ally. The more shots fired, the higher the chance of a burst barrel, and the greater the HP loss multiplier from the burst barrel. This DMG prioritizes consuming Shield.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501208,
+          "skill_name": "God's Appetizer",
+          "skill_desc": "Adds \"Instant of Indulgence\" to the Action Order. Every time \"Instant of Indulgence\" takes action, dispels <u>Crowd Control debuffs</u> and the Weakness Broken state from all enemies and deals massive Quantum Elation DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501209,
+          "skill_name": "Assistant Magician's Reminder",
+          "skill_desc": "While a target character is captured, after Aha takes action, targets can choose one \"Giant Hand of Destiny (Clenched)\" to defeat. Even if the wrong one is chosen, Aha will detonate it, dealing Quantum DMG to the remaining \"Giant Hands of Destiny (Clenched).\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501210,
+          "skill_name": "Ravenous Primal Desire",
+          "skill_desc": "Upon taking killing blow for the first time in the second phase, modifies Max HP to a certain percentage of its original value and restores HP in full. Afterward, converts a certain percentage of DMG taken into \"Inglutition\" (overflow DMG is not calculated). If this unit's Maximum Restorable HP is higher than a certain percentage, this unit will not be defeated and will restore HP in full upon taking the killing blow. Each time this effect is triggered, advances \"Instant of Indulgence's\" action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501211,
+          "skill_name": "Sneering of Fallen Arcadia",
+          "skill_desc": "Gains <u>Madness</u>, then deals Quantum DMG to all targets. If this unit is in the \"Power of Impermanence\" state, increases the DMG dealt by this ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501212,
+          "skill_name": "Cry Born for Death",
+          "skill_desc": "Gains a massive amount of <u>Madness</u>, then this unit enters the \"Power of Impermanence\" state. If this unit is already in the \"Power of Impermanence\" state, this unit enters the \"Primordial Chaos\" state and uses \"Delirious Farce of Universal Folly\" during its next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501213,
+          "skill_name": "Delirious Farce of Universal Folly",
+          "skill_desc": "Gains <u>Madness</u>, then deals massive Quantum DMG to all targets and reduces all targets' Energy.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501214,
+          "skill_name": "Measure of Comedy",
+          "skill_desc": "When the number of <u>Madness</u> points exceeds the number of targets' <u>Punchline</u>, this unit's action advances, and it enters the \"<u>Madness</u>\" state. When the number of targets' <u>Punchline</u> exceeds the number of <u>Madness</u> points, all targets' actions advance, and they enter the \"<u>Comedy</u>\" state.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "503502001": {
+              "name": "Madness",
+              "desc": "Gained when \"'Embryo of Philosophy' Madness\" uses an ability. When its amount exceeds the amount of targets' Punchline, this unit's action advances and it enters the \"<u>Madness</u>\" state. When its amount is exceeded by the amount of targets' Punchline, this unit dispels the \"<u>Madness</u>\" state.",
+              "param": []
+            },
+            "503502002": {
+              "name": "Madness",
+              "desc": "DMG dealt increases, and the Maximum Restorable HP of targets attacked by this unit is reduced. This effect is dispelled when the number of Punchline that targets have exceeded the number of Madness points.",
+              "param": []
+            },
+            "503502003": {
+              "name": "Comedy",
+              "desc": "CRIT Rate increases. When attacking, reduces the Max HP reduction inflicted on all allies by the \"Madness\" state. Dispels the state when the amount of Madness exceeds the amount of Punchline held by allies.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501215,
+          "skill_name": "Instinct of Unprovoked Clamor",
+          "skill_desc": "Every time a certain percentage of HP is lost, immediately uses \"Cry Born for Death.\" If this unit has entered the \"Primordial Chaos\" state, immediately uses \"Delirious Farce of Universal Folly\" instead.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5035012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

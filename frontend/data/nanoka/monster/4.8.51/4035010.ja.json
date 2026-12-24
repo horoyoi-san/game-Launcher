@@ -1,0 +1,373 @@
+{
+  "id": 4035010,
+  "name": "{RUBY_B#はんそうぞうしゅ}反創造主{RUBY_E#}、{RUBY_B#じゅういつ}充溢{RUBY_E#}する{RUBY_B#ぞうお}憎悪{RUBY_E#}",
+  "desc": "古き「セプター」の核心、オンパロスの「憎悪」が具現化したもの。幾億もの魂の苦難が刻まれ、無数の子羊の血が漆黒の闇へと溶けていく。無限に続く闇が壊れた殻から溢れ出し、首なしの巨人を動かし続ける。\\nその殻は絶え間なく流れる「憎悪」によって形作られ、その奥底には混沌の炎に包まれた心が存在するようだ。",
+  "monster_camp_id": 14,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6975,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4035010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 160,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4035010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403501001,
+          "skill_name": "血と傷を投じる",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501002,
+          "skill_name": "苦痛と死を編む",
+          "skill_desc": "味方全体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501003,
+          "skill_name": "暴政に屈することなかれ",
+          "skill_desc": "ロックオン中のターゲットに量子属性ダメージを与え、EPを減らす。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501004,
+          "skill_name": "洞窟に囚われ死すなかれ",
+          "skill_desc": "ロックオン中のターゲットに虚数属性ダメージを与え、「<u>行動ロック</u>」状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "403501001": {
+              "name": "行動ロック",
+              "desc": "自身または他の味方や敵のターンが終了しても、自身の行動値は変わらない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501005,
+          "skill_name": "神の冠はいずれ砕け散る",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与え、味方それぞれのEPを減らす。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501006,
+          "skill_name": "魂の檻は必ず燃え落ちる",
+          "skill_desc": "ロックオン中のターゲットに大量の虚数属性ダメージを与え、「<u>行動ロック</u>」状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "403501001": {
+              "name": "行動ロック",
+              "desc": "自身または他の味方や敵のターンが終了しても、自身の行動値は変わらない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501007,
+          "skill_name": "抗え、そして壊滅せよ",
+          "skill_desc": "「抗え、そして壊滅せよ」状態になり、「ミソス」と「ロゴス」のHPを全回復する。次の行動までは攻撃を受けず、次の行動時に味方全体に「神の国を焼き払い、世界を葬れ」を発動する。すべての「ミソス」と「ロゴス」を「重傷」状態にすると「抗え、そして壊滅せよ」状態が解除される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501008,
+          "skill_name": "神の国を焼き払い、世界を葬れ",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与える。「ミソス」が「重傷」状態でない場合、ランダムで味方キャラ1名を「<u>行動ロック</u>」状態にし、「ロゴス」が「重傷」状態でない場合、味方全体のEPを減らす。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {
+            "403501001": {
+              "name": "行動ロック",
+              "desc": "自身または他の味方や敵のターンが終了しても、自身の行動値は変わらない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501009,
+          "skill_name": "オンパロスの「憎悪」",
+          "skill_desc": "「反創造主」、「ミソス」、「ロゴス」の攻撃スキルは「オンパロスの『憎悪』」をアップさせる。「憎悪」がアップする時、「鉄墓」は「『知恵』の隕落」を発動し、味方ターゲットの回復できる最大HPと回復できる最大SPをダウンさせる。「憎悪」がダウンする時、この効果は弱まる。「憎悪」が上限に達した時、即座に「万有を灰に、新生の礎に」を発動する。フィールドにいる味方キャラの数が少ないほど、「オンパロスの『憎悪』」が増える量も少なくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501010,
+          "skill_name": "3千万の流転、罪業の輪廻",
+          "skill_desc": "「ミソス」と「ロゴス」がダメージを受ける時、「反創造主」もダメージを受ける。「反創造主」、「ミソス」、「ロゴス」は初期に受けるダメージがダウンするが、1体の「ミソス」または「ロゴス」が「重傷」状態になるたびに、ダメージダウン効果は弱まり、両者が同時に「重傷」状態になった時、この効果は解除される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501011,
+          "skill_name": "万有を灰に、新生の礎に",
+          "skill_desc": "「オンパロスの『憎悪』」が上限に達した時、戦闘失敗になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501012,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 403501001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 3.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 480,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403501001,
+          "skill_name": "血と傷を投じる",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501002,
+          "skill_name": "苦痛と死を編む",
+          "skill_desc": "味方全体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501003,
+          "skill_name": "暴政に屈することなかれ",
+          "skill_desc": "ロックオン中のターゲットに量子属性ダメージを与え、EPを減らす。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501004,
+          "skill_name": "洞窟に囚われ死すなかれ",
+          "skill_desc": "ロックオン中のターゲットに虚数属性ダメージを与え、「<u>行動ロック</u>」状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "403501001": {
+              "name": "行動ロック",
+              "desc": "自身または他の味方や敵のターンが終了しても、自身の行動値は変わらない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501005,
+          "skill_name": "神の冠はいずれ砕け散る",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与え、味方それぞれのEPを減らす。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501006,
+          "skill_name": "魂の檻は必ず燃え落ちる",
+          "skill_desc": "ロックオン中のターゲットに大量の虚数属性ダメージを与え、「<u>行動ロック</u>」状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "403501001": {
+              "name": "行動ロック",
+              "desc": "自身または他の味方や敵のターンが終了しても、自身の行動値は変わらない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501007,
+          "skill_name": "抗え、そして壊滅せよ",
+          "skill_desc": "「抗え、そして壊滅せよ」状態になり、「ミソス」と「ロゴス」のHPを全回復する。次の行動までは攻撃を受けず、次の行動時に味方全体に「神の国を焼き払い、世界を葬れ」を発動する。すべての「ミソス」と「ロゴス」を「重傷」状態にすると「抗え、そして壊滅せよ」状態が解除される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501008,
+          "skill_name": "神の国を焼き払い、世界を葬れ",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与える。「ミソス」が「重傷」状態でない場合、ランダムで味方キャラ1名を「<u>行動ロック</u>」状態にし、「ロゴス」が「重傷」状態でない場合、味方全体のEPを減らす。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {
+            "403501001": {
+              "name": "行動ロック",
+              "desc": "自身または他の味方や敵のターンが終了しても、自身の行動値は変わらない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501009,
+          "skill_name": "オンパロスの「憎悪」",
+          "skill_desc": "「反創造主」、「ミソス」、「ロゴス」の攻撃スキルは「オンパロスの『憎悪』」をアップさせる。「憎悪」がアップする時、「鉄墓」は「『知恵』の隕落」を発動し、味方ターゲットの回復できる最大HPと回復できる最大SPをダウンさせる。「憎悪」がダウンする時、この効果は弱まる。「憎悪」が上限に達した時、即座に「万有を灰に、新生の礎に」を発動する。フィールドにいる味方キャラの数が少ないほど、「オンパロスの『憎悪』」が増える量も少なくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501010,
+          "skill_name": "3千万の流転、罪業の輪廻",
+          "skill_desc": "「ミソス」と「ロゴス」がダメージを受ける時、「反創造主」もダメージを受ける。「反創造主」、「ミソス」、「ロゴス」は初期に受けるダメージがダウンするが、1体の「ミソス」または「ロゴス」が「重傷」状態になるたびに、ダメージダウン効果は弱まり、両者が同時に「重傷」状態になった時、この効果は解除される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501011,
+          "skill_name": "万有を灰に、新生の礎に",
+          "skill_desc": "「オンパロスの『憎悪』」が上限に達した時、戦闘失敗になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501012,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4035010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1.25
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

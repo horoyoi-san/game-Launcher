@@ -1,0 +1,151 @@
+{
+  "id": 3004013,
+  "name": "過去、今、そして永遠に続く演目（スペック）",
+  "desc": "コードが影響を受けた後の正常な投影。参照する本体はスウィート・ドリーム劇団の役者たち。彼らは「秩序」の恩恵を受け、掟を宣明する傀儡と化した。彼らは至高なる戒めのもと、楽園を迎える演目を披露している。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2511,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3004010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": null,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3004013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300401301,
+          "skill_name": "旋律の中、一つへと",
+          "skill_desc": "今回の戦闘において、「過去、今、そして永遠に続く演目」は全ての「秩序の傀儡」とHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401302,
+          "skill_name": "旋律の始まり、神の独作",
+          "skill_desc": "戦闘に入る時、「秩序の傀儡」を1人選んで「司律」にする。「司律」はターンごとに再行動でき、速度が小アップする。「司律」が弱点撃破される時、行動順が遅延し、再度「秩序の傀儡」を選んで「司律」にする。すべての「秩序の傀儡」が弱点撃破状態になった場合、自身にダメージを与え、すべての「秩序の傀儡」の行動順をさらに遅延させ、受けるダメージをアップさせる。任意の「秩序の傀儡」が弱点撃破状態から回復する時、再び「司律」に選ばれる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401303,
+          "skill_name": "旋律の終わり、天民と音",
+          "skill_desc": "すべての「秩序の傀儡」を「司律」にし、「守備」状態にする。「司律」はターンごとに再行動でき、速度が小幅アップする。「司律」が弱点撃破される時、行動順が遅延する。すべての「秩序の傀儡」が弱点撃破状態になった場合、自身にダメージを与え、すべての「秩序の傀儡」の行動順をさらに遅延させ、受けるダメージをアップさせる。「秩序の傀儡」が弱点撃破状態から回復する時、再び「司律」に選ばれる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401304,
+          "skill_name": "旋律の完成、戒律の受容",
+          "skill_desc": "アクションバーに「戒め」を追加する。「戒め」が行動するたび、フィールド上のすべての「秩序の傀儡」の行動制限系デバフと弱点撃破状態を解除し、「同一律に捧ぐ舞」を発動する。「秩序の傀儡」が1体弱点撃破されるたび、「戒め」の行動順が小幅遅延する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401305,
+          "skill_name": "旋律の集まり、生々流転",
+          "skill_desc": "アクションバーに「戒め」を1回追加する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401306,
+          "skill_name": "同一律に捧ぐ舞",
+          "skill_desc": "高確率で味方全体を「<u>宴荒らしの罪</u>」または「<u>宴の罪</u>」状態にする。高確率で味方全体を「<u>異夢</u>」状態にし、味方全体に大量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23025011": {
+              "name": "異夢",
+              "desc": "一定ターンの間、行動不能になる。また、ターンが回って来るたびに少量のHPを回復する。攻撃を受ける時、被ダメージが大アップし、攻撃を受けた後に「異夢」状態が解除される。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3004013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.5
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": 4053013,
+  "name": "애가의 세이렌•무정하고 탐욕스러운 심해의 세이렌",
+  "desc": "전설 속 세이렌 약탈자. 노랫소리로 의지가 흔들리는 선원을 유혹한다. 미쳐버린 선원은 해수면으로 뛰어들어 심해의 먹잇감이 된다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3487.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4053010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 180,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4053013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405301301,
+          "skill_name": "소매에 흩날리는 취기",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301302,
+          "skill_name": "별처럼 쏟아지는 꿀 음료",
+          "skill_desc": "모든 아군에게 소량의 얼음 속성 피해를 가하고, 높은 확률로 목표의 방어력과 모든 속성 저항을 감소시킨다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301303,
+          "skill_name": "환각의 애가",
+          "skill_desc": "아군 캐릭터 1명을 선택할 수 있다. 이후 선택한 아군 캐릭터에게 얼음 속성 피해를 가하고 [환신] 상태에 빠트리며, [환신] 상태의 아군 캐릭터와 해당 캐릭터의 소환물은 <u>퇴장</u>한다. 동시에 [환각의 인어]를 소환하여 퇴장한 캐릭터 대신 전투를 계속하며, [환각의 인어]를 아군 캐릭터로 간주한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "퇴장",
+              "desc": "퇴장 상태인 목표는 스킬 목표가 될 수 없으며, 행동 서열에 나타나지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301306,
+          "skill_name": "파멸 속의 광란",
+          "skill_desc": "피해를 가할 시 피격된 아군을 [얼음 부식] 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000218": {
+              "name": "얼음 부식",
+              "desc": "[얼음 부식]은 지속 피해류 디버프 상태에 속한다. [얼음 부식] 상태일 때 목표는 턴이 시작될 때마다 자신의 HP 최대치의 일정 비율만큼 얼음 속성 지속 피해를 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301307,
+          "skill_name": "정박하고 쉬어가시길",
+          "skill_desc": "아군에게 일정 횟수 피격 후 즉시 [환각의 애가]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4053013,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053013,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053013,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053013,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053013,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053013,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053013,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

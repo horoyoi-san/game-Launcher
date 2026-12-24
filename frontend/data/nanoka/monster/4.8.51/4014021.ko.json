@@ -1,0 +1,442 @@
+{
+  "id": 4014021,
+  "name": "하사자, 천군의 수장, 천벌의 창",
+  "desc": "불패자, 모든 전장의 영주, 크렘노스성과 폐허의 왕,\\n전차의 거장, 시체 더미의 왕좌, 승리의 아버지,\\n영광의 참주, 대지를 가르고 바다를 뒤흔드는 벼락, 앰포리어스의 수호자,\\n분쟁의 티탄, 천벌의 창, 니카도르.\\n온 세상이 따라야 하는 장군, 영원하고 날카로운 무기, 분쟁이자 분쟁을 단절하는 법칙.\\n가장 위대한 정복자이자, 가장 위대한 수호자, 니카도르를 예찬하라",
+  "monster_camp_id": 12,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5580,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4014020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 60,
+  "stance_base": null,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4014021,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401402101,
+          "skill_name": "정복되거나, 죽거나",
+          "skill_desc": "[정복된 자]를 4기 소환한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401402103,
+          "skill_name": "분쟁의 기개에 바치는 천벌",
+          "skill_desc": "[전쟁이 끊이지 않는 상승군]을 제어하여 모든 아군에게 대량의 허수 속성 피해를 가한다. 필드 위 [정복된 자]의 파괴되지 않은 <u>[백련 전투 갑옷]</u> 1개당 해당 스킬의 피해 배율이 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "240140134": {
+              "name": "백련 전투 갑옷",
+              "desc": "받는 피해가 감소한다. 피격 후 공격자의 [영광] 스택 수에 따라 자신의 [백련 전투 갑옷]이 감소한다. 스택이 소진되면 [백련 전투 갑옷]이 파괴되어 자신에게 대량의 허수 속성 피해를 가하고 자신의 강인성을 대폭 감소시키며, 자신의 행동 게이지를 감소시키고 아군의 전투 스킬 포인트를 회복한다. 또한, 공격자는 일정 스택 수의 [영광]을 획득한다. [백련 전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [백련 전투 갑옷]은 자신의 턴 종료 시 스택 수가 0일 경우 최대 스택 수까지 회복된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401402104,
+          "skill_name": "무기가 된 궤멸의 공포",
+          "skill_desc": "남은 [정복된 자]를 흡수하고, [전쟁이 끊이지 않는 상승군]이 보유한 제어류 디버프 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401402101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401402101,
+          "skill_name": "정복되거나, 죽거나",
+          "skill_desc": "[정복된 자]를 4기 소환한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401402103,
+          "skill_name": "분쟁의 기개에 바치는 천벌",
+          "skill_desc": "[전쟁이 끊이지 않는 상승군]을 제어하여 모든 아군에게 대량의 허수 속성 피해를 가한다. 필드 위 [정복된 자]의 파괴되지 않은 <u>[백련 전투 갑옷]</u> 1개당 해당 스킬의 피해 배율이 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "240140134": {
+              "name": "백련 전투 갑옷",
+              "desc": "받는 피해가 감소한다. 피격 후 공격자의 [영광] 스택 수에 따라 자신의 [백련 전투 갑옷]이 감소한다. 스택이 소진되면 [백련 전투 갑옷]이 파괴되어 자신에게 대량의 허수 속성 피해를 가하고 자신의 강인성을 대폭 감소시키며, 자신의 행동 게이지를 감소시키고 아군의 전투 스킬 포인트를 회복한다. 또한, 공격자는 일정 스택 수의 [영광]을 획득한다. [백련 전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [백련 전투 갑옷]은 자신의 턴 종료 시 스택 수가 0일 경우 최대 스택 수까지 회복된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401402104,
+          "skill_name": "무기가 된 궤멸의 공포",
+          "skill_desc": "남은 [정복된 자]를 흡수하고, [전쟁이 끊이지 않는 상승군]이 보유한 제어류 디버프 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401402102,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401402101,
+          "skill_name": "정복되거나, 죽거나",
+          "skill_desc": "[정복된 자]를 4기 소환한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401402103,
+          "skill_name": "분쟁의 기개에 바치는 천벌",
+          "skill_desc": "[전쟁이 끊이지 않는 상승군]을 제어하여 모든 아군에게 대량의 허수 속성 피해를 가한다. 필드 위 [정복된 자]의 파괴되지 않은 <u>[백련 전투 갑옷]</u> 1개당 해당 스킬의 피해 배율이 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "240140134": {
+              "name": "백련 전투 갑옷",
+              "desc": "받는 피해가 감소한다. 피격 후 공격자의 [영광] 스택 수에 따라 자신의 [백련 전투 갑옷]이 감소한다. 스택이 소진되면 [백련 전투 갑옷]이 파괴되어 자신에게 대량의 허수 속성 피해를 가하고 자신의 강인성을 대폭 감소시키며, 자신의 행동 게이지를 감소시키고 아군의 전투 스킬 포인트를 회복한다. 또한, 공격자는 일정 스택 수의 [영광]을 획득한다. [백련 전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [백련 전투 갑옷]은 자신의 턴 종료 시 스택 수가 0일 경우 최대 스택 수까지 회복된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401402104,
+          "skill_name": "무기가 된 궤멸의 공포",
+          "skill_desc": "남은 [정복된 자]를 흡수하고, [전쟁이 끊이지 않는 상승군]이 보유한 제어류 디버프 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401402103,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401402101,
+          "skill_name": "정복되거나, 죽거나",
+          "skill_desc": "[정복된 자]를 4기 소환한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401402103,
+          "skill_name": "분쟁의 기개에 바치는 천벌",
+          "skill_desc": "[전쟁이 끊이지 않는 상승군]을 제어하여 모든 아군에게 대량의 허수 속성 피해를 가한다. 필드 위 [정복된 자]의 파괴되지 않은 <u>[백련 전투 갑옷]</u> 1개당 해당 스킬의 피해 배율이 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "240140134": {
+              "name": "백련 전투 갑옷",
+              "desc": "받는 피해가 감소한다. 피격 후 공격자의 [영광] 스택 수에 따라 자신의 [백련 전투 갑옷]이 감소한다. 스택이 소진되면 [백련 전투 갑옷]이 파괴되어 자신에게 대량의 허수 속성 피해를 가하고 자신의 강인성을 대폭 감소시키며, 자신의 행동 게이지를 감소시키고 아군의 전투 스킬 포인트를 회복한다. 또한, 공격자는 일정 스택 수의 [영광]을 획득한다. [백련 전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [백련 전투 갑옷]은 자신의 턴 종료 시 스택 수가 0일 경우 최대 스택 수까지 회복된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401402104,
+          "skill_name": "무기가 된 궤멸의 공포",
+          "skill_desc": "남은 [정복된 자]를 흡수하고, [전쟁이 끊이지 않는 상승군]이 보유한 제어류 디버프 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401402104,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401402101,
+          "skill_name": "정복되거나, 죽거나",
+          "skill_desc": "[정복된 자]를 4기 소환한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401402103,
+          "skill_name": "분쟁의 기개에 바치는 천벌",
+          "skill_desc": "[전쟁이 끊이지 않는 상승군]을 제어하여 모든 아군에게 대량의 허수 속성 피해를 가한다. 필드 위 [정복된 자]의 파괴되지 않은 <u>[백련 전투 갑옷]</u> 1개당 해당 스킬의 피해 배율이 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "240140134": {
+              "name": "백련 전투 갑옷",
+              "desc": "받는 피해가 감소한다. 피격 후 공격자의 [영광] 스택 수에 따라 자신의 [백련 전투 갑옷]이 감소한다. 스택이 소진되면 [백련 전투 갑옷]이 파괴되어 자신에게 대량의 허수 속성 피해를 가하고 자신의 강인성을 대폭 감소시키며, 자신의 행동 게이지를 감소시키고 아군의 전투 스킬 포인트를 회복한다. 또한, 공격자는 일정 스택 수의 [영광]을 획득한다. [백련 전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [백련 전투 갑옷]은 자신의 턴 종료 시 스택 수가 0일 경우 최대 스택 수까지 회복된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401402104,
+          "skill_name": "무기가 된 궤멸의 공포",
+          "skill_desc": "남은 [정복된 자]를 흡수하고, [전쟁이 끊이지 않는 상승군]이 보유한 제어류 디버프 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4014021,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014021,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014021,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014021,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014021,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014021,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014021,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

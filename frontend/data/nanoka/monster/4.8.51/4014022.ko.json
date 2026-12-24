@@ -1,0 +1,225 @@
+{
+  "id": 4014022,
+  "name": "하사자, 천군의 수장, 천벌의 창(완벽)",
+  "desc": "코드가 영향을 받은 완벽한 홀로그램. 원본 레퍼런스는 불패자, 모든 전장의 영주, 크렘노스성과 폐허의 왕,\\n전차의 거장, 시체 더미의 왕좌, 승리의 아버지,\\n영광의 참주, 대지를 가르고 바다를 뒤흔드는 벼락, 앰포리어스의 수호자,\\n분쟁의 티탄, 천벌의 창, 니카도르.\\n온 세상이 따라야 하는 장군, 영원하고 날카로운 무기, 분쟁이자 분쟁을 단절하는 법칙.\\n가장 위대한 정복자이자, 가장 위대한 수호자, 니카도르를 예찬하라",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1860,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4014020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 60,
+  "stance_base": null,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4014022,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401402201,
+          "skill_name": "패자에게 주어지는 재앙",
+          "skill_desc": "각각의 아군 캐릭터가 상응하는 [정복하거나 정복되거나]를 1개 생성하고, 상응하는 캐릭터가 [피정복] 상태에 진입한다. [피정복]은 캐릭터의 회복 가능한 HP 최대치를 감소시키며, 상응하는 [정복하거나 정복되거나]의 HP를 감소시키면 상응하는 비율의 회복 가능한 HP 최대치를 회복할 수 있다. 상응하는 [정복하거나 정복되거나]를 처치하지 않으면, 남은 [피정복] 효과는 일정 비율의 [피정복된 세대]로 전환된다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401402202,
+          "skill_name": "목숨 건 항거 끝의 영광",
+          "skill_desc": "모든 아군 캐릭터에게 [공포에 잠겨]를 부여한다. [피정복] 상태 해제 시 대응하는 [공포에 잠겨]도 같이 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401402203,
+          "skill_name": "분쟁의 기개에 바치는 천벌",
+          "skill_desc": "[야만신, 미치광이 왕, 분쟁의 화신]을 제어해 모든 아군 캐릭터에게 HP 최대치 백분율에 기반한 허수 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시하고, 높은 확률로 [피정복] 상태의 목표에게 속박을 부여한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 401402204,
+          "skill_name": "무기가 된 궤멸의 공포",
+          "skill_desc": "남은 [정복하거나 정복되거나]를 흡수하여 [야만신, 미치광이 왕, 분쟁의 화신]을 강화하고, 강인성 보호 효과를 추가하며 [야만신, 미치광이 왕, 분쟁의 화신]의 제어류 디버프 상태와 약점 격파 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401402201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401402201,
+          "skill_name": "패자에게 주어지는 재앙",
+          "skill_desc": "각각의 아군 캐릭터가 상응하는 [정복하거나 정복되거나]를 1개 생성하고, 상응하는 캐릭터가 [피정복] 상태에 진입한다. [피정복]은 캐릭터의 회복 가능한 HP 최대치를 감소시키며, 상응하는 [정복하거나 정복되거나]의 HP를 감소시키면 상응하는 비율의 회복 가능한 HP 최대치를 회복할 수 있다. 상응하는 [정복하거나 정복되거나]를 처치하지 않으면, 남은 [피정복] 효과는 일정 비율의 [피정복된 세대]로 전환된다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401402202,
+          "skill_name": "목숨 건 항거 끝의 영광",
+          "skill_desc": "모든 아군 캐릭터에게 [공포에 잠겨]를 부여한다. [피정복] 상태 해제 시 대응하는 [공포에 잠겨]도 같이 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401402203,
+          "skill_name": "분쟁의 기개에 바치는 천벌",
+          "skill_desc": "[야만신, 미치광이 왕, 분쟁의 화신]을 제어해 모든 아군 캐릭터에게 HP 최대치 백분율에 기반한 허수 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시하고, 높은 확률로 [피정복] 상태의 목표에게 속박을 부여한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 401402204,
+          "skill_name": "무기가 된 궤멸의 공포",
+          "skill_desc": "남은 [정복하거나 정복되거나]를 흡수하여 [야만신, 미치광이 왕, 분쟁의 화신]을 강화하고, 강인성 보호 효과를 추가하며 [야만신, 미치광이 왕, 분쟁의 화신]의 제어류 디버프 상태와 약점 격파 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4014022,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014022,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014022,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014022,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014022,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014022,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014022,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

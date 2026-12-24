@@ -16,7 +16,7 @@ for (const updater of updaters) {
     const [script, category] = updater.split(":");
     const result = spawnSync(
         process.execPath,
-        [path.join(frontendRoot, script), ...(category ? [category] : []), ...args],
+        [path.join(frontendRoot, script), ...(category ? [category] : []), ...args, "--refresh-source-cache"],
         { cwd: frontendRoot, stdio: "inherit" }
     );
     if (result.error) throw result.error;

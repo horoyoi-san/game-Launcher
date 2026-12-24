@@ -1,0 +1,1172 @@
+{
+  "id": 2024016,
+  "name": "老い知らずの仙者",
+  "desc": "「建木」から生まれ、その根を守る霊瑞の獣。足跡は、潤いに満ち、梢が生い茂る。\\n自ら滅びた太古の時代の戦争のあと、「建木」は星核による修復で再度成長を始めた。当時、仙人たちが創った奇妙な獣たちが昔の夢から目覚めたように往来する。",
+  "monster_camp_id": 2,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 26040,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 720,
+  "stance_count": 3,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2024016,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "斑竜触",
+          "skill_desc": "「嘉実の梢」がスキルを発動するたびに、「老い知らずの仙者」はチャージを1獲得する。チャージが上限に達すると直ちにこのスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「<u>建木の枝先</u>」の数が多いほど、与ダメージがアップする。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "回生",
+          "skill_desc": "すべての召喚物は、「老い知らずの仙者」の最大HPの一定割合分のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "鶏犬昇天",
+          "skill_desc": "戦闘開始時、「<u>豊穣の忌み物</u>」と「<u>建木の枝先</u>」を召喚する。\\n召喚物が倒された時、自身に少量の確定ダメージを与え、自身の靭性を少量削り、直ちに新たな「<u>豊穣の忌み物</u>」または「<u>建木の枝先</u>」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            },
+            "220240162": {
+              "name": "豊穣の忌み物",
+              "desc": "本戦闘中、「老い知らずの仙者」が召喚した「魔陰の身・兵卒」と「薬王秘伝・器元士」を総じて「豊穣の忌み物」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "鶏犬昇天・強化",
+          "skill_desc": "フェーズ切り替えの時、「仙人童子」、「仙人天女」、「<u>建木の枝先</u>」を召喚し、「仙人童子」と「仙人天女」に「優秀な部下」を付与する。「優秀な部下」がフィールド上にいる間、「老い知らずの仙者」の受けるダメージが大幅にダウンする。\\n召喚物が倒されると、自身に少量の確定ダメージを与え、自身の靭性を少量削る。倒されたのが「優秀な部下」の場合、代わりに自身に大量の確定ダメージを与え、自身の靭性を大量削る。その後、新たな「<u>建木の枝先</u>」を直ちに召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "昇華の力",
+          "skill_desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」がフィールド上にいる時、他のユニットにそれぞれ異なる<u>仙光</u>効果を付与する。\\n「厳風の梢」：「怒噪」状態を付与された味方の、「厳風の梢」以外のすべての敵に対する与ダメージが大幅にダウンする。\\n「黄葉の梢」：「黄葉の梢」以外のすべての敵は、攻撃を受けた後に行動順が少し早まる。\\n「万花の梢」：「万花の梢」と「老い知らずの仙者」以外のすべての敵は、ターンが回ってきた時に少量のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "仙光",
+              "desc": "「仙光」効果はフィールド上の特定のユニットに継続して効果を発揮する。同じ「仙光」効果は重ね掛けできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "滋養の力",
+          "skill_desc": "味方が「<u>建木の枝先</u>」を倒した後、「滋養の力」を1層獲得し、与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "いなす",
+          "skill_desc": "「老い知らずの仙者」は自身の弱点属性を「優秀な部下」に転移する。「優秀な部下」が倒された後、自身の弱点属性を「老い知らずの仙者」と他の「優秀な部下」に転移する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401601,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "斑竜触",
+          "skill_desc": "「嘉実の梢」がスキルを発動するたびに、「老い知らずの仙者」はチャージを1獲得する。チャージが上限に達すると直ちにこのスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「<u>建木の枝先</u>」の数が多いほど、与ダメージがアップする。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "回生",
+          "skill_desc": "すべての召喚物は、「老い知らずの仙者」の最大HPの一定割合分のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "鶏犬昇天",
+          "skill_desc": "戦闘開始時、「<u>豊穣の忌み物</u>」と「<u>建木の枝先</u>」を召喚する。\\n召喚物が倒された時、自身に少量の確定ダメージを与え、自身の靭性を少量削り、直ちに新たな「<u>豊穣の忌み物</u>」または「<u>建木の枝先</u>」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            },
+            "220240162": {
+              "name": "豊穣の忌み物",
+              "desc": "本戦闘中、「老い知らずの仙者」が召喚した「魔陰の身・兵卒」と「薬王秘伝・器元士」を総じて「豊穣の忌み物」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "鶏犬昇天・強化",
+          "skill_desc": "フェーズ切り替えの時、「仙人童子」、「仙人天女」、「<u>建木の枝先</u>」を召喚し、「仙人童子」と「仙人天女」に「優秀な部下」を付与する。「優秀な部下」がフィールド上にいる間、「老い知らずの仙者」の受けるダメージが大幅にダウンする。\\n召喚物が倒されると、自身に少量の確定ダメージを与え、自身の靭性を少量削る。倒されたのが「優秀な部下」の場合、代わりに自身に大量の確定ダメージを与え、自身の靭性を大量削る。その後、新たな「<u>建木の枝先</u>」を直ちに召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "昇華の力",
+          "skill_desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」がフィールド上にいる時、他のユニットにそれぞれ異なる<u>仙光</u>効果を付与する。\\n「厳風の梢」：「怒噪」状態を付与された味方の、「厳風の梢」以外のすべての敵に対する与ダメージが大幅にダウンする。\\n「黄葉の梢」：「黄葉の梢」以外のすべての敵は、攻撃を受けた後に行動順が少し早まる。\\n「万花の梢」：「万花の梢」と「老い知らずの仙者」以外のすべての敵は、ターンが回ってきた時に少量のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "仙光",
+              "desc": "「仙光」効果はフィールド上の特定のユニットに継続して効果を発揮する。同じ「仙光」効果は重ね掛けできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "滋養の力",
+          "skill_desc": "味方が「<u>建木の枝先</u>」を倒した後、「滋養の力」を1層獲得し、与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "いなす",
+          "skill_desc": "「老い知らずの仙者」は自身の弱点属性を「優秀な部下」に転移する。「優秀な部下」が倒された後、自身の弱点属性を「老い知らずの仙者」と他の「優秀な部下」に転移する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401602,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "斑竜触",
+          "skill_desc": "「嘉実の梢」がスキルを発動するたびに、「老い知らずの仙者」はチャージを1獲得する。チャージが上限に達すると直ちにこのスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「<u>建木の枝先</u>」の数が多いほど、与ダメージがアップする。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "回生",
+          "skill_desc": "すべての召喚物は、「老い知らずの仙者」の最大HPの一定割合分のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "鶏犬昇天",
+          "skill_desc": "戦闘開始時、「<u>豊穣の忌み物</u>」と「<u>建木の枝先</u>」を召喚する。\\n召喚物が倒された時、自身に少量の確定ダメージを与え、自身の靭性を少量削り、直ちに新たな「<u>豊穣の忌み物</u>」または「<u>建木の枝先</u>」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            },
+            "220240162": {
+              "name": "豊穣の忌み物",
+              "desc": "本戦闘中、「老い知らずの仙者」が召喚した「魔陰の身・兵卒」と「薬王秘伝・器元士」を総じて「豊穣の忌み物」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "鶏犬昇天・強化",
+          "skill_desc": "フェーズ切り替えの時、「仙人童子」、「仙人天女」、「<u>建木の枝先</u>」を召喚し、「仙人童子」と「仙人天女」に「優秀な部下」を付与する。「優秀な部下」がフィールド上にいる間、「老い知らずの仙者」の受けるダメージが大幅にダウンする。\\n召喚物が倒されると、自身に少量の確定ダメージを与え、自身の靭性を少量削る。倒されたのが「優秀な部下」の場合、代わりに自身に大量の確定ダメージを与え、自身の靭性を大量削る。その後、新たな「<u>建木の枝先</u>」を直ちに召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "昇華の力",
+          "skill_desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」がフィールド上にいる時、他のユニットにそれぞれ異なる<u>仙光</u>効果を付与する。\\n「厳風の梢」：「怒噪」状態を付与された味方の、「厳風の梢」以外のすべての敵に対する与ダメージが大幅にダウンする。\\n「黄葉の梢」：「黄葉の梢」以外のすべての敵は、攻撃を受けた後に行動順が少し早まる。\\n「万花の梢」：「万花の梢」と「老い知らずの仙者」以外のすべての敵は、ターンが回ってきた時に少量のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "仙光",
+              "desc": "「仙光」効果はフィールド上の特定のユニットに継続して効果を発揮する。同じ「仙光」効果は重ね掛けできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "滋養の力",
+          "skill_desc": "味方が「<u>建木の枝先</u>」を倒した後、「滋養の力」を1層獲得し、与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "いなす",
+          "skill_desc": "「老い知らずの仙者」は自身の弱点属性を「優秀な部下」に転移する。「優秀な部下」が倒された後、自身の弱点属性を「老い知らずの仙者」と他の「優秀な部下」に転移する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401603,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "斑竜触",
+          "skill_desc": "「嘉実の梢」がスキルを発動するたびに、「老い知らずの仙者」はチャージを1獲得する。チャージが上限に達すると直ちにこのスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「<u>建木の枝先</u>」の数が多いほど、与ダメージがアップする。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "回生",
+          "skill_desc": "すべての召喚物は、「老い知らずの仙者」の最大HPの一定割合分のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "鶏犬昇天",
+          "skill_desc": "戦闘開始時、「<u>豊穣の忌み物</u>」と「<u>建木の枝先</u>」を召喚する。\\n召喚物が倒された時、自身に少量の確定ダメージを与え、自身の靭性を少量削り、直ちに新たな「<u>豊穣の忌み物</u>」または「<u>建木の枝先</u>」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            },
+            "220240162": {
+              "name": "豊穣の忌み物",
+              "desc": "本戦闘中、「老い知らずの仙者」が召喚した「魔陰の身・兵卒」と「薬王秘伝・器元士」を総じて「豊穣の忌み物」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "鶏犬昇天・強化",
+          "skill_desc": "フェーズ切り替えの時、「仙人童子」、「仙人天女」、「<u>建木の枝先</u>」を召喚し、「仙人童子」と「仙人天女」に「優秀な部下」を付与する。「優秀な部下」がフィールド上にいる間、「老い知らずの仙者」の受けるダメージが大幅にダウンする。\\n召喚物が倒されると、自身に少量の確定ダメージを与え、自身の靭性を少量削る。倒されたのが「優秀な部下」の場合、代わりに自身に大量の確定ダメージを与え、自身の靭性を大量削る。その後、新たな「<u>建木の枝先</u>」を直ちに召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "昇華の力",
+          "skill_desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」がフィールド上にいる時、他のユニットにそれぞれ異なる<u>仙光</u>効果を付与する。\\n「厳風の梢」：「怒噪」状態を付与された味方の、「厳風の梢」以外のすべての敵に対する与ダメージが大幅にダウンする。\\n「黄葉の梢」：「黄葉の梢」以外のすべての敵は、攻撃を受けた後に行動順が少し早まる。\\n「万花の梢」：「万花の梢」と「老い知らずの仙者」以外のすべての敵は、ターンが回ってきた時に少量のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "仙光",
+              "desc": "「仙光」効果はフィールド上の特定のユニットに継続して効果を発揮する。同じ「仙光」効果は重ね掛けできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "滋養の力",
+          "skill_desc": "味方が「<u>建木の枝先</u>」を倒した後、「滋養の力」を1層獲得し、与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "いなす",
+          "skill_desc": "「老い知らずの仙者」は自身の弱点属性を「優秀な部下」に転移する。「優秀な部下」が倒された後、自身の弱点属性を「老い知らずの仙者」と他の「優秀な部下」に転移する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401604,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "斑竜触",
+          "skill_desc": "「嘉実の梢」がスキルを発動するたびに、「老い知らずの仙者」はチャージを1獲得する。チャージが上限に達すると直ちにこのスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「<u>建木の枝先</u>」の数が多いほど、与ダメージがアップする。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "回生",
+          "skill_desc": "すべての召喚物は、「老い知らずの仙者」の最大HPの一定割合分のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "鶏犬昇天",
+          "skill_desc": "戦闘開始時、「<u>豊穣の忌み物</u>」と「<u>建木の枝先</u>」を召喚する。\\n召喚物が倒された時、自身に少量の確定ダメージを与え、自身の靭性を少量削り、直ちに新たな「<u>豊穣の忌み物</u>」または「<u>建木の枝先</u>」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            },
+            "220240162": {
+              "name": "豊穣の忌み物",
+              "desc": "本戦闘中、「老い知らずの仙者」が召喚した「魔陰の身・兵卒」と「薬王秘伝・器元士」を総じて「豊穣の忌み物」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "鶏犬昇天・強化",
+          "skill_desc": "フェーズ切り替えの時、「仙人童子」、「仙人天女」、「<u>建木の枝先</u>」を召喚し、「仙人童子」と「仙人天女」に「優秀な部下」を付与する。「優秀な部下」がフィールド上にいる間、「老い知らずの仙者」の受けるダメージが大幅にダウンする。\\n召喚物が倒されると、自身に少量の確定ダメージを与え、自身の靭性を少量削る。倒されたのが「優秀な部下」の場合、代わりに自身に大量の確定ダメージを与え、自身の靭性を大量削る。その後、新たな「<u>建木の枝先</u>」を直ちに召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "昇華の力",
+          "skill_desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」がフィールド上にいる時、他のユニットにそれぞれ異なる<u>仙光</u>効果を付与する。\\n「厳風の梢」：「怒噪」状態を付与された味方の、「厳風の梢」以外のすべての敵に対する与ダメージが大幅にダウンする。\\n「黄葉の梢」：「黄葉の梢」以外のすべての敵は、攻撃を受けた後に行動順が少し早まる。\\n「万花の梢」：「万花の梢」と「老い知らずの仙者」以外のすべての敵は、ターンが回ってきた時に少量のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "仙光",
+              "desc": "「仙光」効果はフィールド上の特定のユニットに継続して効果を発揮する。同じ「仙光」効果は重ね掛けできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "滋養の力",
+          "skill_desc": "味方が「<u>建木の枝先</u>」を倒した後、「滋養の力」を1層獲得し、与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "建木の枝先",
+              "desc": "「厳風の梢」、「黄葉の梢」、「万花の梢」、「嘉実の梢」を総じて「建木の枝先」と呼ぶ。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "いなす",
+          "skill_desc": "「老い知らずの仙者」は自身の弱点属性を「優秀な部下」に転移する。「優秀な部下」が倒された後、自身の弱点属性を「老い知らずの仙者」と他の「優秀な部下」に転移する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2024016,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

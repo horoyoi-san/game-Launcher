@@ -14,7 +14,7 @@ import useUserDataStore from "@hsr/stores/userDataStore";
 import { ModalConfig, RelicStore, AvatarProfileStore, ActionResult, ConnectErrorCode } from "@hsr/types";
 import { toast } from "react-toastify";
 import useGlobalStore from "@hsr/stores/globalStore";
-import { connectToPS, syncDataToPS } from "@hsr/helper";
+import { connectToPS, getHsrImageUrl, syncDataToPS } from "@hsr/helper";
 import dynamic from "next/dynamic";
 import useCopyProfileStore from "@hsr/stores/copyProfile";
 import AvatarBar from "../avatarBar";
@@ -417,7 +417,7 @@ export default function ActionBar() {
             {(avatarSelected?.Image?.AvatarSideIconPath || avatarSelected?.Image?.DefaultAvatarHeadIconPath) && (
               <div className="w-5.5 h-5.5 rounded-full overflow-hidden border border-primary/40 bg-base-300 shrink-0 relative shadow-xs">
                 <Image
-                  src={`${process.env.CDN_URL}/${avatarSelected?.Image?.AvatarSideIconPath || avatarSelected?.Image?.DefaultAvatarHeadIconPath}`}
+                  src={getHsrImageUrl(avatarSelected?.Image?.AvatarSideIconPath || avatarSelected?.Image?.DefaultAvatarHeadIconPath)}
                   alt=""
                   unoptimized
                   width={22}

@@ -10,7 +10,7 @@ import useUserDataStore from "@hsr/stores/userDataStore";
 import useCurrentDataStore from "@hsr/stores/currentDataStore";
 import useDetailDataStore from "@hsr/stores/detailDataStore";
 import useLocaleStore from "@hsr/stores/localeStore";
-import { getNameChar, calcRarity } from "@hsr/helper";
+import { getNameChar, calcRarity, getHsrImageUrl } from "@hsr/helper";
 import { getLocaleName } from "@hsr/helper/getName";
 import ParseText from "../parseText";
 import {
@@ -480,7 +480,7 @@ export default function ProfileManagerModal() {
                                             }`}
                                         >
                                             <Image
-                                                src={`${process.env.CDN_URL}/${char.Image.ActionAvatarHeadIconPath}`}
+                                                src={getHsrImageUrl(char.Image.ActionAvatarHeadIconPath)}
                                                 alt={char.ID.toString()}
                                                 width={40}
                                                 height={40}
@@ -547,7 +547,7 @@ export default function ProfileManagerModal() {
                                         }`}
                                     >
                                         <Image
-                                            src={`${process.env.CDN_URL}/${activeCharacterMeta.Image.ActionAvatarHeadIconPath}`}
+                                            src={getHsrImageUrl(activeCharacterMeta.Image.ActionAvatarHeadIconPath)}
                                             alt={activeCharacterMeta.ID.toString()}
                                             width={40}
                                             height={40}
@@ -795,7 +795,7 @@ export default function ProfileManagerModal() {
                                                         <>
                                                             <div className="w-8 h-10 rounded-md overflow-hidden bg-base-300 shrink-0 border border-white/10">
                                                                 <Image
-                                                                    src={`${process.env.CDN_URL}/spriteoutput/lightconemaxfigures/${profile.lightcone.item_id}.webp`}
+                                                                    src={getHsrImageUrl(mapLightCone?.[profile.lightcone.item_id.toString()]?.Image?.ImagePath || `spriteoutput/lightconemaxfigures/${profile.lightcone.item_id}.webp`)}
                                                                     alt={transI18n("lightcone")}
                                                                     width={32}
                                                                     height={40}

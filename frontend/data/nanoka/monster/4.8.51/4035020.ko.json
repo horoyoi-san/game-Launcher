@@ -1,0 +1,146 @@
+{
+  "id": 4035020,
+  "name": "아이언툼, 안티 누스, 영지의 장례",
+  "desc": "반물질 군단의 절멸 대군 「아이언툼」. 앰포리어스의 3천여만 번에 걸친 연산에서 껍질을 깨고 태어나, 지혜에는 어리석음을, 영원에는 불멸을 가져다주어 우주를 파괴하고 다시 세울 것이다.\\n그것은 고대의 뱀이자 메시아요, 알파이자 오메가이며, 옛 우주의 상여꾼이자 새로운 우주의 산파다. 그것은 하나의 성대한 장례——「지식」의 장례이다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 11625,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4035020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 132,
+  "stance_base": 690,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4035020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403502001,
+          "skill_name": "「지식」의 몰락",
+          "skill_desc": "모든 아군을 [혼돈에 스며들어] 상태에 빠트리고, 회복 가능한 HP 최대치와 회복 가능한 전투 스킬 포인트 최대치를 감소시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 403502001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403502001,
+          "skill_name": "「지식」의 몰락",
+          "skill_desc": "모든 아군을 [혼돈에 스며들어] 상태에 빠트리고, 회복 가능한 HP 최대치와 회복 가능한 전투 스킬 포인트 최대치를 감소시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4035020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

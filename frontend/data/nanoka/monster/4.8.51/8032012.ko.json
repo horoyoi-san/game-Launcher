@@ -1,0 +1,168 @@
+{
+  "id": 8032012,
+  "name": "우수 직원•현장 요원",
+  "desc": "오팔 휘하의 모범 사원으로, 변덕이 심한 상사의 심기를 건드리지 않기 위해 매사에 신중하다.\\n오팔을 따라 무명계로 출장을 왔다. 출장 수당이 없고 외근 기간에 소모되는 물자도 자비로 충당해야 하기에, 많은 직원이 근처에서 조달——지나가는 선박에서 물건을 「빌리는」 방식을 택한다",
+  "monster_camp_id": 9,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8032010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 180,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 8032012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803201201,
+          "skill_name": "출근 시간 기록",
+          "skill_desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803201202,
+          "skill_name": "총애받는 자",
+          "skill_desc": "받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 강인성 피해</u></color>가 증가한다. 「우수 직원」이 치명적인 공격을 받을 때마다 오팔이 피해와 강인성 피해를 받는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803201201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.6,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803201201,
+          "skill_name": "출근 시간 기록",
+          "skill_desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803201202,
+          "skill_name": "총애받는 자",
+          "skill_desc": "받는 피해가 감소하고, 받는 <color=#31b4b9><u>역격파 강인성 피해</u></color>가 증가한다. 「우수 직원」이 치명적인 공격을 받을 때마다 오팔이 피해와 강인성 피해를 받는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8032012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": 5013072,
+  "name": "払暁戦隊・グレー",
+  "desc": "払暁戦隊の最年少メンバー。世間一般で言われるような品行方正な好青年で、未来に希望を抱く善良な市民。いつも前向きだが、少し内気で自信が無い一面もある。好きなことに全力で取り組み、時々熱くなって周りを置いてけぼりにしては、後で迷惑をかけてしまったと恥ずかしがっている。\\n「それじゃ、約束っすよ。宇宙はあなたに任せます！二相楽園はおれたちが守りますから！」\\n絶望を断つ鋼鉄の鉾——不滅の鋭刃、レイメイグレー！\\n必ず夜は明ける——払暁戦隊、レイメイジャー！",
+  "monster_camp_id": 17,
+  "attack_base": 15,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6045,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5013070.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5013072,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.8
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501307201,
+          "skill_name": "払暁ブレード",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501307202,
+          "skill_name": "払暁ホイール",
+          "skill_desc": "指定した味方単体および隣接する味方に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 501307203,
+          "skill_name": "払暁の意志",
+          "skill_desc": "自身に「払暁フィールド」を付与する。この状態では、払暁戦隊は自身の属性のダメージを無効化し、継続的に「払暁の閃影」を発動する。同時に行動制限系デバフを無効化し、自身の靭性は削られなくなる。払暁戦隊が「払暁フィールド」状態にある時、一定回数の攻撃を受けた後、「払暁の消滅」を発動する。その攻撃が<u>愉悦ダメージ</u>を与えた場合、代わりにその攻撃によるカウント+<unbreak>#3[i]</unbreak>。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000028": {
+              "name": "愉悦ダメージ",
+              "desc": "カウントされた爆笑ネタが多いほど、愉悦度、キャラのレベルが高いほど、与える愉悦ダメージが高くなる。\\n愉悦ダメージはダメージアップ系効果の影響を受けない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501307204,
+          "skill_name": "払暁の閃影",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501307205,
+          "skill_name": "払暁の消滅",
+          "skill_desc": "「払暁フィールド」を解除し、一定のHPを失い、自身に「失意」を付与する。受けるダメージがアップし、物理属性耐性がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5013072,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

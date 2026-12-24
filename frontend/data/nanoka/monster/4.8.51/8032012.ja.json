@@ -1,0 +1,168 @@
+{
+  "id": 8032012,
+  "name": "優秀社員・外勤",
+  "desc": "オパールの下で働く模範スタッフ。気まぐれな上司を怒らせないよう、常に細心の注意を払って行動している。\\nオパールに同行してムメイカイへ出張中。出張手当は出ず、外勤中の物資も自腹のため、多くのスタッフは現地調達を選ぶ——通りかかった船から物資を「借りる」のだ。",
+  "monster_camp_id": 9,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8032010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 180,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 8032012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803201201,
+          "skill_name": "打刻",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803201202,
+          "skill_name": "寵愛を受けし者",
+          "skill_desc": "受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破の靭性ダメージ</u></color>がアップする。「ゴールドスタッフ」がHPが0になる攻撃を受けるたび、オパールはダメージと靭性ダメージを受ける。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803201201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.6,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803201201,
+          "skill_name": "打刻",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803201202,
+          "skill_name": "寵愛を受けし者",
+          "skill_desc": "受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破の靭性ダメージ</u></color>がアップする。「ゴールドスタッフ」がHPが0になる攻撃を受けるたび、オパールはダメージと靭性ダメージを受ける。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8032012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8032012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

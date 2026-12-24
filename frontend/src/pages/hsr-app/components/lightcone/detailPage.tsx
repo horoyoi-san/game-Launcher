@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useMemo, useRef, useState, type PointerEvent } from "react";
 import { mappingStats } from "@hsr/constant/constant";
-import { calcPromotion, getLocaleName } from "@hsr/helper";
+import { calcPromotion, getHsrImageUrl, getLocaleName } from "@hsr/helper";
 import { replaceByParam } from "@hsr/helper/replaceByParam";
 import useCurrentDataStore from "@hsr/stores/currentDataStore";
 import useDetailDataStore from "@hsr/stores/detailDataStore";
@@ -125,7 +125,7 @@ export default function LightconeDetailPage() {
                             <div className="lightcone-card-art">
                                 {detail?.Image?.ImagePath ? (
                                     <Image
-                                        src={`${process.env.CDN_URL}/${detail.Image.ImagePath}`}
+                                        src={getHsrImageUrl(detail.Image.ImagePath)}
                                         alt={getLocaleName(locale, detail.Name)}
                                         fill
                                         unoptimized

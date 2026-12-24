@@ -1,0 +1,1157 @@
+{
+  "id": 8015022,
+  "name": "隙を突く扇動者",
+  "desc": "「壊滅」と「豊穣」の力を併せ持ち、生滅が循環する肉体。建木が蘇生した後に実った1つ目の「果実」である。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 7440,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8015020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 120,
+  "stance_base": 1140,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8015022,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "弾指・起風",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "塵雲一掃",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "虬根・豊穣の威力",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「豊穣の玄蓮」が攻撃を行う。",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "虬根・破滅の威力",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「破滅の玄蓮」が攻撃を行う。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "弾指・鳴雷",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "破星砕月・豊穣の威力",
+          "skill_desc": "味方全体に風属性ダメージを与え、「豊穣形態」に切り替わる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "破星砕月・壊滅の威力",
+          "skill_desc": "味方全体に雷属性ダメージを与え、「壊滅形態」に切り替わる。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "盛怒",
+          "skill_desc": "指定した味方単体および隣接する味方に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "玄根化生",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "虬根・万曲",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、味方全体の行動順を遅らせる。さらに、フィールド上の行動可能な「玄蓮」が攻撃を行う。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "空劫",
+          "skill_desc": "味方全体をロックオンし、次に「玄蓮」が行動する時に「未来永劫に戻らぬ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "未来永劫に戻らぬ",
+          "skill_desc": "ロックオンされている味方に虚数属性ダメージを与える。ロックオンされているターゲットが多いほどダメージがアップする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "壊滅バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "豊穣バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "鉄壁の防御",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "移花接木",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "枯木生華",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "空花陽炎",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801502201,
+      "attack_modify_ratio": 1.333333,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "弾指・起風",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "塵雲一掃",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "虬根・豊穣の威力",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「豊穣の玄蓮」が攻撃を行う。",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "虬根・破滅の威力",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「破滅の玄蓮」が攻撃を行う。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "弾指・鳴雷",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "破星砕月・豊穣の威力",
+          "skill_desc": "味方全体に風属性ダメージを与え、「豊穣形態」に切り替わる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "破星砕月・壊滅の威力",
+          "skill_desc": "味方全体に雷属性ダメージを与え、「壊滅形態」に切り替わる。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "盛怒",
+          "skill_desc": "指定した味方単体および隣接する味方に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "玄根化生",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "虬根・万曲",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、味方全体の行動順を遅らせる。さらに、フィールド上の行動可能な「玄蓮」が攻撃を行う。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "空劫",
+          "skill_desc": "味方全体をロックオンし、次に「玄蓮」が行動する時に「未来永劫に戻らぬ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "未来永劫に戻らぬ",
+          "skill_desc": "ロックオンされている味方に虚数属性ダメージを与える。ロックオンされているターゲットが多いほどダメージがアップする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "壊滅バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "豊穣バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "鉄壁の防御",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "移花接木",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "枯木生華",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "空花陽炎",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801502202,
+      "attack_modify_ratio": 1.333333,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "弾指・起風",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "塵雲一掃",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "虬根・豊穣の威力",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「豊穣の玄蓮」が攻撃を行う。",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "虬根・破滅の威力",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「破滅の玄蓮」が攻撃を行う。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "弾指・鳴雷",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "破星砕月・豊穣の威力",
+          "skill_desc": "味方全体に風属性ダメージを与え、「豊穣形態」に切り替わる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "破星砕月・壊滅の威力",
+          "skill_desc": "味方全体に雷属性ダメージを与え、「壊滅形態」に切り替わる。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "盛怒",
+          "skill_desc": "指定した味方単体および隣接する味方に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "玄根化生",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "虬根・万曲",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、味方全体の行動順を遅らせる。さらに、フィールド上の行動可能な「玄蓮」が攻撃を行う。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "空劫",
+          "skill_desc": "味方全体をロックオンし、次に「玄蓮」が行動する時に「未来永劫に戻らぬ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "未来永劫に戻らぬ",
+          "skill_desc": "ロックオンされている味方に虚数属性ダメージを与える。ロックオンされているターゲットが多いほどダメージがアップする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "壊滅バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "豊穣バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "鉄壁の防御",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "移花接木",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "枯木生華",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "空花陽炎",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801502203,
+      "attack_modify_ratio": 1.333333,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "弾指・起風",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "塵雲一掃",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "虬根・豊穣の威力",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「豊穣の玄蓮」が攻撃を行う。",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "虬根・破滅の威力",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「破滅の玄蓮」が攻撃を行う。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "弾指・鳴雷",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "破星砕月・豊穣の威力",
+          "skill_desc": "味方全体に風属性ダメージを与え、「豊穣形態」に切り替わる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "破星砕月・壊滅の威力",
+          "skill_desc": "味方全体に雷属性ダメージを与え、「壊滅形態」に切り替わる。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "盛怒",
+          "skill_desc": "指定した味方単体および隣接する味方に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "玄根化生",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "虬根・万曲",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、味方全体の行動順を遅らせる。さらに、フィールド上の行動可能な「玄蓮」が攻撃を行う。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "空劫",
+          "skill_desc": "味方全体をロックオンし、次に「玄蓮」が行動する時に「未来永劫に戻らぬ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "未来永劫に戻らぬ",
+          "skill_desc": "ロックオンされている味方に虚数属性ダメージを与える。ロックオンされているターゲットが多いほどダメージがアップする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "壊滅バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "豊穣バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "鉄壁の防御",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "移花接木",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "枯木生華",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "空花陽炎",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801502204,
+      "attack_modify_ratio": 1.333333,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "弾指・起風",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "塵雲一掃",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "虬根・豊穣の威力",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「豊穣の玄蓮」が攻撃を行う。",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "虬根・破滅の威力",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与え、その味方の行動順を遅延させる。さらに、フィールド上の行動可能な「破滅の玄蓮」が攻撃を行う。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "弾指・鳴雷",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "破星砕月・豊穣の威力",
+          "skill_desc": "味方全体に風属性ダメージを与え、「豊穣形態」に切り替わる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "破星砕月・壊滅の威力",
+          "skill_desc": "味方全体に雷属性ダメージを与え、「壊滅形態」に切り替わる。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "盛怒",
+          "skill_desc": "指定した味方単体および隣接する味方に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "玄根化生",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "双生",
+          "skill_desc": "「豊穣の玄蓮」と「破滅の玄蓮」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "虬根・万曲",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、味方全体の行動順を遅らせる。さらに、フィールド上の行動可能な「玄蓮」が攻撃を行う。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "空劫",
+          "skill_desc": "味方全体をロックオンし、次に「玄蓮」が行動する時に「未来永劫に戻らぬ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "未来永劫に戻らぬ",
+          "skill_desc": "ロックオンされている味方に虚数属性ダメージを与える。ロックオンされているターゲットが多いほどダメージがアップする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "壊滅バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "豊穣バフ",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "鉄壁の防御",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "移花接木",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "枯木生華",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "空花陽炎",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8015022,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

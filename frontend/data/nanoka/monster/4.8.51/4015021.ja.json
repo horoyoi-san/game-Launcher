@@ -1,0 +1,221 @@
+{
+  "id": 4015021,
+  "name": "晨昏の目、ヒアシンシア",
+  "desc": "微笑みで晨昏を繕う半神が暗黒の潮に呑まれた姿。火種の光は濁っているが、まだ微かな温もりが残っている——\\n医師は共に歩んだ友を滅ぼそうとしているのではない。ただ、その心に渦巻く暗雲を払おうとしているのだ。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 12090,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4015020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 172,
+  "stance_base": 750,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4015021,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401502101,
+          "skill_name": "灰燼の彼方より",
+          "skill_desc": "「<u>枯れ果てた篩骨</u>」を<u>修復</u>し、指定した味方単体に大量の虚数属性固定ダメージを与え、「<u>腐敗</u>」を付与する。なお、追加で付与された「<u>腐敗</u>」は累積される。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "修復",
+              "desc": "指定した敵の行動制限系デバフと弱点撃破状態を解除する。指定した敵がターゲットとして選択できない状態の場合、その敵を選択可能な状態にする。",
+              "param": []
+            },
+            "240150202": {
+              "name": "腐敗",
+              "desc": "回復できる最大HPがダウンする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502102,
+          "skill_name": "堕ちゆく余塵の星",
+          "skill_desc": "「乾き切った涙骨」を<u>修復</u>し、味方全体に大量の虚数属性固定ダメージを与える。このダメージは味方全体で<u>均等に分担</u>される。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "修復",
+              "desc": "指定した敵の行動制限系デバフと弱点撃破状態を解除する。指定した敵がターゲットとして選択できない状態の場合、その敵を選択可能な状態にする。",
+              "param": []
+            },
+            "401301001": {
+              "name": "均等に分担",
+              "desc": "今回の攻撃決算前のダメージとデバフ効果は、攻撃を受けたすべてのターゲットが均等に分担する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502103,
+          "skill_name": "開かれし恐寂の魔眼",
+          "skill_desc": "「暗黒の潮の襲来」状態に入り、次の行動で「燼灰死寂・諸神屠滅」を発動し、「枯れ果てた篩骨」と「乾き切った涙骨」を<u>修復</u>する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150105": {
+              "name": "修復",
+              "desc": "指定した敵の行動制限系デバフと弱点撃破状態を解除する。指定した敵がターゲットとして選択できない状態の場合、その敵を選択可能な状態にする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502104,
+          "skill_name": "燼灰死寂・諸神屠滅",
+          "skill_desc": "味方全体に大量の虚数属性固定ダメージを与え、「枯れ果てた篩骨」と「乾き切った涙骨」を<u>修復</u>する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "修復",
+              "desc": "指定した敵の行動制限系デバフと弱点撃破状態を解除する。指定した敵がターゲットとして選択できない状態の場合、その敵を選択可能な状態にする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502105,
+          "skill_name": "遺骨",
+          "skill_desc": "今回の戦闘では、「枯れ果てた篩骨」または「乾き切った涙骨」がダメージを受けると、「晨昏の目、ヒアシンシア」も同量のダメージを受ける。また、「枯れ果てた篩骨」または「乾き切った涙骨」がHPが0になる攻撃を受けると、「晨昏の目、ヒアシンシア」の靭性が削られ、「枯れ果てた篩骨」または「乾き切った涙骨」のHPが回復し、選択不能な状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401502106,
+          "skill_name": "暗黒の潮",
+          "skill_desc": "アクションバーに「暗黒の潮」が追加される。「暗黒の潮」が行動する時、味方全体に「<u>腐敗</u>」を付与する。「<u>腐敗</u>」は累積できる。また、その状態でHPが0になる攻撃を受けると、対象に「<u>黒蝕</u>」が付与される。対象全体が「<u>黒蝕</u>」状態か戦闘不能状態になると、戦闘失敗になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150201": {
+              "name": "黒蝕",
+              "desc": "「黒蝕」状態では、ターゲットとして選択できない。行動もできない。",
+              "param": []
+            },
+            "240150202": {
+              "name": "腐敗",
+              "desc": "回復できる最大HPがダウンする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502107,
+          "skill_name": "至闇の潮",
+          "skill_desc": "今回の戦闘で、「晨昏の目、ヒアシンシア」が与える全てのダメージは「暗黒の潮シンクロ率」に応じて固定ダメージになる。味方が攻撃を行った後、「暗黒の潮シンクロ率」に応じて、さらに<u>確定ダメージ</u>を与える。このダメージは<u>「非致死性」</u>である。「晨昏の目、ヒアシンシア」と「暗黒の潮」が行動する時、「暗黒の潮シンクロ率」が上昇する。「枯れ果てた篩骨」または「乾き切った涙骨」が倒された時、「暗黒の潮シンクロ率」が減少する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000017": {
+              "name": "確定ダメージ",
+              "desc": "いかなる効果にも影響されない無属性ダメージ。このダメージは攻撃を1回行ったと見なされない。",
+              "param": []
+            },
+            "401403001": {
+              "name": "非致死性",
+              "desc": "ターゲットがダメージを受けた時、自身のHPが足りない場合、残りHPが1になる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401502109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4015021,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

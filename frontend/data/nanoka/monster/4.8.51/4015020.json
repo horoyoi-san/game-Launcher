@@ -1,0 +1,386 @@
+{
+  "id": 4015020,
+  "name": "Decimator, Karma of Daythunder, Eye of Twilight",
+  "desc": "The image of the conqueror who once ruled the skies with absolute might, now consumed by the black tide. The rights and wrongs of their past may be difficult to judge, but at this moment, all that remains is a formless blaze of karmic destruction, seething with murderous intent.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 23250,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4015020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 144,
+  "stance_base": 960,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4015020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401502001,
+          "skill_name": "Ashes to the Distant Shore",
+          "skill_desc": "<u>Reinstates</u> the \"Languid Ethmoid Bone\" and deals a set amount of massive Imaginary DMG to one designated target, while inflicting \"<u>Rot</u>\" to them. \"<u>Rot</u>\" is stackable.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "Reinstate",
+              "desc": "Dispels the Crowd Control debuffs and Weakness Broken state from designated friendly units. If the designated friendly units are not currently selectable, causes them to become selectable.",
+              "param": []
+            },
+            "240150202": {
+              "name": "Rot",
+              "desc": "Decreases Maximum Restorable HP.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502002,
+          "skill_name": "Extinguishment of the Savaged Star",
+          "skill_desc": "<u>Reinstates</u> the \"Dried Lacrimal Bone\" and deals a set amount of massive Imaginary DMG to all targets. The DMG is <u>distributed evenly</u> among the targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "Reinstate",
+              "desc": "Dispels the Crowd Control debuffs and Weakness Broken state from designated friendly units. If the designated friendly units are not currently selectable, causes them to become selectable.",
+              "param": []
+            },
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502003,
+          "skill_name": "Eye of Terror",
+          "skill_desc": "Enters \"The Dark Tides Cometh\" state. Uses \"Unmaking Ashes: Godsfall\" in the next action, and <u>reinstates</u> the \"Languid Ethmoid Bone\" and \"Dried Lacrimal Bone\".",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150105": {
+              "name": "Reinstate",
+              "desc": "Dispels the Crowd Control debuffs and Weakness Broken state from designated friendly units. If the designated friendly units are not currently selectable, causes them to become selectable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502004,
+          "skill_name": "Unmaking Ashes: Godsfall",
+          "skill_desc": "Deals a set amount of massive Imaginary DMG to all targets, and <u>reinstates</u> the \"Languid Ethmoid Bone\" and \"Dried Lacrimal Bone\".",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "Reinstate",
+              "desc": "Dispels the Crowd Control debuffs and Weakness Broken state from designated friendly units. If the designated friendly units are not currently selectable, causes them to become selectable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502005,
+          "skill_name": "Remnants",
+          "skill_desc": "When inflicting DMG to \"Languid Ethmoid Bone\" or \"Dried Lacrimal Bone\" during this battle, an equal amount of HP will also be lost by \"Decimator, Karma of Daythunder, Eye of Twilight.\" When \"Languid Ethmoid Bone\" or \"Dried Lacrimal Bone\" receive a killing blow, \"Decimator, Karma of Daythunder, Eye of Twilight\" will receive Toughness DMG, and \"Languid Ethmoid Bone\" or \"Dried Lacrimal Bone\" will restore HP and cannot be selected.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401502006,
+          "skill_name": "Black Tide",
+          "skill_desc": "Adds \"Black Tide\" to Action Order. Every time the \"Black Tide\" takes action, inflicts all targets with \"<u>Rot</u>.\" \"<u>Rot</u>\" is stackable. When targets suffer killing blows, inflicts \"<u>Tide-Corrosion</u>\" on them and Charges \"Healing Rainbow.\" When all targets enter the \"<u>Tide-Corrosion</u>\" state or are downed, the battle ends in defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150201": {
+              "name": "Tide-Corrosion",
+              "desc": "Targets with the \"Tide-Corrosion\" state cannot be selected and cannot take action.",
+              "param": []
+            },
+            "240150202": {
+              "name": "Rot",
+              "desc": "Decreases Maximum Restorable HP.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502007,
+          "skill_name": "Tides Below",
+          "skill_desc": "During this battle, all DMG dealt by \"Decimator, Karma of Daythunder, Eye of Twilight\" will deal a set amount of DMG based on \"Black Tide Sync Rate.\" After a target uses an attack, additionally deals \"<u>Non-fatal</u>\" <u>True DMG</u> based on \"Black Tide Sync Rate.\" When \"Decimator, Karma of Daythunder, Eye of Twilight\" and \"Black Tide\" take action, increases \"Black Tide Sync Rate.\" When \"Languid Ethmoid Bone\" or \"Dried Lacrimal Bone\" is defeated, reduces \"Black Tide Sync Rate.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000017": {
+              "name": "True DMG",
+              "desc": "Non-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack.",
+              "param": []
+            },
+            "401403001": {
+              "name": "Non-fatal",
+              "desc": "When the target receives DMG, if their HP is insufficient, reduces their HP to 1.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401502009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401502001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401502001,
+          "skill_name": "Ashes to the Distant Shore",
+          "skill_desc": "<u>Reinstates</u> the \"Languid Ethmoid Bone\" and deals a set amount of massive Imaginary DMG to one designated target, while inflicting \"<u>Rot</u>\" to them. \"<u>Rot</u>\" is stackable.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "Reinstate",
+              "desc": "Dispels the Crowd Control debuffs and Weakness Broken state from designated friendly units. If the designated friendly units are not currently selectable, causes them to become selectable.",
+              "param": []
+            },
+            "240150202": {
+              "name": "Rot",
+              "desc": "Decreases Maximum Restorable HP.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502002,
+          "skill_name": "Extinguishment of the Savaged Star",
+          "skill_desc": "<u>Reinstates</u> the \"Dried Lacrimal Bone\" and deals a set amount of massive Imaginary DMG to all targets. The DMG is <u>distributed evenly</u> among the targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "Reinstate",
+              "desc": "Dispels the Crowd Control debuffs and Weakness Broken state from designated friendly units. If the designated friendly units are not currently selectable, causes them to become selectable.",
+              "param": []
+            },
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502003,
+          "skill_name": "Eye of Terror",
+          "skill_desc": "Enters \"The Dark Tides Cometh\" state. Uses \"Unmaking Ashes: Godsfall\" in the next action, and <u>reinstates</u> the \"Languid Ethmoid Bone\" and \"Dried Lacrimal Bone\".",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150105": {
+              "name": "Reinstate",
+              "desc": "Dispels the Crowd Control debuffs and Weakness Broken state from designated friendly units. If the designated friendly units are not currently selectable, causes them to become selectable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502004,
+          "skill_name": "Unmaking Ashes: Godsfall",
+          "skill_desc": "Deals a set amount of massive Imaginary DMG to all targets, and <u>reinstates</u> the \"Languid Ethmoid Bone\" and \"Dried Lacrimal Bone\".",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "Reinstate",
+              "desc": "Dispels the Crowd Control debuffs and Weakness Broken state from designated friendly units. If the designated friendly units are not currently selectable, causes them to become selectable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502005,
+          "skill_name": "Remnants",
+          "skill_desc": "When inflicting DMG to \"Languid Ethmoid Bone\" or \"Dried Lacrimal Bone\" during this battle, an equal amount of HP will also be lost by \"Decimator, Karma of Daythunder, Eye of Twilight.\" When \"Languid Ethmoid Bone\" or \"Dried Lacrimal Bone\" receive a killing blow, \"Decimator, Karma of Daythunder, Eye of Twilight\" will receive Toughness DMG, and \"Languid Ethmoid Bone\" or \"Dried Lacrimal Bone\" will restore HP and cannot be selected.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401502006,
+          "skill_name": "Black Tide",
+          "skill_desc": "Adds \"Black Tide\" to Action Order. Every time the \"Black Tide\" takes action, inflicts all targets with \"<u>Rot</u>.\" \"<u>Rot</u>\" is stackable. When targets suffer killing blows, inflicts \"<u>Tide-Corrosion</u>\" on them and Charges \"Healing Rainbow.\" When all targets enter the \"<u>Tide-Corrosion</u>\" state or are downed, the battle ends in defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150201": {
+              "name": "Tide-Corrosion",
+              "desc": "Targets with the \"Tide-Corrosion\" state cannot be selected and cannot take action.",
+              "param": []
+            },
+            "240150202": {
+              "name": "Rot",
+              "desc": "Decreases Maximum Restorable HP.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502007,
+          "skill_name": "Tides Below",
+          "skill_desc": "During this battle, all DMG dealt by \"Decimator, Karma of Daythunder, Eye of Twilight\" will deal a set amount of DMG based on \"Black Tide Sync Rate.\" After a target uses an attack, additionally deals \"<u>Non-fatal</u>\" <u>True DMG</u> based on \"Black Tide Sync Rate.\" When \"Decimator, Karma of Daythunder, Eye of Twilight\" and \"Black Tide\" take action, increases \"Black Tide Sync Rate.\" When \"Languid Ethmoid Bone\" or \"Dried Lacrimal Bone\" is defeated, reduces \"Black Tide Sync Rate.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000017": {
+              "name": "True DMG",
+              "desc": "Non-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack.",
+              "param": []
+            },
+            "401403001": {
+              "name": "Non-fatal",
+              "desc": "When the target receives DMG, if their HP is insufficient, reduces their HP to 1.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401502009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4015020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

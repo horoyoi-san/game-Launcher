@@ -1,0 +1,457 @@
+{
+  "id": 8022031,
+  "name": "Gnaw Sting",
+  "desc": "A subspecies of Stings that underwent mutations during reproduction, adept at using quantum toxins in their mandibles to corrode away the bodies of their prey.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1255.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8022030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 110,
+  "stance_base": 180,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 8022031,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802203101,
+          "skill_name": "Horn Clash",
+          "skill_desc": "Deals Quantum DMG to one designated target, prioritizing Entangled targets, and applies one extra stack of Entanglement.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802203102,
+          "skill_name": "Decay Eulogy",
+          "skill_desc": "When receiving a killing blow, deals Quantum DMG to all friendly units and increases their DMG taken.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203103,
+          "skill_name": "Sustenance",
+          "skill_desc": "Restores a minor amount of HP to all targets when this unit receives a killing blow.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203104,
+          "skill_name": "Distract",
+          "skill_desc": "Every stack of \"Growth Hormones\" increases ATK by a certain amount, stacking up to 3 times. When 3 stacks are reached and if the target attacked by \"Horn Clash\" is not in the Entanglement state, there is a high chance of afflicting them with Entanglement.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802203101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802203101,
+          "skill_name": "Horn Clash",
+          "skill_desc": "Deals Quantum DMG to one designated target, prioritizing Entangled targets, and applies one extra stack of Entanglement.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802203102,
+          "skill_name": "Decay Eulogy",
+          "skill_desc": "When receiving a killing blow, deals Quantum DMG to all friendly units and increases their DMG taken.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203103,
+          "skill_name": "Sustenance",
+          "skill_desc": "Restores a minor amount of HP to all targets when this unit receives a killing blow.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203104,
+          "skill_name": "Distract",
+          "skill_desc": "Every stack of \"Growth Hormones\" increases ATK by a certain amount, stacking up to 3 times. When 3 stacks are reached and if the target attacked by \"Horn Clash\" is not in the Entanglement state, there is a high chance of afflicting them with Entanglement.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802203102,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802203101,
+          "skill_name": "Horn Clash",
+          "skill_desc": "Deals Quantum DMG to one designated target, prioritizing Entangled targets, and applies one extra stack of Entanglement.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802203102,
+          "skill_name": "Decay Eulogy",
+          "skill_desc": "When receiving a killing blow, deals Quantum DMG to all friendly units and increases their DMG taken.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203103,
+          "skill_name": "Sustenance",
+          "skill_desc": "Restores a minor amount of HP to all targets when this unit receives a killing blow.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203104,
+          "skill_name": "Distract",
+          "skill_desc": "Every stack of \"Growth Hormones\" increases ATK by a certain amount, stacking up to 3 times. When 3 stacks are reached and if the target attacked by \"Horn Clash\" is not in the Entanglement state, there is a high chance of afflicting them with Entanglement.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802203103,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802203101,
+          "skill_name": "Horn Clash",
+          "skill_desc": "Deals Quantum DMG to one designated target, prioritizing Entangled targets, and applies one extra stack of Entanglement.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802203102,
+          "skill_name": "Decay Eulogy",
+          "skill_desc": "When receiving a killing blow, deals Quantum DMG to all friendly units and increases their DMG taken.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203103,
+          "skill_name": "Sustenance",
+          "skill_desc": "Restores a minor amount of HP to all targets when this unit receives a killing blow.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203104,
+          "skill_name": "Distract",
+          "skill_desc": "Every stack of \"Growth Hormones\" increases ATK by a certain amount, stacking up to 3 times. When 3 stacks are reached and if the target attacked by \"Horn Clash\" is not in the Entanglement state, there is a high chance of afflicting them with Entanglement.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802203104,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802203101,
+          "skill_name": "Horn Clash",
+          "skill_desc": "Deals Quantum DMG to one designated target, prioritizing Entangled targets, and applies one extra stack of Entanglement.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802203102,
+          "skill_name": "Decay Eulogy",
+          "skill_desc": "When receiving a killing blow, deals Quantum DMG to all friendly units and increases their DMG taken.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203103,
+          "skill_name": "Sustenance",
+          "skill_desc": "Restores a minor amount of HP to all targets when this unit receives a killing blow.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802203104,
+          "skill_name": "Distract",
+          "skill_desc": "Every stack of \"Growth Hormones\" increases ATK by a certain amount, stacking up to 3 times. When 3 stacks are reached and if the target attacked by \"Horn Clash\" is not in the Entanglement state, there is a high chance of afflicting them with Entanglement.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8022031,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8022031,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8022031,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8022031,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8022031,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8022031,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8022031,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    }
+  ]
+}

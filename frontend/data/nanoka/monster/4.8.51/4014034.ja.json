@@ -1,0 +1,271 @@
+{
+  "id": 4014034,
+  "name": "育成不足のキャストリス",
+  "desc": "ステュクスに眠る死竜は、錬成により再び目を覚まし、腐肉を纏う朽ちた骨と化す。\\nかつて「死」のタイタンだった死竜はステュクスの流れに逆らい、夢現の境を離れ、現世に座礁する。それはかつてステュクスの潮汐と共に大地に湧き、オンパロスの万物に運命の結末を刻んだ。死にかけの者も、死んだ者も、その帰還によって魂の奥底が震えることとなる。",
+  "monster_camp_id": 12,
+  "attack_base": 40.008891,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 600.036,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4014030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 140,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4014034,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401403402,
+          "skill_name": "長き眠りについた者への厚葬",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401403403,
+          "skill_name": "この世を去る者への哀悼",
+          "skill_desc": "味方全体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401403404,
+          "skill_name": "苦渋より遅れた訃報",
+          "skill_desc": "「憐憫の腕」を強化する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401403405,
+          "skill_name": "苦しみの香りの中で死にゆく",
+          "skill_desc": "<u>「死の芳香」</u>状態に入り、味方キャラ全体に大量の量子属性ダメージを与える。なお、このダメージは<u>「非致死性」</u>である。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403001": {
+              "name": "非致死性",
+              "desc": "ターゲットがダメージを受けた時、自身のHPが足りない場合、残りHPが1になる。",
+              "param": []
+            },
+            "401403003": {
+              "name": "死の芳香",
+              "desc": "ターンが終了するたびに、自身の速度がアップする。「ボリュクス」または「憐憫の腕」が攻撃を受けると「死へと誘う泡」が削られ、味方のHPが回復する。「死へと誘う泡」が0になるとこの状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403406,
+          "skill_name": "死は更なる死を欲する",
+          "skill_desc": "味方全体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401403407,
+          "skill_name": "瀕死の夢、墨汁の如き煙",
+          "skill_desc": "自身が初期に受けるダメージをダウンさせる。<u>「死の芳香」</u>状態の時、自身の受けるダメージダウン状態を解除する。攻撃を受けた後、味方全体のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "401403003": {
+              "name": "死の芳香",
+              "desc": "ターンが終了するたびに、自身の速度がアップする。「ボリュクス」または「憐憫の腕」が攻撃を受けると「死へと誘う泡」が削られ、味方のHPが回復する。「死へと誘う泡」が0になるとこの状態が解除される。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 401403401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.166615,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401403402,
+          "skill_name": "長き眠りについた者への厚葬",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401403403,
+          "skill_name": "この世を去る者への哀悼",
+          "skill_desc": "味方全体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401403404,
+          "skill_name": "苦渋より遅れた訃報",
+          "skill_desc": "「憐憫の腕」を強化する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401403405,
+          "skill_name": "苦しみの香りの中で死にゆく",
+          "skill_desc": "<u>「死の芳香」</u>状態に入り、味方キャラ全体に大量の量子属性ダメージを与える。なお、このダメージは<u>「非致死性」</u>である。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403001": {
+              "name": "非致死性",
+              "desc": "ターゲットがダメージを受けた時、自身のHPが足りない場合、残りHPが1になる。",
+              "param": []
+            },
+            "401403003": {
+              "name": "死の芳香",
+              "desc": "ターンが終了するたびに、自身の速度がアップする。「ボリュクス」または「憐憫の腕」が攻撃を受けると「死へと誘う泡」が削られ、味方のHPが回復する。「死へと誘う泡」が0になるとこの状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403406,
+          "skill_name": "死は更なる死を欲する",
+          "skill_desc": "味方全体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401403407,
+          "skill_name": "瀕死の夢、墨汁の如き煙",
+          "skill_desc": "自身が初期に受けるダメージをダウンさせる。<u>「死の芳香」</u>状態の時、自身の受けるダメージダウン状態を解除する。攻撃を受けた後、味方全体のHPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "401403003": {
+              "name": "死の芳香",
+              "desc": "ターンが終了するたびに、自身の速度がアップする。「ボリュクス」または「憐憫の腕」が攻撃を受けると「死へと誘う泡」が削られ、味方のHPが回復する。「死へと誘う泡」が0になるとこの状態が解除される。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4014034,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014034,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014034,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014034,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014034,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014034,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014034,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

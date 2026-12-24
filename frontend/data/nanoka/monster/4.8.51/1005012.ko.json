@@ -1,0 +1,184 @@
+{
+  "id": 1005012,
+  "name": "쿠쿠리아, 허망의 어머니",
+  "desc": "「스텔라론」의 넘치는 열계 에너지에 동화된 후 수호자는 약속된 「새로운 세계」의 대변인이자 허수 에너지를 조종하는 자로 변한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1767,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1005010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 120,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 1005012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501201,
+          "skill_name": "뼈를 부수는 한파",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501202,
+          "skill_name": "혼을 찢는 한파",
+          "skill_desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501203,
+          "skill_name": "멸세의 얼음 폭우",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 준다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501204,
+          "skill_name": "냉혹한 절멸자의 부름",
+          "skill_desc": "[끝없는 혹한의 창]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501205,
+          "skill_name": "창세의 화음",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 주며 피격된 아군은 높은 확률로 속박 상태에 빠진다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501206,
+          "skill_name": "창세기의 서막",
+          "skill_desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501207,
+          "skill_name": "창세의 마지막 노래",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 준다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501208,
+          "skill_name": "절멸기의 전조",
+          "skill_desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501209,
+          "skill_name": "멸세자의 결의",
+          "skill_desc": "지정된 단일 아군에게 [혼을 찢는 한파]를 발동하면 높은 확률로 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501210,
+          "skill_name": "창조주의 결의",
+          "skill_desc": "단계 전환 후 속도가 증가하고 공격으로 가하는 피해가 허수 속성으로 변한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1005012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 0.75
+    }
+  ]
+}

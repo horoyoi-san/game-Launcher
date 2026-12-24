@@ -1,0 +1,149 @@
+{
+  "id": 5024020,
+  "name": "終局・呑神の子",
+  "desc": "帰寂が「貪慾」の力を分裂させて生み出した化け物の集団であり、「幻造種」の原型。彼はアハトピアの眠れるコアの中から、飽くなき「貪慾」の渇望を感じ取った。その力の脈動は、「壊滅」の運命と深く共鳴していた。この衝動を面白いと思った彼は闇を作り——そして人間の頭部を消し去り、笑ったり呑み込んだりするための口だけを残した。それは永遠に満たされることなく外界へ咆哮し、求め、貪り続ける。",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3022.5,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5024020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 960,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5024020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502402001,
+          "skill_name": "暴食祭",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与え、高確率で攻撃を受けたターゲットの防御力をダウンさせる。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502402002,
+          "skill_name": "生贄の飽食",
+          "skill_desc": "「狂食」を獲得し、味方キャラ全体を「貪り食い」状態にし、回復できる最大HPをダウンさせ、「呑神の末裔」を召喚する。フィールド上に生存している「呑神の末裔」がいる場合、そのHPと靭性を全回復する。アクションバーに「満腹」が出現する。行動時に「終局・呑神の子」が「饗宴の呼び掛け」を発動して「狂食」状態から退出し、味方全体の「貪り食い」状態をクリアする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502402003,
+          "skill_name": "贖罪祭",
+          "skill_desc": "「暴食」状態が解除された時、味方キャラ全体に全属性耐性貫通を付与し、自身のターンを遅延させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502402004,
+          "skill_name": "獣たちの宴",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 502402007,
+          "skill_name": "神聖なる反芻",
+          "skill_desc": "「狂食」状態の間、攻撃力がアップし、受けるダメージが大幅にダウンする。味方の攻撃を受けるたびに、自身が付与した「貪り食い」状態にある味方キャラ全体の回復できる最大HPがアップする。味方から一定回数の攻撃を受けると、「狂食」状態と自身が付与した「貪り食い」状態を解除し、「狂食」状態の間に受けたダメージの一定割合分のダメージを受ける。なお、炎属性ダメージはより高い割合で計算される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502402011,
+          "skill_name": "饗宴の呼び掛け",
+          "skill_desc": "「終局・呑神の子」は「呑神の末裔」とともに攻撃し、味方全体に大量の炎属性ダメージを与える。その後、「呑神の末裔」を消滅させる。",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 502402008,
+          "skill_name": "骨を噛む飢え",
+          "skill_desc": "HPが一定値まで低下した時、「生贄の飽食」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5024020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

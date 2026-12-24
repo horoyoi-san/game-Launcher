@@ -1,0 +1,198 @@
+{
+  "id": 6024011,
+  "name": "「年獣」",
+  "desc": "鳴鏑艦隊が追っている「年獣」の1体。龍の血族と古獣の特性を併せ持ち、夜の帳に舞う巨大な蝙蝠のような姿をしている。\\n何者かに操られ、この空域へ送り込まれたようだ。その身はすでに「終焉」に染まり、動くたびに不気味な旋律を奏でる。この年獣との戦いは、まるで深夜の舞踏会に参加しているかのようだ。",
+  "monster_camp_id": 7,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 232.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 100,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 6024011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 602401101,
+          "skill_name": "中音栓・オン",
+          "skill_desc": "敵の「律動する偽りの心」単体に「フォルテ」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401107,
+          "skill_name": "古獣の余威",
+          "skill_desc": "「律動する偽りの心」、「挽歌の右爪」、「夜曲の左爪」がすべて大破するまで、「年獣」は選択不能な状態になり、ダメージを受けない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401102,
+          "skill_name": "右音栓・オン",
+          "skill_desc": "敵の「挽歌の右爪」単体に「フォルテ」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401103,
+          "skill_name": "左音栓・オン",
+          "skill_desc": "敵の「夜曲の左爪」単体に「右音栓・オン」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401105,
+          "skill_name": "パイプの共鳴",
+          "skill_desc": "敵全体に「フォルテ」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401104,
+          "skill_name": "真夜中のトリル",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 602401106,
+          "skill_name": "群星も色褪せるカーテンコール",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 602401109,
+          "skill_name": "深まる夜",
+          "skill_desc": "「律動する偽りの心」、「挽歌の右爪」、「夜曲の左爪」は行動時に「陶酔」を蓄積する。「フォルテ」状態の部位は行動時に「陶酔」を追加で獲得する。「陶酔」が一定数に達すると、即座に「群星も色褪せるカーテンコール」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401108,
+          "skill_name": "深まる夜",
+          "skill_desc": "「律動する偽りの心」、「挽歌の右爪」、「夜曲の左爪」は行動時に「陶酔」を蓄積する。「フォルテ」状態の部位は行動時に「陶酔」を追加で獲得する。「陶酔」が一定数に達すると、即座に「真夜中のトリル」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401110,
+          "skill_name": "アックレッシェンド音階",
+          "skill_desc": "各部位が「フォルテ」状態に入ると、靭性が削られなくなり、与ダメージがアップし、獲得する「陶酔」が増加する。「フォルテ」状態でHPが1まで削られた時、HPを回復する。<color=#8492fa><u>遡時ダメージ</u></color>を与えると、「フォルテ」状態を解除する効率が大幅にアップする。「フォルテ」状態が解除された時、対応する部位は大量のダメージを受け、行動順が遅延する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000039": {
+              "name": "遡時ダメージ",
+              "desc": "終焉の影響を受けたキャラが与えるダメージ。逆撃破ダメージは遡時ダメージに属する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 602401111,
+          "skill_name": "律動共鳴",
+          "skill_desc": "<u>終焉の巡唱</u>中、味方が「フォルテ」状態の部位にダメージを与えると「律動」を獲得し、与ダメージがアップする。味方キャラ全員が「律動」を獲得すると「律動共鳴」が発動し、味方は一定量の終焉エネルギーを固定で獲得する。同時に、味方全体の与ダメージがアップし、<color=#8492fa><u>遡時ダメージ</u></color>アップ効果を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "終焉の巡唱",
+              "desc": "終焉リーダーが終焉スキルを発動した時に起動する全体効果。期間中、アクションバーに「終焉のカウントダウン」が出現し、「終焉のカウントダウン」が行動する時に終焉の巡唱が終了する。",
+              "param": []
+            },
+            "10000039": {
+              "name": "遡時ダメージ",
+              "desc": "終焉の影響を受けたキャラが与えるダメージ。逆撃破ダメージは遡時ダメージに属する。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6024011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

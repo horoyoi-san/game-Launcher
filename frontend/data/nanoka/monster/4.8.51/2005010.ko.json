@@ -1,0 +1,182 @@
+{
+  "id": 2005010,
+  "name": "폭주한 비소",
+  "desc": "위기를 해결하기 위해 「붉은 달」을 삼키고 격노에 빠진 천격 장군.\\n과거 적진에서 살육을 벌이던 심마에 홀려 비소는 지칠 줄 모르는 전투 신의 화신이 되었다. 그녀의 친구로서, 또 현재 그녀 앞에 있는 적으로서 당신들은 유일한 「해독약」은 격전을 이어가는 것뿐이라는 것을 알고 있다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1488,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2035010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 130,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2005010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200501001,
+          "skill_name": "권총검•검아",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200501002,
+          "skill_name": "거대 도끼•철조",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 <u>허약</u> 상태에 빠진다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350102": {
+              "name": "허약",
+              "desc": "가하는 피해가 감소한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200501003,
+          "skill_name": "속박을 통한 초월",
+          "skill_desc": "자신을 강화하고 추가 행동을 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200501004,
+          "skill_name": "바람의 투구, 뇌전의 가죽신",
+          "skill_desc": "식월 심수의 모든 부위와 공명하고 약점 격파 상태를 해제한다. 다음 행동 전까지 공격을 받을 수 없으며, 다음 행동 시 모든 아군에게 [건곤을 삼키는 기세]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200501005,
+          "skill_name": "건곤을 삼키는 기세",
+          "skill_desc": "모든 아군에게 대량의 바람 속성 피해를 가하고, 약점 격파되지 않은 부위 수에 따라 강화된다. 격파되지 않은 부위가 1개 있을 때마다 해당 스킬의 피해가 증가하며, 동시에 대응하는 부위의 강화 효과가 부여된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 200501006,
+          "skill_name": "찰나의 선풍",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200501007,
+          "skill_name": "심수 협공",
+          "skill_desc": "[「비소」의 그림자]의 추가 행동은 식월 심수의 부위와 공명한다. 공명은 식월 심수 부위의 강인성을 일정량 회복하고, 피격 시 감소하는 강인성 수치를 증가시킨다. 다음 행동이 강화 행동으로 바뀐다. [구름을 삼키는 머리] 공명은 높은 확률로 모든 아군을 <u>노발대발</u> 상태에 빠트리고, [차원을 찢는 발톱] 공명은 추가로 피해를 대폭 증가시키며, [속세를 멸하는 꼬리] 공명은 높은 확률로 모든 아군을 <u>허약</u> 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220350101": {
+              "name": "노발대발",
+              "desc": "조종 불가, 랜덤으로 적을 자동 공격한다. 해당 목표가 스킬 발동에 의해 디버프 효과가 해제된 경우, [노발대발] 상태가 우선적으로 해제된다",
+              "param": []
+            },
+            "220350102": {
+              "name": "허약",
+              "desc": "가하는 피해가 감소한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200501008,
+          "skill_name": "방비",
+          "skill_desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200501009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2005010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

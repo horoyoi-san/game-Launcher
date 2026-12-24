@@ -1,0 +1,937 @@
+{
+  "id": 1005014,
+  "name": "매서운 바람의 환멸자•허망의 어머니",
+  "desc": "「스텔라론」의 넘치는 열계 에너지에 동화된 후 수호자는 약속된 「새로운 세계」의 대변인이자 허수 에너지를 조종하는 자로 변한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5812.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1005010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 125,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 1005014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "뼈를 부수는 한파",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "절멸기의 전조",
+          "skill_desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "혼을 찢는 한파",
+          "skill_desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "냉혹한 절멸자의 부름",
+          "skill_desc": "[끝없는 혹한의 창]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "창조주의 결의",
+          "skill_desc": "허수 속성으로 전환하여 자신의 속도와 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "창세의 화음",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가하며 피격된 아군은 높은 확률로 속박 상태에 빠진다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "창세기의 전주",
+          "skill_desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "창세의 마지막 노래",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "폭설의 재앙",
+          "skill_desc": "빙결이나 속박 상태에 빠진 단일 아군 1명당 자신 및 소환물이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "파죽지세",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 받는 피해가 대폭 감소하는 대신 약점이 격파된 후 행동 게이지가 추가로 감소하고 받는 피해가 추가로 증가하며, 모든 아군이 전투 스킬 포인트를 회복하고 필살기를 활성화한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "매서운 바람",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 자신의 약점 속성을 [끝없는 혹한의 창]에 <u>이전</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "이전",
+              "desc": "약점 속성을 목표에게 이전시킨다. 약점 속성은 목표가 처치되면 반환되며, 강인성을 추가로 감소시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "도주할 곳은 없다",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 [혼을 찢는 한파]와 [창세의 화음]을 발동할 시 [끝없는 혹한의 창]이 고정한 목표에게 <u>추가 발동</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "추가 발동",
+              "desc": "단일 공격 스킬 발동 후 목표를 재선택해 해당 스킬을 다시 사용한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "강인한 의지",
+          "skill_desc": "모든 적이 받는 피해가 감소하지만, 약점 속성을 1개 보유할 때마다 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100501401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -120,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "뼈를 부수는 한파",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "절멸기의 전조",
+          "skill_desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "혼을 찢는 한파",
+          "skill_desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "냉혹한 절멸자의 부름",
+          "skill_desc": "[끝없는 혹한의 창]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "창조주의 결의",
+          "skill_desc": "허수 속성으로 전환하여 자신의 속도와 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "창세의 화음",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가하며 피격된 아군은 높은 확률로 속박 상태에 빠진다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "창세기의 전주",
+          "skill_desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "창세의 마지막 노래",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "폭설의 재앙",
+          "skill_desc": "빙결이나 속박 상태에 빠진 단일 아군 1명당 자신 및 소환물이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "파죽지세",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 받는 피해가 대폭 감소하는 대신 약점이 격파된 후 행동 게이지가 추가로 감소하고 받는 피해가 추가로 증가하며, 모든 아군이 전투 스킬 포인트를 회복하고 필살기를 활성화한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "매서운 바람",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 자신의 약점 속성을 [끝없는 혹한의 창]에 <u>이전</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "이전",
+              "desc": "약점 속성을 목표에게 이전시킨다. 약점 속성은 목표가 처치되면 반환되며, 강인성을 추가로 감소시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "도주할 곳은 없다",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 [혼을 찢는 한파]와 [창세의 화음]을 발동할 시 [끝없는 혹한의 창]이 고정한 목표에게 <u>추가 발동</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "추가 발동",
+              "desc": "단일 공격 스킬 발동 후 목표를 재선택해 해당 스킬을 다시 사용한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "강인한 의지",
+          "skill_desc": "모든 적이 받는 피해가 감소하지만, 약점 속성을 1개 보유할 때마다 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100501402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -90,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "뼈를 부수는 한파",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "절멸기의 전조",
+          "skill_desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "혼을 찢는 한파",
+          "skill_desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "냉혹한 절멸자의 부름",
+          "skill_desc": "[끝없는 혹한의 창]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "창조주의 결의",
+          "skill_desc": "허수 속성으로 전환하여 자신의 속도와 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "창세의 화음",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가하며 피격된 아군은 높은 확률로 속박 상태에 빠진다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "창세기의 전주",
+          "skill_desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "창세의 마지막 노래",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "폭설의 재앙",
+          "skill_desc": "빙결이나 속박 상태에 빠진 단일 아군 1명당 자신 및 소환물이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "파죽지세",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 받는 피해가 대폭 감소하는 대신 약점이 격파된 후 행동 게이지가 추가로 감소하고 받는 피해가 추가로 증가하며, 모든 아군이 전투 스킬 포인트를 회복하고 필살기를 활성화한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "매서운 바람",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 자신의 약점 속성을 [끝없는 혹한의 창]에 <u>이전</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "이전",
+              "desc": "약점 속성을 목표에게 이전시킨다. 약점 속성은 목표가 처치되면 반환되며, 강인성을 추가로 감소시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "도주할 곳은 없다",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 [혼을 찢는 한파]와 [창세의 화음]을 발동할 시 [끝없는 혹한의 창]이 고정한 목표에게 <u>추가 발동</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "추가 발동",
+              "desc": "단일 공격 스킬 발동 후 목표를 재선택해 해당 스킬을 다시 사용한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "강인한 의지",
+          "skill_desc": "모든 적이 받는 피해가 감소하지만, 약점 속성을 1개 보유할 때마다 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100501403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "뼈를 부수는 한파",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "절멸기의 전조",
+          "skill_desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "혼을 찢는 한파",
+          "skill_desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "냉혹한 절멸자의 부름",
+          "skill_desc": "[끝없는 혹한의 창]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "창조주의 결의",
+          "skill_desc": "허수 속성으로 전환하여 자신의 속도와 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "창세의 화음",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가하며 피격된 아군은 높은 확률로 속박 상태에 빠진다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "창세기의 전주",
+          "skill_desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "창세의 마지막 노래",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "폭설의 재앙",
+          "skill_desc": "빙결이나 속박 상태에 빠진 단일 아군 1명당 자신 및 소환물이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "파죽지세",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 받는 피해가 대폭 감소하는 대신 약점이 격파된 후 행동 게이지가 추가로 감소하고 받는 피해가 추가로 증가하며, 모든 아군이 전투 스킬 포인트를 회복하고 필살기를 활성화한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "매서운 바람",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 자신의 약점 속성을 [끝없는 혹한의 창]에 <u>이전</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "이전",
+              "desc": "약점 속성을 목표에게 이전시킨다. 약점 속성은 목표가 처치되면 반환되며, 강인성을 추가로 감소시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "도주할 곳은 없다",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 [혼을 찢는 한파]와 [창세의 화음]을 발동할 시 [끝없는 혹한의 창]이 고정한 목표에게 <u>추가 발동</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "추가 발동",
+              "desc": "단일 공격 스킬 발동 후 목표를 재선택해 해당 스킬을 다시 사용한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "강인한 의지",
+          "skill_desc": "모든 적이 받는 피해가 감소하지만, 약점 속성을 1개 보유할 때마다 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100501404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "뼈를 부수는 한파",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "절멸기의 전조",
+          "skill_desc": "단일 아군을 고정하고 다음 행동 시 해당 목표에게 [혼을 찢는 한파]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "혼을 찢는 한파",
+          "skill_desc": "지정된 단일 아군에게 대량의 얼음 속성 피해를 가하며, 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "냉혹한 절멸자의 부름",
+          "skill_desc": "[끝없는 혹한의 창]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "창조주의 결의",
+          "skill_desc": "허수 속성으로 전환하여 자신의 속도와 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "창세의 화음",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가하며 피격된 아군은 높은 확률로 속박 상태에 빠진다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "창세기의 전주",
+          "skill_desc": "차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [창세의 마지막 노래]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "창세의 마지막 노래",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "폭설의 재앙",
+          "skill_desc": "빙결이나 속박 상태에 빠진 단일 아군 1명당 자신 및 소환물이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "파죽지세",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 받는 피해가 대폭 감소하는 대신 약점이 격파된 후 행동 게이지가 추가로 감소하고 받는 피해가 추가로 증가하며, 모든 아군이 전투 스킬 포인트를 회복하고 필살기를 활성화한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "매서운 바람",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 자신의 약점 속성을 [끝없는 혹한의 창]에 <u>이전</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "이전",
+              "desc": "약점 속성을 목표에게 이전시킨다. 약점 속성은 목표가 처치되면 반환되며, 강인성을 추가로 감소시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "도주할 곳은 없다",
+          "skill_desc": "매서운 바람의 환멸자•허망의 어머니가 [혼을 찢는 한파]와 [창세의 화음]을 발동할 시 [끝없는 혹한의 창]이 고정한 목표에게 <u>추가 발동</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "추가 발동",
+              "desc": "단일 공격 스킬 발동 후 목표를 재선택해 해당 스킬을 다시 사용한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "강인한 의지",
+          "skill_desc": "모든 적이 받는 피해가 감소하지만, 약점 속성을 1개 보유할 때마다 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1005014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

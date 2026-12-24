@@ -1,0 +1,1048 @@
+{
+  "id": 3014020,
+  "name": "Memory Zone Meme \"Something Unto Death\"",
+  "desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.\\nA mysterious and dangerous Memory Zone Meme, seen as the \"death\" that shouldn't exist in dreams. Its sinister shadow wanders within the Twelve Hours, bringing unforeseen calamity wherever it goes. It spreads misfortune like a sharp blade, casting a shadow of death over beautiful dreams.",
+  "monster_camp_id": 11,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2046,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3014020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3014020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402001,
+          "skill_name": "Funereal Kiss",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402002,
+          "skill_name": "Sunken Rain",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402003,
+          "skill_name": "Biting Obituary",
+          "skill_desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402004,
+          "skill_name": "Fading Radiance",
+          "skill_desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402005,
+          "skill_name": "Losing Eventide Light",
+          "skill_desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402006,
+          "skill_name": "Go Into That Good Night",
+          "skill_desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402007,
+          "skill_name": "Watery Dissolution",
+          "skill_desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402009,
+          "skill_name": "Sad True Lover Never Find My Grave",
+          "skill_desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301402001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.909091,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402001,
+          "skill_name": "Funereal Kiss",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402002,
+          "skill_name": "Sunken Rain",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402003,
+          "skill_name": "Biting Obituary",
+          "skill_desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402004,
+          "skill_name": "Fading Radiance",
+          "skill_desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402005,
+          "skill_name": "Losing Eventide Light",
+          "skill_desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402006,
+          "skill_name": "Go Into That Good Night",
+          "skill_desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402007,
+          "skill_name": "Watery Dissolution",
+          "skill_desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402009,
+          "skill_name": "Sad True Lover Never Find My Grave",
+          "skill_desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301402002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.136364,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402001,
+          "skill_name": "Funereal Kiss",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402002,
+          "skill_name": "Sunken Rain",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402003,
+          "skill_name": "Biting Obituary",
+          "skill_desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402004,
+          "skill_name": "Fading Radiance",
+          "skill_desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402005,
+          "skill_name": "Losing Eventide Light",
+          "skill_desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402006,
+          "skill_name": "Go Into That Good Night",
+          "skill_desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402007,
+          "skill_name": "Watery Dissolution",
+          "skill_desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402009,
+          "skill_name": "Sad True Lover Never Find My Grave",
+          "skill_desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301402003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402001,
+          "skill_name": "Funereal Kiss",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402002,
+          "skill_name": "Sunken Rain",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402003,
+          "skill_name": "Biting Obituary",
+          "skill_desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402004,
+          "skill_name": "Fading Radiance",
+          "skill_desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402005,
+          "skill_name": "Losing Eventide Light",
+          "skill_desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402006,
+          "skill_name": "Go Into That Good Night",
+          "skill_desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402007,
+          "skill_name": "Watery Dissolution",
+          "skill_desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402009,
+          "skill_name": "Sad True Lover Never Find My Grave",
+          "skill_desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301402004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402001,
+          "skill_name": "Funereal Kiss",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402002,
+          "skill_name": "Sunken Rain",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402003,
+          "skill_name": "Biting Obituary",
+          "skill_desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402004,
+          "skill_name": "Fading Radiance",
+          "skill_desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402005,
+          "skill_name": "Losing Eventide Light",
+          "skill_desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402006,
+          "skill_name": "Go Into That Good Night",
+          "skill_desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402007,
+          "skill_name": "Watery Dissolution",
+          "skill_desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402009,
+          "skill_name": "Sad True Lover Never Find My Grave",
+          "skill_desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301402005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.272727,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402001,
+          "skill_name": "Funereal Kiss",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402002,
+          "skill_name": "Sunken Rain",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402003,
+          "skill_name": "Biting Obituary",
+          "skill_desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402004,
+          "skill_name": "Fading Radiance",
+          "skill_desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402005,
+          "skill_name": "Losing Eventide Light",
+          "skill_desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402006,
+          "skill_name": "Go Into That Good Night",
+          "skill_desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402007,
+          "skill_name": "Watery Dissolution",
+          "skill_desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402009,
+          "skill_name": "Sad True Lover Never Find My Grave",
+          "skill_desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301402006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402001,
+          "skill_name": "Funereal Kiss",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402002,
+          "skill_name": "Sunken Rain",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402003,
+          "skill_name": "Biting Obituary",
+          "skill_desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402004,
+          "skill_name": "Fading Radiance",
+          "skill_desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402005,
+          "skill_name": "Losing Eventide Light",
+          "skill_desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402006,
+          "skill_name": "Go Into That Good Night",
+          "skill_desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402007,
+          "skill_name": "Watery Dissolution",
+          "skill_desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402009,
+          "skill_name": "Sad True Lover Never Find My Grave",
+          "skill_desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301402007,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.136364,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402001,
+          "skill_name": "Funereal Kiss",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402002,
+          "skill_name": "Sunken Rain",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402003,
+          "skill_name": "Biting Obituary",
+          "skill_desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402004,
+          "skill_name": "Fading Radiance",
+          "skill_desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402005,
+          "skill_name": "Losing Eventide Light",
+          "skill_desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402006,
+          "skill_name": "Go Into That Good Night",
+          "skill_desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402007,
+          "skill_name": "Watery Dissolution",
+          "skill_desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402009,
+          "skill_name": "Sad True Lover Never Find My Grave",
+          "skill_desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301402008,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402001,
+          "skill_name": "Funereal Kiss",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402002,
+          "skill_name": "Sunken Rain",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402003,
+          "skill_name": "Biting Obituary",
+          "skill_desc": "Greatly increases DMG dealt for 1 turn. This effect is removed when this unit becomes Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402004,
+          "skill_name": "Fading Radiance",
+          "skill_desc": "Enters the Sunset state. Gains 1 stack each time a character uses Basic ATK, Skill, or Ultimate. When Sunset reaches 3 stacks, immediately use Losing Eventide Light on the last-acting target. This effect is removed after using Losing Eventide Light once or after becoming Weakness Broken.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402005,
+          "skill_name": "Losing Eventide Light",
+          "skill_desc": "Immediately launches a killing blow on the last-acting target who used Basic ATK, Skill, or Ultimate, and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402006,
+          "skill_name": "Go Into That Good Night",
+          "skill_desc": "Enters the Nightfall state, regenerates energy for all targets, and locks onto the 2 targets who are due to act next. Uses Watery Dissolution in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402007,
+          "skill_name": "Watery Dissolution",
+          "skill_desc": "Immediately launches a killing blow on all locked-on targets and inflicts Morbid Dream on them. If there are no locked-on targets, launches a killing blow on 2 random targets and inflicts Morbid Dream on them.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402009,
+          "skill_name": "Sad True Lover Never Find My Grave",
+          "skill_desc": "Whenever a target gets inflicted with Morbid Dream, summons a corresponding Sombrous Sepulcher. When all targets get inflicted with Morbid Dream or are knocked down, this battle will be considered a defeat.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3014020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

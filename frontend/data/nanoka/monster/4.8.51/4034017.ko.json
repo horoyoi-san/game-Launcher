@@ -1,0 +1,225 @@
+{
+  "id": 4034017,
+  "name": "암흑의 검, 불을 훔치는 자",
+  "desc": "검은 물결과 함께 등장했으며, 티탄의 불씨를 사냥하는 이름 없는 검객. 그 누구도 그의 정체를 알지 못한다.\\n불가사의한 힘을 지니고 있으며, 검술 또한 흠잡을 데가 없다. 칼날에 광기와 집념이 얽혀 있고, 깨달음의 나무 정원과 엘리사이 에데스 모두 그 손에 파괴되었다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 4185,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 132,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4034017,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403401701,
+          "skill_name": "죽음의 흑운",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403401702,
+          "skill_name": "끝나가는 수명",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가하고, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401703,
+          "skill_name": "뒤섞인 길",
+          "skill_desc": "[파손된 용기]가 [공동 제사] 상태에 진입하며, 일정 행동 내에 [어둠의 추모]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403401704,
+          "skill_name": "어둠의 추모",
+          "skill_desc": "[파손된 용기]와 함께 [죽음의 흑운] 또는 [끝나가는 수명]을 발동하고, 이후 [파손된 용기]를 흡수해 자신을 치유한다. 동시에 <u>[재앙의 힘]</u>을 획득한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "재앙의 힘",
+              "desc": "특정 스킬을 발동하면 [재앙의 힘]의 모든 스택을 소모해 공격 단수를 증가시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401705,
+          "skill_name": "침묵의 비탄",
+          "skill_desc": "<u>[재앙의 힘]</u>을 획득하고 [침묵의 비탄] 상태에 진입한다. 다음 행동 시 [버려졌다는 이유로 울지 마라]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "403401001": {
+              "name": "재앙의 힘",
+              "desc": "특정 스킬을 발동하면 [재앙의 힘]의 모든 스택을 소모해 공격 단수를 증가시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401706,
+          "skill_name": "그러나 반드시 필요한 고난",
+          "skill_desc": "모든 <u>[재앙의 힘]</u>을 소모해 모든 아군에게 소량의 물리 속성 피해를 여러 번 가한다. 소모한 [재앙의 힘] 스택 수가 많을수록 피해 단수가 증가하며, 이후 모든 아군에게 소량의 물리 속성 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {
+            "403401001": {
+              "name": "재앙의 힘",
+              "desc": "특정 스킬을 발동하면 [재앙의 힘]의 모든 스택을 소모해 공격 단수를 증가시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401707,
+          "skill_name": "버려졌다는 이유로 울지 마라",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가하고, 모든 <u>[재앙의 힘]</u>을 소모하여 추가로 소량의 물리 속성 피해를 여러 번 가한다. 소모한 [재앙의 힘] 스택 수가 많을수록 피해 단수가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "403401001": {
+              "name": "재앙의 힘",
+              "desc": "특정 스킬을 발동하면 [재앙의 힘]의 모든 스택을 소모해 공격 단수를 증가시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401708,
+          "skill_name": "이별의 슬픔과 고통",
+          "skill_desc": "[죽음의 흑운] 또는 [끝나가는 수명] 발동 시 HP를 소모해 [파손된 용기]를 소환하고, 소모된 HP를 <u>[휘감기는 고통]</u>으로 전환한다. 해당 공격이 소환한 [파손된 용기]가 처치되면 추가로 자신에게 물리 속성 피해를 가한다. 자신이 다시 [죽음의 흑운] 또는 [끝나가는 수명]을 발동하면 해당 공격으로 소환된 [파손된 용기]가 함께 공격을 발동한다. 이후 자신에게 흡수되고, <u>[휘감기는 고통]</u>으로 전환된 HP를 회복하며 자신은 <u>[재앙의 힘]</u>을 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "403401001": {
+              "name": "재앙의 힘",
+              "desc": "특정 스킬을 발동하면 [재앙의 힘]의 모든 스택을 소모해 공격 단수를 증가시킨다",
+              "param": []
+            },
+            "403401002": {
+              "name": "휘감기는 고통",
+              "desc": "[파손된 용기]를 흡수한 후 해당 [파손된 용기]를 소환할 때 소모한 HP를 회복한다. [파손된 용기]가 소멸하면 해당 [파손된 용기]를 소환할 때 소모한 HP를 다시 회복할 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401709,
+          "skill_name": "잃어버린 제사",
+          "skill_desc": "[침묵의 비탄] 발동 시 HP를 소모해 [파손된 용기]를 소환하고, 소모된 HP를 <u>[휘감기는 고통]</u>으로 전환한다. 보유한 <u>[재앙의 힘]</u> 스택 수가 0이 아닐 시 [파손된 용기]가 치명적인 공격을 받으면, 즉시 <u>[재앙의 힘]</u> 1스택과 일정 비율의 HP를 소모해 [파손된 용기]를 다시 소환한다. [버려졌다는 이유로 울지 마라] 발동 시, [파손된 용기]를 흡수하고, <u>[휘감기는 고통]</u>으로 전환된 HP를 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "403401001": {
+              "name": "재앙의 힘",
+              "desc": "특정 스킬을 발동하면 [재앙의 힘]의 모든 스택을 소모해 공격 단수를 증가시킨다",
+              "param": []
+            },
+            "403401002": {
+              "name": "휘감기는 고통",
+              "desc": "[파손된 용기]를 흡수한 후 해당 [파손된 용기]를 소환할 때 소모한 HP를 회복한다. [파손된 용기]가 소멸하면 해당 [파손된 용기]를 소환할 때 소모한 HP를 다시 회복할 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401710,
+          "skill_name": "작별의 결단",
+          "skill_desc": "일정 스택의 [피해 감소]를 획득하고, 자신이 받는 피해가 감소하며, [파손된 용기]가 1기 처치될 때마다 1스택 잃는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4034017,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034017,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034017,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034017,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034017,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034017,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034017,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

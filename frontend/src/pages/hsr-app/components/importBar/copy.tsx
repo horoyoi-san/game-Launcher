@@ -5,7 +5,7 @@ import useCopyProfileStore from "@hsr/stores/copyProfile";
 import ProfileCard from "../card/profileCard";
 import { AvatarProfileCardType, AvatarProfileStore } from "@hsr/types";
 import Image from "next/image";
-import { getNameChar, calcRarity } from "@hsr/helper";
+import { getNameChar, calcRarity, getHsrImageUrl } from "@hsr/helper";
 import useLocaleStore from "@hsr/stores/localeStore";
 import { useTranslations } from "next-intl";
 import SelectCustomImage from "../select/customSelectImage";
@@ -279,7 +279,7 @@ export default function CopyImport() {
                         customSet={listAvatar.map((avatar) => ({
                             value: avatar.ID.toString(),
                             label: getNameChar(locale, transI18n, avatar),
-                            imageUrl: `${process.env.CDN_URL}/${avatar.Image.AvatarIconPath}`
+                            imageUrl: getHsrImageUrl(avatar.Image.AvatarIconPath)
                         }))}
                         excludeSet={[]}
                         selectedCustomSet={avatarCopySelected?.ID.toString() || ""}

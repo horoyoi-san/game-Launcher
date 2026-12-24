@@ -1,0 +1,501 @@
+{
+  "id": 3021030,
+  "name": "\"Speartip\"",
+  "desc": "A statue of \"The Spear.\" Encircling the Soul of the Beauty, the Spear and Shield are interdependent, and the Spear stands for the courage to pierce through the darkness.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 148.8,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3021030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Minion",
+  "speed_base": 100,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3021030,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302103001,
+          "skill_name": "So Cometh Beauty's Knight",
+          "skill_desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302103002,
+          "skill_name": "Amor of Destined Death",
+          "skill_desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302103001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302103001,
+          "skill_name": "So Cometh Beauty's Knight",
+          "skill_desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302103002,
+          "skill_name": "Amor of Destined Death",
+          "skill_desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302103002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302103001,
+          "skill_name": "So Cometh Beauty's Knight",
+          "skill_desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302103002,
+          "skill_name": "Amor of Destined Death",
+          "skill_desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302103003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.625,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302103001,
+          "skill_name": "So Cometh Beauty's Knight",
+          "skill_desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302103002,
+          "skill_name": "Amor of Destined Death",
+          "skill_desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302103004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.25,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302103001,
+          "skill_name": "So Cometh Beauty's Knight",
+          "skill_desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302103002,
+          "skill_name": "Amor of Destined Death",
+          "skill_desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302103005,
+      "attack_modify_ratio": 2.222716,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.806562,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302103001,
+          "skill_name": "So Cometh Beauty's Knight",
+          "skill_desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302103002,
+          "skill_name": "Amor of Destined Death",
+          "skill_desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302103006,
+      "attack_modify_ratio": 2.222716,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.87375,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302103001,
+          "skill_name": "So Cometh Beauty's Knight",
+          "skill_desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302103002,
+          "skill_name": "Amor of Destined Death",
+          "skill_desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302103007,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 4.6875,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 60,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 60,
+      "stance_weak_list": [
+        "Physical",
+        "Fire"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302103001,
+          "skill_name": "So Cometh Beauty's Knight",
+          "skill_desc": "Deals Physical DMG to all targets. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302103002,
+          "skill_name": "Amor of Destined Death",
+          "skill_desc": "When receiving a killing blow, deals Physical DMG to all friendly units. Increases DMG dealt while in the \"Soulfreed\" state.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3021030,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021030,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021030,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021030,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021030,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021030,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021030,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "id": 8003012,
+  "name": "외우주의 얼음",
+  "desc": "이 세계에 속하지 않는 괴이한 생명. 스텔라론으로 인해 생긴 열계에서 성장해 세계의 기반 구조에서 에너지를 흡수했다. 갑옷 겉면에는 어두운 별하늘이 비춘다.\\n전투에서 외우주의 얼음은 적을 쉽게 빙결시킨다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 744,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8003010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 100,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 8003012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800301201,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 빙결 상태의 단일 아군에게 공격 발동 후 추가로 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301202,
+          "skill_name": "서리 승화",
+          "skill_desc": "[빙점] 상태에 진입한다. 이후의 공격은 [영원한 겨울의 비]를 발동할 수 있으며, 자신은 [응축된 결정] 효과를 1스택 획득한다",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800301203,
+          "skill_name": "영원한 겨울의 비",
+          "skill_desc": "[빙점] 상태를 보유할 때만 해당 스킬을 발동할 수 있다. 모든 아군에게 얼음 속성 피해를 가하며, 피격된 아군은 일정 확률로 빙결 상태에 빠지고 행동 게이지가 감소한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301204,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 일정 확률로 피격된 아군이 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301205,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301206,
+          "skill_name": "쇄빙 한파",
+          "skill_desc": "빙결 상태에 빠진 아군에게 얼음 속성 피해를 가하는 동시에 대상의 빙결 상태를 해제하며, 인접한 목표에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 800301201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800301201,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 빙결 상태의 단일 아군에게 공격 발동 후 추가로 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301202,
+          "skill_name": "서리 승화",
+          "skill_desc": "[빙점] 상태에 진입한다. 이후의 공격은 [영원한 겨울의 비]를 발동할 수 있으며, 자신은 [응축된 결정] 효과를 1스택 획득한다",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800301203,
+          "skill_name": "영원한 겨울의 비",
+          "skill_desc": "[빙점] 상태를 보유할 때만 해당 스킬을 발동할 수 있다. 모든 아군에게 얼음 속성 피해를 가하며, 피격된 아군은 일정 확률로 빙결 상태에 빠지고 행동 게이지가 감소한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301204,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 일정 확률로 피격된 아군이 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301205,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301206,
+          "skill_name": "쇄빙 한파",
+          "skill_desc": "빙결 상태에 빠진 아군에게 얼음 속성 피해를 가하는 동시에 대상의 빙결 상태를 해제하며, 인접한 목표에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 800301202,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800301201,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 빙결 상태의 단일 아군에게 공격 발동 후 추가로 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301202,
+          "skill_name": "서리 승화",
+          "skill_desc": "[빙점] 상태에 진입한다. 이후의 공격은 [영원한 겨울의 비]를 발동할 수 있으며, 자신은 [응축된 결정] 효과를 1스택 획득한다",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800301203,
+          "skill_name": "영원한 겨울의 비",
+          "skill_desc": "[빙점] 상태를 보유할 때만 해당 스킬을 발동할 수 있다. 모든 아군에게 얼음 속성 피해를 가하며, 피격된 아군은 일정 확률로 빙결 상태에 빠지고 행동 게이지가 감소한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301204,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 일정 확률로 피격된 아군이 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301205,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301206,
+          "skill_name": "쇄빙 한파",
+          "skill_desc": "빙결 상태에 빠진 아군에게 얼음 속성 피해를 가하는 동시에 대상의 빙결 상태를 해제하며, 인접한 목표에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 800301203,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800301201,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 빙결 상태의 단일 아군에게 공격 발동 후 추가로 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301202,
+          "skill_name": "서리 승화",
+          "skill_desc": "[빙점] 상태에 진입한다. 이후의 공격은 [영원한 겨울의 비]를 발동할 수 있으며, 자신은 [응축된 결정] 효과를 1스택 획득한다",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800301203,
+          "skill_name": "영원한 겨울의 비",
+          "skill_desc": "[빙점] 상태를 보유할 때만 해당 스킬을 발동할 수 있다. 모든 아군에게 얼음 속성 피해를 가하며, 피격된 아군은 일정 확률로 빙결 상태에 빠지고 행동 게이지가 감소한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301204,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 일정 확률로 피격된 아군이 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301205,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301206,
+          "skill_name": "쇄빙 한파",
+          "skill_desc": "빙결 상태에 빠진 아군에게 얼음 속성 피해를 가하는 동시에 대상의 빙결 상태를 해제하며, 인접한 목표에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 800301204,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800301201,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 빙결 상태의 단일 아군에게 공격 발동 후 추가로 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301202,
+          "skill_name": "서리 승화",
+          "skill_desc": "[빙점] 상태에 진입한다. 이후의 공격은 [영원한 겨울의 비]를 발동할 수 있으며, 자신은 [응축된 결정] 효과를 1스택 획득한다",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800301203,
+          "skill_name": "영원한 겨울의 비",
+          "skill_desc": "[빙점] 상태를 보유할 때만 해당 스킬을 발동할 수 있다. 모든 아군에게 얼음 속성 피해를 가하며, 피격된 아군은 일정 확률로 빙결 상태에 빠지고 행동 게이지가 감소한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301204,
+          "skill_name": "탄식의 추위",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다. 자신이 [빙점] 상태일 경우, 일정 확률로 피격된 아군이 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800301205,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 800301206,
+          "skill_name": "쇄빙 한파",
+          "skill_desc": "빙결 상태에 빠진 아군에게 얼음 속성 피해를 가하는 동시에 대상의 빙결 상태를 해제하며, 인접한 목표에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8003012,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111001
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003012,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111001
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003012,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111001
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003012,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111001
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003012,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 111003
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003012,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 111003
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8003012,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111002
+        },
+        {
+          "item_id": 111003
+        },
+        {
+          "item_id": 182007
+        },
+        {
+          "item_id": 183004
+        }
+      ]
+    }
+  ]
+}

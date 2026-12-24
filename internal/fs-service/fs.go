@@ -50,6 +50,8 @@ func (f *FSService) PickFile(filter string) (string, error) {
 	}
 	if filter == "exe" {
 		dialog.AddFilter("Executable Files (*.exe)", "*.exe")
+	} else if filter == "json" {
+		dialog.AddFilter("JSON files (*.json)", "*.json")
 	} else if filter == "zip" {
 		dialog.AddFilter("ZIP archives (*.zip)", "*.zip")
 	} else if filter == "patch" {

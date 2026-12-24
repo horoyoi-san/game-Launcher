@@ -1,0 +1,200 @@
+{
+  "id": 6002020,
+  "name": "모닥불 전사",
+  "desc": "「모닥불 협회」 소속의 등록 무명객으로, 고급 전투 기갑을 갖추고 「종말」에 맞서는 것을 사명으로 삼는다.\\n철저한 위기 대응 훈련을 받았으며, 일반적으로 개척 팀의 대장을 맡는다",
+  "monster_camp_id": 20,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 232.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6002020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 120,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 6002020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 600202001,
+          "skill_name": "엄격한 가르침",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 600202002,
+          "skill_name": "스테레오 포르테",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고, 아군의 전투 스킬 포인트를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 600202003,
+          "skill_name": "휴대용 소리 방벽",
+          "skill_desc": "지속적으로 <u>[소리 방벽]</u> 상태를 보유한다. <u>종말의 순회가</u> 활성화 시 <u>[소리 방벽]</u>이 해제되고, [취약] 상태를 획득한다. <u>종말의 순회가</u> 종료 시 <u>[소리 방벽]</u>을 회복한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "종말의 순회가",
+              "desc": "종말의 지도자가 종말 스킬 발동 시 활성화되는 전체 효과로, 지속되는 동안 행동 서열에 [종언 카운트다운]이 나타나며, [종언 카운트다운] 행동 시 종말의 순회가가 종료된다",
+              "param": []
+            },
+            "600202001": {
+              "name": "소리 방벽",
+              "desc": "받는 피해가 감소하며, <u>종말의 순회가</u>가 활성화되면 해제되고, <u>종말의 순회가</u>가 종료되면 회복된다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 600202001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.8,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 600202001,
+          "skill_name": "엄격한 가르침",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 600202002,
+          "skill_name": "스테레오 포르테",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고, 아군의 전투 스킬 포인트를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 600202003,
+          "skill_name": "휴대용 소리 방벽",
+          "skill_desc": "지속적으로 <u>[소리 방벽]</u> 상태를 보유한다. <u>종말의 순회가</u> 활성화 시 <u>[소리 방벽]</u>이 해제되고, [취약] 상태를 획득한다. <u>종말의 순회가</u> 종료 시 <u>[소리 방벽]</u>을 회복한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "종말의 순회가",
+              "desc": "종말의 지도자가 종말 스킬 발동 시 활성화되는 전체 효과로, 지속되는 동안 행동 서열에 [종언 카운트다운]이 나타나며, [종언 카운트다운] 행동 시 종말의 순회가가 종료된다",
+              "param": []
+            },
+            "600202001": {
+              "name": "소리 방벽",
+              "desc": "받는 피해가 감소하며, <u>종말의 순회가</u>가 활성화되면 해제되고, <u>종말의 순회가</u>가 종료되면 회복된다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6002020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

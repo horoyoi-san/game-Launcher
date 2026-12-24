@@ -1,0 +1,557 @@
+{
+  "id": 3013012,
+  "name": "기억의 영역 밈 「사그라진 분노의 껍데기」",
+  "desc": "특정 인지가 있는 실체로, 기억의 영역 속 잠재의식 조각이 쌓여서 만들어졌다.\\n괴로운 기억은 맹렬한 불꽃처럼 마음을 불태우고, 고난이 사라지면 원한으로 만들어진 생명이 잿더미 속에서 탄생하여 끝없는 분노를 축적한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 837,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3013010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 100,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3013012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301301201,
+          "skill_name": "증오가 담긴 선물",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301202,
+          "skill_name": "바람처럼 울부짖는 비명",
+          "skill_desc": "차지 상태에 진입하고, 자신은 [불같은 분노] 3스택과 [땅의 가시] 1스택을 획득한다. 행동할 때마다 [뼈를 찌르는 고통]을 발동한다. 자신의 약점이 격파되면 차지 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301301203,
+          "skill_name": "파도 같은 원한",
+          "skill_desc": "모든 아군에게 소량의 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301204,
+          "skill_name": "뼈를 찌르는 고통",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 양자 속성 피해를 가한다. [불같은 분노] 스택당 추가로 1단 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 301301205,
+          "skill_name": "히스테릭 껍데기",
+          "skill_desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301301201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301301201,
+          "skill_name": "증오가 담긴 선물",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301202,
+          "skill_name": "바람처럼 울부짖는 비명",
+          "skill_desc": "차지 상태에 진입하고, 자신은 [불같은 분노] 3스택과 [땅의 가시] 1스택을 획득한다. 행동할 때마다 [뼈를 찌르는 고통]을 발동한다. 자신의 약점이 격파되면 차지 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301301203,
+          "skill_name": "파도 같은 원한",
+          "skill_desc": "모든 아군에게 소량의 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301204,
+          "skill_name": "뼈를 찌르는 고통",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 양자 속성 피해를 가한다. [불같은 분노] 스택당 추가로 1단 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 301301205,
+          "skill_name": "히스테릭 껍데기",
+          "skill_desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301301202,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301301201,
+          "skill_name": "증오가 담긴 선물",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301202,
+          "skill_name": "바람처럼 울부짖는 비명",
+          "skill_desc": "차지 상태에 진입하고, 자신은 [불같은 분노] 3스택과 [땅의 가시] 1스택을 획득한다. 행동할 때마다 [뼈를 찌르는 고통]을 발동한다. 자신의 약점이 격파되면 차지 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301301203,
+          "skill_name": "파도 같은 원한",
+          "skill_desc": "모든 아군에게 소량의 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301204,
+          "skill_name": "뼈를 찌르는 고통",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 양자 속성 피해를 가한다. [불같은 분노] 스택당 추가로 1단 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 301301205,
+          "skill_name": "히스테릭 껍데기",
+          "skill_desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301301203,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301301201,
+          "skill_name": "증오가 담긴 선물",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301202,
+          "skill_name": "바람처럼 울부짖는 비명",
+          "skill_desc": "차지 상태에 진입하고, 자신은 [불같은 분노] 3스택과 [땅의 가시] 1스택을 획득한다. 행동할 때마다 [뼈를 찌르는 고통]을 발동한다. 자신의 약점이 격파되면 차지 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301301203,
+          "skill_name": "파도 같은 원한",
+          "skill_desc": "모든 아군에게 소량의 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301204,
+          "skill_name": "뼈를 찌르는 고통",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 양자 속성 피해를 가한다. [불같은 분노] 스택당 추가로 1단 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 301301205,
+          "skill_name": "히스테릭 껍데기",
+          "skill_desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 301301204,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301301201,
+          "skill_name": "증오가 담긴 선물",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301202,
+          "skill_name": "바람처럼 울부짖는 비명",
+          "skill_desc": "차지 상태에 진입하고, 자신은 [불같은 분노] 3스택과 [땅의 가시] 1스택을 획득한다. 행동할 때마다 [뼈를 찌르는 고통]을 발동한다. 자신의 약점이 격파되면 차지 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301301203,
+          "skill_name": "파도 같은 원한",
+          "skill_desc": "모든 아군에게 소량의 양자 속성 피해를 가하고, 자신은 [불같은 분노]를 1스택 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301204,
+          "skill_name": "뼈를 찌르는 고통",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 양자 속성 피해를 가한다. [불같은 분노] 스택당 추가로 1단 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 301301205,
+          "skill_name": "히스테릭 껍데기",
+          "skill_desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3013012,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013012,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013012,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013012,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013012,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 114013
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013012,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 114013
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013012,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 114013
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    }
+  ]
+}

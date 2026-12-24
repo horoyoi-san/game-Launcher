@@ -1,0 +1,268 @@
+{
+  "id": 4052020,
+  "name": "{RUBY_B#ほうまつ}泡沫{RUBY_E#}の{RUBY_B#ちご}稚児{RUBY_E#}",
+  "desc": "海の娘たちは「壊滅」の罪に魂も肉体も蝕まれ、歪な抜け殻だけを残した…今世、彼女たちは虚無に消えゆくことなく、「海洋」の刃に従い、黒き太陽へと襲いかかる荒波となった。\\n終末の嵐が天より降り注ぎ、万物の滅亡を告げる——\\n不幸にも早産した泡沫は、生まれる前から消え去る運命を背負い、数えきれぬ悲嘆を吐き出す——\\n濁った羊水が奔流となり天と地を黒く染め、生まれたばかりの希望さえも穢した。",
+  "monster_camp_id": 15,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 302.25,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4052020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 120,
+  "stance_base": 120,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 4052020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405202001,
+          "skill_name": "腐敗を反芻する夢",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。フィールド上に「蜃気楼への突撃」状態の「泡沫の稚児」がいる場合、さらに量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405202002,
+          "skill_name": "蜃気楼への突撃",
+          "skill_desc": "「蜃気楼への突進」状態に入り、味方単体をロックオンする。状態が解除されるまで、他の「泡沫の稚児」はロックオンされた味方を優先的に攻撃する。自身が弱点撃破されるか、HPが0になる攻撃を受けた時、「蜃気楼への突撃」状態を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405202003,
+          "skill_name": "これぞ泡沫の定め",
+          "skill_desc": "HPが0になる攻撃を受けた時、隣接する敵ターゲットに量子属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405202004,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 405202001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.769231,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405202001,
+          "skill_name": "腐敗を反芻する夢",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。フィールド上に「蜃気楼への突撃」状態の「泡沫の稚児」がいる場合、さらに量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405202002,
+          "skill_name": "蜃気楼への突撃",
+          "skill_desc": "「蜃気楼への突進」状態に入り、味方単体をロックオンする。状態が解除されるまで、他の「泡沫の稚児」はロックオンされた味方を優先的に攻撃する。自身が弱点撃破されるか、HPが0になる攻撃を受けた時、「蜃気楼への突撃」状態を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405202003,
+          "skill_name": "これぞ泡沫の定め",
+          "skill_desc": "HPが0になる攻撃を受けた時、隣接する敵ターゲットに量子属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405202004,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4052020,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    }
+  ]
+}

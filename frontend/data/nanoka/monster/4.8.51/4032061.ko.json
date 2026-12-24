@@ -1,0 +1,227 @@
+{
+  "id": 4032061,
+  "name": "갇혀버린 미소스",
+  "desc": "서사시의 기록, 전설의 낭만, 그리고 그들에 가치를 부여한 수많은 세월, 그 속에서 모든 신념의 영성이 탄생한다. 그것은 더 이상 갇혀있지 않고, 영지의 장례에서 죽어 철로 주조한 비석 하나를 남길 것이다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1860,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4032060.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 132,
+  "stance_base": null,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4032061,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 403206101,
+          "skill_name": "광란을 향해",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가하고, 대상의 행동 게이지를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403206102,
+          "skill_name": "모독의 저주",
+          "skill_desc": "아군 1명을 고정하고 [마침내 도래할 해방] 상태에 진입하며, [반조물주]는 다음 행동에 [동굴에 갇히지 말라]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403206103,
+          "skill_name": "비극의 잔음만이 남아",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가하고, 대상의 행동 게이지를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403206106,
+          "skill_name": "무생불멸",
+          "skill_desc": "[반조물주] 이외의 행동 게이지 변화 효과에 면역된다. [미소스]는 처치할 수 없으며, 치명적인 공격을 받으면 [깊은 상처] 상태에 빠져 모든 아군의 행동 게이지를 증가시키고 [<u>행동 고정</u>] 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "403501001": {
+              "name": "행동 고정",
+              "desc": "목표의 행동 수치가 임의의 목표의 턴 종료에 의해 변하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403206104,
+          "skill_name": "타오르는 영겁의 고난",
+          "skill_desc": "아군 2명을 고정하고 [마침내 도래할 해방] 상태에 진입하며, [반조물주]는 다음 행동에 [영혼의 감옥은 반드시 소각되리]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403206105,
+          "skill_name": "영겁 회귀",
+          "skill_desc": "자신이 [깊은 상처] 상태에 빠질 시 다음 행동에 모든 HP를 회복하고 [깊은 상처] 상태를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4032061,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032061,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032061,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032061,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032061,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032061,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032061,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    }
+  ]
+}

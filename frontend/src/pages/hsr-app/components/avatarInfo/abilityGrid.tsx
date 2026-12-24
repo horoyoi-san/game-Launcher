@@ -3,7 +3,7 @@
 import Image from "next/image"
 import { createPortal } from "react-dom"
 import { useState } from "react"
-import { getLocaleName, replaceByParam } from "@hsr/helper"
+import { getHsrImageUrl, getLocaleName, replaceByParam } from "@hsr/helper"
 import type { SkillDetail } from "@hsr/types"
 import { useTranslations } from "next-intl"
 
@@ -101,7 +101,7 @@ export default function AbilityGrid({ skills, skillLevels, locale, ultimateCost,
             >
                 <span className="flex h-16 w-16 items-center justify-center rounded-full border border-amber-200/60 bg-[#131720]/90 p-1.5 shadow-[0_0_16px_rgba(242,190,103,0.25)]">
                     <Image
-                        src={`${process.env.CDN_URL}/${skill.Icon}`}
+                        src={getHsrImageUrl(skill.Icon)}
                         alt=""
                         width={60}
                         height={60}

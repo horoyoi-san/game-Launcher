@@ -1,0 +1,717 @@
+{
+  "id": 4023010,
+  "name": "정오의 그리핀",
+  "desc": "머나먼 조물기에 아퀼라는 여명 기계를 만든 후, 케팔의 도움을 받아 각 티탄을 대표하는 환수를 창조했다. 관련 정보에 따르면, 정오의 그리핀은 눈을 떠 세상에 빛을 가져다준 아퀼라를 상징한다고 한다",
+  "monster_camp_id": 13,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1209,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4023010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4023010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "어둠을 뚫고",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "여명의 계시",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 화염 속성 피해를 가한다. 목표 명중 시 목표에게 <u>[아퀼라의 표식]</u>을 부여하고 「유성의 철매」를 소환한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "밝혀진 미래",
+          "skill_desc": "아군 1명을 고정하고 [밝혀진 미래] 상태에 진입한다. 다음 행동에 [아퀼라를 향한 찬미]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "아퀼라를 향한 찬미",
+          "skill_desc": "고정된 목표 및 인접한 목표에게 화염 속성 피해를 가하고, 명중한 목표에게 <u>[아퀼라의 표식]</u>을 부여한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.384615,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "어둠을 뚫고",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "여명의 계시",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 화염 속성 피해를 가한다. 목표 명중 시 목표에게 <u>[아퀼라의 표식]</u>을 부여하고 「유성의 철매」를 소환한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "밝혀진 미래",
+          "skill_desc": "아군 1명을 고정하고 [밝혀진 미래] 상태에 진입한다. 다음 행동에 [아퀼라를 향한 찬미]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "아퀼라를 향한 찬미",
+          "skill_desc": "고정된 목표 및 인접한 목표에게 화염 속성 피해를 가하고, 명중한 목표에게 <u>[아퀼라의 표식]</u>을 부여한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 6.346154,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "어둠을 뚫고",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "여명의 계시",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 화염 속성 피해를 가한다. 목표 명중 시 목표에게 <u>[아퀼라의 표식]</u>을 부여하고 「유성의 철매」를 소환한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "밝혀진 미래",
+          "skill_desc": "아군 1명을 고정하고 [밝혀진 미래] 상태에 진입한다. 다음 행동에 [아퀼라를 향한 찬미]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "아퀼라를 향한 찬미",
+          "skill_desc": "고정된 목표 및 인접한 목표에게 화염 속성 피해를 가하고, 명중한 목표에게 <u>[아퀼라의 표식]</u>을 부여한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.326923,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "어둠을 뚫고",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "여명의 계시",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 화염 속성 피해를 가한다. 목표 명중 시 목표에게 <u>[아퀼라의 표식]</u>을 부여하고 「유성의 철매」를 소환한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "밝혀진 미래",
+          "skill_desc": "아군 1명을 고정하고 [밝혀진 미래] 상태에 진입한다. 다음 행동에 [아퀼라를 향한 찬미]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "아퀼라를 향한 찬미",
+          "skill_desc": "고정된 목표 및 인접한 목표에게 화염 속성 피해를 가하고, 명중한 목표에게 <u>[아퀼라의 표식]</u>을 부여한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.769231,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "어둠을 뚫고",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "여명의 계시",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 화염 속성 피해를 가한다. 목표 명중 시 목표에게 <u>[아퀼라의 표식]</u>을 부여하고 「유성의 철매」를 소환한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "밝혀진 미래",
+          "skill_desc": "아군 1명을 고정하고 [밝혀진 미래] 상태에 진입한다. 다음 행동에 [아퀼라를 향한 찬미]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "아퀼라를 향한 찬미",
+          "skill_desc": "고정된 목표 및 인접한 목표에게 화염 속성 피해를 가하고, 명중한 목표에게 <u>[아퀼라의 표식]</u>을 부여한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "아퀼라의 표식",
+              "desc": "임의의 아군이 적을 처치한 후 해당 표식을 해제할 수 있다. 치명적인 피해를 가한 목표의 표식을 우선 해제한다.\\n목표가 [아퀼라의 표식]을 2스택 보유할 시 모든 표식이 해제되며, 화염 속성 피해를 받고 에너지가 감소한다.\\n목표가 동시에 [아퀼라의 표식]과 [오로닉스의 표식]을 보유하고 있을 경우 모든 표식이 해제되고 자신의 HP 최대치에 기반해 확정 피해를 받으며, 에너지가 감소하고 높은 확률로 얽힘 상태에 빠진다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4023010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

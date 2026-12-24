@@ -1,0 +1,275 @@
+{
+  "id": 3004022,
+  "name": "기묘한 숲속의 나나교무진(완벽)",
+  "desc": "코드가 영향을 받은 완벽한 홀로그램. 원본 레퍼런스는 「원구의 숲」의 나무 그늘에 이성을 차단당한 좋은꿈 극단. 그들은 「기묘한 숲」에서 생긴 밈 바이러스를 가지고 있으며, 꿈속에서 졸리나나 원숭이의 교지나나와 원시 박사의 가르침나나를 선양한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3022.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3004020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 80,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3004022,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402201,
+          "skill_name": "원숭이 무리의 명예심",
+          "skill_desc": "이번 전투에서 「기묘한 숲속의 나나교무진(완벽)」과 모든 「나나교무진」 구성원은 HP를 공유한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402202,
+          "skill_name": "강의나나 시간표",
+          "skill_desc": "행동 서열에 [기말 파티]를 추가한다. [기말 파티]가 행동할 때마다 필드 위 모든 「나나교무진」 구성원의 제어류 디버프 상태와 약점 격파 상태가 해제되고, 모든 「나나교무진」의 [휴식 시간 채널] 상태가 [수업 채널] 상태로 변경되며, [박사님께: 수업나나 성과 보고]를 발동한다. 「나나교무진」 구성원 1기의 약점이 격파될 때마다 [기말 파티]의 행동 게이지가 소폭 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402203,
+          "skill_name": "박사님께: 수업나나 성과 보고",
+          "skill_desc": "모든 적의 공격력이 증가하고, 모든 아군의 에너지와 전투 스킬 포인트가 감소하며, 모든 아군에게 양자 속성 피해와 화염 속성 피해를 가한다. 일정 확률로 모든 아군에게 감속 상태를 부여하며, 높은 확률로 모든 아군을 [연소] 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402204,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402205,
+          "skill_name": "초조나나",
+          "skill_desc": "모든 적 유닛이 [수업 채널] 상태에 있으면 <u>변경 카운트</u>를 보유한다. [수업 채널] 상태의 적 유닛은 턴이 시작될 때마다 일정 수치의 <u>변경 카운트</u>를 차감한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "230040221": {
+              "name": "변경 카운트",
+              "desc": "[수업 채널] 상태의 유닛은 피격 후 변경 카운트가 1pt 증가한다. 변경 카운트가 최대치에 도달하면 [휴식 시간 채널] 상태로 전환된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300402206,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402207,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402210,
+          "skill_name": "모의고사",
+          "skill_desc": "「기묘한 숲속의 나나교무진(완벽)」의 약점이 격파될 시 자신에게 피해를 가하고 모든 「나나교무진」 구성원의 행동 게이지를 감소시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.307692,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402201,
+          "skill_name": "원숭이 무리의 명예심",
+          "skill_desc": "이번 전투에서 「기묘한 숲속의 나나교무진(완벽)」과 모든 「나나교무진」 구성원은 HP를 공유한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402202,
+          "skill_name": "강의나나 시간표",
+          "skill_desc": "행동 서열에 [기말 파티]를 추가한다. [기말 파티]가 행동할 때마다 필드 위 모든 「나나교무진」 구성원의 제어류 디버프 상태와 약점 격파 상태가 해제되고, 모든 「나나교무진」의 [휴식 시간 채널] 상태가 [수업 채널] 상태로 변경되며, [박사님께: 수업나나 성과 보고]를 발동한다. 「나나교무진」 구성원 1기의 약점이 격파될 때마다 [기말 파티]의 행동 게이지가 소폭 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402203,
+          "skill_name": "박사님께: 수업나나 성과 보고",
+          "skill_desc": "모든 적의 공격력이 증가하고, 모든 아군의 에너지와 전투 스킬 포인트가 감소하며, 모든 아군에게 양자 속성 피해와 화염 속성 피해를 가한다. 일정 확률로 모든 아군에게 감속 상태를 부여하며, 높은 확률로 모든 아군을 [연소] 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402204,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402205,
+          "skill_name": "초조나나",
+          "skill_desc": "모든 적 유닛이 [수업 채널] 상태에 있으면 <u>변경 카운트</u>를 보유한다. [수업 채널] 상태의 적 유닛은 턴이 시작될 때마다 일정 수치의 <u>변경 카운트</u>를 차감한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "230040221": {
+              "name": "변경 카운트",
+              "desc": "[수업 채널] 상태의 유닛은 피격 후 변경 카운트가 1pt 증가한다. 변경 카운트가 최대치에 도달하면 [휴식 시간 채널] 상태로 전환된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300402206,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402207,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402210,
+          "skill_name": "모의고사",
+          "skill_desc": "「기묘한 숲속의 나나교무진(완벽)」의 약점이 격파될 시 자신에게 피해를 가하고 모든 「나나교무진」 구성원의 행동 게이지를 감소시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3004022,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004022,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004022,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004022,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004022,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004022,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004022,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1.25
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.25
+    }
+  ]
+}

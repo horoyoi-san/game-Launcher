@@ -1,0 +1,710 @@
+{
+  "id": 2024014,
+  "name": "豊穣の玄鹿",
+  "desc": "「建木」から生まれ、その根を守る霊瑞の獣。足跡は、潤いに満ち、梢が生い茂る。\\n自ら滅びた太古の時代の戦争のあと、「建木」は星核による修復で再度成長を始めた。当時、仙人たちが創った奇妙な獣たちが昔の夢から目覚めたように往来する。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3022.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 115,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2024014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "斑竜触",
+          "skill_desc": "フィールド上に「嘉実」が2つ存在する時、このスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「建木の枝先」の数が多いほど、与ダメージがアップする。スキル発動後、フィールド上のすべての「建木の枝先」を消す。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "回生",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.338462,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "斑竜触",
+          "skill_desc": "フィールド上に「嘉実」が2つ存在する時、このスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「建木の枝先」の数が多いほど、与ダメージがアップする。スキル発動後、フィールド上のすべての「建木の枝先」を消す。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "回生",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.338462,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "斑竜触",
+          "skill_desc": "フィールド上に「嘉実」が2つ存在する時、このスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「建木の枝先」の数が多いほど、与ダメージがアップする。スキル発動後、フィールド上のすべての「建木の枝先」を消す。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "回生",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.769231,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 125,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 1080,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "斑竜触",
+          "skill_desc": "フィールド上に「嘉実」が2つ存在する時、このスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「建木の枝先」の数が多いほど、与ダメージがアップする。スキル発動後、フィールド上のすべての「建木の枝先」を消す。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "回生",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.307692,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 125,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 1080,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "斑竜触",
+          "skill_desc": "フィールド上に「嘉実」が2つ存在する時、このスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「建木の枝先」の数が多いほど、与ダメージがアップする。スキル発動後、フィールド上のすべての「建木の枝先」を消す。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "回生",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401406,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.538462,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 60,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "銜枝・厳風",
+          "skill_desc": "建木の枝先「厳風の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "銜枝・黄葉",
+          "skill_desc": "建木の枝先「黄葉の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "銜枝・万花",
+          "skill_desc": "建木の枝先「万花の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "銜枝・嘉実",
+          "skill_desc": "建木の枝先「嘉実の梢」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "覆蕉",
+          "skill_desc": "防御力をアップし、自身の靭性が削られなくなる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "斑竜触",
+          "skill_desc": "フィールド上に「嘉実」が2つ存在する時、このスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「建木の枝先」の数が多いほど、与ダメージがアップする。スキル発動後、フィールド上のすべての「建木の枝先」を消す。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "回生",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2024014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

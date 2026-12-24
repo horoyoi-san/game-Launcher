@@ -1,0 +1,441 @@
+{
+  "id": 8033020,
+  "name": "「ライトハウス」",
+  "desc": "千星シティのスーパーヒーロー。博識学会の最先端テクノロジーで武装し、悪を懲らしめ、街の平和を守るために全力を尽くしている。過去5年間にわたって、彼は千星シティの人々を大小さまざまな災難から何度も救ってきた。\\n一方で、こうした偉業の数々をたった1人で達成することは不可能だと指摘する者もいる。彼らによれば「ライトハウス」は結局のところエンタメ産業複合体によって生み出された偶像に過ぎないのだという。けれど、自分たちが陥った危機、そのすべてを背負ってくれる誰かを人々が切望していることは間違いない——ただし、「ライトハウス」のアーマーの下に仄暗い秘密が隠されていることに、未だ彼らが気づく様子はない……",
+  "monster_camp_id": 9,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1302,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8033020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 8033020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803302001,
+          "skill_name": "薙ぎ払う輝き",
+          "skill_desc": "指定した味方単体および隣接する味方に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302003,
+          "skill_name": "不屈の正義",
+          "skill_desc": "「断罪」状態に入る。自身が一定層数の「人々の願い」を獲得し、敵全体に「弱点無効」効果を付与する。次の行動時に「悪を断つ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302004,
+          "skill_name": "悪を断つ",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、攻撃を受けた味方の行動順を遅らせる。このスキルを発動した時、自身の「人々の願い」1層につき、「悪を断つ」のダメージ倍率が一定割合アップする。その後、「人々の願い」の層数をクリアし、敵全体の「弱点無効」と「鼓舞」効果を解除する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302005,
+          "skill_name": "航路の導き",
+          "skill_desc": "「断罪」状態の時、敵全体は「ライトハウス」の「人々の願い」と同じ層数の「鼓舞」効果を獲得する。1層につき、所持者の受けるダメージがダウンする。「ライトハウス」が味方から攻撃を受けた後、「人々の願い」が1層減少する。任意の敵が味方に攻撃を行った後、「人々の願い」が1層増加する。「ライトハウス」の「人々の願い」の層数が0になると、自身の行動制限系デバフと「断罪」状態を解除し、行動順が遅延する。さらに敵全体に「失堕」効果を付与し、同時に敵全体の「鼓舞」効果を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302002,
+          "skill_name": "正義の戦線",
+          "skill_desc": "「千星ガード」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803302001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 4.642857,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803302001,
+          "skill_name": "薙ぎ払う輝き",
+          "skill_desc": "指定した味方単体および隣接する味方に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302003,
+          "skill_name": "不屈の正義",
+          "skill_desc": "「断罪」状態に入る。自身が一定層数の「人々の願い」を獲得し、敵全体に「弱点無効」効果を付与する。次の行動時に「悪を断つ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302004,
+          "skill_name": "悪を断つ",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、攻撃を受けた味方の行動順を遅らせる。このスキルを発動した時、自身の「人々の願い」1層につき、「悪を断つ」のダメージ倍率が一定割合アップする。その後、「人々の願い」の層数をクリアし、敵全体の「弱点無効」と「鼓舞」効果を解除する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302005,
+          "skill_name": "航路の導き",
+          "skill_desc": "「断罪」状態の時、敵全体は「ライトハウス」の「人々の願い」と同じ層数の「鼓舞」効果を獲得する。1層につき、所持者の受けるダメージがダウンする。「ライトハウス」が味方から攻撃を受けた後、「人々の願い」が1層減少する。任意の敵が味方に攻撃を行った後、「人々の願い」が1層増加する。「ライトハウス」の「人々の願い」の層数が0になると、自身の行動制限系デバフと「断罪」状態を解除し、行動順が遅延する。さらに敵全体に「失堕」効果を付与し、同時に敵全体の「鼓舞」効果を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302002,
+          "skill_name": "正義の戦線",
+          "skill_desc": "「千星ガード」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803302002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.535714,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -4,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803302001,
+          "skill_name": "薙ぎ払う輝き",
+          "skill_desc": "指定した味方単体および隣接する味方に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302003,
+          "skill_name": "不屈の正義",
+          "skill_desc": "「断罪」状態に入る。自身が一定層数の「人々の願い」を獲得し、敵全体に「弱点無効」効果を付与する。次の行動時に「悪を断つ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302004,
+          "skill_name": "悪を断つ",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、攻撃を受けた味方の行動順を遅らせる。このスキルを発動した時、自身の「人々の願い」1層につき、「悪を断つ」のダメージ倍率が一定割合アップする。その後、「人々の願い」の層数をクリアし、敵全体の「弱点無効」と「鼓舞」効果を解除する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302005,
+          "skill_name": "航路の導き",
+          "skill_desc": "「断罪」状態の時、敵全体は「ライトハウス」の「人々の願い」と同じ層数の「鼓舞」効果を獲得する。1層につき、所持者の受けるダメージがダウンする。「ライトハウス」が味方から攻撃を受けた後、「人々の願い」が1層減少する。任意の敵が味方に攻撃を行った後、「人々の願い」が1層増加する。「ライトハウス」の「人々の願い」の層数が0になると、自身の行動制限系デバフと「断罪」状態を解除し、行動順が遅延する。さらに敵全体に「失堕」効果を付与し、同時に敵全体の「鼓舞」効果を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302002,
+          "skill_name": "正義の戦線",
+          "skill_desc": "「千星ガード」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803302003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.714286,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803302001,
+          "skill_name": "薙ぎ払う輝き",
+          "skill_desc": "指定した味方単体および隣接する味方に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302003,
+          "skill_name": "不屈の正義",
+          "skill_desc": "「断罪」状態に入る。自身が一定層数の「人々の願い」を獲得し、敵全体に「弱点無効」効果を付与する。次の行動時に「悪を断つ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302004,
+          "skill_name": "悪を断つ",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、攻撃を受けた味方の行動順を遅らせる。このスキルを発動した時、自身の「人々の願い」1層につき、「悪を断つ」のダメージ倍率が一定割合アップする。その後、「人々の願い」の層数をクリアし、敵全体の「弱点無効」と「鼓舞」効果を解除する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302005,
+          "skill_name": "航路の導き",
+          "skill_desc": "「断罪」状態の時、敵全体は「ライトハウス」の「人々の願い」と同じ層数の「鼓舞」効果を獲得する。1層につき、所持者の受けるダメージがダウンする。「ライトハウス」が味方から攻撃を受けた後、「人々の願い」が1層減少する。任意の敵が味方に攻撃を行った後、「人々の願い」が1層増加する。「ライトハウス」の「人々の願い」の層数が0になると、自身の行動制限系デバフと「断罪」状態を解除し、行動順が遅延する。さらに敵全体に「失堕」効果を付与し、同時に敵全体の「鼓舞」効果を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302002,
+          "skill_name": "正義の戦線",
+          "skill_desc": "「千星ガード」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8033020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    }
+  ]
+}

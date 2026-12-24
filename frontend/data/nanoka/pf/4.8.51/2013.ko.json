@@ -1,0 +1,1866 @@
+{
+  "id": 2013,
+  "name": null,
+  "buff": {
+    "name": null,
+    "desc": null,
+    "param": []
+  },
+  "option": [
+    {
+      "name": "현화",
+      "desc": "「용솟음치는 전의」 단계 동안 아군이 [폭발] 상태의 적에게 전투 스킬 또는 추가 공격을 발동하면 즉시 [폭발]을 발동할 수 있다",
+      "param": [
+        2
+      ]
+    },
+    {
+      "name": "영지",
+      "desc": "「용솟음치는 전의」 단계 동안 적이 받는 격파 피해가 <color=#f29e38ff><unbreak>#3[i]%</unbreak></color> 증가하고, [폭발] 상태의 목표가 임의 유닛에게 처치되면 인접한 적에게 약점 속성을 무시하는 강인성 감소를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>pt 가한다",
+      "param": [
+        10,
+        3,
+        0.3
+      ]
+    },
+    {
+      "name": "신지",
+      "desc": "「용솟음치는 전의」 단계 동안 모든 아군이 전투 스킬 발동 시 자신의 현재 HP의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 HP를 소모하고, 전투 스킬 발동 후 자신의 HP 최대치의 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>만큼 HP를 회복한다",
+      "param": [
+        0.2,
+        0.2,
+        2
+      ]
+    }
+  ],
+  "sub_option": [
+    {
+      "name": "필살기/일반 공격",
+      "desc": "아군이 일반 공격 또는 필살기를 발동해 적을 공격한 후, 명중한 적 1기당 아군이 추가로 「전의 수치」를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>pt 누적한다",
+      "param": [
+        3
+      ]
+    },
+    {
+      "name": "사그라든 전의",
+      "desc": "아군이 일반 공격 또는 필살기를 발동해 적 공격 시 목표에게 [폭발]을 부여한다, 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. 목표의 턴이 시작되거나 임의 유닛에 의해 처치될 시 [폭발] 스택 수에 따라 해당 목표에게 확정 피해를 가한다",
+      "param": [
+        3,
+        0.35
+      ]
+    },
+    {
+      "name": "용솟음치는 전의",
+      "desc": "「용솟음치는 전의」 진입 시 모든 아군의 에너지를 즉시 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 회복한다. 해당 효과로 회복되는 에너지는 목표의 에너지 최대치를 초과할 수 있다. 해당 단계에서 적이 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하며, [폭발] 발동 시 해당 목표 및 인접한 목표에게 확정 피해를 가한다",
+      "param": [
+        0.3,
+        0.5,
+        0.25
+      ]
+    }
+  ],
+  "begin_time": "2025-01-12 04:00:01",
+  "end_time": "2025-04-07 04:00:00",
+  "level": [
+    {
+      "id": 20131,
+      "name": "자기실현적 예언•1",
+      "challenge": [
+        {
+          "name": "#1점 획득",
+          "param": 40000
+        },
+        {
+          "name": "#1점 획득",
+          "param": 50000
+        },
+        {
+          "name": "#1점 획득",
+          "param": 60000
+        }
+      ],
+      "damage_type1": [
+        "Fire",
+        "Ice"
+      ],
+      "damage_type2": [
+        "Physical",
+        "Quantum"
+      ],
+      "maze_group_id1": 10,
+      "maze_group_id2": 11,
+      "npc_monster_id_list1": [
+        8033010
+      ],
+      "npc_monster_id_list2": [
+        4023010
+      ],
+      "event_id_list1": [
+        {
+          "stage_id": 30311011,
+          "stage_type": "Challenge",
+          "stage_name": 13208664396652255000,
+          "hard_level_group": 1,
+          "level": 55,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "battle_scoring_group": 203,
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "jdkamoanicm": "_Wave",
+              "mojjbfbkbnc": "3"
+            },
+            {
+              "jdkamoanicm": "_IsEliteBattle",
+              "mojjbfbkbnc": "1"
+            },
+            {
+              "jdkamoanicm": "_StageInfiniteGroup",
+              "mojjbfbkbnc": "30311011"
+            },
+            {
+              "jdkamoanicm": "_CreateBattleEvent",
+              "mojjbfbkbnc": "31001"
+            },
+            {
+              "jdkamoanicm": "_ChallengeStoryType",
+              "mojjbfbkbnc": "2"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4012020,
+              "monster1": 2022010,
+              "monster2": 300205006,
+              "monster3": 4012020,
+              "monster4": 2022010
+            },
+            {
+              "monster0": 803301011
+            },
+            {
+              "monster0": 803301011
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "event_id_list2": [
+        {
+          "stage_id": 30311012,
+          "stage_type": "Challenge",
+          "stage_name": 8036735044007088000,
+          "hard_level_group": 1,
+          "level": 55,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "battle_scoring_group": 203,
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "jdkamoanicm": "_Wave",
+              "mojjbfbkbnc": "3"
+            },
+            {
+              "jdkamoanicm": "_IsEliteBattle",
+              "mojjbfbkbnc": "1"
+            },
+            {
+              "jdkamoanicm": "_StageInfiniteGroup",
+              "mojjbfbkbnc": "30311012"
+            },
+            {
+              "jdkamoanicm": "_CreateBattleEvent",
+              "mojjbfbkbnc": "31001"
+            },
+            {
+              "jdkamoanicm": "_ChallengeStoryType",
+              "mojjbfbkbnc": "2"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 1002040,
+              "monster1": 2002030,
+              "monster2": 300205006,
+              "monster3": 1002040,
+              "monster4": 2002030
+            },
+            {
+              "monster0": 402301002
+            },
+            {
+              "monster0": 402301002
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "infinite_list1": {
+        "303110111": {
+          "infinite_wave_id": 303110111,
+          "monster_group_id_list": [
+            8003060,
+            4012020,
+            2022010,
+            300205006,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            300205006,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            2022010
+          ],
+          "max_monster_count": 25,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            0.5
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 55
+        },
+        "303110112": {
+          "infinite_wave_id": 303110112,
+          "monster_group_id_list": [
+            3002010,
+            8012030,
+            202302014,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030,
+            3002010,
+            8012030
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            1.4
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 55
+        },
+        "303110113": {
+          "infinite_wave_id": 303110113,
+          "monster_group_id_list": [
+            1012030,
+            3012020,
+            803301011,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0.1,
+            4.2
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 55
+        }
+      },
+      "infinite_list2": {
+        "303110121": {
+          "infinite_wave_id": 303110121,
+          "monster_group_id_list": [
+            8003060,
+            1002040,
+            2002030,
+            300205006,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            300205006,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            2002030
+          ],
+          "max_monster_count": 25,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            0.5
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 55
+        },
+        "303110122": {
+          "infinite_wave_id": 303110122,
+          "monster_group_id_list": [
+            8002010,
+            1022010,
+            800302023,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            1.4
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 55
+        },
+        "303110123": {
+          "infinite_wave_id": 303110123,
+          "monster_group_id_list": [
+            4012040,
+            4022010,
+            402301002,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0.1,
+            4.2
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 55
+        }
+      }
+    },
+    {
+      "id": 20132,
+      "name": "자기실현적 예언•2",
+      "challenge": [
+        {
+          "name": "#1점 획득",
+          "param": 40000
+        },
+        {
+          "name": "#1점 획득",
+          "param": 50000
+        },
+        {
+          "name": "#1점 획득",
+          "param": 60000
+        }
+      ],
+      "damage_type1": [
+        "Wind",
+        "Quantum"
+      ],
+      "damage_type2": [
+        "Ice",
+        "Thunder"
+      ],
+      "maze_group_id1": 10,
+      "maze_group_id2": 11,
+      "npc_monster_id_list1": [
+        8003030
+      ],
+      "npc_monster_id_list2": [
+        4013010
+      ],
+      "event_id_list1": [
+        {
+          "stage_id": 30311021,
+          "stage_type": "Challenge",
+          "stage_name": 3834759294727865000,
+          "hard_level_group": 1,
+          "level": 65,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "battle_scoring_group": 203,
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "jdkamoanicm": "_Wave",
+              "mojjbfbkbnc": "3"
+            },
+            {
+              "jdkamoanicm": "_IsEliteBattle",
+              "mojjbfbkbnc": "1"
+            },
+            {
+              "jdkamoanicm": "_StageInfiniteGroup",
+              "mojjbfbkbnc": "30311021"
+            },
+            {
+              "jdkamoanicm": "_CreateBattleEvent",
+              "mojjbfbkbnc": "31001"
+            },
+            {
+              "jdkamoanicm": "_ChallengeStoryType",
+              "mojjbfbkbnc": "2"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 2002010,
+              "monster1": 2022060,
+              "monster2": 300205006,
+              "monster3": 2002010,
+              "monster4": 2022060
+            },
+            {
+              "monster0": 800303020
+            },
+            {
+              "monster0": 800303020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "event_id_list2": [
+        {
+          "stage_id": 30311022,
+          "stage_type": "Challenge",
+          "stage_name": 3041847525656817700,
+          "hard_level_group": 1,
+          "level": 65,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "battle_scoring_group": 203,
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "jdkamoanicm": "_Wave",
+              "mojjbfbkbnc": "3"
+            },
+            {
+              "jdkamoanicm": "_IsEliteBattle",
+              "mojjbfbkbnc": "1"
+            },
+            {
+              "jdkamoanicm": "_StageInfiniteGroup",
+              "mojjbfbkbnc": "30311022"
+            },
+            {
+              "jdkamoanicm": "_CreateBattleEvent",
+              "mojjbfbkbnc": "31001"
+            },
+            {
+              "jdkamoanicm": "_ChallengeStoryType",
+              "mojjbfbkbnc": "2"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 3002010,
+              "monster1": 1022020,
+              "monster2": 300205006,
+              "monster3": 3002010,
+              "monster4": 1022020
+            },
+            {
+              "monster0": 401301201
+            },
+            {
+              "monster0": 401301201
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "infinite_list1": {
+        "303110211": {
+          "infinite_wave_id": 303110211,
+          "monster_group_id_list": [
+            8003060,
+            2002010,
+            2022060,
+            300205006,
+            2002010,
+            2022060,
+            2002010,
+            2022060,
+            2002010,
+            2022060,
+            2002010,
+            2002010,
+            2022060,
+            2002010,
+            2022060,
+            2002010,
+            2022060,
+            300205006,
+            2002010,
+            2022060,
+            2002010,
+            2022060,
+            2002010,
+            2022060,
+            2002010,
+            2022060
+          ],
+          "max_monster_count": 25,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            0.5
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 56
+        },
+        "303110212": {
+          "infinite_wave_id": 303110212,
+          "monster_group_id_list": [
+            3002030,
+            4022010,
+            800301020,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010,
+            3002030,
+            4022010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            1.4
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 56
+        },
+        "303110213": {
+          "infinite_wave_id": 303110213,
+          "monster_group_id_list": [
+            1002040,
+            8002010,
+            800303020,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010,
+            1002040,
+            8002010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0.1,
+            4.2
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 56
+        }
+      },
+      "infinite_list2": {
+        "303110221": {
+          "infinite_wave_id": 303110221,
+          "monster_group_id_list": [
+            8003060,
+            3002010,
+            1022020,
+            300205006,
+            3002010,
+            1022020,
+            3002010,
+            1022020,
+            3002010,
+            1022020,
+            3002010,
+            3002010,
+            1022020,
+            3002010,
+            1022020,
+            3002010,
+            1022020,
+            300205006,
+            3002010,
+            1022020,
+            3002010,
+            1022020,
+            3002010,
+            1022020,
+            3002010,
+            1022020
+          ],
+          "max_monster_count": 25,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            0.5
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 56
+        },
+        "303110222": {
+          "infinite_wave_id": 303110222,
+          "monster_group_id_list": [
+            2022060,
+            2022110,
+            202303016,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110,
+            2022060,
+            2022110
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            1.4
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 56
+        },
+        "303110223": {
+          "infinite_wave_id": 303110223,
+          "monster_group_id_list": [
+            4012030,
+            4012010,
+            401301201,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010,
+            4012030,
+            4012010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0.1,
+            4.2
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 56
+        }
+      }
+    },
+    {
+      "id": 20133,
+      "name": "자기실현적 예언•3",
+      "challenge": [
+        {
+          "name": "#1점 획득",
+          "param": 40000
+        },
+        {
+          "name": "#1점 획득",
+          "param": 50000
+        },
+        {
+          "name": "#1점 획득",
+          "param": 60000
+        }
+      ],
+      "damage_type1": [
+        "Fire",
+        "Ice"
+      ],
+      "damage_type2": [
+        "Physical",
+        "Quantum"
+      ],
+      "maze_group_id1": 10,
+      "maze_group_id2": 11,
+      "npc_monster_id_list1": [
+        8033010
+      ],
+      "npc_monster_id_list2": [
+        4023010
+      ],
+      "event_id_list1": [
+        {
+          "stage_id": 30311031,
+          "stage_type": "Challenge",
+          "stage_name": 13208664396652255000,
+          "hard_level_group": 1,
+          "level": 75,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "battle_scoring_group": 203,
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "jdkamoanicm": "_Wave",
+              "mojjbfbkbnc": "3"
+            },
+            {
+              "jdkamoanicm": "_IsEliteBattle",
+              "mojjbfbkbnc": "1"
+            },
+            {
+              "jdkamoanicm": "_StageInfiniteGroup",
+              "mojjbfbkbnc": "30311031"
+            },
+            {
+              "jdkamoanicm": "_CreateBattleEvent",
+              "mojjbfbkbnc": "31001"
+            },
+            {
+              "jdkamoanicm": "_ChallengeStoryType",
+              "mojjbfbkbnc": "2"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4012020,
+              "monster1": 2022010,
+              "monster2": 300205006,
+              "monster3": 4012020,
+              "monster4": 2022010
+            },
+            {
+              "monster0": 803301011
+            },
+            {
+              "monster0": 803301011
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "event_id_list2": [
+        {
+          "stage_id": 30311032,
+          "stage_type": "Challenge",
+          "stage_name": 8036735044007088000,
+          "hard_level_group": 1,
+          "level": 75,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "battle_scoring_group": 203,
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "jdkamoanicm": "_Wave",
+              "mojjbfbkbnc": "3"
+            },
+            {
+              "jdkamoanicm": "_IsEliteBattle",
+              "mojjbfbkbnc": "1"
+            },
+            {
+              "jdkamoanicm": "_StageInfiniteGroup",
+              "mojjbfbkbnc": "30311032"
+            },
+            {
+              "jdkamoanicm": "_CreateBattleEvent",
+              "mojjbfbkbnc": "31001"
+            },
+            {
+              "jdkamoanicm": "_ChallengeStoryType",
+              "mojjbfbkbnc": "2"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 1002040,
+              "monster1": 2002030,
+              "monster2": 300205006,
+              "monster3": 1002040,
+              "monster4": 2002030
+            },
+            {
+              "monster0": 402301002
+            },
+            {
+              "monster0": 402301002
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "infinite_list1": {
+        "303110311": {
+          "infinite_wave_id": 303110311,
+          "monster_group_id_list": [
+            8003060,
+            4012020,
+            2022010,
+            300205006,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            300205006,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            2022010,
+            4012020,
+            2022010
+          ],
+          "max_monster_count": 25,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            0.5
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        },
+        "303110312": {
+          "infinite_wave_id": 303110312,
+          "monster_group_id_list": [
+            1002020,
+            202205004,
+            202302014,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004,
+            1002020,
+            202205004
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            1.4
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        },
+        "303110313": {
+          "infinite_wave_id": 303110313,
+          "monster_group_id_list": [
+            1012030,
+            3012020,
+            803301011,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020,
+            1012030,
+            3012020
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0.1,
+            4.2
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        }
+      },
+      "infinite_list2": {
+        "303110321": {
+          "infinite_wave_id": 303110321,
+          "monster_group_id_list": [
+            8003060,
+            1002040,
+            2002030,
+            300205006,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            300205006,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            2002030,
+            1002040,
+            2002030
+          ],
+          "max_monster_count": 25,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            0.5
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        },
+        "303110322": {
+          "infinite_wave_id": 303110322,
+          "monster_group_id_list": [
+            8002010,
+            1022010,
+            800302023,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            1.4
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        },
+        "303110323": {
+          "infinite_wave_id": 303110323,
+          "monster_group_id_list": [
+            4012040,
+            4022010,
+            402301002,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010,
+            4012040,
+            4022010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0.1,
+            4.2
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        }
+      }
+    },
+    {
+      "id": 20134,
+      "name": "자기실현적 예언•4",
+      "challenge": [
+        {
+          "name": "#1점 획득",
+          "param": 40000
+        },
+        {
+          "name": "#1점 획득",
+          "param": 50000
+        },
+        {
+          "name": "#1점 획득",
+          "param": 60000
+        }
+      ],
+      "damage_type1": [
+        "Ice",
+        "Imaginary"
+      ],
+      "damage_type2": [
+        "Thunder",
+        "Quantum"
+      ],
+      "maze_group_id1": 10,
+      "maze_group_id2": 11,
+      "npc_monster_id_list1": [
+        8024011
+      ],
+      "npc_monster_id_list2": [
+        4014012
+      ],
+      "event_id_list1": [
+        {
+          "stage_id": 30311041,
+          "stage_type": "Challenge",
+          "stage_name": 12687103214276588000,
+          "hard_level_group": 1,
+          "level": 85,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "battle_scoring_group": 203,
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "jdkamoanicm": "_Wave",
+              "mojjbfbkbnc": "3"
+            },
+            {
+              "jdkamoanicm": "_IsEliteBattle",
+              "mojjbfbkbnc": "1"
+            },
+            {
+              "jdkamoanicm": "_StageInfiniteGroup",
+              "mojjbfbkbnc": "30311041"
+            },
+            {
+              "jdkamoanicm": "_CreateBattleEvent",
+              "mojjbfbkbnc": "31001"
+            },
+            {
+              "jdkamoanicm": "_ChallengeStoryType",
+              "mojjbfbkbnc": "2"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4012010,
+              "monster1": 4012040,
+              "monster2": 300205006,
+              "monster3": 4012010,
+              "monster4": 4012040
+            },
+            {
+              "monster0": 8024013
+            },
+            {
+              "monster0": 8024013
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "event_id_list2": [
+        {
+          "stage_id": 30311042,
+          "stage_type": "Challenge",
+          "stage_name": 9563009285930316000,
+          "hard_level_group": 1,
+          "level": 85,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "battle_scoring_group": 203,
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "jdkamoanicm": "_Wave",
+              "mojjbfbkbnc": "3"
+            },
+            {
+              "jdkamoanicm": "_IsEliteBattle",
+              "mojjbfbkbnc": "1"
+            },
+            {
+              "jdkamoanicm": "_StageInfiniteGroup",
+              "mojjbfbkbnc": "30311042"
+            },
+            {
+              "jdkamoanicm": "_CreateBattleEvent",
+              "mojjbfbkbnc": "31001"
+            },
+            {
+              "jdkamoanicm": "_ChallengeStoryType",
+              "mojjbfbkbnc": "2"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 3012020,
+              "monster1": 3002010,
+              "monster2": 300205006,
+              "monster3": 3012020,
+              "monster4": 3002010
+            },
+            {
+              "monster0": 401401401
+            },
+            {
+              "monster0": 401401401
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "infinite_list1": {
+        "303110411": {
+          "infinite_wave_id": 303110411,
+          "monster_group_id_list": [
+            8003060,
+            4012020,
+            4012040,
+            300205006,
+            4012020,
+            4012040,
+            4012020,
+            4012040,
+            4012020,
+            4012040,
+            4012020,
+            4012020,
+            4012040,
+            4012020,
+            4012040,
+            4012020,
+            4012040,
+            300205006,
+            4012020,
+            4012040,
+            4012020,
+            4012040,
+            4012020,
+            4012040,
+            4012020,
+            4012040
+          ],
+          "max_monster_count": 25,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            0.5
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        },
+        "303110412": {
+          "infinite_wave_id": 303110412,
+          "monster_group_id_list": [
+            3002010,
+            4022010,
+            101302032,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010,
+            3002010,
+            4022010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            1.6
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        },
+        "303110413": {
+          "infinite_wave_id": 303110413,
+          "monster_group_id_list": [
+            4012040,
+            8022010,
+            8024013,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010,
+            4012040,
+            8022010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0.1,
+            7.2
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        }
+      },
+      "infinite_list2": {
+        "303110421": {
+          "infinite_wave_id": 303110421,
+          "monster_group_id_list": [
+            8003060,
+            8002010,
+            1022010,
+            300205006,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            300205006,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010,
+            8002010,
+            1022010
+          ],
+          "max_monster_count": 25,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            0.5
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        },
+        "303110422": {
+          "infinite_wave_id": 303110422,
+          "monster_group_id_list": [
+            2022110,
+            4022010,
+            401301201,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010,
+            2022110,
+            4022010
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0,
+            1.6
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        },
+        "303110423": {
+          "infinite_wave_id": 303110423,
+          "monster_group_id_list": [
+            4012010,
+            800201009,
+            401401401,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009,
+            4012010,
+            800201009
+          ],
+          "max_monster_count": 41,
+          "max_teammate_count": 5,
+          "ability": "FantasticStory_Wave_Ability_0001",
+          "param_list": [
+            0.1,
+            7.2
+          ],
+          "clear_previous_ability": true,
+          "elite_group": 57
+        }
+      }
+    }
+  ]
+}

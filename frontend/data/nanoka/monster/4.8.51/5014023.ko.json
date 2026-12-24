@@ -1,0 +1,178 @@
+{
+  "id": 5014023,
+  "name": "합금 메카아머•폼폼킹",
+  "desc": "누가 은하열차의 태고의 힘을 제어할 수 있겠는가?! 통제 불능의 폼폼이 「합금 메카아머•폼폼킹」으로 변신했다.\\n폼폼킹은 청결과 정돈에 극도로 집착하는 강력한 메카아머로, 녀석의 기준에 따르면 이곳은 더러워졌으니, 지금 해야 할 건 전! 면! 청! 소!",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 7672.5,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5014020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5014023,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501402301,
+          "skill_name": "영혼 수선 가위질",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501402303,
+          "skill_name": "고온 소독 모드",
+          "skill_desc": "[증기 세척] 상태에 진입하여 자신이 가하는 피해를 증가시키고, 일정 스택 수의 [항균 지속] 효과를 획득하여 자신이 받는 피해를 감소시킨다. [항균 지속] 효과가 모두 해제되면 [증기 세척] 상태가 종료되며, 대량의 피해를 받는다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402302,
+          "skill_name": "전방위 세탁",
+          "skill_desc": "모든 아군에게 양자 속성 피해를 가하고, 아군이 <u>웃음 포인트</u>를 획득하게 한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402304,
+          "skill_name": "초강력 비눗방울",
+          "skill_desc": "모든 아군에게 양자 속성 피해를 가하고, [<u>일하는 게 제일 즐거워!</u>] 효과를 부여하며, 동시에 아군이 <u>웃음 포인트</u>를 획득하게 한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            },
+            "501402001": {
+              "name": "일하는 게 제일 즐거워!",
+              "desc": "일반 공격 발동 후 [반짝반짝] 효과를 발동하여 공격 목표에게 추가로 확정 피해를 가하고 웃음 포인트를 획득한다. 전투 스킬 발동 후 [청결] 효과를 발동하여 전투 스킬 포인트를 회복한다. 해당 효과는 [일하는 게 제일 즐거워!] 효과 지속 시간 동안 최대 1회 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402305,
+          "skill_name": "당직 근무 준비 중…",
+          "skill_desc": "[의욕 충만] 상태에 진입해 [약점 무효] 효과를 획득하며, 다음 행동 시 [전면적 대청소!]를 발동한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402306,
+          "skill_name": "전면적 대청소!",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가하고, 아군이 <u>웃음 포인트</u>를 획득하게 한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402308,
+          "skill_name": "청소기의 난",
+          "skill_desc": "전투 시작 시 아군에 「합금 폼시터」를 소환한다. 아군이 웃음 포인트를 1pt 획득할 때마다 아군의 「합금 폼시터」는 충전치를 1pt 누적하며, 충전치가 <unbreak>#1[i]</unbreak>에 도달하면 강화된 일반 공격을 발동해 [합금 메카아머•폼폼킹]의 [항균 지속] 효과를 1스택 해제할 수 있다. 아군의 「합금 폼시터」는 적과 아군 양측에게 선택될 수 없다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5014023,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014023,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014023,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014023,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014023,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014023,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014023,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

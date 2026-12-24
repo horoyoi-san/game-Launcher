@@ -1,0 +1,1009 @@
+{
+  "id": 1023020,
+  "name": "{RUBY_B#れいかんはいかいしゃ}冷寒徘徊者{RUBY_E#}",
+  "desc": "裂界を彷徨う機械ユニット、だが紛れもなくこれは人間の造物ではない、裂界の歪んだ力が模倣して作った化け物だ。\\n冷寒徘徊者は永冬の災影を引き寄せる、同時に味方の速度と氷属性耐性をダウンさせる。",
+  "monster_camp_id": 3,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1116,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1023020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 100,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 1023020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302001,
+      "attack_modify_ratio": 1.666667,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.541667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.208333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302003,
+      "attack_modify_ratio": 0.714286,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -120,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302004,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -10,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302007,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302008,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302009,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップする、同時に味方単体をロックオンする。フィールド上に永冬の災影が存在しない場合、自身の防御力がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1023020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    }
+  ]
+}

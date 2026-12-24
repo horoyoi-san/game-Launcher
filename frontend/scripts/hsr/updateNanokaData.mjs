@@ -1,7 +1,9 @@
-import { brotliCompressSync, brotliDecompressSync, constants } from "node:zlib";
+import { brotliCompressSync, constants } from "node:zlib";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
+import { downloadNanokaAsset } from "./nanokaAssets.mjs";
+import { readHsrBrotliJson } from "./readHsrData.mjs";
 
 // Download and convert one Nanoka category per invocation. Preserve the app's
 // existing localized strings and game-specific fields wherever Nanoka omits them.
@@ -18,13 +20,17 @@ const sources = {
 };
 if (!sources[category]) throw new Error(`Choose one category: ${Object.keys(sources).join(", ")}`);
 const dryRun = process.argv.includes("--dry-run");
+const refreshSourceCache = process.argv.includes("--refresh-source-cache");
 const requestedVersion = process.argv.find((arg) => arg.startsWith("--version="))?.split("=")[1] ?? "latest";
 if (!new Set(["live", "latest"]).has(requestedVersion)) throw new Error("Use --version=live or --version=latest");
 
 const api = "https://static.nanoka.cc";
 const root = path.resolve("data");
+if (!dryRun) await mkdir(root, { recursive: true });
 const nanokaLocales = ["zh", "ja", "ko"];
+const localRelicAsset = (id, type) => `/hsr/assets/relics/${id}/${type}.webp`;
 const cacheVersion = process.argv.find((arg) => arg.startsWith("--apply-cache="))?.split("=")[1];
+const imageManifest = ["lightcone", "relic"].includes(category) ? await getJson(`${api}/manifest.json`) : null;
 async function getJson(url) {
   const response = await fetch(url, { headers: { "user-agent": "Stellaron-SRTools data updater" } });
   if (!response.ok) throw new Error(`${response.status} ${response.statusText}: ${url}`);
@@ -37,7 +43,7 @@ const cachedVersions = await (async () => {
   catch { return []; }
 })();
 const cachedLatest = cachedVersions.filter((name) => /^\d+(\.\d+)+$/.test(name)).sort((a, b) => b.localeCompare(a, undefined, { numeric: true }))[0];
-const version = cacheVersion ?? (requestedVersion === "latest" ? cachedLatest : cachedVersions.includes(requestedVersion) ? requestedVersion : null);
+const version = cacheVersion ?? (requestedVersion === "latest" && !refreshSourceCache ? cachedLatest : cachedVersions.includes(requestedVersion) ? requestedVersion : null);
 let listing;
 let details;
 if (version) {
@@ -55,7 +61,7 @@ if (version) {
     return [id, listing[id], detail, localized];
   }));
 } else {
-  const manifest = await getJson(`${api}/manifest.json`);
+  const manifest = imageManifest ?? await getJson(`${api}/manifest.json`);
   const sourceVersion = manifest?.hsr?.[requestedVersion];
   if (!sourceVersion) throw new Error(`No HSR ${requestedVersion} version in Nanoka manifest`);
   listing = await getJson(`${api}/hsr/${sourceVersion}/${source.index}`);
@@ -98,6 +104,88 @@ if (!entries.length) throw new Error(`Nanoka returned an empty ${category} index
   globalThis.nanokaSourceVersion = sourceVersion;
 }
 if (!details.some(([, , value]) => value && typeof value === "object")) throw new Error(`Nanoka returned no usable ${category} details`);
+const newLightconeIds = new Set(
+  (Array.isArray(imageManifest?.hsr?.new?.lightcone) ? imageManifest.hsr.new.lightcone : [])
+    .map(String)
+    .filter((id) => details.some(([detailId]) => String(detailId) === id))
+);
+if (category === "lightcone" && newLightconeIds.size > 0) {
+  if (dryRun) {
+    console.log(`Dry run: would download local art and thumbnails for ${newLightconeIds.size} new Light Cones.`);
+  } else {
+    const requests = [...newLightconeIds].flatMap((id) => [
+      { sourcePath: `lightconemaxfigures/${id}.webp`, outputPath: `lightcones/${id}/figure.webp`, cdnPath: `spriteoutput/lightconemaxfigures/${id}.webp` },
+      { sourcePath: `lightconemediumicon/${id}.webp`, outputPath: `lightcones/${id}/thumbnail.webp`, cdnPath: `spriteoutput/lightconemediumicon/${id}.webp` },
+    ]);
+    const results = await Promise.all(requests.map((request) => (
+      downloadNanokaAsset(request.sourcePath, request.outputPath, request.cdnPath)
+    )));
+    const downloadedCount = results.filter(Boolean).length;
+    console.log(`Prepared CDN fallbacks for ${newLightconeIds.size} new Light Cones: ${downloadedCount} downloaded; ${results.length - downloadedCount} already on the CDN or cached locally.`);
+  }
+}
+const newRelicIds = new Set(
+  (Array.isArray(imageManifest?.hsr?.new?.relicset) ? imageManifest.hsr.new.relicset : [])
+    .map(String)
+    .filter((id) => details.some(([detailId]) => String(detailId) === id))
+);
+const relicFigureId = (id, item, detail, previous = {}) => {
+  const explicitId = Number(detail?.icon_id ?? item?.icon_id);
+  if (explicitId > 0) return explicitId;
+  const iconPath = String(detail?.icon ?? item?.icon ?? "");
+  const iconId = iconPath.match(/(?:itemicon|itemfigures)\/(\d+)\.(?:png|webp)$/i)?.[1];
+  return Number(iconId ?? previous.DisplayItemID ?? 0);
+};
+const relicSlotNames = { "11": "HEAD", "12": "HAND", "13": "BODY", "14": "FOOT", "15": "OBJECT", "16": "NECK" };
+const relicSlotAliases = { HEAD: "HEAD", HANDS: "HAND", HAND: "HAND", BODY: "BODY", FEET: "FOOT", FOOT: "FOOT", ORB: "OBJECT", OBJECT: "OBJECT", ROPE: "NECK", NECK: "NECK" };
+const relicSlotNumbers = { "1": "HEAD", "2": "HAND", "3": "BODY", "4": "FOOT", "5": "OBJECT", "6": "NECK" };
+const relicSlotIndexes = { HEAD: 1, HAND: 2, BODY: 3, FOOT: 4, OBJECT: 5, NECK: 6 };
+const relicPartType = (key, part) => {
+  const partId = String(part?.id ?? part?.item_id ?? key);
+  return relicSlotAliases[String(part?.type ?? part?.slot ?? "").toUpperCase()]
+    ?? relicSlotNames[partId.slice(-2)]
+    ?? relicSlotNumbers[partId.slice(-1)]
+    ?? relicSlotAliases[String(key).toUpperCase()];
+};
+if (category === "relic" && newRelicIds.size > 0) {
+  const requests = [];
+  for (const [id, item, detail] of details) {
+    if (!newRelicIds.has(String(id))) continue;
+    const figureId = relicFigureId(id, item, detail);
+    if (!figureId) continue;
+    const sourcePath = `itemfigures/${figureId}.webp`;
+    requests.push(
+      { sourcePath, outputPath: `relics/${figureId}/icon.webp`, cdnPath: `spriteoutput/itemicon/${figureId}.webp` },
+      { sourcePath, outputPath: `relics/${figureId}/figure.webp`, cdnPath: `spriteoutput/itemfigures/${figureId}.webp` },
+    );
+    const sourceParts = detail.parts ?? detail.items ?? detail.relics ?? {};
+    const rows = Array.isArray(sourceParts)
+      ? sourceParts.map((part) => [String(part.id ?? part.item_id ?? ""), part])
+      : Object.entries(sourceParts);
+    for (const [key, part] of rows) {
+      const partId = Number(part?.id ?? part?.item_id ?? key);
+      const type = relicPartType(key, part);
+      const slot = relicSlotIndexes[type];
+      if (!partId || !slot) continue;
+      requests.push({
+        sourcePath: `relicfigures/IconRelic_${id}_${slot}.webp`,
+        fallbackSourcePath: sourcePath,
+        outputPath: `relics/sets/${id}/parts/${slot}.webp`,
+        cdnPath: `spriteoutput/relicfigures/iconrelic_${id}_${slot}.webp`,
+      });
+    }
+  }
+  const uniqueRequests = [...new Map(requests.map((request) => [request.outputPath, request])).values()];
+  if (dryRun) {
+    console.log(`Dry run: would prepare CDN fallbacks for ${newRelicIds.size} new Relic sets (${uniqueRequests.length} image paths).`);
+  } else {
+    const results = await Promise.all(uniqueRequests.map((request) => (
+      downloadNanokaAsset(request.sourcePath, request.outputPath, request.cdnPath, request.fallbackSourcePath)
+    )));
+    const downloadedCount = results.filter(Boolean).length;
+    console.log(`Prepared CDN fallbacks for ${newRelicIds.size} new Relic sets: ${downloadedCount} downloaded; ${results.length - downloadedCount} already on the CDN or cached locally.`);
+  }
+}
 const localize = (value, before = {}) => {
   if (typeof value === "string") return { ...before, en: value };
   if (!value || typeof value !== "object") return before;
@@ -108,7 +196,7 @@ const addTranslation = (target, value, lang) => {
   const keys = lang === "zh" ? ["cn", "cht"] : lang === "ja" ? ["jp"] : ["kr"];
   for (const key of keys) target[key] = value;
 };
-const old = JSON.parse(brotliDecompressSync(await readFile(path.join(root, source.target ?? `${category}.json.br`))).toString("utf8"));
+const old = await readHsrBrotliJson(path.join(root, source.target ?? `${category}.json.br`));
 const lookup = (value) => value && typeof value === "object" ? value : {};
 const buff = (raw, fallback = {}, id = 0) => ({
   ...fallback,
@@ -125,7 +213,7 @@ const targetList = (list, previous = []) => (list ?? []).map((raw, index) => {
 });
 let monsterMap = {};
 if (["moc", "pf", "as", "aa"].includes(category)) {
-  try { monsterMap = JSON.parse(brotliDecompressSync(await readFile(path.join(root, "monster.json.br"))).toString("utf8")); }
+  try { monsterMap = await readHsrBrotliJson(path.join(root, "monster.json.br")); }
   catch { /* use source ids as event labels if the monster dataset is unavailable */ }
 }
 const eventList = (list = [], infiniteList = {}) => (list ?? []).map((raw) => {
@@ -351,9 +439,6 @@ if (["moc", "pf", "as", "aa"].includes(category)) {
   process.exit(0);
 }
 if (category === "relic") {
-  const slotNames = { "11": "HEAD", "12": "HAND" , "13": "BODY", "14": "FOOT", "15": "OBJECT", "16": "NECK" };
-  const slotAliases = { HEAD: "HEAD", HANDS: "HAND", HAND: "HAND", BODY: "BODY", FEET: "FOOT", FOOT: "FOOT", ORB: "OBJECT", OBJECT: "OBJECT", ROPE: "NECK", NECK: "NECK" };
-  const partType = (key, part) => slotAliases[String(part?.type ?? part?.slot ?? "").toUpperCase()] ?? slotNames[String(part?.id ?? key).slice(-2)] ?? slotAliases[String(key).toUpperCase()];
   const next = { ...old };
   for (const [id, item, detail, translations] of details) {
     const before = old[id] ?? {};
@@ -362,7 +447,7 @@ if (category === "relic") {
     const rows = Array.isArray(sourceParts) ? sourceParts.map((part) => [String(part.id ?? part.item_id ?? ""), part]) : Object.entries(sourceParts);
     for (const [key, raw] of rows) {
       const part = raw ?? {};
-      const type = partType(key, part);
+      const type = relicPartType(key, part);
       if (!type) continue;
       const oldPart = parts[type] ?? {};
       const partId = Number(part.id ?? part.item_id ?? key) || 0;
@@ -374,27 +459,65 @@ if (category === "relic") {
       }));
       const name = part.name ?? part.item_name;
       const desc = part.desc ?? part.story ?? part.description;
-      parts[type] = { ...oldPart, Type: type, Name: localize(name, oldPart.Name), Desc: localize(desc, oldPart.Desc), Image: oldPart.Image ?? { IconPath: `spriteoutput/itemicon/${partId}.webp`, ItemFigureIconPath: `spriteoutput/itemfigures/${partId}.webp` }, Data: data };
+      parts[type] = {
+        ...oldPart,
+        Type: type,
+        Name: localize(name, oldPart.Name),
+        Desc: localize(desc, oldPart.Desc),
+        Image: newRelicIds.has(String(id))
+          ? {
+              IconPath: `/hsr/assets/relics/sets/${id}/parts/${relicSlotIndexes[type]}.webp`,
+              ItemFigureIconPath: `/hsr/assets/relics/sets/${id}/parts/${relicSlotIndexes[type]}.webp`,
+            }
+          : oldPart.Image ?? { IconPath: `spriteoutput/itemicon/${partId}.webp`, ItemFigureIconPath: `spriteoutput/itemfigures/${partId}.webp` },
+        Data: data,
+      };
     }
-    const srcSkills = detail.skills ?? detail.skill ?? item.skills ?? {};
+    const srcSkills = detail.skills ?? detail.skill ?? detail.set ?? item.skills ?? item.set ?? {};
     const skills = { ...(before.Skills ?? {}) };
     for (const [requirement, raw] of Object.entries(srcSkills)) {
       const skill = raw ?? {};
       const key = String(skill.require_num ?? skill.requirement ?? requirement).replace(/[^0-9]/g, "") || requirement;
-      skills[key] = { ...(skills[key] ?? {}), RequireNum: Number(key), Desc: localize(skill.desc ?? skill.description, skills[key]?.Desc), AbilityName: skill.name ?? skill.ability_name ?? skills[key]?.AbilityName ?? "", Param: skill.param_list ?? skill.param ?? skills[key]?.Param ?? [], Bonus: skill.bonus ?? skills[key]?.Bonus ?? [] };
+      skills[key] = {
+        ...(skills[key] ?? {}),
+        RequireNum: Number(key),
+        Desc: localize(skill.desc ?? skill.description ?? skill, skills[key]?.Desc),
+        AbilityName: skill.name ?? skill.ability_name ?? skills[key]?.AbilityName ?? "",
+        Param: skill.param_list ?? skill.ParamList ?? skill.param ?? skills[key]?.Param ?? [],
+        Bonus: skill.bonus ?? skills[key]?.Bonus ?? [],
+      };
     }
     const itemName = item.name ?? item.en ?? detail.name;
     const detailName = detail.name ?? item.name ?? item.en;
-    const figureId = Number(detail.icon_id ?? item.icon_id ?? before.DisplayItemID ?? 0);
-    const displayItem = Number(detail.display_item_id ?? item.display_item_id ?? before.DisplayItemID ?? 0);
-    next[id] = { ...before, ID: Number(id), Name: localize(detailName, localize(itemName, before.Name)), Image: before.Image ?? { SetIconPath: `spriteoutput/itemicon/${figureId}.webp`, SetIconFigurePath: `spriteoutput/itemfigures/${figureId}.webp` }, Release: before.Release ?? true, ReleaseVersion: detail.release_version ?? before.ReleaseVersion ?? "", IsPlanarSuit: Boolean(detail.is_planar_suit ?? item.is_planar_suit ?? before.IsPlanarSuit), DisplayItemID: displayItem, DisplayItemIDRarity4: Number(detail.display_item_id_rarity4 ?? before.DisplayItemIDRarity4 ?? displayItem), SkillList: Object.keys(skills).map(Number), Skills: skills, Parts: parts };
+    const figureId = relicFigureId(id, item, detail, before);
+    const displayItem = Number(detail.display_item_id ?? item.display_item_id) || Number(before.DisplayItemID) || figureId;
+    const defaultSetImage = { SetIconPath: `spriteoutput/itemicon/${figureId}.webp`, SetIconFigurePath: `spriteoutput/itemfigures/${figureId}.webp` };
+    const previousSetImage = before.Image;
+    next[id] = {
+      ...before,
+      ID: Number(id),
+      Name: localize(detailName, localize(itemName, before.Name)),
+      Image: newRelicIds.has(String(id))
+        ? { SetIconPath: localRelicAsset(figureId, "icon"), SetIconFigurePath: localRelicAsset(figureId, "figure") }
+        : !previousSetImage?.SetIconPath || /\/0\.webp$/i.test(previousSetImage.SetIconPath)
+          ? defaultSetImage
+          : previousSetImage,
+      Release: before.Release ?? true,
+      ReleaseVersion: detail.release_version ?? before.ReleaseVersion ?? "",
+      IsPlanarSuit: Boolean(detail.is_planar_suit ?? item.is_planar_suit ?? before.IsPlanarSuit),
+      DisplayItemID: displayItem,
+      DisplayItemIDRarity4: Number(detail.display_item_id_rarity4 ?? before.DisplayItemIDRarity4 ?? displayItem),
+      SkillList: Object.keys(skills).map(Number),
+      Skills: skills,
+      Parts: parts,
+    };
     for (const [lang, td] of Object.entries(translations ?? {})) {
       if (!td) continue;
       addTranslation(next[id].Name, td.name, lang);
       const translatedParts = td.parts ?? td.items ?? td.relics ?? {};
       const translatedRows = Array.isArray(translatedParts) ? translatedParts.map((part) => [String(part.id ?? part.item_id ?? ""), part]) : Object.entries(translatedParts);
       for (const [key, raw] of translatedRows) {
-        const type = partType(key, raw);
+        const type = relicPartType(key, raw);
         if (type) {
           addTranslation(next[id].Parts?.[type]?.Name, raw.name ?? raw.item_name, lang);
           addTranslation(next[id].Parts?.[type]?.Desc, raw.desc ?? raw.story ?? raw.description, lang);
@@ -517,7 +640,13 @@ for (const [id, item, detail, translations] of details) {
     BaseType: detail.base_type ?? item.baseType ?? previous.BaseType,
     MaxPromotionLevel: 6, MaxRank: Math.max(1, Object.keys(level).length),
     Skills: { ...oldSkill, ID: Number(id), Name: localize(refinement.name, oldSkill.Name), Desc: localize(refinement.desc, oldSkill.Desc), AbilityName: refinement.name ?? oldSkill.AbilityName ?? "", Level: { ...(oldSkill.Level ?? {}), ...level } },
-    Image: previous.Image ?? { ThumbnailPath: `spriteoutput/lightconemediumicon/${id}.webp`, ImagePath: `spriteoutput/lightconemaxfigures/${id}.webp`, IconPath: `spriteoutput/itemicon/lightconeicons/${id}.webp`, FigureIconPath: `spriteoutput/itemfigures/lightcone/${id}.webp` },
+    Image: newLightconeIds.has(String(id))
+      ? {
+          ...(previous.Image ?? { ThumbnailPath: `spriteoutput/lightconemediumicon/${id}.webp`, ImagePath: `spriteoutput/lightconemaxfigures/${id}.webp`, IconPath: `spriteoutput/itemicon/lightconeicons/${id}.webp`, FigureIconPath: `spriteoutput/itemfigures/lightcone/${id}.webp` }),
+          ThumbnailPath: `/hsr/assets/lightcones/${id}/thumbnail.webp`,
+          ImagePath: `/hsr/assets/lightcones/${id}/figure.webp`,
+        }
+      : previous.Image ?? { ThumbnailPath: `spriteoutput/lightconemediumicon/${id}.webp`, ImagePath: `spriteoutput/lightconemaxfigures/${id}.webp`, IconPath: `spriteoutput/itemicon/lightconeicons/${id}.webp`, FigureIconPath: `spriteoutput/itemfigures/lightcone/${id}.webp` },
     Stats: { ...(previous.Stats ?? {}), ...stats },
   };
   for (const [lang, td] of Object.entries(translations ?? {})) {

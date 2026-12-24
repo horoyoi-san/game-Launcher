@@ -6,7 +6,7 @@ import { traceButtonsInfo, traceLink } from "@hsr/constant/traceConstant";
 import useUserDataStore from "@hsr/stores/userDataStore";
 import useLocaleStore from "@hsr/stores/localeStore";
 import Image from "next/image";
-import { replaceByParam, getLocaleName } from '@hsr/helper';
+import { getHsrImageUrl, replaceByParam, getLocaleName } from '@hsr/helper';
 import { mappingStats } from "@hsr/constant/constant";
 import { toast } from "react-toastify";
 import useCurrentDataStore from "@hsr/stores/currentDataStore";
@@ -214,7 +214,7 @@ export default function SkillsInfo() {
                                                 }}
                                             >
                                                 <Image
-                                                    src={`${process.env.CDN_URL}/${avatarSelected?.SkillTrees?.[btn.id]?.["1"]?.Icon}`}
+                                                    src={getHsrImageUrl(avatarSelected?.SkillTrees?.[btn.id]?.["1"]?.Icon)}
                                                     alt={btn.id.replaceAll("Point", "")}
                                                     priority={true}
                                                     unoptimized

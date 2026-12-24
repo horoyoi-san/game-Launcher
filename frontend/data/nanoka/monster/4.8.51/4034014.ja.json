@@ -1,0 +1,220 @@
+{
+  "id": 4034014,
+  "name": "漆黒の剣、フレイムスティーラー",
+  "desc": "暗黒の潮と共に現れ、タイタンの火種を狩る無名の剣士。その正体を知る者はいない。\\n不可解な力と完璧に近い剣技を使う。その刃には狂気と執念が宿っており、神悟の樹庭もエリュシオンも、その手によって滅ぼされた。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 7672.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 132,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4034014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403401401,
+          "skill_name": "死の黒雲",
+          "skill_desc": "指定した味方単体および隣接する味方に物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403401402,
+          "skill_name": "消えゆく運命",
+          "skill_desc": "味方全体に物理属性ダメージを与える。命中された味方の減少したHPの一部が<u>「侵蝕」</u>に転換される。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401403,
+          "skill_name": "交差する道",
+          "skill_desc": "「壊れた容器」を「共祭」状態にし、数回の行動で「暗き弔い」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403401404,
+          "skill_name": "暗き弔い",
+          "skill_desc": "「壊れた容器」と共に「死の黒雲」または「消えゆく運命」を発動した後、「壊れた容器」を吸収して自身のHPを回復し、<u>「災厄の力」</u>を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401405,
+          "skill_name": "無音の嘆き",
+          "skill_desc": "<u>「災厄の力」</u>を獲得し、「無音の嘆き」状態に入る。次の行動で「捨つることに涙せず」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401406,
+          "skill_name": "それが必要な苦難",
+          "skill_desc": "すべての<u>「災厄の力」</u>を消費し、味方全体に少量の物理属性ダメージを数回与え、最後に味方全体に少量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401407,
+          "skill_name": "捨つることに涙せず",
+          "skill_desc": "味方全体に物理属性ダメージを与える。すべての<u>「災厄の力」</u>を消費し、追加で少量の物理属性ダメージを数回与える。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401408,
+          "skill_name": "悲痛の別れ",
+          "skill_desc": "「死の黒雲」または「消えゆく運命」を発動した時、自身のHPを消費して「壊れた容器」を召喚する。さらに消費したHPが<u>「纏わりつく苦痛」</u>に転換される。この攻撃に召喚された「壊れた容器」が倒されると、追加で自身に物理属性ダメージを与える。自身が再び「死の黒雲」または「消えゆく運命」を発動する時、この攻撃に召喚された「壊れた容器」が自身と共に攻撃を行う。その後、「壊れた容器」は自身に吸収され、<u>「纏わりつく苦痛」</u>に転換された分のHPを回復する。同時に自身は<u>「災厄の力」</u>を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            },
+            "403401002": {
+              "name": "纏わりつく苦痛",
+              "desc": "「壊れた容器」を吸収すると、この「壊れた容器」を召喚した時に消費したHPを回復する。「壊れた容器」が倒されると、「壊れた容器」を召喚した時に消費したHPを回復できなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401409,
+          "skill_name": "迷いの共祭",
+          "skill_desc": "自身の<u>「災厄の力」</u>の層数が0でない時、「壊れた容器」がHPが0になる攻撃を受けた場合、<u>「災厄の力」</u>を1層消費する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403401410,
+          "skill_name": "冷酷な永別",
+          "skill_desc": "「ダメージ軽減」を一定層数獲得し、自身の受けるダメージがダウンする。「壊れた容器」が1体倒されるたびに1層を失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4034014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4034014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

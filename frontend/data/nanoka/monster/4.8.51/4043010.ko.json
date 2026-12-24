@@ -1,0 +1,226 @@
+{
+  "id": 4043010,
+  "name": "헤르타 #오류 모델",
+  "desc": "기억의 영역 밈에 오염된 헤르타 인형. 완벽한 모델 덕분에, 매개변수 오류에도 불구하고 여전히 정교하고 실용적으로 보인다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1116,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4043010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 100,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4043010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 404301001,
+          "skill_name": "복사 변환",
+          "skill_desc": "최대 5기의 다른 적 유닛으로 변신한다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 404301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 404301001,
+          "skill_name": "복사 변환",
+          "skill_desc": "최대 5기의 다른 적 유닛으로 변신한다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4043010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4043010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4043010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4043010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4043010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 114013
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4043010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 114013
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4043010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 114013
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    }
+  ]
+}

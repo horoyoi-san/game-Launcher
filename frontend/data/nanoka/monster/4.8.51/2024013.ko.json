@@ -1,0 +1,232 @@
+{
+  "id": 2024013,
+  "name": "풍요 현록(환상)",
+  "desc": "「불멸의 거목」에서 탄생해 그 뿌리를 지키는 상서로운 동물. 자취 닿는 곳에 은택이 피어나니, 메마른 가지에 생기가 흐르리라.\\n태고 시대의 전쟁에서 자멸한 후 「불멸의 거목」은 마침내 스텔라론의 보수를 받고 다시 자란다. 이때 선인들이 만든 진기한 동물들은 옛꿈을 다시 찾듯 속속들이 찾아온다. 이곳에 나타난 건 당신의 기억을 바탕으로 시뮬레이션한 환영이다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 4882.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2024013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401301,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401302,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401305,
+          "skill_name": "울부짖음",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401306,
+          "skill_name": "부드러운 바람",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401308,
+          "skill_name": "반룡촉",
+          "skill_desc": "필드 위에 [탐스러운 과실] 2개가 존재할 시 즉시 해당 스킬을 발동해 모든 아군에게 번개 속성 피해를 가한다. 필드 위에 [불멸의 거목 우듬지(환상)]의 수가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [탐스러운 과실의 가지(환상)]가 제거된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401309,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401310,
+          "skill_name": "꽃자루 • 풀내음",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지(환상)] 2개, 불멸의 거목 우듬지 [무성한 꽃의 가지(환상)] 1개, 불멸의 거목 우듬지 [소슬바람의 가지(환상)] 1개를 소환한다. 풍요 현록의 약점 격파 시 필드 위의 모든 불멸의 거목 우듬지가 제거된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401311,
+          "skill_name": "꽃자루 • 은혜",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지(환상)] 2개, 불멸의 거목 우듬지 [탐스러운 과실의 가지(환상)] 1개, 불멸의 거목 우듬지 [소슬바람의 가지(환상)] 1개를 소환한다. 풍요 현록의 약점 격파 시 필드 위의 모든 불멸의 거목 우듬지가 제거된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401312,
+          "skill_name": "무성한 꽃",
+          "skill_desc": "불멸의 거목 우듬지 [무성한 꽃의 가지(환상)] 1개를 소환한다. [무성한 꽃의 가지(환상)]은 다른 적의 강인성이 감소되지 않게 하며, [무성한 꽃의 가지(환상)]가 처치된 후 모든 강인성이 감소되지 않는 효과가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401313,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401314,
+          "skill_name": "생기 충만",
+          "skill_desc": "풍요 현록이 적으로부터 버프 효과를 획득할 때마다, 풍요 현록과 모든 불멸의 거목 우듬지가 가하는 피해가 소폭 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401315,
+          "skill_name": "장수의 꿈",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지(환상)] 소환 시, [재배]를 부여하고 [복원]이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401316,
+          "skill_name": "호위",
+          "skill_desc": "필드 위에 불멸의 거목 우듬지가 4개 존재할 시 풍요 현록의 강인성이 감소되지 않으며, 임의의 불멸의 거목 우듬지를 처치하면 해당 효과를 해제할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2024013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

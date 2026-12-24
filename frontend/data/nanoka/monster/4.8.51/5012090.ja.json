@@ -1,0 +1,376 @@
+{
+  "id": 5012090,
+  "name": "SD{RUBY_B#みんかん}民間{RUBY_E#}メカヨロイ",
+  "desc": "二相楽園の汎用型メカヨロイ。ちなみに、「SD」の意味は「『S』orry I 『d』on't know」だ。",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 418.5,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5012090.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 80,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 5012090,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501209001,
+          "skill_name": "筋力強化中",
+          "skill_desc": "「筋力強化！」状態に入り、次のターンに「風車破顔拳」を放つ。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501209002,
+          "skill_name": "風車破顔拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、味方が<u>笑点</u>を獲得する。高確率で攻撃を受けた味方を「強烈震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501209003,
+          "skill_name": "敵味方識別不能",
+          "skill_desc": "「筋力強化！」状態中に攻撃を受けると即座に行動する。低確率で自身に隣接するランダムな敵1体に物理属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。それ以外の場合はランダムな味方1体に「風車破顔拳」を発動する。今回受けるダメージが愉悦ダメージである場合、必ず敵を攻撃する。この効果は「筋力強化！」状態の継続期間中に最大1回発動できる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 501209001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 5,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501209001,
+          "skill_name": "筋力強化中",
+          "skill_desc": "「筋力強化！」状態に入り、次のターンに「風車破顔拳」を放つ。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501209002,
+          "skill_name": "風車破顔拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、味方が<u>笑点</u>を獲得する。高確率で攻撃を受けた味方を「強烈震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501209003,
+          "skill_name": "敵味方識別不能",
+          "skill_desc": "「筋力強化！」状態中に攻撃を受けると即座に行動する。低確率で自身に隣接するランダムな敵1体に物理属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。それ以外の場合はランダムな味方1体に「風車破顔拳」を発動する。今回受けるダメージが愉悦ダメージである場合、必ず敵を攻撃する。この効果は「筋力強化！」状態の継続期間中に最大1回発動できる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 501209002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.555556,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501209001,
+          "skill_name": "筋力強化中",
+          "skill_desc": "「筋力強化！」状態に入り、次のターンに「風車破顔拳」を放つ。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501209002,
+          "skill_name": "風車破顔拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、味方が<u>笑点</u>を獲得する。高確率で攻撃を受けた味方を「強烈震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501209003,
+          "skill_name": "敵味方識別不能",
+          "skill_desc": "「筋力強化！」状態中に攻撃を受けると即座に行動する。低確率で自身に隣接するランダムな敵1体に物理属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。それ以外の場合はランダムな味方1体に「風車破顔拳」を発動する。今回受けるダメージが愉悦ダメージである場合、必ず敵を攻撃する。この効果は「筋力強化！」状態の継続期間中に最大1回発動できる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5012090,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    }
+  ]
+}

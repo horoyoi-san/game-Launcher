@@ -7,7 +7,7 @@ import Image from 'next/image';
 import ParseText from '../parseText';
 import useDetailDataStore from '@hsr/stores/detailDataStore';
 import { getLocaleName } from '@hsr/helper/getName';
-import { getDamageTypeIconPath } from '@hsr/helper';
+import { getDamageTypeIconPath, getHsrImageUrl } from '@hsr/helper';
 import { useShallow } from 'zustand/react/shallow';
 import { Check } from 'lucide-react';
 import { useTranslations } from 'next-intl';
@@ -58,7 +58,7 @@ function CharacterInfoCard({
                 {avatar && (
                     <>
                         <Image
-                            src={`${process.env.CDN_URL}/${avatar.Image?.AvatarIconPath}`}
+                            src={getHsrImageUrl(avatar.Image?.AvatarIconPath)}
                             alt={getLocaleName(locale, avatar.Name)}
                             width={376}
                             height={512}
@@ -144,7 +144,7 @@ function CharacterInfoCard({
                     <div className="h-12 w-9 shrink-0 flex items-center justify-center rounded bg-base-300/40 overflow-hidden">
                         <Image
                             unoptimized
-                            src={`${process.env.CDN_URL}/${mapLightCone?.[character.lightcone.item_id.toString()]?.Image?.ImagePath}`}
+                            src={getHsrImageUrl(mapLightCone?.[character.lightcone.item_id.toString()]?.Image?.ImagePath)}
                             alt={transI18n("lightcone")}
                             width={72}
                             height={96}

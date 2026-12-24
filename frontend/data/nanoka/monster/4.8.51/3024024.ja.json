@@ -1,0 +1,1221 @@
+{
+  "id": 3024024,
+  "name": "残り火がくすぶる夜光虫",
+  "desc": "「星核ハンター」の一員、重装甲を纏った謎の戦士。彼の鉄甲は灼熱の炎を放ち、戦場を火の海に変え、烈火の如き攻撃を仕掛けることができる。",
+  "monster_camp_id": 5,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 27435,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 1200,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024024,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "悪変する鞘翅",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "むさぼる外肢",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "侵略、引き裂き、捕食",
+          "skill_desc": "指定した味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "重合、変成、覆甲",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入り、自身の靭性が削られなくなる。敵全体の受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。また、最大靭性値がアップし、靭性が全回復する。敵が倒されると、自身の「<u>群甲の壁</u>」が解除される。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "逆撃破ダメージ",
+              "desc": "撃破特効、この回の攻撃の削靭値、またはキャラクターのレベルが高いほど、与える逆撃破ダメージがアップする。\\n逆撃破ダメージは会心が発生するが、ダメージアップ系効果の影響は受けない。\\n逆撃破ダメージは弱点撃破ダメージとも遡時ダメージとも見なされる。",
+              "param": []
+            },
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "押し寄せる荒波、死を告げる蝗害",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "原始的な飢渇",
+          "skill_desc": "自身が召喚した「幼蟄虫」の速度アップする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "回転する甲殻",
+          "skill_desc": "「死滅に迷うのカゲロウ」または「幼蟄虫」が攻撃を受けた後、失ったHPの一部が「侵蝕」に転換される。「押し寄せる荒波、死を告げる蝗害」を発動した時、「侵蝕」の分のHPを回復する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "万翼共鳴、群命帰一",
+          "skill_desc": "戦闘開始時に「幼蟄虫」を4体召喚する。「幼蟄虫」と「死滅に迷うのカゲロウ」はHPを共有する。味方が「幼蟄虫」を攻撃した時、その攻撃の削靭値は「死滅に迷うのカゲロウ」に移転する。「幼蟄虫」が弱点撃破または逆撃破された時、「死滅に迷うのカゲロウ」に大量の靭性ダメージを与える。「<u>群甲の壁</u>」状態に入った後、自身が攻撃を行うたび、「幼蟄虫」の数に応じて少量の付加炎属性ダメージを与える。「幼蟄虫」が攻撃を行った後、自身は「死滅の本能」を1層獲得する。「死滅の本能」が一定層数に達すると、自身は即座に行動して「押し寄せる荒波、死を告げる蝗害」を発動し、「死滅の本能」をすべて解除する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "虫害の余燼",
+          "skill_desc": "戦闘に入る時、「次蟄虫」を4体召喚し、アクションバーに「押し寄せる虫潮」を追加する。「押し寄せる虫潮」が行動するたびに「次蟄虫」を召喚する。自身が弱点撃破状態から回復する時、「押し寄せる虫潮」を即座に行動させる。「次蟄虫」が倒されるたびに、自身は「虫災の余燼」を1層獲得する。「虫災の余燼」が上限に達すると解除され、自身は即座に行動して「二次燃焼」を発動する。「次蟄虫」が弱点撃破、逆撃破、または倒された時、自身に大量の靭性ダメージを与える。自身が「二次燃焼」に入る前は弱点撃破されない。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-轟炎推進",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-天火",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-焦土作戦",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-二次燃焼",
+          "skill_desc": "自身のHPを消費し、「二次燃焼」に入り「弱点無効」を解除する。「二次燃焼」に入ると自身を大幅に強化するが、攻撃を行うたびに自身のHPを消費する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-オーバーロード・スーパーノヴァ",
+          "skill_desc": "味方全体に炎属性ダメージを与え、高確率で攻撃を受けた味方を燃焼状態にする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-熔火フィールド",
+          "skill_desc": "「二次燃焼」状態に入った後、フィールドと味方のSPを燃やす。味方が燃えるSPを消費するとHPを消費し、さらに敵に本来のダメージ一定割合分の炎属性固定ダメージを与える。自身以外による治癒効果を受ける時の回復量が大幅にダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-熔火エンジン",
+          "skill_desc": "弱点撃破された時、「二次燃焼」を解除する。「二次燃焼」を解除した時、味方のSPがすべて回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "焼却、蔓延、呑噬",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入るとフィールドを燃焼させる。「<u>群甲の壁</u>」を解除する際、「侵蝕」を取り除く。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302402401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "悪変する鞘翅",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "むさぼる外肢",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "侵略、引き裂き、捕食",
+          "skill_desc": "指定した味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "重合、変成、覆甲",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入り、自身の靭性が削られなくなる。敵全体の受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。また、最大靭性値がアップし、靭性が全回復する。敵が倒されると、自身の「<u>群甲の壁</u>」が解除される。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "逆撃破ダメージ",
+              "desc": "撃破特効、この回の攻撃の削靭値、またはキャラクターのレベルが高いほど、与える逆撃破ダメージがアップする。\\n逆撃破ダメージは会心が発生するが、ダメージアップ系効果の影響は受けない。\\n逆撃破ダメージは弱点撃破ダメージとも遡時ダメージとも見なされる。",
+              "param": []
+            },
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "押し寄せる荒波、死を告げる蝗害",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "原始的な飢渇",
+          "skill_desc": "自身が召喚した「幼蟄虫」の速度アップする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "回転する甲殻",
+          "skill_desc": "「死滅に迷うのカゲロウ」または「幼蟄虫」が攻撃を受けた後、失ったHPの一部が「侵蝕」に転換される。「押し寄せる荒波、死を告げる蝗害」を発動した時、「侵蝕」の分のHPを回復する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "万翼共鳴、群命帰一",
+          "skill_desc": "戦闘開始時に「幼蟄虫」を4体召喚する。「幼蟄虫」と「死滅に迷うのカゲロウ」はHPを共有する。味方が「幼蟄虫」を攻撃した時、その攻撃の削靭値は「死滅に迷うのカゲロウ」に移転する。「幼蟄虫」が弱点撃破または逆撃破された時、「死滅に迷うのカゲロウ」に大量の靭性ダメージを与える。「<u>群甲の壁</u>」状態に入った後、自身が攻撃を行うたび、「幼蟄虫」の数に応じて少量の付加炎属性ダメージを与える。「幼蟄虫」が攻撃を行った後、自身は「死滅の本能」を1層獲得する。「死滅の本能」が一定層数に達すると、自身は即座に行動して「押し寄せる荒波、死を告げる蝗害」を発動し、「死滅の本能」をすべて解除する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "虫害の余燼",
+          "skill_desc": "戦闘に入る時、「次蟄虫」を4体召喚し、アクションバーに「押し寄せる虫潮」を追加する。「押し寄せる虫潮」が行動するたびに「次蟄虫」を召喚する。自身が弱点撃破状態から回復する時、「押し寄せる虫潮」を即座に行動させる。「次蟄虫」が倒されるたびに、自身は「虫災の余燼」を1層獲得する。「虫災の余燼」が上限に達すると解除され、自身は即座に行動して「二次燃焼」を発動する。「次蟄虫」が弱点撃破、逆撃破、または倒された時、自身に大量の靭性ダメージを与える。自身が「二次燃焼」に入る前は弱点撃破されない。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-轟炎推進",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-天火",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-焦土作戦",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-二次燃焼",
+          "skill_desc": "自身のHPを消費し、「二次燃焼」に入り「弱点無効」を解除する。「二次燃焼」に入ると自身を大幅に強化するが、攻撃を行うたびに自身のHPを消費する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-オーバーロード・スーパーノヴァ",
+          "skill_desc": "味方全体に炎属性ダメージを与え、高確率で攻撃を受けた味方を燃焼状態にする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-熔火フィールド",
+          "skill_desc": "「二次燃焼」状態に入った後、フィールドと味方のSPを燃やす。味方が燃えるSPを消費するとHPを消費し、さらに敵に本来のダメージ一定割合分の炎属性固定ダメージを与える。自身以外による治癒効果を受ける時の回復量が大幅にダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-熔火エンジン",
+          "skill_desc": "弱点撃破された時、「二次燃焼」を解除する。「二次燃焼」を解除した時、味方のSPがすべて回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "焼却、蔓延、呑噬",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入るとフィールドを燃焼させる。「<u>群甲の壁</u>」を解除する際、「侵蝕」を取り除く。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302402402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "悪変する鞘翅",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "むさぼる外肢",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "侵略、引き裂き、捕食",
+          "skill_desc": "指定した味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "重合、変成、覆甲",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入り、自身の靭性が削られなくなる。敵全体の受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。また、最大靭性値がアップし、靭性が全回復する。敵が倒されると、自身の「<u>群甲の壁</u>」が解除される。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "逆撃破ダメージ",
+              "desc": "撃破特効、この回の攻撃の削靭値、またはキャラクターのレベルが高いほど、与える逆撃破ダメージがアップする。\\n逆撃破ダメージは会心が発生するが、ダメージアップ系効果の影響は受けない。\\n逆撃破ダメージは弱点撃破ダメージとも遡時ダメージとも見なされる。",
+              "param": []
+            },
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "押し寄せる荒波、死を告げる蝗害",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "原始的な飢渇",
+          "skill_desc": "自身が召喚した「幼蟄虫」の速度アップする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "回転する甲殻",
+          "skill_desc": "「死滅に迷うのカゲロウ」または「幼蟄虫」が攻撃を受けた後、失ったHPの一部が「侵蝕」に転換される。「押し寄せる荒波、死を告げる蝗害」を発動した時、「侵蝕」の分のHPを回復する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "万翼共鳴、群命帰一",
+          "skill_desc": "戦闘開始時に「幼蟄虫」を4体召喚する。「幼蟄虫」と「死滅に迷うのカゲロウ」はHPを共有する。味方が「幼蟄虫」を攻撃した時、その攻撃の削靭値は「死滅に迷うのカゲロウ」に移転する。「幼蟄虫」が弱点撃破または逆撃破された時、「死滅に迷うのカゲロウ」に大量の靭性ダメージを与える。「<u>群甲の壁</u>」状態に入った後、自身が攻撃を行うたび、「幼蟄虫」の数に応じて少量の付加炎属性ダメージを与える。「幼蟄虫」が攻撃を行った後、自身は「死滅の本能」を1層獲得する。「死滅の本能」が一定層数に達すると、自身は即座に行動して「押し寄せる荒波、死を告げる蝗害」を発動し、「死滅の本能」をすべて解除する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "虫害の余燼",
+          "skill_desc": "戦闘に入る時、「次蟄虫」を4体召喚し、アクションバーに「押し寄せる虫潮」を追加する。「押し寄せる虫潮」が行動するたびに「次蟄虫」を召喚する。自身が弱点撃破状態から回復する時、「押し寄せる虫潮」を即座に行動させる。「次蟄虫」が倒されるたびに、自身は「虫災の余燼」を1層獲得する。「虫災の余燼」が上限に達すると解除され、自身は即座に行動して「二次燃焼」を発動する。「次蟄虫」が弱点撃破、逆撃破、または倒された時、自身に大量の靭性ダメージを与える。自身が「二次燃焼」に入る前は弱点撃破されない。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-轟炎推進",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-天火",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-焦土作戦",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-二次燃焼",
+          "skill_desc": "自身のHPを消費し、「二次燃焼」に入り「弱点無効」を解除する。「二次燃焼」に入ると自身を大幅に強化するが、攻撃を行うたびに自身のHPを消費する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-オーバーロード・スーパーノヴァ",
+          "skill_desc": "味方全体に炎属性ダメージを与え、高確率で攻撃を受けた味方を燃焼状態にする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-熔火フィールド",
+          "skill_desc": "「二次燃焼」状態に入った後、フィールドと味方のSPを燃やす。味方が燃えるSPを消費するとHPを消費し、さらに敵に本来のダメージ一定割合分の炎属性固定ダメージを与える。自身以外による治癒効果を受ける時の回復量が大幅にダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-熔火エンジン",
+          "skill_desc": "弱点撃破された時、「二次燃焼」を解除する。「二次燃焼」を解除した時、味方のSPがすべて回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "焼却、蔓延、呑噬",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入るとフィールドを燃焼させる。「<u>群甲の壁</u>」を解除する際、「侵蝕」を取り除く。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302402403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "悪変する鞘翅",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "むさぼる外肢",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "侵略、引き裂き、捕食",
+          "skill_desc": "指定した味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "重合、変成、覆甲",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入り、自身の靭性が削られなくなる。敵全体の受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。また、最大靭性値がアップし、靭性が全回復する。敵が倒されると、自身の「<u>群甲の壁</u>」が解除される。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "逆撃破ダメージ",
+              "desc": "撃破特効、この回の攻撃の削靭値、またはキャラクターのレベルが高いほど、与える逆撃破ダメージがアップする。\\n逆撃破ダメージは会心が発生するが、ダメージアップ系効果の影響は受けない。\\n逆撃破ダメージは弱点撃破ダメージとも遡時ダメージとも見なされる。",
+              "param": []
+            },
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "押し寄せる荒波、死を告げる蝗害",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "原始的な飢渇",
+          "skill_desc": "自身が召喚した「幼蟄虫」の速度アップする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "回転する甲殻",
+          "skill_desc": "「死滅に迷うのカゲロウ」または「幼蟄虫」が攻撃を受けた後、失ったHPの一部が「侵蝕」に転換される。「押し寄せる荒波、死を告げる蝗害」を発動した時、「侵蝕」の分のHPを回復する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "万翼共鳴、群命帰一",
+          "skill_desc": "戦闘開始時に「幼蟄虫」を4体召喚する。「幼蟄虫」と「死滅に迷うのカゲロウ」はHPを共有する。味方が「幼蟄虫」を攻撃した時、その攻撃の削靭値は「死滅に迷うのカゲロウ」に移転する。「幼蟄虫」が弱点撃破または逆撃破された時、「死滅に迷うのカゲロウ」に大量の靭性ダメージを与える。「<u>群甲の壁</u>」状態に入った後、自身が攻撃を行うたび、「幼蟄虫」の数に応じて少量の付加炎属性ダメージを与える。「幼蟄虫」が攻撃を行った後、自身は「死滅の本能」を1層獲得する。「死滅の本能」が一定層数に達すると、自身は即座に行動して「押し寄せる荒波、死を告げる蝗害」を発動し、「死滅の本能」をすべて解除する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "虫害の余燼",
+          "skill_desc": "戦闘に入る時、「次蟄虫」を4体召喚し、アクションバーに「押し寄せる虫潮」を追加する。「押し寄せる虫潮」が行動するたびに「次蟄虫」を召喚する。自身が弱点撃破状態から回復する時、「押し寄せる虫潮」を即座に行動させる。「次蟄虫」が倒されるたびに、自身は「虫災の余燼」を1層獲得する。「虫災の余燼」が上限に達すると解除され、自身は即座に行動して「二次燃焼」を発動する。「次蟄虫」が弱点撃破、逆撃破、または倒された時、自身に大量の靭性ダメージを与える。自身が「二次燃焼」に入る前は弱点撃破されない。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-轟炎推進",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-天火",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-焦土作戦",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-二次燃焼",
+          "skill_desc": "自身のHPを消費し、「二次燃焼」に入り「弱点無効」を解除する。「二次燃焼」に入ると自身を大幅に強化するが、攻撃を行うたびに自身のHPを消費する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-オーバーロード・スーパーノヴァ",
+          "skill_desc": "味方全体に炎属性ダメージを与え、高確率で攻撃を受けた味方を燃焼状態にする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-熔火フィールド",
+          "skill_desc": "「二次燃焼」状態に入った後、フィールドと味方のSPを燃やす。味方が燃えるSPを消費するとHPを消費し、さらに敵に本来のダメージ一定割合分の炎属性固定ダメージを与える。自身以外による治癒効果を受ける時の回復量が大幅にダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-熔火エンジン",
+          "skill_desc": "弱点撃破された時、「二次燃焼」を解除する。「二次燃焼」を解除した時、味方のSPがすべて回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "焼却、蔓延、呑噬",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入るとフィールドを燃焼させる。「<u>群甲の壁</u>」を解除する際、「侵蝕」を取り除く。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302402404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302402401,
+          "skill_name": "悪変する鞘翅",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402402,
+          "skill_name": "むさぼる外肢",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402403,
+          "skill_name": "侵略、引き裂き、捕食",
+          "skill_desc": "指定した味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402404,
+          "skill_name": "重合、変成、覆甲",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入り、自身の靭性が削られなくなる。敵全体の受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。また、最大靭性値がアップし、靭性が全回復する。敵が倒されると、自身の「<u>群甲の壁</u>」が解除される。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000034": {
+              "name": "逆撃破ダメージ",
+              "desc": "撃破特効、この回の攻撃の削靭値、またはキャラクターのレベルが高いほど、与える逆撃破ダメージがアップする。\\n逆撃破ダメージは会心が発生するが、ダメージアップ系効果の影響は受けない。\\n逆撃破ダメージは弱点撃破ダメージとも遡時ダメージとも見なされる。",
+              "param": []
+            },
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402405,
+          "skill_name": "押し寄せる荒波、死を告げる蝗害",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402406,
+          "skill_name": "原始的な飢渇",
+          "skill_desc": "自身が召喚した「幼蟄虫」の速度アップする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402407,
+          "skill_name": "回転する甲殻",
+          "skill_desc": "「死滅に迷うのカゲロウ」または「幼蟄虫」が攻撃を受けた後、失ったHPの一部が「侵蝕」に転換される。「押し寄せる荒波、死を告げる蝗害」を発動した時、「侵蝕」の分のHPを回復する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402409,
+          "skill_name": "万翼共鳴、群命帰一",
+          "skill_desc": "戦闘開始時に「幼蟄虫」を4体召喚する。「幼蟄虫」と「死滅に迷うのカゲロウ」はHPを共有する。味方が「幼蟄虫」を攻撃した時、その攻撃の削靭値は「死滅に迷うのカゲロウ」に移転する。「幼蟄虫」が弱点撃破または逆撃破された時、「死滅に迷うのカゲロウ」に大量の靭性ダメージを与える。「<u>群甲の壁</u>」状態に入った後、自身が攻撃を行うたび、「幼蟄虫」の数に応じて少量の付加炎属性ダメージを与える。「幼蟄虫」が攻撃を行った後、自身は「死滅の本能」を1層獲得する。「死滅の本能」が一定層数に達すると、自身は即座に行動して「押し寄せる荒波、死を告げる蝗害」を発動し、「死滅の本能」をすべて解除する。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402411,
+          "skill_name": "虫害の余燼",
+          "skill_desc": "戦闘に入る時、「次蟄虫」を4体召喚し、アクションバーに「押し寄せる虫潮」を追加する。「押し寄せる虫潮」が行動するたびに「次蟄虫」を召喚する。自身が弱点撃破状態から回復する時、「押し寄せる虫潮」を即座に行動させる。「次蟄虫」が倒されるたびに、自身は「虫災の余燼」を1層獲得する。「虫災の余燼」が上限に達すると解除され、自身は即座に行動して「二次燃焼」を発動する。「次蟄虫」が弱点撃破、逆撃破、または倒された時、自身に大量の靭性ダメージを与える。自身が「二次燃焼」に入る前は弱点撃破されない。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402412,
+          "skill_name": "BHF-轟炎推進",
+          "skill_desc": "指定した味方単体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402413,
+          "skill_name": "BHF-天火",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302402414,
+          "skill_name": "BBHF-焦土作戦",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302402415,
+          "skill_name": "DHGDR-二次燃焼",
+          "skill_desc": "自身のHPを消費し、「二次燃焼」に入り「弱点無効」を解除する。「二次燃焼」に入ると自身を大幅に強化するが、攻撃を行うたびに自身のHPを消費する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402416,
+          "skill_name": "DHGDR-オーバーロード・スーパーノヴァ",
+          "skill_desc": "味方全体に炎属性ダメージを与え、高確率で攻撃を受けた味方を燃焼状態にする。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302402417,
+          "skill_name": "SGE-熔火フィールド",
+          "skill_desc": "「二次燃焼」状態に入った後、フィールドと味方のSPを燃やす。味方が燃えるSPを消費するとHPを消費し、さらに敵に本来のダメージ一定割合分の炎属性固定ダメージを与える。自身以外による治癒効果を受ける時の回復量が大幅にダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402418,
+          "skill_name": "SGE-熔火エンジン",
+          "skill_desc": "弱点撃破された時、「二次燃焼」を解除する。「二次燃焼」を解除した時、味方のSPがすべて回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402419,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402420,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402408,
+          "skill_name": "焼却、蔓延、呑噬",
+          "skill_desc": "「<u>群甲の壁</u>」状態に入るとフィールドを燃焼させる。「<u>群甲の壁</u>」を解除する際、「侵蝕」を取り除く。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "230240241": {
+              "name": "群甲の壁",
+              "desc": "この状態の時、「死滅に迷うのカゲロウ」の靭性は削られなくなり、受けるダメージがダウンし、受ける<color=#31b4b9><u>逆撃破ダメージ</u></color>の削靭値が大幅にアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302402421,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302402422,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024024,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024024,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

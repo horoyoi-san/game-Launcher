@@ -1,0 +1,736 @@
+{
+  "id": 4033030,
+  "name": "エクリプスグリフォン",
+  "desc": "暗黒の潮に侵蝕されたサンライトグリフォン。虚ろな躯には殺戮への渇望だけが残る。\\nエーグルの祝福を失った今、暗黒の潮から得られる無尽蔵のエネルギーが、その存在を恐ろしいものへと変えた。",
+  "monster_camp_id": 14,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4033030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4033030,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "黒光の貫射",
+          "skill_desc": "味方全体に風属性ダメージを与える。命中した味方の減少したHPの一部が<u>「侵蝕」</u>に変換される。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "永夜の布告",
+          "skill_desc": "「エクリプスアーチャー」を召喚する。「エクリプスアーチャー」が倒されると、自身は一定のHPを失う。「エクリプスアーチャー」は自主的に行動しない代わりに、自身が攻撃を行うとそれに追従して攻撃を一回行う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "日蝕の預言",
+          "skill_desc": "「迫る死風」状態に入り、次の行動で「熱寂の頌歌」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "熱寂の頌歌",
+          "skill_desc": "味方全体に風属性ダメージを与える。この時、味方の<u>「侵蝕」</u>されたHPが多いほど与えるダメージがアップする。また、<u>「侵蝕」</u>を受けている分のHPは即座に失われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "黒光の貫射",
+          "skill_desc": "味方全体に風属性ダメージを与える。命中した味方の減少したHPの一部が<u>「侵蝕」</u>に変換される。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "永夜の布告",
+          "skill_desc": "「エクリプスアーチャー」を召喚する。「エクリプスアーチャー」が倒されると、自身は一定のHPを失う。「エクリプスアーチャー」は自主的に行動しない代わりに、自身が攻撃を行うとそれに追従して攻撃を一回行う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "日蝕の預言",
+          "skill_desc": "「迫る死風」状態に入り、次の行動で「熱寂の頌歌」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "熱寂の頌歌",
+          "skill_desc": "味方全体に風属性ダメージを与える。この時、味方の<u>「侵蝕」</u>されたHPが多いほど与えるダメージがアップする。また、<u>「侵蝕」</u>を受けている分のHPは即座に失われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "黒光の貫射",
+          "skill_desc": "味方全体に風属性ダメージを与える。命中した味方の減少したHPの一部が<u>「侵蝕」</u>に変換される。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "永夜の布告",
+          "skill_desc": "「エクリプスアーチャー」を召喚する。「エクリプスアーチャー」が倒されると、自身は一定のHPを失う。「エクリプスアーチャー」は自主的に行動しない代わりに、自身が攻撃を行うとそれに追従して攻撃を一回行う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "日蝕の預言",
+          "skill_desc": "「迫る死風」状態に入り、次の行動で「熱寂の頌歌」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "熱寂の頌歌",
+          "skill_desc": "味方全体に風属性ダメージを与える。この時、味方の<u>「侵蝕」</u>されたHPが多いほど与えるダメージがアップする。また、<u>「侵蝕」</u>を受けている分のHPは即座に失われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.266667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 56,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "黒光の貫射",
+          "skill_desc": "味方全体に風属性ダメージを与える。命中した味方の減少したHPの一部が<u>「侵蝕」</u>に変換される。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "永夜の布告",
+          "skill_desc": "「エクリプスアーチャー」を召喚する。「エクリプスアーチャー」が倒されると、自身は一定のHPを失う。「エクリプスアーチャー」は自主的に行動しない代わりに、自身が攻撃を行うとそれに追従して攻撃を一回行う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "日蝕の預言",
+          "skill_desc": "「迫る死風」状態に入り、次の行動で「熱寂の頌歌」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "熱寂の頌歌",
+          "skill_desc": "味方全体に風属性ダメージを与える。この時、味方の<u>「侵蝕」</u>されたHPが多いほど与えるダメージがアップする。また、<u>「侵蝕」</u>を受けている分のHPは即座に失われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "黒光の貫射",
+          "skill_desc": "味方全体に風属性ダメージを与える。命中した味方の減少したHPの一部が<u>「侵蝕」</u>に変換される。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "永夜の布告",
+          "skill_desc": "「エクリプスアーチャー」を召喚する。「エクリプスアーチャー」が倒されると、自身は一定のHPを失う。「エクリプスアーチャー」は自主的に行動しない代わりに、自身が攻撃を行うとそれに追従して攻撃を一回行う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "日蝕の預言",
+          "skill_desc": "「迫る死風」状態に入り、次の行動で「熱寂の頌歌」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "熱寂の頌歌",
+          "skill_desc": "味方全体に風属性ダメージを与える。この時、味方の<u>「侵蝕」</u>されたHPが多いほど与えるダメージがアップする。また、<u>「侵蝕」</u>を受けている分のHPは即座に失われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.466667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -19,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "黒光の貫射",
+          "skill_desc": "味方全体に風属性ダメージを与える。命中した味方の減少したHPの一部が<u>「侵蝕」</u>に変換される。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "永夜の布告",
+          "skill_desc": "「エクリプスアーチャー」を召喚する。「エクリプスアーチャー」が倒されると、自身は一定のHPを失う。「エクリプスアーチャー」は自主的に行動しない代わりに、自身が攻撃を行うとそれに追従して攻撃を一回行う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "日蝕の預言",
+          "skill_desc": "「迫る死風」状態に入り、次の行動で「熱寂の頌歌」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "熱寂の頌歌",
+          "skill_desc": "味方全体に風属性ダメージを与える。この時、味方の<u>「侵蝕」</u>されたHPが多いほど与えるダメージがアップする。また、<u>「侵蝕」</u>を受けている分のHPは即座に失われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -54,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "黒光の貫射",
+          "skill_desc": "味方全体に風属性ダメージを与える。命中した味方の減少したHPの一部が<u>「侵蝕」</u>に変換される。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "永夜の布告",
+          "skill_desc": "「エクリプスアーチャー」を召喚する。「エクリプスアーチャー」が倒されると、自身は一定のHPを失う。「エクリプスアーチャー」は自主的に行動しない代わりに、自身が攻撃を行うとそれに追従して攻撃を一回行う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "日蝕の預言",
+          "skill_desc": "「迫る死風」状態に入り、次の行動で「熱寂の頌歌」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "熱寂の頌歌",
+          "skill_desc": "味方全体に風属性ダメージを与える。この時、味方の<u>「侵蝕」</u>されたHPが多いほど与えるダメージがアップする。また、<u>「侵蝕」</u>を受けている分のHPは即座に失われる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4033030,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

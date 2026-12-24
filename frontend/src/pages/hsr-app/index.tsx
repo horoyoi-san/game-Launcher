@@ -40,7 +40,7 @@ function PageContent() {
 
 function HsrLayout() {
     return (
-        <div className="hsr-app flex h-dvh w-full flex-col overflow-hidden bg-[#080e1f] text-base-content">
+        <div className="hsr-app bg-ambient-mesh flex h-dvh w-full flex-col overflow-hidden text-base-content">
             <Header />
             <main className="flex min-h-0 w-full flex-1 overflow-hidden">
                 <PageNavigationRegion />

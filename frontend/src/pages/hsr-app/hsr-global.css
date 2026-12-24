@@ -396,7 +396,6 @@
   overflow: hidden;
   overscroll-behavior: none;
   -webkit-overflow-scrolling: touch;
-  background: #080e1f;
 }
 
 .hsr-app-shell {

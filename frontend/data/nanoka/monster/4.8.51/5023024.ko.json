@@ -1,0 +1,206 @@
+{
+  "id": 5023024,
+  "name": "포식의 신의 후손",
+  "desc": "아삿 프라마드가 「탐식」의 힘을 분열시켜 생성한 괴물 군단, 오늘날 「환조종」의 원형. 그는 아하토피아에 깊이 잠든 코어에서 「탐식」의 끝없는 포식의 갈망을 감지했고, 그 힘의 맥동은 「파멸」 운명의 길과 매우 잘 맞아떨어졌다. 이러한 움직임은 그의 흥미를 끌었고, 이에 그는 자신만의 어두운 창조를 시작했다——인간의 머리를 제거하고 웃음소리를 내며 포식하는 입만을 남겨, 영원히 만족하지 못한 채 외부를 향해 포효하고, 갈구하며, 또 집어삼키게 했다",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 930,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5023020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 180,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5023024,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 502302401,
+          "skill_name": "폭식제",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가하며, 높은 확률로 피격된 목표의 방어력을 감소시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502302407,
+          "skill_name": "신성한 반추",
+          "skill_desc": "[광란의 포식 모방] 상태일 때 아군 유닛의 화염 속성 공격에 피격될 때마다 [종국•포식의 신의 후예]에게 [포식] 상태가 부여된 모든 아군 캐릭터의 회복 가능한 HP 최대치를 증가시키고, [종국•포식의 신의 후예]의 [광란의 포식] 스택 수를 감소시킨다. 아군 유닛의 화염 속성 공격에 일정 횟수 피격되면 [광란의 포식 모방]을 해제하고 [종국•포식의 신의 후예]와 자신에게 [광란의 포식 모방] 기간에 받은 피해의 일정 비율만큼 피해를 가하며, 화염 속성 피해는 더 높은 비율로 적용된다. 사망 시 [광란의 포식 모방] 상태일 경우에도 남은 스택 수만큼 [광란의 포식] 스택 수를 감소시키고 기록 수치만큼 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5023024,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023024,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023024,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023024,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023024,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023024,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023024,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

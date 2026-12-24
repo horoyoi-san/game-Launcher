@@ -1,0 +1,164 @@
+{
+  "id": 1004011,
+  "name": "カカリア（スペック）",
+  "desc": "コードが影響を受けた後の正常な投影。ベロブルグの守護者、永屹の城・ベロブルグの最高統治者を参考にしている。\\nカカリア（スペック）は歴代の守護者より神の権能を引き継がれ、戦闘中に氷雪を召喚し敵を凍結することができる。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 744,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1004010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 1004011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100401101,
+          "skill_name": "骨を刺す寒冷",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401102,
+          "skill_name": "長い氷期の兆し",
+          "skill_desc": "「氷刃」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100401103,
+          "skill_name": "無尽なる冬の絶罰",
+          "skill_desc": "味方全体に大量の氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100401104,
+          "skill_name": "永遠に囚われし霜",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を凍結状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401105,
+          "skill_name": "雪国の聖者の怒り",
+          "skill_desc": "チャージ状態に入り、次の行動の時に味方全体に「無尽なる冬の絶罰」を発動。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100401106,
+          "skill_name": "砕氷振動",
+          "skill_desc": "凍結状態の味方および隣接するターゲットに氷属性ダメージを与え、メインターゲットの凍結状態を解除する。隣接する味方が凍結状態の場合、メインターゲットにこのスキルをもう一度発動する。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401107,
+          "skill_name": "より寒くより強く",
+          "skill_desc": "凍結状態の味方1人につき、自身および召喚物の与ダメージが小アップする。ダメージアップ効果は累積できる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1004011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

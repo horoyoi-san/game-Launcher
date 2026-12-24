@@ -1,0 +1,160 @@
+{
+  "id": 1004017,
+  "name": "쿠쿠리아(오염)",
+  "desc": "벨로보그의 수호자. 영원히 굳건한 도시 벨로보그의 권위적인 통치자.\\n쿠쿠리아는 역대 수호자의 기적과 권능을 물려받아 전투에서 눈과 얼음의 힘을 호령하며 적을 빙결한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 930,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1004010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 100,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 1004017,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100401701,
+          "skill_name": "뼈에 사무치는 추위",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401702,
+          "skill_name": "기나긴 빙하기의 전조",
+          "skill_desc": "[얼음 서슬]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100401703,
+          "skill_name": "끝없는 겨울의 징벌",
+          "skill_desc": "모든 아군에게 대량의 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100401704,
+          "skill_name": "영원히 고립된 서리",
+          "skill_desc": "지정된 단일 아군에게 소량의 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 빙결 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401705,
+          "skill_name": "설국 성도의 격노",
+          "skill_desc": "차지 상태에 진입한다. 다음 행동 시 모든 아군에게 [끝없는 겨울의 징벌]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100401706,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100401707,
+          "skill_name": "얼음의 기억",
+          "skill_desc": "전투 중 검은 진흙이 나타나 보스를 강화한다. 강화 후 [쿠쿠리아(오염)]가 즉시 [설국 성도의 격노]와 [끝없는 겨울의 징벌]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1004017,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004017,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004017,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004017,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004017,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004017,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004017,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

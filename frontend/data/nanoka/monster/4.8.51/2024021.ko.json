@@ -1,0 +1,127 @@
+{
+  "id": 2024021,
+  "name": "부연(완벽)",
+  "desc": "코드가 영향을 받은 완벽한 홀로그램. 원본 레퍼런스는 대세양 「요원」의 조각. 수많은 세양 조각이 모여 「요원」의 기백을 재현하려 한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2024020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 100,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 1,
+  "child": [
+    {
+      "id": 2024021,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402101,
+          "skill_name": "영력",
+          "skill_desc": "자신은 선택되거나 피격될 수 없으며 필드 위 적이 처치될 때 HP를 잃는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402102,
+          "skill_name": "빠른 한 수•압박의 수",
+          "skill_desc": "모든 적을 즉시 행동하게 하고, 가하는 피해를 증가시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402103,
+          "skill_name": "우왕좌왕",
+          "skill_desc": "스킬을 발동하려 하지만 아무 일도 일어나지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402104,
+          "skill_name": "빠른 한 수•변통의 수",
+          "skill_desc": "모든 적을 즉시 행동하게 하고, 속도를 증가시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402105,
+          "skill_name": "빠른 한 수•완승의 수",
+          "skill_desc": "모든 적을 즉시 행동하게 하고, 가하는 피해 및 속도를 증가시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2024021,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024021,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024021,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024021,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024021,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024021,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024021,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

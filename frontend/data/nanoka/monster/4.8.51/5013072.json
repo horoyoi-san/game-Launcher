@@ -1,0 +1,255 @@
+{
+  "id": 5013072,
+  "name": "Daybreak Squadron: Cinderborne",
+  "desc": "The youngest member of the group, a model citizen who perfectly embodies the school conduct code and looks to the future with starry-eyed optimism. Yet, beneath his earnestness lies a trace of shyness and self-doubt. When something piques his interest, he erupts with a manic enthusiasm only to be overcome with mortification afterward for being a nuisance.\\n\"It's a promise, then. You protect the universe, and we'll protect Planarcadia.\"\\nCleaving through despair! A blade as sharp as steel! The undying edge — Cinderborne Warrior!\\nDarkness wanes, and dawn awakens! The Daybreak Squadron arises!",
+  "monster_camp_id": 17,
+  "attack_base": 15,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6045,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5013070.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5013072,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.8
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501307201,
+          "skill_name": "Daybreak Blade",
+          "skill_desc": "Deals Physical DMG to one designated target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501307202,
+          "skill_name": "Daybreak Flywheel",
+          "skill_desc": "Deals Physical DMG to one designated target and adjacent targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 501307203,
+          "skill_name": "Daybreak Will",
+          "skill_desc": "Applies \"Daybreak Forcefield\" to this unit. While in this state, Daybreak Squadron is immune to DMG of its own Type and continuously uses \"Shadow Dance of the Daybreak Blade.\" It is also immune to Crowd Control debuffs, and its Toughness cannot be reduced. When Daybreak Squadron is in the \"Daybreak Forcefield\" state, it uses \"Daybreak Dispersal\" after being attacked a certain number of times. If an attack deals <u>Elation DMG</u>, that attack instead increases the tally by <unbreak>#3[i]</unbreak>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000028": {
+              "name": "Elation DMG",
+              "desc": "The more Punchline taken into account, and the higher the Elation and Character Level, the greater the Elation DMG dealt.\\nElation DMG is not affected by DMG Boost effects.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501307204,
+          "skill_name": "Shadow Dance of the Daybreak Blade",
+          "skill_desc": "Deals massive Physical DMG to one designated target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501307205,
+          "skill_name": "Daybreak Dispersal",
+          "skill_desc": "Dispels \"Daybreak Forcefield,\" loses a certain amount of HP, and applies \"Disheartened\" to this unit, increasing DMG taken and reducing this unit's Physical RES.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5013072,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013072,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

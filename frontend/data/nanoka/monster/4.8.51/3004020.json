@@ -1,0 +1,385 @@
+{
+  "id": 3004020,
+  "name": "Wonder Forest's Banacademic Office Staff",
+  "desc": "Sweet Dreams Troupe with their reason clouded by the shade of the AtaviSearch Forest. They carry with them the memetic virus borne into fruit in the Wonder Forest, banaoldly promoting the banacreed of the Slumbernana Monkey and Dr. Primitive's banadvice.",
+  "monster_camp_id": 10,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3720,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3004020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 80,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3004020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "Pride of the Monkey Pack",
+          "skill_desc": "In this battle, Wonder Forest's Banacademic Office Staff shares HP with all Banacademic Office members.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "Banacademic Curriculum",
+          "skill_desc": "Adds \"End-of-Semester Dinner\" in the Action Order. Every time \"End-of-Semester Dinner\" takes action, dispels all Crowd Control debuffs and Weakness Broken states on all Banacademic Office members on the field, switches all \"Off-Class Channel\" states on all Banacademic Office members on the field to \"Classroom Channel\" states, and uses \"To the Doctor: Banacademic Report.\" Every time a Banacademic Office member's Weakness is Broken, the action of \"End-of-Semester Dinner\" is slightly delayed.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "To the Doctor: Banacademic Report",
+          "skill_desc": "Increases all friendly units' ATK. Reduces all target units' Energy and Skill Points and deals Quantum and Fire DMG to all target units, with a chance to apply Slow and a high chance to inflict \"Burn.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.8125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "Pride of the Monkey Pack",
+          "skill_desc": "In this battle, Wonder Forest's Banacademic Office Staff shares HP with all Banacademic Office members.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "Banacademic Curriculum",
+          "skill_desc": "Adds \"End-of-Semester Dinner\" in the Action Order. Every time \"End-of-Semester Dinner\" takes action, dispels all Crowd Control debuffs and Weakness Broken states on all Banacademic Office members on the field, switches all \"Off-Class Channel\" states on all Banacademic Office members on the field to \"Classroom Channel\" states, and uses \"To the Doctor: Banacademic Report.\" Every time a Banacademic Office member's Weakness is Broken, the action of \"End-of-Semester Dinner\" is slightly delayed.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "To the Doctor: Banacademic Report",
+          "skill_desc": "Increases all friendly units' ATK. Reduces all target units' Energy and Skill Points and deals Quantum and Fire DMG to all target units, with a chance to apply Slow and a high chance to inflict \"Burn.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.8125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "Pride of the Monkey Pack",
+          "skill_desc": "In this battle, Wonder Forest's Banacademic Office Staff shares HP with all Banacademic Office members.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "Banacademic Curriculum",
+          "skill_desc": "Adds \"End-of-Semester Dinner\" in the Action Order. Every time \"End-of-Semester Dinner\" takes action, dispels all Crowd Control debuffs and Weakness Broken states on all Banacademic Office members on the field, switches all \"Off-Class Channel\" states on all Banacademic Office members on the field to \"Classroom Channel\" states, and uses \"To the Doctor: Banacademic Report.\" Every time a Banacademic Office member's Weakness is Broken, the action of \"End-of-Semester Dinner\" is slightly delayed.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "To the Doctor: Banacademic Report",
+          "skill_desc": "Increases all friendly units' ATK. Reduces all target units' Energy and Skill Points and deals Quantum and Fire DMG to all target units, with a chance to apply Slow and a high chance to inflict \"Burn.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.8125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "Pride of the Monkey Pack",
+          "skill_desc": "In this battle, Wonder Forest's Banacademic Office Staff shares HP with all Banacademic Office members.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "Banacademic Curriculum",
+          "skill_desc": "Adds \"End-of-Semester Dinner\" in the Action Order. Every time \"End-of-Semester Dinner\" takes action, dispels all Crowd Control debuffs and Weakness Broken states on all Banacademic Office members on the field, switches all \"Off-Class Channel\" states on all Banacademic Office members on the field to \"Classroom Channel\" states, and uses \"To the Doctor: Banacademic Report.\" Every time a Banacademic Office member's Weakness is Broken, the action of \"End-of-Semester Dinner\" is slightly delayed.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "To the Doctor: Banacademic Report",
+          "skill_desc": "Increases all friendly units' ATK. Reduces all target units' Energy and Skill Points and deals Quantum and Fire DMG to all target units, with a chance to apply Slow and a high chance to inflict \"Burn.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.0625,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "Pride of the Monkey Pack",
+          "skill_desc": "In this battle, Wonder Forest's Banacademic Office Staff shares HP with all Banacademic Office members.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "Banacademic Curriculum",
+          "skill_desc": "Adds \"End-of-Semester Dinner\" in the Action Order. Every time \"End-of-Semester Dinner\" takes action, dispels all Crowd Control debuffs and Weakness Broken states on all Banacademic Office members on the field, switches all \"Off-Class Channel\" states on all Banacademic Office members on the field to \"Classroom Channel\" states, and uses \"To the Doctor: Banacademic Report.\" Every time a Banacademic Office member's Weakness is Broken, the action of \"End-of-Semester Dinner\" is slightly delayed.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "To the Doctor: Banacademic Report",
+          "skill_desc": "Increases all friendly units' ATK. Reduces all target units' Energy and Skill Points and deals Quantum and Fire DMG to all target units, with a chance to apply Slow and a high chance to inflict \"Burn.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "Pride of the Monkey Pack",
+          "skill_desc": "In this battle, Wonder Forest's Banacademic Office Staff shares HP with all Banacademic Office members.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "Banacademic Curriculum",
+          "skill_desc": "Adds \"End-of-Semester Dinner\" in the Action Order. Every time \"End-of-Semester Dinner\" takes action, dispels all Crowd Control debuffs and Weakness Broken states on all Banacademic Office members on the field, switches all \"Off-Class Channel\" states on all Banacademic Office members on the field to \"Classroom Channel\" states, and uses \"To the Doctor: Banacademic Report.\" Every time a Banacademic Office member's Weakness is Broken, the action of \"End-of-Semester Dinner\" is slightly delayed.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "To the Doctor: Banacademic Report",
+          "skill_desc": "Increases all friendly units' ATK. Reduces all target units' Energy and Skill Points and deals Quantum and Fire DMG to all target units, with a chance to apply Slow and a high chance to inflict \"Burn.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3004020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

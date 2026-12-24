@@ -1,0 +1,255 @@
+{
+  "id": 8034013,
+  "name": "Ten Stonehearts: Aventurine of Stratagems",
+  "desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts. Using his Cornerstone, he obtained a share of the authority of an Emanator of Preservation. He throws his own body into the game as a die, ready to face death in order to walk away alive.",
+  "monster_camp_id": 9,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1255.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8034013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401301,
+          "skill_name": "Heavy Stakes",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401302,
+          "skill_name": "Distributed Investment",
+          "skill_desc": "Deals successive minor Imaginary DMG to random targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401303,
+          "skill_name": "Points Fountain",
+          "skill_desc": "Deals minor Imaginary DMG to all targets and reduces all targets' Energy.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401304,
+          "skill_name": "Time For A Bet",
+          "skill_desc": "Summons \"All or Nothing\" and makes one target enter the Gamble. Every time an \"All or Nothing\" is attacked by a target in the Gamble, the target that launched the attack will receive a random number between 1 and 6. When HP is reduced to 1, gains <u>Influx of Fortuity</u>. Each time the first \"All or Nothing\" is attacked, doubles the odds of the Gamble. After a target that is in the Gamble has finished their turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while those with a number higher than \"Aventurine of Stratagems\" are immediately considered to have won the Gamble and will have their Ultimate activated. At the same time, targets that have not entered the Gamble are afflicted with the \"Look, Don't Speak\" status, which is dispelled when the Gamble ends.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "Influx of Fortuity",
+              "desc": "When this unit is attacked by a target that has entered the Gamble, this unit always generates a roll of 6, and uses \"Punishment of Defeat\" when the Gamble ends.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401305,
+          "skill_name": "Big Spenders' Mad Party",
+          "skill_desc": "Summons \"All or Nothing\" and makes all targets enter the Gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. When HP is reduced to 1, gains <u>Influx of Fortuity</u>. Each time the first \"All or Nothing\" is attacked, doubles the odds of the Gamble. The next time \"Aventurine of Stratagems\" takes a turn or after the targets take action a number of times, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while targets with numbers higher than \"Aventurine of Stratagems\" are considered to have won the Gamble and will have their Ultimates activated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "Influx of Fortuity",
+              "desc": "When this unit is attacked by a target that has entered the Gamble, this unit always generates a roll of 6, and uses \"Punishment of Defeat\" when the Gamble ends.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401306,
+          "skill_name": "The Mad Abyss",
+          "skill_desc": "Summons \"All or Nothing,\" multiplies the numbers received, and makes all targets enter the Gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. When HP is reduced to 1, gains <u>Influx of Fortuity</u>. Each time the first \"All or Nothing\" is attacked, doubles the odds of the Gamble. The next time \"Aventurine of Stratagems\" takes a turn, if the sum of all targets' numbers is lower than that of \"Aventurine of Stratagems,\" they are considered to have lost the Gamble and will be attacked. If the sum of all targets' numbers is higher than that of \"Aventurine of Stratagems,\" they are immediately considered to have won the Gamble and will have their Ultimates activated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "Influx of Fortuity",
+              "desc": "When this unit is attacked by a target that has entered the Gamble, this unit always generates a roll of 6, and uses \"Punishment of Defeat\" when the Gamble ends.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401307,
+          "skill_name": "The Loser's Time Is Over",
+          "skill_desc": "Deals Imaginary DMG to one target who lost the Gamble, with a high chance of inflicting Imprisonment on the attacked target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401308,
+          "skill_name": "The Winner Takes It All",
+          "skill_desc": "Deals massive Imaginary DMG to all targets that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401309,
+          "skill_name": "Eyes Once Closed for Lies",
+          "skill_desc": "The initial odds for the gamble are 1, up to a maximum of 4. Every time a target wins the gamble, they receive a number of \"<u>Fenge's Gift</u>\" stacks equal to the odds. Every time a target loses the gamble, they receive a number of \"<u>Fenge's Curse</u>\" stacks equal to the odds.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340112": {
+              "name": "Fenge's Gift",
+              "desc": "Each stack increases the DMG dealt.",
+              "param": []
+            },
+            "280340113": {
+              "name": "Fenge's Curse",
+              "desc": "Each stack increases DMG received.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401310,
+          "skill_name": "Eyes Twice Closed for Trickery",
+          "skill_desc": "The initial odds for the gamble are 1, up to a maximum of 8. Every time a target wins the gamble, they receive a number of \"<u>Fenge's Gift</u>\" stacks equal to the odds. Every time a target loses the gamble, they receive a number of \"<u>Fenge's Curse</u>\" stacks equal to the odds.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340112": {
+              "name": "Fenge's Gift",
+              "desc": "Each stack increases the DMG dealt.",
+              "param": []
+            },
+            "280340113": {
+              "name": "Fenge's Curse",
+              "desc": "Each stack increases DMG received.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401311,
+          "skill_name": "Eyes Thrice Closed for Schemes",
+          "skill_desc": "The initial odds for the gamble are 1, up to a maximum of <unbreak>16</unbreak>. Every time a target wins the gamble, all targets receive a number of \"<u>Fenge's Gift</u>\" stacks equal to the odds. Every time a target loses the gamble, all targets receive a number of \"<u>Fenge's Curse</u>\" stacks equal to the odds.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340112": {
+              "name": "Fenge's Gift",
+              "desc": "Each stack increases the DMG dealt.",
+              "param": []
+            },
+            "280340113": {
+              "name": "Fenge's Curse",
+              "desc": "Each stack increases DMG received.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401312,
+          "skill_name": "Deep in Debt",
+          "skill_desc": "Aventurine of Stratagems' DMG increases every time the gamble is initiated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8034013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.5
+    }
+  ]
+}

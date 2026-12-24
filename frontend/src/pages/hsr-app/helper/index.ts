@@ -14,3 +14,4 @@ export * from "./converterHoyolab";
 export * from "./converterFribbels";
 export * from "./converterFreeSR";
 export * from "./canvasWorker";
+export * from "./getHsrImageUrl";

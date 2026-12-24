@@ -1,0 +1,149 @@
+{
+  "id": 5024020,
+  "name": "종국•포식의 신의 후예",
+  "desc": "아삿 프라마드가 「탐식」의 힘을 분열시켜 생성한 괴물 군단, 오늘날 「환조종」의 원형. 그는 아하토피아에 깊이 잠든 코어에서 「탐식」의 끝없는 포식의 갈망을 감지했고, 그 힘의 맥동은 「파멸」 운명의 길과 매우 잘 맞아떨어졌다. 이러한 움직임은 그의 흥미를 끌었고, 이에 그는 자신만의 어두운 창조를 시작했다——인간의 머리를 제거하고 웃음소리를 내며 포식하는 입만을 남겨, 영원히 만족하지 못한 채 외부를 향해 포효하고, 갈구하며, 또 집어삼키게 했다",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3022.5,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5024020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 960,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5024020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502402001,
+          "skill_name": "폭식제",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가하며, 높은 확률로 피격된 목표의 방어력을 감소시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502402002,
+          "skill_name": "산 제물의 포식",
+          "skill_desc": "[광란의 포식]을 획득하고 모든 아군 캐릭터를 [포식] 상태에 빠트리며, 회복 가능한 HP 최대치가 감소하고 [포식의 신의 후손]을 소환한다. 만약 필드 위에 아직 생존한 [포식의 신의 후손]이 있으면, 해당 유닛의 모든 HP와 모든 강인성을 회복한다. 행동 게이지에 [포만감]이 나타나며, 행동 시 [종국•포식의 신의 후예]가 [만찬의 초대]를 발동하고 [광란의 포식] 상태를 종료하며, 동시에 모든 아군의 [포식] 상태를 제거한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502402003,
+          "skill_name": "속건제",
+          "skill_desc": "[광란의 포식] 상태 해제 시, 모든 아군 캐릭터가 모든 속성 관통을 획득하고, 자신의 행동 턴이 연기된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502402004,
+          "skill_name": "짐승들의 향연",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 502402007,
+          "skill_name": "신성한 반추",
+          "skill_desc": "[광란의 포식] 상태에서 공격력이 증가하고, 받는 피해가 대폭 감소한다. 아군 유닛의 공격을 받을 때마다 자신이 [포식] 상태를 부여한 모든 아군 캐릭터의 회복 가능한 HP 최대치가 증가한다. 아군 유닛의 공격을 일정 횟수 받으면 [광란의 포식] 상태와 자신이 부여한 [포식] 상태가 해제되고, [광란의 포식] 기간에 받은 피해의 일정 비율만큼 피해를 받으며, 화염 속성 피해는 더 높은 비율로 합산된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502402011,
+          "skill_name": "만찬의 초대",
+          "skill_desc": "[종국•포식의 신의 후예]와 [포식의 신의 후손]이 함께 공격해 모든 아군에게 대량의 화염 속성 피해를 가하고, 이후 [포식의 신의 후손]을 처치한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 502402008,
+          "skill_name": "뼈를 갉아먹는 굶주림",
+          "skill_desc": "HP가 일정 수치까지 감소할 시 [산 제물의 포식]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5024020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

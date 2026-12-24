@@ -1,0 +1,109 @@
+{
+  "id": 3022010,
+  "name": "옛꿈의 메아리",
+  "desc": "누군가의 지친에 대한 기억의 여음. 긴 밤 속에 그들은 과거, 현재, 이후에 영원히 존재한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3022010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 144,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 3022010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302201001,
+          "skill_name": "아플리토",
+          "skill_desc": "단일 아군에게 소량의 허수 속성 피해를 가하고, 소량의 행동 게이지를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302201002,
+          "skill_name": "코메 인 인쿠보",
+          "skill_desc": "자신이 받는 피해를 전부 「하모니 성가대」가 받는 것으로 간주한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3022010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

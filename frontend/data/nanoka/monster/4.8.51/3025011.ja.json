@@ -1,0 +1,161 @@
+{
+  "id": 3025011,
+  "name": "「ハルモニア聖歌隊」ディエス・ドミニ",
+  "desc": "「ハルモニア聖歌隊」衆願のドミニクス、「調和」のシペの数ある化身の1つ。「秩序」の干渉により、今までとは異なる姿で顕現した。人々の「思い」に対する答えとして、彼の指揮する賛歌は幾千万もの願いに沿って世界を作り変え、新たな法則を確立する。そして、すべての祈願者がその力の源となる。",
+  "monster_camp_id": null,
+  "attack_base": 19.565217,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5580,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3025010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 144,
+  "stance_base": 180,
+  "stance_count": 3,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3025011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302501101,
+          "skill_name": "グラツィオーソ",
+          "skill_desc": "指定した味方単体に少量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501102,
+          "skill_name": "マエストーソ",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501103,
+          "skill_name": "ヴァネジアンド",
+          "skill_desc": "高確率で指定した味方単体を「<u>異夢</u>」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025011": {
+              "name": "異夢",
+              "desc": "一定ターンの間、行動不能になる。また、ターンが回って来るたびに少量のHPを回復する。攻撃を受ける時、被ダメージが大アップし、攻撃を受けた後に「異夢」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501104,
+          "skill_name": "アッチェレランド",
+          "skill_desc": "チャージ状態に入り、次のターンで「ヴォルテッジャンド」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501105,
+          "skill_name": "ヴォルテッジャンド",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がない場合は発動に失敗する。スキルを発動した後、「往日の夢のこだま」の靭性が回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501106,
+          "skill_name": "ヴォルテッジャンド",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がない場合は発動に失敗する。スキルを発動した後、「往日の夢のこだま」の靭性が回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501107,
+          "skill_name": "コメ・ウン・ソーニョ",
+          "skill_desc": "「『ハルモニア聖歌隊』ディエス・ドミニ」が「往日の夢のこだま」を4体召喚する。「往日の夢のこだま」が受けるすべてのダメージは「『ハルモニア聖歌隊』ディエス・ドミニ」が代わりに受ける。自身と「往日の夢のこだま」が弱点撃破される時の行動順がさらに遅延する。さらに自身の靭性が1層撃破されるごとに、味方に「<u>光の中を歩んで</u>」を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3025011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

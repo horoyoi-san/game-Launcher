@@ -5,7 +5,7 @@ import { AvatarDetail } from '@hsr/types';
 import useDetailDataStore from '@hsr/stores/detailDataStore';
 import { useShallow } from 'zustand/react/shallow';
 import { X } from 'lucide-react';
-import { getDamageTypeIconPath } from '@hsr/helper';
+import { getDamageTypeIconPath, getHsrImageUrl } from '@hsr/helper';
 
 interface SimpleAvatarCardProps {
   data: AvatarDetail;
@@ -48,7 +48,7 @@ const SimpleAvatarCardComponent = ({ data, isSelected, onClick, showRemoveHover 
           width={80}
           height={80}
           unoptimized
-          src={`${process.env.CDN_URL}/${data.Image.ActionAvatarHeadIconPath}`}
+          src={getHsrImageUrl(data.Image.ActionAvatarHeadIconPath)}
           loading="lazy"
           className="w-full h-full object-contain transition-transform duration-200 group-hover:scale-105"
           alt="Avatar"

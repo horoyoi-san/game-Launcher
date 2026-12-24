@@ -1,0 +1,390 @@
+{
+  "id": 1023021,
+  "name": "冷寒徘徊者（バグ）",
+  "desc": "コードが影響を受けた後、バグってしまった投影。裂界を彷徨う機械ユニットを参考にしている。だが紛れもなくこれは人間の造物ではない、裂界の歪んだ力が模倣して作った化け物だ。\\n冷寒徘徊者（バグ）は永冬の災影を引き寄せる、同時に味方の速度と氷属性耐性をダウンさせる。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1023020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 100,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 1023021,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302101,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302105,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302106,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302107,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302108,
+          "skill_name": "誘導体吸収",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302109,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を冷寒状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302110,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップし、次の行動で「極寒越境」を発動する。永冬の災影を多く吸収すればするほど、次回に発動する「極寒越境」の波数が多くなる。フィールドに永冬の災影がいなければ、自身の防御力がダウン。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302111,
+          "skill_name": "極寒越境",
+          "skill_desc": "味方全体に大量の氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302112,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 20,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 60,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302101,
+          "skill_name": "氷輪鉄拳",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302105,
+          "skill_name": "誘導体召喚",
+          "skill_desc": "「永冬の災影」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302106,
+          "skill_name": "氷結の嵐",
+          "skill_desc": "味方全体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302107,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302108,
+          "skill_name": "誘導体吸収",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302109,
+          "skill_name": "氷輪破砕",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与え、高確率で攻撃を受けた味方を冷寒状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302110,
+          "skill_name": "誘導体吸収",
+          "skill_desc": "永冬の災影を1体吸収し、自身の攻撃力をアップし、次の行動で「極寒越境」を発動する。永冬の災影を多く吸収すればするほど、次回に発動する「極寒越境」の波数が多くなる。フィールドに永冬の災影がいなければ、自身の防御力がダウン。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302111,
+          "skill_name": "極寒越境",
+          "skill_desc": "味方全体に大量の氷属性ダメージを与え、高確率で攻撃を受けた味方を「冷寒」状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302112,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1023021,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023021,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023021,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023021,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023021,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023021,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023021,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    }
+  ]
+}

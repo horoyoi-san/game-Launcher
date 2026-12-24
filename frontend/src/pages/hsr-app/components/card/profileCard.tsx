@@ -6,6 +6,7 @@ import useLocaleStore from '@hsr/stores/localeStore';
 import Image from 'next/image';
 import ParseText from '../parseText';
 import useDetailDataStore from '@hsr/stores/detailDataStore';
+import { getHsrImageUrl } from '@hsr/helper';
 import { getLocaleName } from '@hsr/helper/getName';
 import { useShallow } from 'zustand/react/shallow';
 import { useTranslations } from 'next-intl';
@@ -42,7 +43,7 @@ export default function ProfileCard({
                     <div className="h-32 flex items-center justify-center mb-2">
                         <Image
                             unoptimized
-                            src={`${process.env.CDN_URL}/spriteoutput/lightconemaxfigures/${profile.lightcone.item_id}.webp`}
+                            src={getHsrImageUrl(mapLightCone?.[profile.lightcone.item_id.toString()]?.Image?.ImagePath || `spriteoutput/lightconemaxfigures/${profile.lightcone.item_id}.webp`)}
                             alt={transI18n("lightcone")}
                             width={240}
                             height={300}

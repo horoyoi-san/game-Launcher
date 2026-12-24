@@ -1,0 +1,417 @@
+{
+  "id": 8015040,
+  "name": "万色帰空主、帰寂・「住」",
+  "desc": "「シケン」という名のナビゲーター。「愉悦」を救うために開拓の旅に出た。\\n彼は愉悦を救う解毒剤を見つけるため、星々を危機から救い、宇宙の困難を解決して回った。\\nしかし、旅路が長くなるにつれ、彼は馴染みのある世界が堕落と破滅へ向かう様を幾度も目の当たりにすることになる——中には、列車組の救いに対して、共に壊滅することで報いようとした世界さえあった。\\nやがて、「開拓」の神が殞落した後、その目で「アドリヴン」の終末を見届けた彼は、ついに「愉悦」を救う唯一の解毒剤がなんであるかを悟った。それが——「壊滅」だった。",
+  "monster_camp_id": 6,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 14880,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8015040.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 140,
+  "stance_base": 1080,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 8015040,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801504001,
+          "skill_name": "存在の茶番",
+          "skill_desc": "味方全体にダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504002,
+          "skill_name": "嘲笑の眼差し",
+          "skill_desc": "指定した味方単体にダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504003,
+          "skill_name": "運命を収束させる博打",
+          "skill_desc": "複数のサイコロを振り、その中から1つを選んで味方に発動させる。残りの効果は敵に発動させる。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504005,
+          "skill_name": "三面の化身",
+          "skill_desc": "本戦闘で、「万色帰空主、帰寂」は「成」、「住」、「壊」の3つの面を持ち、それぞれの面に独自のスキルがある。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504006,
+          "skill_name": "地獄からのジョーク",
+          "skill_desc": "アクションバーに「ショータイム」を追加する。「ショータイム」が行動するたびに、「万色帰空主、帰寂」の<u>行動制限系デバフ</u>と弱点撃破状態を解除し、「この旅がいつか壊滅に辿り着かんことを」を発動する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "行動制限系デバフ",
+              "desc": "凍結、もつれ、禁錮、支配、怒噪、強烈震とう、異夢、縛り、恐怖、行動ロック、幸福傀儡、身を焼く怨炎、麻痺。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801504007,
+          "skill_name": "三面合一",
+          "skill_desc": "本段階で、「成」「住」「壊」はHPを共有し、「成」と「住」の面は選択不能な状態になる。「ショータイム」が行動するたびに、「万色帰空主、帰寂」の<u>行動制限系デバフ</u>と弱点撃破状態を解除し、「愉悦を死の静寂に帰さん」を発動する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "行動制限系デバフ",
+              "desc": "凍結、もつれ、禁錮、支配、怒噪、強烈震とう、異夢、縛り、恐怖、行動ロック、幸福傀儡、身を焼く怨炎、麻痺。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801504008,
+          "skill_name": "オープニングアクト",
+          "skill_desc": "アクションバーに「華麗なる登場」を追加する。「華麗なる登場」が行動するたびに、「喜劇学者」を召喚する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801504009,
+          "skill_name": "ネタ仕込みタイム",
+          "skill_desc": "チャージ状態に入る。味方キャラに「<u>爆発ネタ</u>」を合計4層付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "爆発ネタ",
+              "desc": "味方キャラが「爆発ネタ」を発動した時、帰寂は味方全体に大量のダメージを与え、高確率で味方ターゲットを「強烈震とう」状態にすると同時に、「爆発ネタ」を1層取り除く。味方がバリアまたは「障壁」を持っていない場合、追加で「噬命」を1層付与する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801504010,
+          "skill_name": "爆発ネタ祭り",
+          "skill_desc": "すべての「<u>爆発ネタ</u>」を起爆する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "爆発ネタ",
+              "desc": "味方キャラが「爆発ネタ」を発動した時、帰寂は味方全体に大量のダメージを与え、高確率で味方ターゲットを「強烈震とう」状態にすると同時に、「爆発ネタ」を1層取り除く。味方がバリアまたは「障壁」を持っていない場合、追加で「噬命」を1層付与する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801504011,
+          "skill_name": "この旅がいつか壊滅に辿り着かんことを",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504012,
+          "skill_name": "愉悦を死の静寂に帰さん",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504013,
+          "skill_name": "虚しき愉悦",
+          "skill_desc": "味方全体にダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504014,
+          "skill_name": "三重の蔑視",
+          "skill_desc": "味方全体にダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801504001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.375,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801504001,
+          "skill_name": "存在の茶番",
+          "skill_desc": "味方全体にダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504002,
+          "skill_name": "嘲笑の眼差し",
+          "skill_desc": "指定した味方単体にダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504003,
+          "skill_name": "運命を収束させる博打",
+          "skill_desc": "複数のサイコロを振り、その中から1つを選んで味方に発動させる。残りの効果は敵に発動させる。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504005,
+          "skill_name": "三面の化身",
+          "skill_desc": "本戦闘で、「万色帰空主、帰寂」は「成」、「住」、「壊」の3つの面を持ち、それぞれの面に独自のスキルがある。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504006,
+          "skill_name": "地獄からのジョーク",
+          "skill_desc": "アクションバーに「ショータイム」を追加する。「ショータイム」が行動するたびに、「万色帰空主、帰寂」の<u>行動制限系デバフ</u>と弱点撃破状態を解除し、「この旅がいつか壊滅に辿り着かんことを」を発動する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "行動制限系デバフ",
+              "desc": "凍結、もつれ、禁錮、支配、怒噪、強烈震とう、異夢、縛り、恐怖、行動ロック、幸福傀儡、身を焼く怨炎、麻痺。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801504007,
+          "skill_name": "三面合一",
+          "skill_desc": "本段階で、「成」「住」「壊」はHPを共有し、「成」と「住」の面は選択不能な状態になる。「ショータイム」が行動するたびに、「万色帰空主、帰寂」の<u>行動制限系デバフ</u>と弱点撃破状態を解除し、「愉悦を死の静寂に帰さん」を発動する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "行動制限系デバフ",
+              "desc": "凍結、もつれ、禁錮、支配、怒噪、強烈震とう、異夢、縛り、恐怖、行動ロック、幸福傀儡、身を焼く怨炎、麻痺。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801504008,
+          "skill_name": "オープニングアクト",
+          "skill_desc": "アクションバーに「華麗なる登場」を追加する。「華麗なる登場」が行動するたびに、「喜劇学者」を召喚する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801504009,
+          "skill_name": "ネタ仕込みタイム",
+          "skill_desc": "チャージ状態に入る。味方キャラに「<u>爆発ネタ</u>」を合計4層付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "爆発ネタ",
+              "desc": "味方キャラが「爆発ネタ」を発動した時、帰寂は味方全体に大量のダメージを与え、高確率で味方ターゲットを「強烈震とう」状態にすると同時に、「爆発ネタ」を1層取り除く。味方がバリアまたは「障壁」を持っていない場合、追加で「噬命」を1層付与する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801504010,
+          "skill_name": "爆発ネタ祭り",
+          "skill_desc": "すべての「<u>爆発ネタ</u>」を起爆する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "爆発ネタ",
+              "desc": "味方キャラが「爆発ネタ」を発動した時、帰寂は味方全体に大量のダメージを与え、高確率で味方ターゲットを「強烈震とう」状態にすると同時に、「爆発ネタ」を1層取り除く。味方がバリアまたは「障壁」を持っていない場合、追加で「噬命」を1層付与する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801504011,
+          "skill_name": "この旅がいつか壊滅に辿り着かんことを",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504012,
+          "skill_name": "愉悦を死の静寂に帰さん",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504013,
+          "skill_name": "虚しき愉悦",
+          "skill_desc": "味方全体にダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801504014,
+          "skill_name": "三重の蔑視",
+          "skill_desc": "味方全体にダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8015040,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015040,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015040,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015040,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015040,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015040,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015040,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 2.5
+    }
+  ]
+}

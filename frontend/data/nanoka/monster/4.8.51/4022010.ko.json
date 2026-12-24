@@ -1,0 +1,334 @@
+{
+  "id": 4022010,
+  "name": "유성의 철매",
+  "desc": "머나먼 조물기에 아퀼라는 여명 기계를 만든 후, 케팔의 도움을 받아 각 티탄을 대표하는 환수를 창조했다. 관련 정보에 따르면, 유성의 철매는 만물을 비추는 아퀼라가 가끔 속세에 떨어뜨리는 깃털을 상징한다고 한다",
+  "monster_camp_id": 13,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4022010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4022010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402201001,
+          "skill_name": "밤하늘을 가로질러",
+          "skill_desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402201002,
+          "skill_name": "유성처럼 반짝이며",
+          "skill_desc": "지정된 단일 적에게 <u>[풍행]</u> 상태를 1스택 부여한다. <u>[풍행]</u> 효과의 목표는 턴 종료 시 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240220101": {
+              "name": "풍행",
+              "desc": "[풍행] 효과인 목표는 턴 종료 시 즉시 행동하며, [풍행] 효과로 발동한 턴은 다시 해당 효과를 발동할 수 없다. 약점 격파 상태에 빠지면 해제된다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 402201001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402201001,
+          "skill_name": "밤하늘을 가로질러",
+          "skill_desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402201002,
+          "skill_name": "유성처럼 반짝이며",
+          "skill_desc": "지정된 단일 적에게 <u>[풍행]</u> 상태를 1스택 부여한다. <u>[풍행]</u> 효과의 목표는 턴 종료 시 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240220101": {
+              "name": "풍행",
+              "desc": "[풍행] 효과인 목표는 턴 종료 시 즉시 행동하며, [풍행] 효과로 발동한 턴은 다시 해당 효과를 발동할 수 없다. 약점 격파 상태에 빠지면 해제된다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 402201002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402201001,
+          "skill_name": "밤하늘을 가로질러",
+          "skill_desc": "지정된 단일 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402201002,
+          "skill_name": "유성처럼 반짝이며",
+          "skill_desc": "지정된 단일 적에게 <u>[풍행]</u> 상태를 1스택 부여한다. <u>[풍행]</u> 효과의 목표는 턴 종료 시 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240220101": {
+              "name": "풍행",
+              "desc": "[풍행] 효과인 목표는 턴 종료 시 즉시 행동하며, [풍행] 효과로 발동한 턴은 다시 해당 효과를 발동할 수 없다. 약점 격파 상태에 빠지면 해제된다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4022010,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4022010,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4022010,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4022010,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4022010,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4022010,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4022010,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    }
+  ]
+}

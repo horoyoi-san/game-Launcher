@@ -1,7 +1,9 @@
-import { brotliCompressSync, brotliDecompressSync, constants } from "node:zlib";
+import { brotliCompressSync, constants } from "node:zlib";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
+import { downloadNanokaAsset } from "./nanokaAssets.mjs";
+import { readHsrBrotliJson } from "./readHsrData.mjs";
 
 const DATA_DIR = path.resolve("data");
 const API_ROOT = "https://static.nanoka.cc";
@@ -16,7 +18,7 @@ if (!new Set(["live", "latest"]).has(requestedVersion)) {
 }
 
 const readJson = async (file) => JSON.parse(await readFile(file, "utf8"));
-const readBrotliJson = async (file) => JSON.parse(brotliDecompressSync(await readFile(file)).toString("utf8"));
+const readBrotliJson = readHsrBrotliJson;
 const writeBrotliJson = async (file, value) => {
   await mkdir(path.dirname(file), { recursive: true });
   const data = Buffer.from(`${JSON.stringify(value)}\n`);
@@ -69,11 +71,43 @@ const mergeLocale = (target, translated, language) => {
 const record = (value) => value && typeof value === "object" && !Array.isArray(value) ? value : {};
 const number = (value, fallback = 0) => Number.isFinite(Number(value)) ? Number(value) : fallback;
 const idPath = (id) => String(id);
+const localAvatarAsset = (id, asset) => `/hsr/assets/avatars/${id}/${asset}`;
+const nanokaIconFilename = (iconName) => {
+  const filename = String(iconName).replace(/\.png$/i, ".webp");
+  const match = filename.match(/^SkillIcon_(\d+)(_.+)$/i);
+  if (!match || Number(match[1]) < 10000) return filename;
+  return `SkillIcon_${Number(match[1]) - 10000}${match[2]}`;
+};
+const localAvatarIcon = (id, iconName) => {
+  const filename = nanokaIconFilename(iconName).toLowerCase();
+  return localAvatarAsset(id, `icons/${filename}`);
+};
+const nanokaIconSource = (iconName) => {
+  const filename = nanokaIconFilename(iconName);
+  return `${/^SkillIcon_/i.test(filename) ? "skillicons" : "trace"}/${filename}`;
+};
 const skillIconAvatarId = (iconName, pointId) => {
   const iconId = iconName.match(/^skillicon_(\d+)_/)?.[1];
   return iconId ? iconId.replace(/^1(?=8\d{3}$)/, "") : String(pointId).slice(0, -3);
 };
-const imagePaths = (id) => ({
+const imagePaths = (id, useLocalAssets = false) => {
+  if (useLocalAssets) {
+    const base = `/hsr/assets/avatars/${id}`;
+    return {
+      DefaultAvatarHeadIconPath: `${base}/head.webp`,
+      AvatarSideIconPath: `${base}/round.webp`,
+      AvatarMiniIconPath: `${base}/mini.webp`,
+      AvatarGachaResultImgPath: `${base}/gacharesult.webp`,
+      ActionAvatarHeadIconPath: `${base}/action.webp`,
+      SideAvatarHeadIconPath: `${base}/team.webp`,
+      WaitingAvatarHeadIconPath: `${base}/team.webp`,
+      AvatarCutinImgPath: `${base}/cutin.webp`,
+      AvatarCutinBgImgPath: `spriteoutput/avatarcutinbg/${id}.webp`,
+      AvatarCutinFrontImgPath: `${base}/drawcard.webp`,
+      AvatarIconPath: `${base}/shop.webp`,
+    };
+  }
+  return {
   DefaultAvatarHeadIconPath: `spriteoutput/avataricon/avatar/${id}.webp`,
   AvatarSideIconPath: `spriteoutput/avatarroundicon/avatar/${id}.webp`,
   AvatarMiniIconPath: `spriteoutput/avatarminiicon/${id}.webp`,
@@ -85,7 +119,80 @@ const imagePaths = (id) => ({
   AvatarCutinBgImgPath: `spriteoutput/avatarcutinbg/${id}.webp`,
   AvatarCutinFrontImgPath: `spriteoutput/avatardrawcard/${id}.webp`,
   AvatarIconPath: `spriteoutput/avatarshopicon/avatar/${id}.webp`,
-});
+  };
+};
+
+function collectFormIcons(form) {
+  const icons = new Set();
+  for (const rank of Object.values(record(form?.ranks))) {
+    if (rank?.icon) icons.add(String(rank.icon));
+  }
+  for (const rank of Object.values(record(form?.ex_ranks))) {
+    if (rank?.icon) icons.add(String(rank.icon));
+  }
+  for (const skill of Object.values(record(form?.skills))) {
+    if (skill?.icon) icons.add(String(skill.icon));
+  }
+  for (const group of Object.values(record(form?.skill_trees))) {
+    for (const point of Object.values(record(group))) {
+      if (point?.icon) icons.add(String(point.icon));
+    }
+  }
+  return [...icons];
+}
+
+function downloadRequestsForAvatar(id, detail) {
+  const base = `avatars/${id}`;
+  const requests = [
+    ["avatardrawcard", `${base}/drawcard.webp`, `spriteoutput/avatardrawcard/${id}.webp`],
+    ["avatardrawcard", `${base}/cutin.webp`, `spriteoutput/avatarcutinfigures/${id}.webp`],
+    ["avatardrawcard", `${base}/gacharesult.webp`, `spriteoutput/avatardrawcardresult/${id}.webp`],
+    ["avatarroundicon", `${base}/round.webp`, `spriteoutput/avatarroundicon/avatar/${id}.webp`],
+    ["avatarroundicon", `${base}/head.webp`, `spriteoutput/avataricon/avatar/${id}.webp`],
+    ["avatarroundicon", `${base}/mini.webp`, `spriteoutput/avatarminiicon/${id}.webp`],
+    ["avatarshopicon", `${base}/shop.webp`, `spriteoutput/avatarshopicon/avatar/${id}.webp`],
+    ["avatariconteam", `${base}/team.webp`, `spriteoutput/avatariconteam/${id}.webp`],
+    ["avatariconteam", `${base}/action.webp`, `spriteoutput/avatariconteam/${id}b.webp`],
+  ].map(([source, output, cdnPath]) => ({ sourcePath: `${source}/${id}.webp`, outputPath: output, cdnPath }));
+
+  for (let rank = 1; rank <= 6; rank += 1) {
+    requests.push({
+      sourcePath: `rank/_dependencies/textures/${id}/${id}_Rank_${rank}.webp`,
+      outputPath: `${base}/ranks/${rank}.webp`,
+      cdnPath: `ui/ui3d/rank/_dependencies/textures/${id}/${id}_rank_${rank}.webp`,
+    });
+  }
+
+  const forms = [detail, ...Object.values(record(detail?.enhanced))];
+  const iconNames = new Set(forms.flatMap(collectFormIcons));
+  for (const iconName of iconNames) {
+    const filename = nanokaIconFilename(iconName);
+    const skillIcon = filename.match(/^SkillIcon_(\d+)_/i);
+    const iconId = skillIcon?.[1] ?? "shared";
+    requests.push({
+      sourcePath: nanokaIconSource(iconName),
+      outputPath: `${base}/icons/${filename.toLowerCase()}`,
+      cdnPath: skillIcon
+        ? `spriteoutput/skillicons/avatar/${iconId}/${filename.toLowerCase()}`
+        : `spriteoutput/ui/avatar/icon/${filename.toLowerCase()}`,
+    });
+  }
+  return requests;
+}
+
+async function downloadAvatarAssets(ids, details) {
+  const detailById = new Map(details.filter((entry) => entry.detail).map((entry) => [String(entry.id), entry.detail]));
+  const usableIds = ids.filter((id) => detailById.has(String(id)));
+  const requests = usableIds.flatMap((id) => downloadRequestsForAvatar(id, detailById.get(String(id))));
+  const uniqueRequests = [...new Map(requests.map((request) => [request.outputPath, request])).values()];
+  const iconCount = uniqueRequests.filter(({ outputPath }) => outputPath.includes("/icons/")).length;
+  const results = await fetchPool(uniqueRequests, 8, (request) => (
+    downloadNanokaAsset(request.sourcePath, request.outputPath, request.cdnPath)
+  ));
+  const downloadedCount = results.filter(Boolean).length;
+  console.log(`Prepared CDN fallbacks for ${usableIds.length} new characters: ${downloadedCount} downloaded; ${uniqueRequests.length - downloadedCount} already on the CDN or cached locally (${iconCount} icons checked).`);
+  return new Set(usableIds);
+}
 
 function convertStats(stats) {
   return Object.fromEntries(Object.entries(record(stats)).map(([promotion, value]) => {
@@ -146,13 +253,14 @@ function convertExtra(extra, previous = {}) {
   }));
 }
 
-function convertRanks(ranks, previous = {}) {
+function convertRanks(ranks, previous = {}, avatarId, useLocalAssets = false) {
   const old = record(previous);
   return Object.fromEntries(Object.entries(record(ranks)).map(([key, raw]) => {
     const rank = record(raw);
     const before = record(old[key]);
     const rankNo = number(key);
-    const iconName = String(rank.icon ?? "").toLowerCase().replace(/\.png$/, ".webp");
+    const sourceIconName = String(rank.icon ?? "").replace(/\.png$/i, ".webp");
+    const iconName = sourceIconName.toLowerCase();
     return [String(rank.id ?? key), {
       Rank: rankNo,
       ID: number(rank.id, number(before.ID, Number(key))),
@@ -160,15 +268,32 @@ function convertRanks(ranks, previous = {}) {
       Desc: localized(rank.desc, before.Desc),
       RankAbility: before.RankAbility ?? [],
       SkillAddLevelList: before.SkillAddLevelList ?? {},
-      Icon: iconName ? `spriteoutput/skillicons/avatar/${rank.id ? String(rank.id).slice(0, -2) : ""}/${iconName}` : before.Icon ?? "",
-      Image: before.Image ?? "",
+      Icon: useLocalAssets && sourceIconName
+        ? localAvatarIcon(avatarId, sourceIconName)
+        : before.Icon?.startsWith("/hsr/assets/") ? before.Icon
+          : iconName ? `spriteoutput/skillicons/avatar/${rank.id ? String(rank.id).slice(0, -2) : ""}/${iconName}` : before.Icon ?? "",
+      Image: useLocalAssets ? localAvatarAsset(avatarId, `ranks/${rankNo}.webp`) : before.Image ?? "",
       Param: rank.param_list ?? before.Param ?? [],
       Extra: convertExtra(rank.extra, before.Extra),
     }];
   }));
 }
 
-function convertSkills(skills, previous = {}) {
+function skillIconsFromTrees(trees) {
+  const icons = new Map();
+  for (const group of Object.values(record(trees))) {
+    for (const rawPoint of Object.values(record(group))) {
+      const point = record(rawPoint);
+      if (!point.icon) continue;
+      for (const skillId of point.level_up_skill_id ?? []) {
+        icons.set(String(skillId), String(point.icon));
+      }
+    }
+  }
+  return icons;
+}
+
+function convertSkills(skills, previous = {}, avatarId, skillIcons = new Map(), useLocalAssets = false) {
   const old = record(previous);
   const entries = Object.entries(record(skills));
   const abilityTypes = {
@@ -183,6 +308,7 @@ function convertSkills(skills, previous = {}) {
     const skill = record(raw);
     const type = String(skill.type ?? "");
     const before = record(old[key]);
+    const sourceIconName = skillIcons.get(String(skill.id ?? key));
     return [String(skill.id ?? key), {
       ID: number(skill.id, number(before.ID, Number(key))),
       Name: localized(skill.name, before.Name),
@@ -193,7 +319,9 @@ function convertSkills(skills, previous = {}) {
         Level: number(value.level, Number(level)),
         Param: value.param_list ?? [],
       }])),
-      Icon: before.Icon ?? `spriteoutput/skillicons/avatar/${String(skill.id ?? key).slice(0, -2)}/skillicon_${String(skill.id ?? key).slice(0, -2)}_${type.toLowerCase()}.webp`,
+      Icon: useLocalAssets && sourceIconName
+        ? localAvatarIcon(avatarId, sourceIconName)
+        : before.Icon ?? `spriteoutput/skillicons/avatar/${String(skill.id ?? key).slice(0, -2)}/skillicon_${String(skill.id ?? key).slice(0, -2)}_${type.toLowerCase()}.webp`,
       Desc: localized(skill.desc, before.Desc),
       SimpleDesc: localized(skill.simple_desc, before.SimpleDesc),
       RatedSkillTreeID: before.RatedSkillTreeID ?? [],
@@ -212,7 +340,7 @@ function convertSkills(skills, previous = {}) {
   }));
 }
 
-function convertSkillTrees(trees, previous = {}) {
+function convertSkillTrees(trees, previous = {}, avatarId, useLocalAssets = false) {
   const old = record(previous);
   return Object.fromEntries(Object.entries(record(trees)).map(([anchor, rawGroup]) => {
     const group = record(rawGroup);
@@ -220,12 +348,16 @@ function convertSkillTrees(trees, previous = {}) {
     return [normalizedAnchor, Object.fromEntries(Object.entries(group).map(([level, raw]) => {
       const point = record(raw);
       const before = record(record(old[normalizedAnchor] ?? old[anchor])[level]);
-      const iconName = point.icon ? String(point.icon).toLowerCase().replace(/\.png$/, ".webp") : "";
-      const iconPath = iconName
-        ? (/^skillicon_/.test(iconName)
-          ? `spriteoutput/skillicons/avatar/${skillIconAvatarId(iconName, point.point_id)}/${iconName}`
-          : `spriteoutput/ui/avatar/icon/${iconName}`)
-        : before.Icon ?? "";
+      const sourceIconName = point.icon ? String(point.icon).replace(/\.png$/i, ".webp") : "";
+      const iconName = sourceIconName.toLowerCase();
+      const iconPath = useLocalAssets && sourceIconName
+        ? localAvatarIcon(avatarId, sourceIconName)
+        : before.Icon?.startsWith("/hsr/assets/") ? before.Icon
+        : iconName
+          ? (/^skillicon_/.test(iconName)
+            ? `spriteoutput/skillicons/avatar/${skillIconAvatarId(iconName, point.point_id)}/${iconName}`
+            : `spriteoutput/ui/avatar/icon/${iconName}`)
+          : before.Icon ?? "";
       return [level, {
         PointID: number(point.point_id, number(before.PointID)),
         PointType: number(point.point_type, number(before.PointType)),
@@ -248,19 +380,19 @@ function convertSkillTrees(trees, previous = {}) {
   }));
 }
 
-function convertEnhanced(value, previous = {}) {
+function convertEnhanced(value, previous = {}, avatarId, useLocalAssets = false) {
   const old = record(previous);
   return Object.fromEntries(Object.entries(record(value)).map(([key, raw]) => {
     const form = record(raw);
     const before = record(old[key]);
-    const trees = convertSkillTrees(form.skill_trees, before.SkillTrees);
-    const skills = convertSkills(form.skills, before.Skills);
+    const trees = convertSkillTrees(form.skill_trees, before.SkillTrees, avatarId, useLocalAssets);
+    const skills = convertSkills(form.skills, before.Skills, avatarId, skillIconsFromTrees(form.skill_trees), useLocalAssets);
     linkSkillsToTraceTrees(skills, trees);
     return [key, {
       EnhancedID: number(form.enhanced_id, Number(key)),
       SPNeed: form.sp_need ?? before.SPNeed ?? null,
-      Ranks: convertRanks(form.ranks, before.Ranks),
-      ExRanks: convertRanks(form.ex_ranks, before.ExRanks),
+      Ranks: convertRanks(form.ranks, before.Ranks, avatarId, useLocalAssets),
+      ExRanks: convertRanks(form.ex_ranks, before.ExRanks, avatarId, useLocalAssets),
       Skills: skills,
       SkillTrees: trees,
     }];
@@ -276,7 +408,7 @@ function linkSkillsToTraceTrees(skills, trees) {
   }
 }
 
-function toIndexEntry(id, listing, detail, previous) {
+function toIndexEntry(id, listing, detail, previous, hasLocalImages) {
   const old = record(previous);
   const localizedNames = {
     ...record(old.Name),
@@ -292,7 +424,7 @@ function toIndexEntry(id, listing, detail, previous) {
     BaseType: detail.base_type ?? listing.baseType ?? old.BaseType,
     DamageType: detail.damage_type ?? listing.damageType ?? old.DamageType,
     Name: name,
-    Image: old.Image ?? imagePaths(id),
+    Image: hasLocalImages ? { ...record(old.Image), ...imagePaths(id, true) } : old.Image ?? imagePaths(id),
     Release: old.Release ?? true,
     MaxPromotion: 6,
     MaxRank: 6,
@@ -303,7 +435,7 @@ function toIndexEntry(id, listing, detail, previous) {
     Stats: convertStats(detail.stats),
     Ranks: {},
     Skills: {},
-    SkillTrees: convertSkillTrees(detail.skill_trees, old.SkillTrees),
+    SkillTrees: convertSkillTrees(detail.skill_trees, old.SkillTrees, id, hasLocalImages),
     Relics: convertRelics(detail.relics, old.Relics),
     Enhanced: null,
     Unique: old.Unique ?? null,
@@ -314,17 +446,17 @@ function toIndexEntry(id, listing, detail, previous) {
   };
 }
 
-function toHeavyDetail(detail, previous) {
+function toHeavyDetail(detail, previous, avatarId, useLocalAssets) {
   const old = record(previous);
-  const trees = convertSkillTrees(detail.skill_trees, old.SkillTrees);
-  const skills = convertSkills(detail.skills, old.Skills);
+  const trees = convertSkillTrees(detail.skill_trees, old.SkillTrees, avatarId, useLocalAssets);
+  const skills = convertSkills(detail.skills, old.Skills, avatarId, skillIconsFromTrees(detail.skill_trees), useLocalAssets);
   linkSkillsToTraceTrees(skills, trees);
   return {
     Skills: skills,
     SkillTrees: trees,
-    Ranks: convertRanks(detail.ranks, old.Ranks),
-    ExRanks: convertRanks(detail.ex_ranks, old.ExRanks),
-    Enhanced: convertEnhanced(detail.enhanced, old.Enhanced),
+    Ranks: convertRanks(detail.ranks, old.Ranks, avatarId, useLocalAssets),
+    ExRanks: convertRanks(detail.ex_ranks, old.ExRanks, avatarId, useLocalAssets),
+    Enhanced: convertEnhanced(detail.enhanced, old.Enhanced, avatarId, useLocalAssets),
     Memosprite: old.Memosprite ?? null,
   };
 }
@@ -337,6 +469,9 @@ console.log(`Loading Nanoka HSR ${requestedVersion} data (${version})…`);
 const indexUrl = `${API_ROOT}/hsr/${version}/character.json`;
 const nanokaIndex = await fetchJson(indexUrl);
 const currentIndex = await readBrotliJson(path.join(DATA_DIR, "avatar_index.json.br"));
+const newCharacterIds = [...new Set((Array.isArray(manifest?.hsr?.new?.character) ? manifest.hsr.new.character : [])
+  .map(String)
+  .filter((id) => Object.hasOwn(nanokaIndex, id)))];
 const detailResults = await fetchPool(Object.entries(nanokaIndex), 8, async ([id, listing]) => {
     const detailUrl = `${API_ROOT}/hsr/${version}/en/character/${id}.json`;
     try {
@@ -351,6 +486,10 @@ const detailResults = await fetchPool(Object.entries(nanokaIndex), 8, async ([id
       throw error;
     }
   });
+const localImageIds = dryRun ? new Set() : await downloadAvatarAssets(newCharacterIds, detailResults);
+if (dryRun && newCharacterIds.length) {
+  console.log(`Dry run: would download avatar, Eidolon, skill, and trace images for ${newCharacterIds.length} new characters.`);
+}
 
 const nextIndex = { ...currentIndex };
 const detailsToWrite = [];
@@ -363,10 +502,11 @@ for (const result of detailResults) {
   }
   const previousIndex = currentIndex[id];
   const previousHeavy = await readBrotliJson(path.join(DATA_DIR, "avatar_detail", `${id}.json.br`)).catch(() => ({}));
-  const indexEntry = toIndexEntry(id, listing, detail, previousIndex);
-  const heavy = toHeavyDetail(detail, previousHeavy);
+  const indexEntry = toIndexEntry(id, listing, detail, previousIndex, localImageIds.has(String(id)));
+  const useLocalImages = localImageIds.has(String(id));
+  const heavy = toHeavyDetail(detail, previousHeavy, id, useLocalImages);
   for (const [language, translated] of Object.entries(translations ?? {})) {
-    if (translated) mergeLocale(heavy, toHeavyDetail(translated, previousHeavy), language);
+    if (translated) mergeLocale(heavy, toHeavyDetail(translated, previousHeavy, id, useLocalImages), language);
   }
   nextIndex[id] = indexEntry;
   detailsToWrite.push({ id, heavy });

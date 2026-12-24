@@ -1,0 +1,232 @@
+{
+  "id": 4044012,
+  "name": "First Genius, Entelechy, Zandar",
+  "desc": "The Theoros who had silently observed hundreds of millions of cycles in the name of Lycurgus, and inherited the will of Genius Society member #1, Zandar One Kuwabara. With the authority of the very first Genius, he wields power beyond that of legends and gods, in an attempt to lead a long-running experiment toward the fate of Destruction.",
+  "monster_camp_id": 7,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 11160,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4044010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 160,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4044012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 404401201,
+          "skill_name": "Celestial Displacement Theory",
+          "skill_desc": "Deals minor Quantum DMG to one designated target and units adjacent to the target.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 404401202,
+          "skill_name": "Potential Realization Conjecture",
+          "skill_desc": "Grants <u>\"Potential Realization\"</u> effect to one designated friendly unit and causes them to immediately take action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240440102": {
+              "name": "Potential Realization",
+              "desc": "DMG dealt increases, and HP is restored at the start of turn.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401203,
+          "skill_name": "Antinomy of Erudition",
+          "skill_desc": "Deals minor Quantum DMG to one designated target, advances their action and dispels control states on them. Additionally, applies the <u>\"Antinomy\"</u> effect on them.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "240440101": {
+              "name": "Antinomy",
+              "desc": "Unit's Ultimate is activated. Using the Ultimate prioritizes reducing Shield and causes Non-fatal HP loss. If the Ultimate is not used during the effect duration, the Energy will be restored when the effect ends.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401204,
+          "skill_name": "Imaginary Geometric Inference Method",
+          "skill_desc": "Deals successive minor Quantum DMG to one random target.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 404401205,
+          "skill_name": "SET Proof_Method=Black_Tide",
+          "skill_desc": "Switches to \"Disputation Mode.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 404401206,
+          "skill_name": "DEL Invasion_Variable",
+          "skill_desc": "Deals minor Quantum DMG to one designated target and units adjacent to the target.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 404401207,
+          "skill_name": "DEFRAG Life_Optimization",
+          "skill_desc": "While this unit is in \"Disputation Mode,\" permanently grants all enemy units (except this unit) the <u>\"Stormride\"</u> and <u>\"Retribution of 'Law'\"</u> effects.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240220101": {
+              "name": "Stormride",
+              "desc": "Targets affected by \"Stormride\" will immediately take action after the turn ends. Turns triggered by \"Stormride\" cannot be triggered again. This effect is dispelled after being inflicted with Weakness Break.",
+              "param": []
+            },
+            "240440103": {
+              "name": "Retribution of \"Law\"",
+              "desc": "Lose HP after each action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401208,
+          "skill_name": "Origination && Destruction",
+          "skill_desc": "Deals minor Quantum DMG to 2 targets, advances their actions, and dispels control states on them. Additionally, applies the <u>\"Antinomy\"</u> effect on them.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "240440101": {
+              "name": "Antinomy",
+              "desc": "Unit's Ultimate is activated. Using the Ultimate prioritizes reducing Shield and causes Non-fatal HP loss. If the Ultimate is not used during the effect duration, the Energy will be restored when the effect ends.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401209,
+          "skill_name": "FORMAT Malfunction_Zone",
+          "skill_desc": "Deals successive minor Quantum DMG to one random target.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 404401210,
+          "skill_name": "Query: Prime Mover's Outcome",
+          "skill_desc": "Deals massive Quantum DMG to all targets that is <u>distributed evenly</u>. DMG increases based on the number of enhancements, and has a high chance to inflict Entanglement on targets equal to the number of enhancements. Simultaneously, switches to \"Evolution Mode.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401211,
+          "skill_name": "Mythos Axiom",
+          "skill_desc": "Currently in \"Evolution Mode.\" After a certain number of friendly units have been generated on the field or target memosprites have been summoned, Zandar will use \"SET Proof_Method=Black_Tide.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 404401212,
+          "skill_name": "Logos ALG",
+          "skill_desc": "Currently in the \"Disputation Mode.\" \"CALL _DESTRUCTION_THEOREM\" will be generated in the Action Order. Each time \"CALL _DESTRUCTION_THEOREM\" takes action, it enhances Zandar's next \"Query: Prime Mover's Outcome.\" Zandar will use \"Query: Prime Mover's Outcome\" after a certain accumulation of friendly units being eliminated, target characters being knocked down, or memosprite disappearances is reached.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 404401213,
+          "skill_name": "Corporeal Formula",
+          "skill_desc": "Each mode switch increases this unit's DMG received.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4044012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

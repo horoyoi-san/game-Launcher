@@ -1,5 +1,5 @@
 "use client";
-import { getDamageTypeIconPath, getNameChar } from '@hsr/helper';
+import { getDamageTypeIconPath, getHsrImageUrl, getNameChar } from '@hsr/helper';
 import useLocaleStore from '@hsr/stores/localeStore';
 import { AvatarDetail } from '@hsr/types';
 import ParseText from '../parseText';
@@ -74,7 +74,7 @@ function CharacterCard({ data, priority = false, compact = false }: CharacterCar
               width={376}
               height={512}
               unoptimized
-              src={`${process.env.CDN_URL}/${data.Image.AvatarIconPath}`}
+              src={getHsrImageUrl(data.Image.AvatarIconPath)}
               loading={priority ? "eager" : "lazy"}
               fetchPriority={priority ? "high" : "auto"}
               className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
@@ -86,7 +86,7 @@ function CharacterCard({ data, priority = false, compact = false }: CharacterCar
             width={376}
             height={512}
             unoptimized
-            src={`${process.env.CDN_URL}/${data.Image.AvatarIconPath}`}
+            src={getHsrImageUrl(data.Image.AvatarIconPath)}
             loading={priority ? "eager" : "lazy"}
             fetchPriority={priority ? "high" : "auto"}
             className="h-full w-full object-contain transition-transform duration-300 ease-out group-hover:scale-105"

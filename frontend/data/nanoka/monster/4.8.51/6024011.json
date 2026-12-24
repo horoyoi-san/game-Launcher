@@ -1,0 +1,198 @@
+{
+  "id": 6024011,
+  "name": "\"Nian Beast\"",
+  "desc": "One of the \"nian beasts\" hunted by the Mingdi Fleet. Combining traits of the Scions of Long and leviathans, it resembles a giant bat under the night sky.\\nIt seems to have been driven into this airspace by someone. Its body has been contaminated by \"Finality,\" and every move it makes plays an eerie melody. Every battle against it resembles a midnight ball.",
+  "monster_camp_id": 7,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 232.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 100,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 6024011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 602401101,
+          "skill_name": "Engage Central Stop",
+          "skill_desc": "Applies the \"Forte\" state to one friendly unit, \"Pulsing False-Heart.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401107,
+          "skill_name": "Leviathan's Vestige Valor",
+          "skill_desc": "When \"Pulsing False-Heart,\" \"Dextral Claw of Dirge,\" and \"Sinistral Claw of Nocturne\" have not all been defeated, the \"Nian Beast\" is in an untargetable state and will not take DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401102,
+          "skill_name": "Engage Right Stop",
+          "skill_desc": "Applies the \"Forte\" state to one friendly unit, \"Dextral Claw of Dirge.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401103,
+          "skill_name": "Engage Left Stop",
+          "skill_desc": "Applies the \"Forte\" state to one friendly unit, \"Sinistral Claw of Nocturne.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401105,
+          "skill_name": "Grand Tutti",
+          "skill_desc": "Inflicts the \"Forte\" state on all friendly units.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401104,
+          "skill_name": "Midnight Trill",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 602401106,
+          "skill_name": "Dimstar Curtain Call",
+          "skill_desc": "Deals massive Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 602401109,
+          "skill_name": "Thick of the Night",
+          "skill_desc": "\"Pulsing False-Heart,\" \"Dextral Claw of Dirge,\" and \"Sinistral Claw of Nocturne\" accumulate \"Revelry\" when taking action. Parts in the \"Forte\" state will gain additional \"Revelry\" when taking action. When \"Revelry\" reaches a certain amount, immediately uses \"Dimstar Curtain Call.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401108,
+          "skill_name": "Thick of the Night",
+          "skill_desc": "When \"Pulsing False-Heart,\" \"Dextral Claw of Dirge,\" and \"Sinistral Claw of Nocturne\" take action, they accumulate \"Revelry.\" Parts in the \"Forte\" state gain additional \"Revelry\" when taking action. Once a certain amount of \"Revelry\" is accumulated, \"Midnight Trill\" is immediately used.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401110,
+          "skill_name": "Accrescendo Scale",
+          "skill_desc": "When each part enters the \"Forte\" state, Toughness cannot be reduced, DMG dealt increases, and \"Revelry\" gained increases. When HP is reduced to 1 while in the \"Forte\" state, restores HP. The efficiency of <color=#8492fa><u>Contra-Time DMG</u></color> in dispelling the \"Forte\" state greatly increases. When the \"Forte\" state is dispelled, the corresponding part receives massive DMG and has its action delayed.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000039": {
+              "name": "Contra-Time DMG",
+              "desc": "DMG dealt by characters affected by the Finality. Contra-Break DMG falls under Contra-Time DMG.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 602401111,
+          "skill_name": "Groove Resonance",
+          "skill_desc": "During <u>Finality Chorus</u>, after an ally target deals DMG to a part in the \"Forte\" state, they gain \"Groove,\" increasing their DMG dealt. When all ally characters gain \"Groove,\" \"Groove Resonance\" is triggered, granting allies a fixed amount of Finality Energy, increasing the DMG dealt by all ally targets, and granting them a <color=#8492fa><u>Contra-Time DMG</u></color> Boost.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "Finality Chorus",
+              "desc": "A global effect activated when the Finality Leader uses their Finality Skill. During this period, \"Finality Countdown\" appears on the Action Order, and Finality Chorus ends when \"Finality Countdown\" takes action.",
+              "param": []
+            },
+            "10000039": {
+              "name": "Contra-Time DMG",
+              "desc": "DMG dealt by characters affected by the Finality. Contra-Break DMG falls under Contra-Time DMG.",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6024011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

@@ -426,7 +426,7 @@ export default function Header() {
                 <div className="hsr-actions-navbar navbar-center fixed bottom-3 z-[70] hidden 2xl:flex rounded-xl border border-base-content/10 bg-base-100/15 px-2 py-1 shadow-sm backdrop-blur-md">
                     <ul className="menu menu-horizontal gap-1.5 p-0 text-sm font-medium">
                         <li>
-                            <details className="dropdown dropdown-top">
+                            <details className="dropdown dropdown-top overflow-visible">
                                 <summary className="px-3 py-1.5 hover:bg-base-100/25 rounded-lg transition-all duration-200">{transI18n("loadData")}</summary>
                                 <ul className="hsr-dropdown-menu dropdown-content p-2 space-y-1 w-44 z-50">
                                     <li><button type="button" className="rounded-md" onClick={() => {
@@ -466,7 +466,7 @@ export default function Header() {
                             </details>
                         </li>
                         <li>
-                            <details className="dropdown dropdown-top">
+                            <details className="dropdown dropdown-top overflow-visible">
                                 <summary className="px-3 py-1.5 hover:bg-base-100/25 rounded-lg transition-all duration-200">{transI18n("exportData")}</summary>
                                 <ul className="hsr-dropdown-menu dropdown-content p-2 space-y-1 w-44 z-50">
                                     <li><button type="button" className="rounded-md" onClick={handleExportFreeSR}>{transI18n("freeSr")}</button></li>

@@ -1,0 +1,120 @@
+{
+  "id": 3004024,
+  "name": "千面相のスコート（汚染）",
+  "desc": "すべての撮影リソースを集め、大物の中の大物となった主人公スコート。サーヴァントによって意識と魂を分離された後、千の顔を以って開拓者への復讐の道を歩み始めた。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1627.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3004023.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 80,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3004024,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402401,
+          "skill_name": "狼の忍耐",
+          "skill_desc": "今回の戦闘において、「千面相のスコート」はすべての「スコート」とHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402402,
+          "skill_name": "狼の誘惑",
+          "skill_desc": "アクションバーに「孤狼の咆哮」を追加する。「孤狼の咆哮」が行動する時、フィールド上にいるすべての「スコート」にある行動制限系デバフおよび弱点撃破状態を解除し、「スコート」全体の「嘲笑」状態を「狂乱」状態にする。さらに、「孤狼へ：卑劣な人生」を発動する。1体の「スコート」が弱点撃破されるたび、「孤狼の咆哮」の行動順が小幅遅延される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402403,
+          "skill_name": "孤狼へ：卑劣な人生",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402404,
+          "skill_name": "自費労働",
+          "skill_desc": "戦闘中、ボスを強化する「黒い泥」が出現する。「激怒するスコート（汚染）」が強化された後、即座に「狼の残業」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3004024,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

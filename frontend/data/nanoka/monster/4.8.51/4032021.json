@@ -1,0 +1,1942 @@
+{
+  "id": 4032021,
+  "name": "Long-Shattered Vessel",
+  "desc": "Each and every clone summoned by the Flame Reaver using the Calamity Power is a seed of ruin harboring the will of destruction within.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 651,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4032020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": null,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4032021,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202111,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.285714,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202112,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.428571,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202113,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.857143,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 100,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202114,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.085714,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 100,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -240,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202121,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.285714,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202122,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.428571,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202123,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.857143,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 100,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202131,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.285714,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202132,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.428571,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202133,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 100,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202141,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.285714,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202142,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.428571,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202143,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.285714,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 100,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202151,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.571429,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -180,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202152,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.428571,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -180,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202153,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.428571,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 135,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -180,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202101,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202102,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202103,
+          "skill_name": "Heed My Chants",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Flame Reaver of Doomsday Led Astray\" is in the \"Steadfast Safeguard\" state, reduces DMG received by this unit. When \"Flame Reaver of Doomsday Led Astray\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by this attack, then this unit will attack together with \"Flame Reaver of Doomsday Led Astray\" and be absorbed afterward.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202104,
+          "skill_name": "Share In My Ritual",
+          "skill_desc": "After receiving a killing blow, if \"Flame Reaver of Doomsday Led Astray\" is still in the <u>\"Shackle Shatter\"</u> state, be instantly resummoned, but \"Flame Reaver of Doomsday Led Astray\" loses 1 <u>\"Calamity Power\"</u> stack and Toughness is reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "Shackle Shatter",
+              "desc": "Alternates between using \"Dying Sobs\" and \"But Suffering is Essential.\" \"Dying Sobs\" summons \"Long-Shattered Vessel\" and enters Charging state, and \"But Suffering is Essential\" deals Powerful Attacks. \"Calamity Power\" stacks increases the Hits Per Action of Powerful Attacks. After destroying \"Long-Shattered Vessel,\" Toughness and \"Calamity Power\" stacks can be reduced. In the second phase, \"Silent Sorrow\" and \"Cry Not for the Discarded\" will be used, and \"Calamity Power\" stacks increases.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202105,
+          "skill_name": "Plummeting Strike",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202106,
+          "skill_name": "Return to Faded Ashes",
+          "skill_desc": "Deals minor Physical DMG to one designated target and is then absorbed by \"Flame Reaver of Doomsday Led Astray,\" allowing them to gain 1 stack of <u>\"Calamity Power\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4032021,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032021,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032021,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032021,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032021,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032021,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032021,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 "use client"
-import { replaceByParam, getLocaleName } from '@hsr/helper';
+import { getHsrImageUrl, replaceByParam, getLocaleName } from '@hsr/helper';
 import Image from "next/image";
 import ParseText from "../parseText";
 import useLocaleStore from "@hsr/stores/localeStore";
@@ -169,7 +169,7 @@ export default function EidolonsInfo() {
                                                     ? "drop-shadow-[0_0_10px_rgba(var(--color-primary),0.3)] drop-shadow-[0_0_2px_rgba(255,255,255,0.75)]"
                                                     : "grayscale brightness-90 opacity-90 drop-shadow-[0_0_3px_rgba(255,255,255,0.9)] drop-shadow-[0_0_14px_rgba(190,205,255,0.35)] group-hover:brightness-100"
                                         }`}
-                                        src={`${process.env.CDN_URL}/ui/ui3d/rank/_dependencies/textures/${avatarSelected.ID}/${avatarSelected.ID}_rank_${rank.Rank}.webp`}
+                                        src={getHsrImageUrl(rank.Image || `ui/ui3d/rank/_dependencies/textures/${avatarSelected.ID}/${avatarSelected.ID}_rank_${rank.Rank}.webp`)}
                                         alt=""
                                         unoptimized
                                         width={320}
@@ -243,7 +243,7 @@ export default function EidolonsInfo() {
                                             className={`h-full w-full scale-[1.7] object-contain ${
                                                 isUnlocked ? "" : "grayscale opacity-200"
                                             }`}
-                                            src={`${process.env.CDN_URL}/${exRank.Image.toLowerCase()}`}
+                                            src={getHsrImageUrl(exRank.Image.toLowerCase())}
                                             alt=""
                                             unoptimized
                                             width={128}
@@ -281,7 +281,7 @@ export default function EidolonsInfo() {
                                 <div className="mt-1 flex h-[72px] shrink-0 items-center justify-center border border-base-300/70 bg-black/35">
                                     <Image
                                         className="h-14 w-14 object-contain"
-                                        src={`${process.env.CDN_URL}/${selectedRank.Icon}`}
+                                        src={getHsrImageUrl(selectedRank.Icon)}
                                         alt=""
                                         unoptimized
                                         width={80}
@@ -314,7 +314,7 @@ export default function EidolonsInfo() {
                                 <div className="mt-1 flex h-[72px] shrink-0 items-center justify-center border border-base-300/70 bg-black/35">
                                     <Image
                                         className="h-14 w-14 object-contain"
-                                        src={`${process.env.CDN_URL}/${selectedExRank.Icon}`}
+                                        src={getHsrImageUrl(selectedExRank.Icon)}
                                         alt=""
                                         unoptimized
                                         width={80}

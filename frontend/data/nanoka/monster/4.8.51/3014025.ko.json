@@ -1,0 +1,181 @@
+{
+  "id": 3014025,
+  "name": "기억의 영역 밈 「무엇이 죽음으로 향하는가」",
+  "desc": "특정 인지가 있는 실체로, 기억의 영역 속 잠재의식 조각이 쌓여서 만들어졌다.\\n신비하고 위험한 기억의 영역 밈이며, 꿈에서 존재해선 안 되는 「죽음」으로 여겨진다. 그것의 사악한 그림자는 열두 순간에서 배회하며, 그것이 다다른 곳은 예측 불가한 재앙이 반드시 발생한다. 날카로운 칼날로 흉보를 퍼뜨리고, 죽음의 그림자로 좋은꿈을 뒤덮는다",
+  "monster_camp_id": null,
+  "attack_base": 10,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 11160,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3014020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3014025,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402501,
+          "skill_name": "장례의 입맞춤",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402502,
+          "skill_name": "죽음의 검은 비",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402503,
+          "skill_name": "마음을 담은 애도문",
+          "skill_desc": "자신이 가하는 피해를 증가시킨다. 지속 시간: 1턴. 약점 격파 상태에 빠지면 해제된다. 발동할 때마다 피해 증가를 1스택 획득하며, 이후 소환되는 [영면의 묘비]의 HP가 1칸 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402504,
+          "skill_name": "빛의 소멸",
+          "skill_desc": "[일몰] 상태에 진입한다. 아군이 일반 공격, 전투 스킬, 필살기를 발동할 때마다 1스택 중첩되며, [일몰]이 3스택까지 중첩되면 직전에 행동한 아군에게 즉시 [소실된 황혼의 색채]를 발동한다. [소실된 황혼의 색채]를 1회 발동하거나 약점이 격파되면 해당 효과는 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402505,
+          "skill_name": "소실된 황혼의 색채",
+          "skill_desc": "직전에 일반 공격, 전투 스킬, 필살기를 발동한 아군 1명에게 즉시 치명적인 공격을 발동하여 [꿈의 죽음] 상태에 빠뜨린다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402506,
+          "skill_name": "어두운 밤 속으로",
+          "skill_desc": "[드리워지는 밤의 장막] 상태에 진입하고 [약점 무효] 효과를 획득하며, 모든 아군의 에너지를 회복한다. 상태가 지속되는 동안 가장 먼저 행동한 아군 1명을 고정한다. 다음번 행동 시 [물이 물에 사라지듯]을 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402507,
+          "skill_name": "물이 물에 사라지듯",
+          "skill_desc": "고정된 모든 아군에게 치명적인 공격을 즉시 발동하여 [꿈의 죽음] 상태에 빠트린다. 고정된 목표가 없을 경우 랜덤 아군 1명에게 치명적인 공격을 발동하고 [꿈의 죽음] 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402508,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402509,
+          "skill_name": "슬픈 참사랑이 추모할 수 없는 곳",
+          "skill_desc": "아군이 [꿈의 죽음] 상태에 빠질 때마다 대응하는 [영면의 묘비] 1개를 소환한다. 모든 아군이 [꿈의 죽음] 상태에 빠지거나 전투 불능 상태일 경우 전투에 실패한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402510,
+          "skill_name": "물이 물에 사라지듯",
+          "skill_desc": "고정된 모든 아군에게 치명적인 공격을 즉시 발동하여 [꿈의 죽음] 상태에 빠트린다. 고정된 목표가 없을 경우 랜덤 아군 2명에게 치명적인 공격을 발동하고 [꿈의 죽음] 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3014025,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014025,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014025,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014025,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014025,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014025,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014025,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

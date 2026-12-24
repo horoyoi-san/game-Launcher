@@ -1,0 +1,717 @@
+{
+  "id": 4023010,
+  "name": "Noontide Gryphon",
+  "desc": "In the ancient Era Creatura, Aquila, after forging the Dawn Device, collaborated with Kephale to bring forth the legendary beasts embodying the Titans. The Noontide Gryphon is said to represent Aquila after opening their eyes to bestow light upon the world.",
+  "monster_camp_id": 13,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1209,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4023010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4023010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "Through the Darkness",
+          "skill_desc": "Deals minor Fire DMG to one designated target.",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "Heralding the Dawn",
+          "skill_desc": "Deals minor Fire DMG to 3 consecutive targets, starting from the left side of the team, applies <u>Aquila's Mark</u> to targets hit, and also summons \"Meteoric Eagle.\"",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "Light the Future",
+          "skill_desc": "Lock on to 1 target and enters the \"Light the Future\" state. \"Praise Aquila\" will be used with next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "Praise Aquila",
+          "skill_desc": "Deals Fire DMG to locked on targets and adjacent targets and applies <u>\"Aquila's Mark\"</u> to targets hit.",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.384615,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "Through the Darkness",
+          "skill_desc": "Deals minor Fire DMG to one designated target.",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "Heralding the Dawn",
+          "skill_desc": "Deals minor Fire DMG to 3 consecutive targets, starting from the left side of the team, applies <u>Aquila's Mark</u> to targets hit, and also summons \"Meteoric Eagle.\"",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "Light the Future",
+          "skill_desc": "Lock on to 1 target and enters the \"Light the Future\" state. \"Praise Aquila\" will be used with next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "Praise Aquila",
+          "skill_desc": "Deals Fire DMG to locked on targets and adjacent targets and applies <u>\"Aquila's Mark\"</u> to targets hit.",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 6.346154,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "Through the Darkness",
+          "skill_desc": "Deals minor Fire DMG to one designated target.",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "Heralding the Dawn",
+          "skill_desc": "Deals minor Fire DMG to 3 consecutive targets, starting from the left side of the team, applies <u>Aquila's Mark</u> to targets hit, and also summons \"Meteoric Eagle.\"",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "Light the Future",
+          "skill_desc": "Lock on to 1 target and enters the \"Light the Future\" state. \"Praise Aquila\" will be used with next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "Praise Aquila",
+          "skill_desc": "Deals Fire DMG to locked on targets and adjacent targets and applies <u>\"Aquila's Mark\"</u> to targets hit.",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.326923,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "Through the Darkness",
+          "skill_desc": "Deals minor Fire DMG to one designated target.",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "Heralding the Dawn",
+          "skill_desc": "Deals minor Fire DMG to 3 consecutive targets, starting from the left side of the team, applies <u>Aquila's Mark</u> to targets hit, and also summons \"Meteoric Eagle.\"",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "Light the Future",
+          "skill_desc": "Lock on to 1 target and enters the \"Light the Future\" state. \"Praise Aquila\" will be used with next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "Praise Aquila",
+          "skill_desc": "Deals Fire DMG to locked on targets and adjacent targets and applies <u>\"Aquila's Mark\"</u> to targets hit.",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.769231,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301001,
+          "skill_name": "Through the Darkness",
+          "skill_desc": "Deals minor Fire DMG to one designated target.",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402301002,
+          "skill_name": "Heralding the Dawn",
+          "skill_desc": "Deals minor Fire DMG to 3 consecutive targets, starting from the left side of the team, applies <u>Aquila's Mark</u> to targets hit, and also summons \"Meteoric Eagle.\"",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301003,
+          "skill_name": "Light the Future",
+          "skill_desc": "Lock on to 1 target and enters the \"Light the Future\" state. \"Praise Aquila\" will be used with next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301004,
+          "skill_name": "Praise Aquila",
+          "skill_desc": "Deals Fire DMG to locked on targets and adjacent targets and applies <u>\"Aquila's Mark\"</u> to targets hit.",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402301001": {
+              "name": "Aquila's Mark",
+              "desc": "After any ally target defeats an enemy target, this mark can be dispelled, prioritizing the target that dealt the fatal damage.\\nWhen the target possesses 2 stacks of \"Aquila's Mark,\" dispel all marks and the target takes Fire DMG and loses Energy.\\nWhen the target possesses both \"Aquila's Mark\" and \"Oronyx's Mark\" simultaneously, dispel all marks and the target takes True DMG based on their Max HP, loses Energy, and has a high chance to be afflicted with Entanglement.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4023010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

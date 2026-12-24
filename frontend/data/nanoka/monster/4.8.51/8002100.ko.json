@@ -1,0 +1,117 @@
+{
+  "id": 8002100,
+  "name": "일꿀이",
+  "desc": "뭇별 속에서 길을 잃은 다른 차원의 생물. 성격이 온순하고 단맛이 나며, 식용할 수 없다. 일생에서 대부분의 시간을 음식 섭취와 도주에 사용한다. 종종 이를 우연히 만난 여행자들은 길조로 여기곤 한다",
+  "monster_camp_id": 4,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 315,
+  "hp_base": 334.8,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8002050.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 83,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 8002100,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800210001,
+          "skill_name": "무… 무서워",
+          "skill_desc": "저금통이 놀랐다. 2턴 뒤 도주한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800210002,
+          "skill_name": "도… 도망쳐",
+          "skill_desc": "저금통이 공황에 빠졌다. 1턴 뒤 도주한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800210003,
+          "skill_name": "후… 도망쳤다",
+          "skill_desc": "저금통이 순식간에 흔적도 없이 줄행랑을 친다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8002100,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002100,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002100,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002100,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002100,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002100,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002100,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

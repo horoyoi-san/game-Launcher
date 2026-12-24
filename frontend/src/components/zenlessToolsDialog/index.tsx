@@ -40,6 +40,8 @@ export default function ZenlessToolsDialog({
   const [isFetching, setIsFetching] = useState(false);
   const [isInstallingPatch, setIsInstallingPatch] = useState(false);
   const [patchStatus, setPatchStatus] = useState("Checking installed patch...");
+  const [offsetVersion, setOffsetVersion] = useState("3.5.3");
+  const [offsetVersions, setOffsetVersions] = useState<string[]>([]);
 
   const loadOffsets = async () => {
     setIsLoading(true);
@@ -78,6 +80,20 @@ export default function ZenlessToolsDialog({
     }
 
     void loadOffsets();
+    void FSService.ListNAPOffsetVersions()
+      .then((versions) => {
+        if (!active) return;
+        setOffsetVersions(versions);
+        const betaVersions = versions
+          .filter((version) => /^CNBetaWin/.test(version))
+          .sort((left, right) => right.localeCompare(left, undefined, { numeric: true }));
+        if (betaVersions.length > 0) {
+          setOffsetVersion(betaVersions[0].replace(/\.zon$/, "").replace(/^CNBetaWin/, ""));
+        }
+      })
+      .catch((error: unknown) => {
+        if (active) setOffsetsError(error instanceof Error ? error.message : String(error));
+      });
     void FSService.GetExistingConfigFiles(gameDir, configFiles)
       .then((files) => {
         if (active) setKnownConfigFiles(files);
@@ -102,7 +118,7 @@ export default function ZenlessToolsDialog({
     setIsFetching(true);
     setOffsetsError("");
     try {
-      const content = await FSService.FetchUpstreamOffsetsFile();
+      const content = await FSService.FetchUpstreamOffsetsFile(offsetVersion);
       if (!content.trim()) throw new Error("The upstream offsets.zon file is empty.");
       setOffsets(content);
       toast.success("Latest offsets loaded. Save to apply them.");
@@ -247,13 +263,28 @@ export default function ZenlessToolsDialog({
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <h3 className="text-sm font-bold">offsets.zon</h3>
-                  <p className="mt-1 text-xs text-white/45">Fetch the latest upstream data, review it, then save it into the game folder.</p>
+                  <p className="mt-1 text-xs text-white/45">Choose an upstream version, review it, then save it into the game folder.</p>
                 </div>
-                <div className="flex gap-2">
+                <div className="flex flex-wrap items-end gap-2">
+                  <label className="flex flex-col gap-1 text-[9px] uppercase tracking-wider text-white/50">
+                    Version
+                    <input
+                      type="text"
+                      list="nap-offset-versions"
+                      value={offsetVersion}
+                      onChange={(event) => setOffsetVersion(event.target.value)}
+                      placeholder="3.5.3"
+                      disabled={isFetching}
+                      className="h-9 w-40 border border-white/10 bg-[#070a12] px-3 text-xs normal-case tracking-normal text-cyan-50 outline-none focus:border-cyan-200/50"
+                    />
+                    <datalist id="nap-offset-versions">
+                      {offsetVersions.map((version) => <option key={version} value={version.replace(/\.zon$/, "")} />)}
+                    </datalist>
+                  </label>
                   <button type="button" onClick={() => void loadOffsets()} disabled={!gameDir || isLoading || isFetching || isSaving} className="arcade-button inline-flex min-h-9 items-center gap-2 px-3 text-[10px] disabled:opacity-50">
                     <RefreshCw size={13} />Reload
                   </button>
-                  <button type="button" onClick={() => void fetchOffsets()} disabled={!gameDir || isLoading || isFetching || isSaving} className="arcade-button inline-flex min-h-9 items-center gap-2 px-3 text-[10px] disabled:opacity-50">
+                  <button type="button" onClick={() => void fetchOffsets()} disabled={!gameDir || !offsetVersion.trim() || isLoading || isFetching || isSaving} className="arcade-button inline-flex min-h-9 items-center gap-2 px-3 text-[10px] disabled:opacity-50">
                     <Download size={13} />{isFetching ? "Fetching..." : "Update data"}
                   </button>
                 </div>

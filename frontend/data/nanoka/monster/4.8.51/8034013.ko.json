@@ -1,0 +1,255 @@
+{
+  "id": 8034013,
+  "name": "「<unbreak>10</unbreak>인의 스톤하트」 모략의 사금",
+  "desc": "스타피스 컴퍼니 「전략투자부」의 고위 간부. 「<unbreak>10</unbreak>인의 스톤하트」 중 한 명이다. 초석을 통해 「보존」 사도의 권능을 나눠 받았으며, 자신의 몸을 주사위로 삼고 전장에 뛰어들어 극단적인 승리를 만들어 낸다",
+  "monster_camp_id": 9,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1255.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8034013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401301,
+          "skill_name": "거액의 베팅",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401302,
+          "skill_name": "분산 투자",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401303,
+          "skill_name": "주사위 분수",
+          "skill_desc": "모든 아군에게 소량의 허수 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401304,
+          "skill_name": "갬블 타임",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 단일 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 게임에 진입한 아군에게 피격될 때마다 해당 아군에게 1~6 중 랜덤 포인트를 주고, HP가 1pt로 감소하면 [<u>도래한 시기</u>] 효과를 획득한다. 첫 번째 [「모 아니면 도」]가 피격될 때마다 게임의 배당률이 2배가 된다. 게임에 진입한 단일 아군의 턴 종료 시, 모략의 사금보다 포인트가 낮으면 게임에서 패배한 것으로 간주돼 피격된다. 모략의 사금보다 포인트가 높을 시 즉시 게임에서 승리한 것으로 간주돼 필살기가 활성화된다. 또한 게임에 진입하지 않은 아군은 [조용한 관전] 상태에 빠지고, 해당 상태는 게임 종료 후 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "도래한 시기",
+              "desc": "게임에 진입한 목표에게 피격될 시 반드시 6pt가 생성되며, 게임 종료 시 [벌칙]을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401305,
+          "skill_name": "갬블 파티",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 주고, HP가 1pt로 감소하면 [<u>도래한 시기</u>] 효과를 획득한다. 첫 번째 [「모 아니면 도」]가 피격될 때마다 게임의 배당률이 배가 된다. 모략의 사금의 다음 행동 시 또는 아군이 일정 횟수 행동한 후, 모략의 사금보다 포인트가 낮은 아군은 도박에서 패배한 것으로 간주돼 피격되며, 모략의 사금보다 포인트가 높은 아군은 도박에서 승리한 것으로 간주돼 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "도래한 시기",
+              "desc": "게임에 진입한 목표에게 피격될 시 반드시 6pt가 생성되며, 게임 종료 시 [벌칙]을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401306,
+          "skill_name": "심연의 광란",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 포인트를 배로 획득하며, 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 주고, HP가 1pt로 감소하면 [<u>도래한 시기</u>] 효과를 획득한다. 첫 번째 [「모 아니면 도」]가 피격될 때마다 게임의 배당률이 2배가 된다. 모략의 사금의 다음 행동 시 아군의 포인트 총합이 모략의 사금보다 낮을 시 모두가 게임에서 패배한 것으로 간주돼 피격된다. 아군의 포인트 총합이 모략의 사금보다 높을 시 즉시 모두가 게임에서 승리한 것으로 간주돼 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "도래한 시기",
+              "desc": "게임에 진입한 목표에게 피격될 시 반드시 6pt가 생성되며, 게임 종료 시 [벌칙]을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401307,
+          "skill_name": "패자 퇴장",
+          "skill_desc": "게임에서 패배한 단일 아군에게 허수 속성 피해를 가하고, 높은 확률로 피격된 단일 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401308,
+          "skill_name": "승자 독식",
+          "skill_desc": "게임에서 패배한 아군에게 대량의 허수 속성 피해를 가하고, 높은 확률로 피격된 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401309,
+          "skill_name": "첫 번째로 눈을 감은 거짓말",
+          "skill_desc": "게임의 초기 배당률은 1이며, 최대치는 4다. 게임에서 승리할 때마다 아군은 배당률 스택 수의 [<u>펜고의 선물</u>] 효과를 획득한다. 게임에서 패배할 때마다 아군은 배당률 스택 수의 [<u>펜고의 저주</u>] 효과를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340112": {
+              "name": "펜고의 선물",
+              "desc": "스택마다 가하는 피해가 증가한다",
+              "param": []
+            },
+            "280340113": {
+              "name": "펜고의 저주",
+              "desc": "스택마다 받는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401310,
+          "skill_name": "두 번째로 눈을 감은 사기술",
+          "skill_desc": "게임의 초기 배당률은 1이며, 최대치는 8이다. 게임에서 승리할 때마다 아군은 배당률 스택 수의 [<u>펜고의 선물</u>] 효과를 획득한다. 게임에서 패배할 때마다 아군은 배당률 스택 수의 [<u>펜고의 저주</u>] 효과를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340112": {
+              "name": "펜고의 선물",
+              "desc": "스택마다 가하는 피해가 증가한다",
+              "param": []
+            },
+            "280340113": {
+              "name": "펜고의 저주",
+              "desc": "스택마다 받는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401311,
+          "skill_name": "세 번째로 눈을 감은 계략",
+          "skill_desc": "게임의 초기 배당률은 1이며, 최대치는 <unbreak>16</unbreak>이다. 게임에서 승리할 때마다 모든 아군은 배당률 스택 수의 [<u>펜고의 선물</u>] 효과를 획득한다. 게임에서 패배할 때마다 모든 아군은 배당률 스택 수의 [<u>펜고의 저주</u>] 효과를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340112": {
+              "name": "펜고의 선물",
+              "desc": "스택마다 가하는 피해가 증가한다",
+              "param": []
+            },
+            "280340113": {
+              "name": "펜고의 저주",
+              "desc": "스택마다 받는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401312,
+          "skill_name": "산더미 같은 빚",
+          "skill_desc": "게임이 1회 진행될 때마다 모략의 사금의 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8034013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.5
+    }
+  ]
+}

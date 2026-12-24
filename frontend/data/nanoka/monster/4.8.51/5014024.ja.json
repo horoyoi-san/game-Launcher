@@ -1,0 +1,822 @@
+{
+  "id": 5014024,
+  "name": "苦労の絶えない車掌",
+  "desc": "星穹列車の荒ぶる力を、いったい誰が制御できようか！？パムは暴走し、「合金メカヨロイ・パムキング」へと変貌を遂げた。\\n異常なまでに清潔さにこだわる強大なメカヨロイ、パムキング…その基準によると、ここはすでに汚れているらしい——大・掃・除じゃー！",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 32550,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5014020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 134,
+  "stance_base": 1200,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5014024,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501402401,
+          "skill_name": "魂剪定バサミ",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501402403,
+          "skill_name": "高温殺菌モード",
+          "skill_desc": "「蒸気洗浄」状態に入り、自身の与ダメージをアップさせる。同時に一定層数の「持続除菌」効果を獲得し、自身の受けるダメージをダウンさせる。「持続除菌」効果がすべてクリアされる時、「蒸気洗浄」状態を解除し、大量のダメージを受ける。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402402,
+          "skill_name": "死角なき洗浄",
+          "skill_desc": "味方全体に量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402404,
+          "skill_name": "強力シャボン玉",
+          "skill_desc": "味方全体に量子属性ダメージを与え、「<u>労働は最高の喜び！</u>」状態を付与する。また、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            },
+            "501402001": {
+              "name": "労働は最高の喜び！",
+              "desc": "通常攻撃を発動した後、「ツルピカ」効果が発動し、攻撃のターゲットに追加で確定ダメージを与え、爆笑ネタを獲得する。戦闘スキルを発動した後、「ピカピカ」効果が発動し、SPを回復する。この効果は「労働は最高の喜び！」効果の継続時間中に最大で1回発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402405,
+          "skill_name": "当番準備中…",
+          "skill_desc": "「やる気満々」状態に入り、「弱点無効」効果を獲得する。次の行動時、「徹底的大掃除！」を発動する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402406,
+          "skill_name": "徹底的大掃除！",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402408,
+          "skill_name": "お掃除ロボの反乱",
+          "skill_desc": "各フェーズの開始時、「会場の秩序維持」は敵味方双方に増援を召喚する。味方が爆笑ネタを1個獲得するたびに、味方の「合金おそうじパム」がチャージを1獲得する。チャージが<unbreak>#1[i]</unbreak>に達すると、強化通常攻撃が発動可能になり、「苦労の絶えない車掌」の「持続除菌」効果を1層解除し、「弱点無効」効果を無視して強制的に靭性を削ることができる。味方の「合金おそうじパム」は最大1体まで存在でき、敵味方双方から選択されない。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402409,
+          "skill_name": "革新的なブリーチ",
+          "skill_desc": "「払暁戦隊」が「払暁フィールド」状態の時、「苦労の絶えない車掌」はその「払暁戦隊」メンバーと同じ属性の「ダメージ無効」効果を獲得し、同時に「弱点無効」効果を獲得する。ランダムな「払暁戦隊」メンバーが味方に倒された時、味方の「合金おそうじパム」は即座に強化通常攻撃を発動できる追加ターンを1獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402415,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501402401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501402401,
+          "skill_name": "魂剪定バサミ",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501402403,
+          "skill_name": "高温殺菌モード",
+          "skill_desc": "「蒸気洗浄」状態に入り、自身の与ダメージをアップさせる。同時に一定層数の「持続除菌」効果を獲得し、自身の受けるダメージをダウンさせる。「持続除菌」効果がすべてクリアされる時、「蒸気洗浄」状態を解除し、大量のダメージを受ける。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402402,
+          "skill_name": "死角なき洗浄",
+          "skill_desc": "味方全体に量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402404,
+          "skill_name": "強力シャボン玉",
+          "skill_desc": "味方全体に量子属性ダメージを与え、「<u>労働は最高の喜び！</u>」状態を付与する。また、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            },
+            "501402001": {
+              "name": "労働は最高の喜び！",
+              "desc": "通常攻撃を発動した後、「ツルピカ」効果が発動し、攻撃のターゲットに追加で確定ダメージを与え、爆笑ネタを獲得する。戦闘スキルを発動した後、「ピカピカ」効果が発動し、SPを回復する。この効果は「労働は最高の喜び！」効果の継続時間中に最大で1回発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402405,
+          "skill_name": "当番準備中…",
+          "skill_desc": "「やる気満々」状態に入り、「弱点無効」効果を獲得する。次の行動時、「徹底的大掃除！」を発動する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402406,
+          "skill_name": "徹底的大掃除！",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402408,
+          "skill_name": "お掃除ロボの反乱",
+          "skill_desc": "各フェーズの開始時、「会場の秩序維持」は敵味方双方に増援を召喚する。味方が爆笑ネタを1個獲得するたびに、味方の「合金おそうじパム」がチャージを1獲得する。チャージが<unbreak>#1[i]</unbreak>に達すると、強化通常攻撃が発動可能になり、「苦労の絶えない車掌」の「持続除菌」効果を1層解除し、「弱点無効」効果を無視して強制的に靭性を削ることができる。味方の「合金おそうじパム」は最大1体まで存在でき、敵味方双方から選択されない。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402409,
+          "skill_name": "革新的なブリーチ",
+          "skill_desc": "「払暁戦隊」が「払暁フィールド」状態の時、「苦労の絶えない車掌」はその「払暁戦隊」メンバーと同じ属性の「ダメージ無効」効果を獲得し、同時に「弱点無効」効果を獲得する。ランダムな「払暁戦隊」メンバーが味方に倒された時、味方の「合金おそうじパム」は即座に強化通常攻撃を発動できる追加ターンを1獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402415,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501402402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501402401,
+          "skill_name": "魂剪定バサミ",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501402403,
+          "skill_name": "高温殺菌モード",
+          "skill_desc": "「蒸気洗浄」状態に入り、自身の与ダメージをアップさせる。同時に一定層数の「持続除菌」効果を獲得し、自身の受けるダメージをダウンさせる。「持続除菌」効果がすべてクリアされる時、「蒸気洗浄」状態を解除し、大量のダメージを受ける。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402402,
+          "skill_name": "死角なき洗浄",
+          "skill_desc": "味方全体に量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402404,
+          "skill_name": "強力シャボン玉",
+          "skill_desc": "味方全体に量子属性ダメージを与え、「<u>労働は最高の喜び！</u>」状態を付与する。また、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            },
+            "501402001": {
+              "name": "労働は最高の喜び！",
+              "desc": "通常攻撃を発動した後、「ツルピカ」効果が発動し、攻撃のターゲットに追加で確定ダメージを与え、爆笑ネタを獲得する。戦闘スキルを発動した後、「ピカピカ」効果が発動し、SPを回復する。この効果は「労働は最高の喜び！」効果の継続時間中に最大で1回発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402405,
+          "skill_name": "当番準備中…",
+          "skill_desc": "「やる気満々」状態に入り、「弱点無効」効果を獲得する。次の行動時、「徹底的大掃除！」を発動する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402406,
+          "skill_name": "徹底的大掃除！",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402408,
+          "skill_name": "お掃除ロボの反乱",
+          "skill_desc": "各フェーズの開始時、「会場の秩序維持」は敵味方双方に増援を召喚する。味方が爆笑ネタを1個獲得するたびに、味方の「合金おそうじパム」がチャージを1獲得する。チャージが<unbreak>#1[i]</unbreak>に達すると、強化通常攻撃が発動可能になり、「苦労の絶えない車掌」の「持続除菌」効果を1層解除し、「弱点無効」効果を無視して強制的に靭性を削ることができる。味方の「合金おそうじパム」は最大1体まで存在でき、敵味方双方から選択されない。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402409,
+          "skill_name": "革新的なブリーチ",
+          "skill_desc": "「払暁戦隊」が「払暁フィールド」状態の時、「苦労の絶えない車掌」はその「払暁戦隊」メンバーと同じ属性の「ダメージ無効」効果を獲得し、同時に「弱点無効」効果を獲得する。ランダムな「払暁戦隊」メンバーが味方に倒された時、味方の「合金おそうじパム」は即座に強化通常攻撃を発動できる追加ターンを1獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402415,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501402403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501402401,
+          "skill_name": "魂剪定バサミ",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501402403,
+          "skill_name": "高温殺菌モード",
+          "skill_desc": "「蒸気洗浄」状態に入り、自身の与ダメージをアップさせる。同時に一定層数の「持続除菌」効果を獲得し、自身の受けるダメージをダウンさせる。「持続除菌」効果がすべてクリアされる時、「蒸気洗浄」状態を解除し、大量のダメージを受ける。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402402,
+          "skill_name": "死角なき洗浄",
+          "skill_desc": "味方全体に量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402404,
+          "skill_name": "強力シャボン玉",
+          "skill_desc": "味方全体に量子属性ダメージを与え、「<u>労働は最高の喜び！</u>」状態を付与する。また、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            },
+            "501402001": {
+              "name": "労働は最高の喜び！",
+              "desc": "通常攻撃を発動した後、「ツルピカ」効果が発動し、攻撃のターゲットに追加で確定ダメージを与え、爆笑ネタを獲得する。戦闘スキルを発動した後、「ピカピカ」効果が発動し、SPを回復する。この効果は「労働は最高の喜び！」効果の継続時間中に最大で1回発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402405,
+          "skill_name": "当番準備中…",
+          "skill_desc": "「やる気満々」状態に入り、「弱点無効」効果を獲得する。次の行動時、「徹底的大掃除！」を発動する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402406,
+          "skill_name": "徹底的大掃除！",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402408,
+          "skill_name": "お掃除ロボの反乱",
+          "skill_desc": "各フェーズの開始時、「会場の秩序維持」は敵味方双方に増援を召喚する。味方が爆笑ネタを1個獲得するたびに、味方の「合金おそうじパム」がチャージを1獲得する。チャージが<unbreak>#1[i]</unbreak>に達すると、強化通常攻撃が発動可能になり、「苦労の絶えない車掌」の「持続除菌」効果を1層解除し、「弱点無効」効果を無視して強制的に靭性を削ることができる。味方の「合金おそうじパム」は最大1体まで存在でき、敵味方双方から選択されない。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402409,
+          "skill_name": "革新的なブリーチ",
+          "skill_desc": "「払暁戦隊」が「払暁フィールド」状態の時、「苦労の絶えない車掌」はその「払暁戦隊」メンバーと同じ属性の「ダメージ無効」効果を獲得し、同時に「弱点無効」効果を獲得する。ランダムな「払暁戦隊」メンバーが味方に倒された時、味方の「合金おそうじパム」は即座に強化通常攻撃を発動できる追加ターンを1獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402415,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501402404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.142857,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501402401,
+          "skill_name": "魂剪定バサミ",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501402403,
+          "skill_name": "高温殺菌モード",
+          "skill_desc": "「蒸気洗浄」状態に入り、自身の与ダメージをアップさせる。同時に一定層数の「持続除菌」効果を獲得し、自身の受けるダメージをダウンさせる。「持続除菌」効果がすべてクリアされる時、「蒸気洗浄」状態を解除し、大量のダメージを受ける。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402402,
+          "skill_name": "死角なき洗浄",
+          "skill_desc": "味方全体に量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402404,
+          "skill_name": "強力シャボン玉",
+          "skill_desc": "味方全体に量子属性ダメージを与え、「<u>労働は最高の喜び！</u>」状態を付与する。また、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            },
+            "501402001": {
+              "name": "労働は最高の喜び！",
+              "desc": "通常攻撃を発動した後、「ツルピカ」効果が発動し、攻撃のターゲットに追加で確定ダメージを与え、爆笑ネタを獲得する。戦闘スキルを発動した後、「ピカピカ」効果が発動し、SPを回復する。この効果は「労働は最高の喜び！」効果の継続時間中に最大で1回発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402405,
+          "skill_name": "当番準備中…",
+          "skill_desc": "「やる気満々」状態に入り、「弱点無効」効果を獲得する。次の行動時、「徹底的大掃除！」を発動する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402406,
+          "skill_name": "徹底的大掃除！",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与え、味方が<u>爆笑ネタ</u>を獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402408,
+          "skill_name": "お掃除ロボの反乱",
+          "skill_desc": "各フェーズの開始時、「会場の秩序維持」は敵味方双方に増援を召喚する。味方が爆笑ネタを1個獲得するたびに、味方の「合金おそうじパム」がチャージを1獲得する。チャージが<unbreak>#1[i]</unbreak>に達すると、強化通常攻撃が発動可能になり、「苦労の絶えない車掌」の「持続除菌」効果を1層解除し、「弱点無効」効果を無視して強制的に靭性を削ることができる。味方の「合金おそうじパム」は最大1体まで存在でき、敵味方双方から選択されない。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501402409,
+          "skill_name": "革新的なブリーチ",
+          "skill_desc": "「払暁戦隊」が「払暁フィールド」状態の時、「苦労の絶えない車掌」はその「払暁戦隊」メンバーと同じ属性の「ダメージ無効」効果を獲得し、同時に「弱点無効」効果を獲得する。ランダムな「払暁戦隊」メンバーが味方に倒された時、味方の「合金おそうじパム」は即座に強化通常攻撃を発動できる追加ターンを1獲得する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402411,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402415,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501402414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5014024,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014024,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014024,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014024,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014024,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014024,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014024,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1.2
+    }
+  ]
+}

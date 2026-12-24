@@ -1,0 +1,161 @@
+{
+  "id": 5034013,
+  "name": "Blood of the Fallen God: Yabuli",
+  "desc": "The head of the Technology Department who secretly controlled the Intelligentsia Guild. She abandoned her fragile human shell, transferring her consciousness into a massive \"tree-like brain\" just to pry into the secrets of the leviathans.\\nYabuli's obsession with power beyond human limits ultimately led to her demise. She was completely assimilated by the Voracity, reverting to an embryonic state and metamorphosing into an unspeakable monster.",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2092.5,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 180,
+  "stance_base": 1080,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5034013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503401301,
+          "skill_name": "Mark of Predation",
+          "skill_desc": "Deals minor Quantum DMG to one designated target character.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503401302,
+          "skill_name": "Howl of Hunger",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503401303,
+          "skill_name": "Macroecosystem",
+          "skill_desc": "Devours \"Frenzied Beast's Seed Germ\" to increase DMG dealt by this unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401304,
+          "skill_name": "All Are Within Me",
+          "skill_desc": "Deals massive Quantum DMG to all targets, and has a high chance to inflict an <u>\"Essence Devour\"</u> state on all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401306,
+          "skill_name": "Myriad Aspects of the Beast Eye",
+          "skill_desc": "Gains 1 Eye of Voracity after every action. At the end of the turn, if Eye of Voracity reaches a certain amount, immediately uses \"All Are Within Me.\" When gaining \"Blood-Brain Barrier,\" SPD greatly increases.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401307,
+          "skill_name": "Dream of Embryos",
+          "skill_desc": "Adds \"Lysisgenesis\" to the Action Order. Each time \"Lysisgenesis\" takes action, summons a \"Frenzied Beast's Seed Germ.\" While \"Blood of the Fallen God\" is on the field, attacks from \"Frenzied Beast's Seed Germ\" will additionally inflict <u>\"Essence Devour.\"</u> After \"Frenzied Beast's Seed Germ\" is defeated, causes the HP of \"Blood of the Fallen God\" to decrease. After being attacked, causes \"Frenzied Beast's Seed Germs\" to lock onto the attacking character.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401308,
+          "skill_name": "Blood-Brain Barrier",
+          "skill_desc": "When HP drops to a certain value, this unit gains \"Blood-Brain Barrier,\" Toughness cannot be reduced, and all DMG taken is greatly reduced. Elation DMG's efficiency at dispelling \"Blood-Brain Barrier\" greatly increases. When gaining \"Blood-Brain Barrier,\" adds \"Homeostatic Imbalance\" to the Action Order. Defeating \"Frenzied Beast's Seed Germ\" increases \"Homeostatic Imbalance\"'s Charge. When \"Homeostatic Imbalance\" takes action, it deals DMG to \"Blood-Brain Barrier\" based on the Charge accumulated. When \"Blood-Brain Barrier\" is dispelled, this unit takes a massive amount of DMG, and adds \"Blood-Brain Barrier\" to the Action Order. When \"Blood-Brain Barrier\" takes action, \"Blood of the Fallen God: Yabuli\" activates \"Blood-Brain Barrier.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5034013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

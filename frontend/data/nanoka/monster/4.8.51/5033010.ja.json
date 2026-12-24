@@ -1,0 +1,305 @@
+{
+  "id": 5033010,
+  "name": "{RUBY_B#えんじゅう}淵獣{RUBY_E#}のプロトマー",
+  "desc": "...",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5033010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 135,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5033010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503301001,
+          "skill_name": "迎撃型捕食行動",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503301002,
+          "skill_name": "飢餓の息",
+          "skill_desc": "指定した味方単体および隣接するターゲットに風属性ダメージを与え、高確率で「<u>獣毒</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "250330101": {
+              "name": "獣毒",
+              "desc": "与ダメージがダウンし、必殺技を発動できない。自身が愉悦スキルを発動した時、または「淵獣のプロトマー」が弱点撃破された時に解除され、自身が即座に行動する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503301004,
+          "skill_name": "原初の聖餐",
+          "skill_desc": "味方全体に少量の風属性ダメージを与え、「<u>獣毒</u>」状態の味方を「<u>麻痺</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "250330101": {
+              "name": "獣毒",
+              "desc": "与ダメージがダウンし、必殺技を発動できない。自身が愉悦スキルを発動した時、または「淵獣のプロトマー」が弱点撃破された時に解除され、自身が即座に行動する。",
+              "param": []
+            },
+            "250330102": {
+              "name": "麻痺",
+              "desc": "この状態になるとEPが減少し、一定ターンの間行動できなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503301003,
+          "skill_name": "発光ルアー",
+          "skill_desc": "チャージ状態に入り、次のターンで「原初の聖餐」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.555556,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503301001,
+          "skill_name": "迎撃型捕食行動",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503301002,
+          "skill_name": "飢餓の息",
+          "skill_desc": "指定した味方単体および隣接するターゲットに風属性ダメージを与え、高確率で「<u>獣毒</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "250330101": {
+              "name": "獣毒",
+              "desc": "与ダメージがダウンし、必殺技を発動できない。自身が愉悦スキルを発動した時、または「淵獣のプロトマー」が弱点撃破された時に解除され、自身が即座に行動する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503301004,
+          "skill_name": "原初の聖餐",
+          "skill_desc": "味方全体に少量の風属性ダメージを与え、「<u>獣毒</u>」状態の味方を「<u>麻痺</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "250330101": {
+              "name": "獣毒",
+              "desc": "与ダメージがダウンし、必殺技を発動できない。自身が愉悦スキルを発動した時、または「淵獣のプロトマー」が弱点撃破された時に解除され、自身が即座に行動する。",
+              "param": []
+            },
+            "250330102": {
+              "name": "麻痺",
+              "desc": "この状態になるとEPが減少し、一定ターンの間行動できなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503301003,
+          "skill_name": "発光ルアー",
+          "skill_desc": "チャージ状態に入り、次のターンで「原初の聖餐」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5033010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

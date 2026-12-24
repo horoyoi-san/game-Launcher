@@ -1,0 +1,385 @@
+{
+  "id": 3004020,
+  "name": "{RUBY_B#きそう}奇想{RUBY_E#}ジャングルのバナ{RUBY_B#けん}研{RUBY_E#}",
+  "desc": "「源究の森」の茂みに理性を覆われてしまったスウィート・ドリーム劇団。「奇想ジャングル」で発生したミームウイルスを携え、夢の中でバナーネモンキーが代表する精神と、原始博士の教えをバナ暴に宣伝している。",
+  "monster_camp_id": 10,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3720,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3004020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 80,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3004020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「奇想ジャングルのバナ研」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」を追加する。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーにある行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にする。さらに、「博士に捧げる：バナ育成果発表会」を発動する。「バナ研」メンバーが弱点撃破される時、「学期末パーティー」の行動順が小幅遅延される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.8125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「奇想ジャングルのバナ研」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」を追加する。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーにある行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にする。さらに、「博士に捧げる：バナ育成果発表会」を発動する。「バナ研」メンバーが弱点撃破される時、「学期末パーティー」の行動順が小幅遅延される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.8125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「奇想ジャングルのバナ研」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」を追加する。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーにある行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にする。さらに、「博士に捧げる：バナ育成果発表会」を発動する。「バナ研」メンバーが弱点撃破される時、「学期末パーティー」の行動順が小幅遅延される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.8125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「奇想ジャングルのバナ研」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」を追加する。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーにある行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にする。さらに、「博士に捧げる：バナ育成果発表会」を発動する。「バナ研」メンバーが弱点撃破される時、「学期末パーティー」の行動順が小幅遅延される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.0625,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「奇想ジャングルのバナ研」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」を追加する。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーにある行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にする。さらに、「博士に捧げる：バナ育成果発表会」を発動する。「バナ研」メンバーが弱点撃破される時、「学期末パーティー」の行動順が小幅遅延される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402001,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「奇想ジャングルのバナ研」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402002,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」を追加する。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーにある行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にする。さらに、「博士に捧げる：バナ育成果発表会」を発動する。「バナ研」メンバーが弱点撃破される時、「学期末パーティー」の行動順が小幅遅延される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402003,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3004020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

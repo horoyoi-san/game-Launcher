@@ -1,0 +1,580 @@
+{
+  "id": 2032010,
+  "name": "{RUBY_B#ろうへい}狼兵{RUBY_E#}・{RUBY_B#げんそう}玄爪{RUBY_E#}",
+  "desc": "玄爪猟群から来た歩離人の兵士。音もなく忍び寄り、獲物を狩るのが得意。",
+  "monster_camp_id": 2,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 186,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2032010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 120,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 2032010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203201001,
+          "skill_name": "殺し合い",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。自身が「<u>月狂い</u>」状態の場合、高確率で味方に「裂創」状態を付与する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203201002,
+          "skill_name": "狼呑",
+          "skill_desc": "敵が攻撃を行った後、<u>「月狂い」状態に入ることができる敵</u>に「<u>嗜血</u>」を1層付与する。「<u>嗜血</u>」が一定層数に達する時、「<u>月狂い</u>」状態に入る。\\nアクションバーに「月狂い」のカウントダウンが出現し、カウントダウンのターンが回ってきた時、すべての敵の「<u>月狂い</u>」状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {
+            "220320101": {
+              "name": "「月狂い」状態に入れる敵",
+              "desc": "「月狂い」状態に入れる敵：狼兵・玄爪、狼兵・蝕月、咆哮の棺、咆哮の棺（バグ）、歩離人の戦首・呼雷、歩離人の戦首・呼雷（スペック）。",
+              "param": []
+            },
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            },
+            "220320103": {
+              "name": "嗜血",
+              "desc": "「月狂い」状態に入れるすべての敵は「嗜血」の層数を共有する。「月狂い」状態に入れる敵が戦闘に入る時、同等層数の「嗜血」をその敵に付与する。ターン終了時、フィールド上の「月狂い」状態に入れる敵がすべて倒されている場合、「嗜血」の層数をクリアする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 203201001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203201001,
+          "skill_name": "殺し合い",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。自身が「<u>月狂い</u>」状態の場合、高確率で味方に「裂創」状態を付与する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203201002,
+          "skill_name": "狼呑",
+          "skill_desc": "敵が攻撃を行った後、<u>「月狂い」状態に入ることができる敵</u>に「<u>嗜血</u>」を1層付与する。「<u>嗜血</u>」が一定層数に達する時、「<u>月狂い</u>」状態に入る。\\nアクションバーに「月狂い」のカウントダウンが出現し、カウントダウンのターンが回ってきた時、すべての敵の「<u>月狂い</u>」状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {
+            "220320101": {
+              "name": "「月狂い」状態に入れる敵",
+              "desc": "「月狂い」状態に入れる敵：狼兵・玄爪、狼兵・蝕月、咆哮の棺、咆哮の棺（バグ）、歩離人の戦首・呼雷、歩離人の戦首・呼雷（スペック）。",
+              "param": []
+            },
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            },
+            "220320103": {
+              "name": "嗜血",
+              "desc": "「月狂い」状態に入れるすべての敵は「嗜血」の層数を共有する。「月狂い」状態に入れる敵が戦闘に入る時、同等層数の「嗜血」をその敵に付与する。ターン終了時、フィールド上の「月狂い」状態に入れる敵がすべて倒されている場合、「嗜血」の層数をクリアする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 203201002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203201001,
+          "skill_name": "殺し合い",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。自身が「<u>月狂い</u>」状態の場合、高確率で味方に「裂創」状態を付与する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203201002,
+          "skill_name": "狼呑",
+          "skill_desc": "敵が攻撃を行った後、<u>「月狂い」状態に入ることができる敵</u>に「<u>嗜血</u>」を1層付与する。「<u>嗜血</u>」が一定層数に達する時、「<u>月狂い</u>」状態に入る。\\nアクションバーに「月狂い」のカウントダウンが出現し、カウントダウンのターンが回ってきた時、すべての敵の「<u>月狂い</u>」状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {
+            "220320101": {
+              "name": "「月狂い」状態に入れる敵",
+              "desc": "「月狂い」状態に入れる敵：狼兵・玄爪、狼兵・蝕月、咆哮の棺、咆哮の棺（バグ）、歩離人の戦首・呼雷、歩離人の戦首・呼雷（スペック）。",
+              "param": []
+            },
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            },
+            "220320103": {
+              "name": "嗜血",
+              "desc": "「月狂い」状態に入れるすべての敵は「嗜血」の層数を共有する。「月狂い」状態に入れる敵が戦闘に入る時、同等層数の「嗜血」をその敵に付与する。ターン終了時、フィールド上の「月狂い」状態に入れる敵がすべて倒されている場合、「嗜血」の層数をクリアする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 203201003,
+      "attack_modify_ratio": 0.666667,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203201001,
+          "skill_name": "殺し合い",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。自身が「<u>月狂い</u>」状態の場合、高確率で味方に「裂創」状態を付与する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203201002,
+          "skill_name": "狼呑",
+          "skill_desc": "敵が攻撃を行った後、<u>「月狂い」状態に入ることができる敵</u>に「<u>嗜血</u>」を1層付与する。「<u>嗜血</u>」が一定層数に達する時、「<u>月狂い</u>」状態に入る。\\nアクションバーに「月狂い」のカウントダウンが出現し、カウントダウンのターンが回ってきた時、すべての敵の「<u>月狂い</u>」状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {
+            "220320101": {
+              "name": "「月狂い」状態に入れる敵",
+              "desc": "「月狂い」状態に入れる敵：狼兵・玄爪、狼兵・蝕月、咆哮の棺、咆哮の棺（バグ）、歩離人の戦首・呼雷、歩離人の戦首・呼雷（スペック）。",
+              "param": []
+            },
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            },
+            "220320103": {
+              "name": "嗜血",
+              "desc": "「月狂い」状態に入れるすべての敵は「嗜血」の層数を共有する。「月狂い」状態に入れる敵が戦闘に入る時、同等層数の「嗜血」をその敵に付与する。ターン終了時、フィールド上の「月狂い」状態に入れる敵がすべて倒されている場合、「嗜血」の層数をクリアする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 203201004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 20,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203201001,
+          "skill_name": "殺し合い",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。自身が「<u>月狂い</u>」状態の場合、高確率で味方に「裂創」状態を付与する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203201002,
+          "skill_name": "狼呑",
+          "skill_desc": "敵が攻撃を行った後、<u>「月狂い」状態に入ることができる敵</u>に「<u>嗜血</u>」を1層付与する。「<u>嗜血</u>」が一定層数に達する時、「<u>月狂い</u>」状態に入る。\\nアクションバーに「月狂い」のカウントダウンが出現し、カウントダウンのターンが回ってきた時、すべての敵の「<u>月狂い</u>」状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {
+            "220320101": {
+              "name": "「月狂い」状態に入れる敵",
+              "desc": "「月狂い」状態に入れる敵：狼兵・玄爪、狼兵・蝕月、咆哮の棺、咆哮の棺（バグ）、歩離人の戦首・呼雷、歩離人の戦首・呼雷（スペック）。",
+              "param": []
+            },
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            },
+            "220320103": {
+              "name": "嗜血",
+              "desc": "「月狂い」状態に入れるすべての敵は「嗜血」の層数を共有する。「月狂い」状態に入れる敵が戦闘に入る時、同等層数の「嗜血」をその敵に付与する。ターン終了時、フィールド上の「月狂い」状態に入れる敵がすべて倒されている場合、「嗜血」の層数をクリアする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 203201005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.25,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203201001,
+          "skill_name": "殺し合い",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。自身が「<u>月狂い</u>」状態の場合、高確率で味方に「裂創」状態を付与する。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203201002,
+          "skill_name": "狼呑",
+          "skill_desc": "敵が攻撃を行った後、<u>「月狂い」状態に入ることができる敵</u>に「<u>嗜血</u>」を1層付与する。「<u>嗜血</u>」が一定層数に達する時、「<u>月狂い</u>」状態に入る。\\nアクションバーに「月狂い」のカウントダウンが出現し、カウントダウンのターンが回ってきた時、すべての敵の「<u>月狂い</u>」状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {
+            "220320101": {
+              "name": "「月狂い」状態に入れる敵",
+              "desc": "「月狂い」状態に入れる敵：狼兵・玄爪、狼兵・蝕月、咆哮の棺、咆哮の棺（バグ）、歩離人の戦首・呼雷、歩離人の戦首・呼雷（スペック）。",
+              "param": []
+            },
+            "220320102": {
+              "name": "月狂い",
+              "desc": "この状態では狼兵・玄爪の速度がアップし、攻撃を行う時に高確率でターゲットに「裂創」を付与する。狼兵・玄爪が弱点撃破される時、この状態は解除される。",
+              "param": []
+            },
+            "220320103": {
+              "name": "嗜血",
+              "desc": "「月狂い」状態に入れるすべての敵は「嗜血」の層数を共有する。「月狂い」状態に入れる敵が戦闘に入る時、同等層数の「嗜血」をその敵に付与する。ターン終了時、フィールド上の「月狂い」状態に入れる敵がすべて倒されている場合、「嗜血」の層数をクリアする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2032010,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032010,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032010,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032010,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032010,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032010,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032010,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    }
+  ]
+}

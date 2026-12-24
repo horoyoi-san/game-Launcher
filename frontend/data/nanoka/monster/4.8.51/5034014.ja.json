@@ -1,0 +1,185 @@
+{
+  "id": 5034014,
+  "name": "堕神の血・アポリ",
+  "desc": "博識学会を裏で操る技術開発部の主務は、脆弱な人間の肉体を捨て、その意識を巨大な「樹状脳」へと移した。ただ古獣の神秘を探るためだけに。\\n人間の力を超越しようとするアポリの執念は、やがて彼女自身を終末へと導いた。完全に「貪慾」と同化された彼女の姿は胚胎にまで遡り、名状しがたい化け物へとなり果てたのだ。",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 4650,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 180,
+  "stance_base": 1080,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5034014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503401401,
+          "skill_name": "捕食の印",
+          "skill_desc": "指定した味方単体キャラに少量の量子属性ダメージを与え、<u>「堕神の衰腐」</u>状態を1層付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401001": {
+              "name": "堕神の衰腐",
+              "desc": "スキルを発動するたびに1層減少し、一定の層数に達するとキャラは「幻怪」状態になる。継続時間が終了する、またはHPが0になる攻撃を受けると「幻怪」状態が解除される。「幻怪」状態の味方キャラとその召喚物は一時<u>離脱</u>する。同時に「狂獣の胚芽」を召喚し、一時離脱した味方キャラの代わりに戦闘を継続させる。「狂獣の胚芽」は味方キャラとして扱われる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401402,
+          "skill_name": "飢えの響き",
+          "skill_desc": "味方全体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503401403,
+          "skill_name": "マクロ生態系",
+          "skill_desc": "「狂獣の胚芽」の力を呑み込み、自身の与ダメージをアップさせ、HPを回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401404,
+          "skill_name": "万物は我が内に",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与え、高確率で味方全体を<u>「源質吞み」</u>状態にする。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "503401002": {
+              "name": "源質吞み",
+              "desc": "回復できる最大HPがダウンする。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401405,
+          "skill_name": "集団連帯ストレス反応",
+          "skill_desc": "儀式中に攻撃を受けると、「狂獣の胚芽」の行動順が早まり、かつ「堕神の血」は行動順を早める効果の影響を受けない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401406,
+          "skill_name": "獣の瞳、その百態",
+          "skill_desc": "行動するたびに「貪慾の眼」が1個増加する。ターン終了時に「貪慾の眼」が一定数に達していると、すぐに「万物は我が内に」を発動する。「血液脳関門」を獲得した時に速度が大幅にアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401407,
+          "skill_name": "胎児の夢",
+          "skill_desc": "「堕神の血」がフィールド上に存在する時、「狂獣の胚芽」が攻撃すると追加で<u>「堕神の衰腐」</u>と<u>「源質吞み」</u>が付与される。「狂獣の胚芽」が倒されると「堕神の血」のHPが減少する。攻撃を受けると、「狂獣の胚芽」が攻撃したキャラをロックオンする。味方キャラ全員が「幻怪」状態に入ると、戦闘失敗になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "一時離脱",
+              "desc": "一時離脱状態のターゲットはスキルのターゲットにはならず、アクションバーにも表示されない。",
+              "param": []
+            },
+            "503401001": {
+              "name": "堕神の衰腐",
+              "desc": "スキルを発動するたびに1層減少し、一定の層数に達するとキャラは「幻怪」状態になる。継続時間が終了する、またはHPが0になる攻撃を受けると「幻怪」状態が解除される。「幻怪」状態の味方キャラとその召喚物は一時<u>離脱</u>する。同時に「狂獣の胚芽」を召喚し、一時離脱した味方キャラの代わりに戦闘を継続させる。「狂獣の胚芽」は味方キャラとして扱われる。",
+              "param": []
+            },
+            "503401002": {
+              "name": "源質吞み",
+              "desc": "回復できる最大HPがダウンする。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401408,
+          "skill_name": "血液脳関門",
+          "skill_desc": "HPが一定値まで低下した時、自身に「血液脳関門」を付与し、靭性が削られなくなる。自身の受けるすべてのダメージが大幅にダウンする。愉悦ダメージによる「血液脳関門」の破壊効率は大幅にアップする。「血液脳関門」が解除された時、自身は大量のダメージを受ける。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5034014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

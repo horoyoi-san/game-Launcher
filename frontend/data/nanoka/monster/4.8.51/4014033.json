@@ -1,0 +1,224 @@
+{
+  "id": 4014033,
+  "name": "Castorice, Hand of Shadow",
+  "desc": "The broken body of \"Death\" that remains in the limbo of life and death, they woke once again to fight against fate.\\nThe demigod could not bear to witness a friend walk toward an end more cruel than Death, and thus reached out their long arm to stop the friend. Even though withered bones and rotting flesh are all they have left, their power and determination are not to be underestimated.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5580,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4014030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 80,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4014033,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401403301,
+          "skill_name": "To Stay the Fallen",
+          "skill_desc": "Deals Quantum DMG to one target. This DMG converts to Quantum \"<u>Atrophy DMG</u>\" against targets with HP above a certain percentage.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403002": {
+              "name": "Atrophy DMG",
+              "desc": "Deals a fixed amount of DMG that cannot be offset by Shields or distributed.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403302,
+          "skill_name": "To Bury the Slumbered",
+          "skill_desc": "Deals massive Quantum DMG to all targets. The DMG is <u>distributed evenly</u> among all target units. Against targets with HP above a certain percentage, this DMG converts to Quantum \"<u>Atrophy DMG</u>.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            },
+            "401403002": {
+              "name": "Atrophy DMG",
+              "desc": "Deals a fixed amount of DMG that cannot be offset by Shields or distributed.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403303,
+          "skill_name": "To Mourn the Departing",
+          "skill_desc": "Deals Quantum \"<u>Atrophy DMG</u>\" to 3 random targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403002": {
+              "name": "Atrophy DMG",
+              "desc": "Deals a fixed amount of DMG that cannot be offset by Shields or distributed.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403304,
+          "skill_name": "Bitterness Delivers Belated Evil News",
+          "skill_desc": "Causes \"The Long Arms of Sorrow\" to be enhanced and advances its action, lasting for 3 turns.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401403305,
+          "skill_name": "To Die in Aromatic Pain",
+          "skill_desc": "Enters the <u>\"Fragrance of Death\"</u> state and deals massive Quantum \"<u>Atrophy DMG</u>\" to all target characters. This DMG is \"<u>Non-fatal</u>\" and inflicts all target characters with <u>\"Indulging Slumber.\"</u>",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403001": {
+              "name": "Non-fatal",
+              "desc": "When the target receives DMG, if their HP is insufficient, reduces their HP to 1.",
+              "param": []
+            },
+            "401403002": {
+              "name": "Atrophy DMG",
+              "desc": "Deals a fixed amount of DMG that cannot be offset by Shields or distributed.",
+              "param": []
+            },
+            "401403004": {
+              "name": "Indulging Slumber",
+              "desc": "When this target deals DMG to enemy targets, decreases DMG received by enemy targets. Restore HP to an ally target until it reaches a certain amount to dispel this effect.",
+              "param": []
+            },
+            "401403005": {
+              "name": "Fragrance of Death",
+              "desc": "This unit's SPD increases at the end of every turn. When \"Castorice, Hand of Shadow\" or \"The Long Arms of Sorrow\" is attacked, reduce \"Desperate Bubble\" and heal targets. When \"Desperate Bubble\" is completely consumed, dispel this state.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403306,
+          "skill_name": "Death Wishes For More Death",
+          "skill_desc": "Deals Quantum \"<u>Atrophy DMG</u>\" to all targets. Deals additional Quantum \"<u>Atrophy DMG</u>\" to targets in the <u>\"Indulging Slumber\"</u> state, delaying their action with a high chance of inflicting Entanglement.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403002": {
+              "name": "Atrophy DMG",
+              "desc": "Deals a fixed amount of DMG that cannot be offset by Shields or distributed.",
+              "param": []
+            },
+            "401403004": {
+              "name": "Indulging Slumber",
+              "desc": "When this target deals DMG to enemy targets, decreases DMG received by enemy targets. Restore HP to an ally target until it reaches a certain amount to dispel this effect.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403307,
+          "skill_name": "Inky Fog of a Near-Death Dream",
+          "skill_desc": "Decreases the initial DMG this unit and \"The Long Arms of Sorrow\" receive. When targets lose HP, they accumulate \"Desperate Bubble.\" When \"Desperate Bubble\" reaches the limit, advances this unit's action and enters the <u>\"Fragrance of Death\"</u> state in its next turn. Under that state, removes this unit's and \"The Long Arms of Sorrow\"'s DMG Reduction state. When <u>\"Fragrance of Death\"</u> is dispelled, this unit will take DMG and restore targets' HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "401403005": {
+              "name": "Fragrance of Death",
+              "desc": "This unit's SPD increases at the end of every turn. When \"Castorice, Hand of Shadow\" or \"The Long Arms of Sorrow\" is attacked, reduce \"Desperate Bubble\" and heal targets. When \"Desperate Bubble\" is completely consumed, dispel this state.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403308,
+          "skill_name": "Because I Could Not Stop For Death",
+          "skill_desc": "When \"Castorice, Hand of Shadow\" or \"The Long Arms of Sorrow\" hits a target with an ability, applies a special Unremovable DoT DMG state to the target. While under this state, the higher the target's HP percentage is, the more DMG they take. This DMG is \"<u>Non-fatal</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "401403001": {
+              "name": "Non-fatal",
+              "desc": "When the target receives DMG, if their HP is insufficient, reduces their HP to 1.",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4014033,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014033,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014033,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014033,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014033,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014033,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014033,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

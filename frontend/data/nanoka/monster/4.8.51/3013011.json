@@ -1,0 +1,249 @@
+{
+  "id": 3013011,
+  "name": "Memory Zone Meme \"Shell of Faded Rage\"",
+  "desc": "An entity imbued with specific cognition, formed by the accumulation of subconscious fragments in the Memory Zone.\\nMemories of anguish burn like flames, scorching the heart. When the suffering fades away, the life born from resentment will rise from the ashes, accumulating boundless fury.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3013010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 110,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3013011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Thunder",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301301101,
+          "skill_name": "Grudging Courtesy",
+          "skill_desc": "Deals Quantum DMG to a single target and gains 1 stack of Obscure Blaze.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301102,
+          "skill_name": "Roar of Furious Thunder",
+          "skill_desc": "Gains 3 stacks of Obscure Blaze.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301301103,
+          "skill_name": "Tide of Enduring Grudges",
+          "skill_desc": "Deals minor Quantum DMG to all targets and gains 1 stack of Obscure Blaze.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301301104,
+          "skill_name": "Bonepiercing Odium",
+          "skill_desc": "Deals minor successive Quantum DMG to a random target. Each stack of Obscure Blaze additionally deals DMG 1 time.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 301301105,
+          "skill_name": "Disembodied Shell",
+          "skill_desc": "Enters the Safeguard state. When not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be additionally delayed. After Weakness is Broken, increases DMG received.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3013011,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013011,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013011,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013011,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114011
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013011,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 114013
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013011,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 114013
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3013011,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114012
+        },
+        {
+          "item_id": 114013
+        },
+        {
+          "item_id": 182009
+        },
+        {
+          "item_id": 183005
+        }
+      ]
+    }
+  ]
+}

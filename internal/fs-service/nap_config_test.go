@@ -87,3 +87,25 @@ func TestReadCustomConfigFileReturnsEmptyForNewFiles(t *testing.T) {
 		t.Fatalf("ReadCustomConfigFile() = %q, want empty", content)
 	}
 }
+
+func TestNormalizeNAPOffsetFilename(t *testing.T) {
+	tests := map[string]string{
+		"3.5.3":              "CNBetaWin3.5.3.zon",
+		"CNBetaWin3.5.3":     "CNBetaWin3.5.3.zon",
+		"CNBetaWin3.5.3.zon": "CNBetaWin3.5.3.zon",
+		"CNPRODWin3.4.0":     "CNPRODWin3.4.0.zon",
+	}
+	for input, want := range tests {
+		got, err := normalizeNAPOffsetFilename(input)
+		if err != nil {
+			t.Fatalf("normalizeNAPOffsetFilename(%q) error = %v", input, err)
+		}
+		if got != want {
+			t.Fatalf("normalizeNAPOffsetFilename(%q) = %q, want %q", input, got, want)
+		}
+	}
+
+	if _, err := normalizeNAPOffsetFilename("../3.5.3"); err == nil {
+		t.Fatal("normalizeNAPOffsetFilename() accepted an unsafe version")
+	}
+}

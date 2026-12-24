@@ -1,0 +1,255 @@
+{
+  "id": 8034013,
+  "name": "「十の石心」博戯の砂金石",
+  "desc": "スターピースカンパニー「戦略投資部」の高級幹部であり、「十の石心」の1人。基石を通して「存護」の使令の権能を手に入れた。その身をダイスとして、死地に立ちながら生を手にする。",
+  "monster_camp_id": 9,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1255.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8034013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401301,
+          "skill_name": "一か八か",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401302,
+          "skill_name": "分散投資",
+          "skill_desc": "連続でランダムな味方単体に少量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401303,
+          "skill_name": "サイコロ噴泉",
+          "skill_desc": "味方全体に少量の虚数属性ダメージを与え、味方それぞれのEPを減らす。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401304,
+          "skill_name": "ギャンブルタイム",
+          "skill_desc": "「オール・オア・ナッシング」を召喚し、味方単体をギャンブルデュエルに引きずり込む。「オール・オア・ナッシング」はギャンブルデュエルに参加している味方の攻撃を受けた後、攻撃者に1～6のポイントをランダムで与える。\\n「オール・オア・ナッシング」は残りHPが1になった後、「<u>時機到来</u>」を獲得する。1つ目の「オール・オア・ナッシング」が攻撃を受けるたびに、ギャンブルデュエルのオッズが倍になる。\\nギャンブルデュエルに参加している味方単体のターン終了時、ポイントが博戯の砂金石より小さい場合は敗北となり、攻撃を受ける。\\nポイントが博戯の砂金石より大きい場合は即座に勝利となり、必殺技を発動できるようになる。\\nまた、賭けに参加していない味方は「観戦者は語る勿れ」状態になり、賭けが終了した後に解除される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "時機到来",
+              "desc": "ギャンブルデュエルに入ったユニットの攻撃を受けると必ず6のポイントが振り出され、ギャンブルデュエル終了時に「懲罰」を発動する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401305,
+          "skill_name": "博打の宴",
+          "skill_desc": "「オール・オア・ナッシング」を召喚し、味方全体をギャンブルデュエルに引きずり込む。各「オール・オア・ナッシング」は攻撃を受けるたびに、攻撃した味方に1～6のポイントをランダムで与える。さらに残りHPが1になると「<u>時機到来</u>」効果を獲得し、最初の「オール・オア・ナッシング」が攻撃を受けるたびにギャンブルデュエルのオッズが倍増する。博戯の砂金石の次の行動時、または味方が一定回数行動した後、ポイントが博戯の砂金石より小さい場合は敗北となり、攻撃を受ける。ポイントが博戯の砂金石より大きい場合は勝利となり、必殺技を発動できるようになる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "時機到来",
+              "desc": "ギャンブルデュエルに入ったユニットの攻撃を受けると必ず6のポイントが振り出され、ギャンブルデュエル終了時に「懲罰」を発動する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401306,
+          "skill_name": "狂熱の深淵",
+          "skill_desc": "「オール・オア・ナッシング」を召喚し、獲得ポイントを2倍にして味方全体をギャンブルデュエルに引きずり込む。各「オール・オア・ナッシング」は攻撃を受けるたびに、攻撃した味方に1～6のポイントをランダムで与える。さらに残りHPが1になると「<u>時機到来</u>」効果を獲得し、最初の「オール・オア・ナッシング」が攻撃を受けるたびにギャンブルデュエルのオッズが倍増する。博戯の砂金石の次の行動時、味方の合計ポイントが博戯の砂金石より小さい場合は全体が敗北となり、攻撃を受ける。味方全体の合計ポイントが博戯の砂金石より大きい場合は即座に全体が勝利となり、必殺技を発動できるようになる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "時機到来",
+              "desc": "ギャンブルデュエルに入ったユニットの攻撃を受けると必ず6のポイントが振り出され、ギャンブルデュエル終了時に「懲罰」を発動する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401307,
+          "skill_name": "敗者の退席",
+          "skill_desc": "ギャンブルデュエルに負けた味方単体に虚数属性ダメージを与え、高確率で攻撃を受けた味方単体を禁錮状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401308,
+          "skill_name": "勝者総取り",
+          "skill_desc": "ギャンブルデュエルに負けたすべての味方に大量の虚数属性ダメージを与え、高確率で攻撃を受けた味方を禁錮状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401309,
+          "skill_name": "一度閉じた目のうそ",
+          "skill_desc": "ギャンブルデュエルの初期オッズが1、最大4。ギャンブルデュエルで勝った味方はオッズの層数分の「<u>フェンゴからの贈り物</u>」効果を獲得する。ギャンブルデュエルに負けた味方はオッズの層数分の「<u>フェンゴの呪い</u>」効果を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340112": {
+              "name": "フェンゴからの贈り物",
+              "desc": "1層につき与ダメージがアップする。",
+              "param": []
+            },
+            "280340113": {
+              "name": "フェンゴの呪い",
+              "desc": "1層につき受けるダメージをアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401310,
+          "skill_name": "二度閉じた目のペテン",
+          "skill_desc": "ギャンブルデュエルの初期オッズが1、最大8。ギャンブルデュエルで勝った味方はオッズの層数分の「<u>フェンゴからの贈り物</u>」効果を獲得する。ギャンブルデュエルに負けた味方はオッズの層数分の「<u>フェンゴの呪い</u>」効果を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340112": {
+              "name": "フェンゴからの贈り物",
+              "desc": "1層につき与ダメージがアップする。",
+              "param": []
+            },
+            "280340113": {
+              "name": "フェンゴの呪い",
+              "desc": "1層につき受けるダメージをアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401311,
+          "skill_name": "三度閉じた目の詭計",
+          "skill_desc": "ギャンブルデュエルの初期オッズが1、最大<unbreak>16</unbreak>。ギャンブルデュエルで勝つと味方全体がオッズの層数分の「<u>フェンゴからの贈り物</u>」効果を獲得する。ギャンブルデュエルに負けると味方全体がオッズの層数分の「<u>フェンゴの呪い</u>」効果を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340112": {
+              "name": "フェンゴからの贈り物",
+              "desc": "1層につき与ダメージがアップする。",
+              "param": []
+            },
+            "280340113": {
+              "name": "フェンゴの呪い",
+              "desc": "1層につき受けるダメージをアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803401312,
+          "skill_name": "借金の山",
+          "skill_desc": "ギャンブルデュエルを1回発動するたびに、博戯の砂金石のダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8034013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.5
+    }
+  ]
+}

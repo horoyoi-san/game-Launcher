@@ -243,7 +243,7 @@ export default function RelicsInfo() {
                 <div
                   key={slot}
                   className={`group absolute aspect-square -translate-x-1/2 -translate-y-1/2 ${
-                    isPlanarSphere ? "z-20 w-[22%]" : isLinkRope ? "z-10 w-[35%]" : "w-[18%]"
+                    isPlanarSphere ? "z-20 w-[15%]" : isLinkRope ? "z-10 w-[35%]" : "w-[18%]"
                   }`}
                   style={{ left, top }}
                 >

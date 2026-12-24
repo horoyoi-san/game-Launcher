@@ -13,7 +13,7 @@ import useUserDataStore from '@hsr/stores/userDataStore'
 import { toast } from 'react-toastify'
 import { buildConfigJson } from '@hsr/helper/configJsonBuilder'
 import { ensureBattleData } from '@hsr/lib/ensureBattleData'
-import { downloadJson, getNameChar } from '@hsr/helper'
+import { downloadJson, getHsrImageUrl, getNameChar } from '@hsr/helper'
 import type { AvatarDetail, ConfigJsonWarning } from '@hsr/types'
 
 type ConfigJsonExportProps = {
@@ -265,7 +265,7 @@ export default function ConfigJsonExport({ open, onClose }: ConfigJsonExportProp
                                                 width={24}
                                                 height={24}
                                                 unoptimized
-                                                src={`${process.env.CDN_URL}/${detail.Image.ActionAvatarHeadIconPath}`}
+                                                src={getHsrImageUrl(detail.Image.ActionAvatarHeadIconPath)}
                                                 alt=""
                                                 className="h-6 w-6 rounded-full object-contain"
                                             />

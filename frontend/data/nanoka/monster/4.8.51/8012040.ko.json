@@ -1,0 +1,425 @@
+{
+  "id": 8012040,
+  "name": "희극학자",
+  "desc": "...",
+  "monster_camp_id": 6,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8012040.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 167,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 8012040,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801204001,
+          "skill_name": "웃음 포인트 분석",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 801204002,
+          "skill_name": "커튼콜",
+          "skill_desc": "치명적인 피해를 받을 시 아군에게 [<u>비극의 핵심</u>]을 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280120401": {
+              "name": "비극의 핵심",
+              "desc": "모든 아군이 받는 피해를 상쇄할 수 있는 실드. 실드 소진 또는 효과가 사라지기 전까지 적의 공격은 아군의 HP를 감소시킬 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801204003,
+          "skill_name": "희극인 총집합",
+          "skill_desc": "행동 서열에 [희극인 총집합]을 추가하고, [희극인 총집합]이 행동할 때마다 모든 [희극학자]가 함께 공격을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801204001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 3,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 30,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801204001,
+          "skill_name": "웃음 포인트 분석",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 801204002,
+          "skill_name": "커튼콜",
+          "skill_desc": "치명적인 피해를 받을 시 아군에게 [<u>비극의 핵심</u>]을 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280120401": {
+              "name": "비극의 핵심",
+              "desc": "모든 아군이 받는 피해를 상쇄할 수 있는 실드. 실드 소진 또는 효과가 사라지기 전까지 적의 공격은 아군의 HP를 감소시킬 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801204003,
+          "skill_name": "희극인 총집합",
+          "skill_desc": "행동 서열에 [희극인 총집합]을 추가하고, [희극인 총집합]이 행동할 때마다 모든 [희극학자]가 함께 공격을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801204002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 30,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801204001,
+          "skill_name": "웃음 포인트 분석",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 801204002,
+          "skill_name": "커튼콜",
+          "skill_desc": "치명적인 피해를 받을 시 아군에게 [<u>비극의 핵심</u>]을 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280120401": {
+              "name": "비극의 핵심",
+              "desc": "모든 아군이 받는 피해를 상쇄할 수 있는 실드. 실드 소진 또는 효과가 사라지기 전까지 적의 공격은 아군의 HP를 감소시킬 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801204003,
+          "skill_name": "희극인 총집합",
+          "skill_desc": "행동 서열에 [희극인 총집합]을 추가하고, [희극인 총집합]이 행동할 때마다 모든 [희극학자]가 함께 공격을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801204003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801204001,
+          "skill_name": "웃음 포인트 분석",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 801204002,
+          "skill_name": "커튼콜",
+          "skill_desc": "치명적인 피해를 받을 시 아군에게 [<u>비극의 핵심</u>]을 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280120401": {
+              "name": "비극의 핵심",
+              "desc": "모든 아군이 받는 피해를 상쇄할 수 있는 실드. 실드 소진 또는 효과가 사라지기 전까지 적의 공격은 아군의 HP를 감소시킬 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801204003,
+          "skill_name": "희극인 총집합",
+          "skill_desc": "행동 서열에 [희극인 총집합]을 추가하고, [희극인 총집합]이 행동할 때마다 모든 [희극학자]가 함께 공격을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8012040,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012040,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012040,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012040,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012040,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012040,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012040,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    }
+  ]
+}

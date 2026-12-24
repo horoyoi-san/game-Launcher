@@ -1,0 +1,178 @@
+{
+  "id": 8002110,
+  "name": "Poff",
+  "desc": "An amiable Finality creature, found all over Terra Innominata.\\nThey communicate in a unique sonic language. Every poff has its own musical taste, and this particular kind favors ordinary pop music.",
+  "monster_camp_id": 7,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 465,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8002110.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 60,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 8002110,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800211001,
+          "skill_name": "Wild Swipe",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800211002,
+          "skill_name": "Meow... So Mad!",
+          "skill_desc": "Deals Physical DMG to all friendly targets except this unit, based on \"Final Note\" Charge.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800211003,
+          "skill_name": "A Cat's Final Note",
+          "skill_desc": "After being attacked, the HP lost is converted into \"Final Note.\" When \"Final Note\" reaches its cap or the poff takes a killing blow, immediately uses \"Meow... So Mad!\" once and leaves combat. When Finality Chorus arrives, the DMG dealt by \"Meow... So Mad!\" increases, and the DMG the poff takes also increases.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 800211001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800211001,
+          "skill_name": "Wild Swipe",
+          "skill_desc": "Deals minor Physical DMG to one designated target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800211002,
+          "skill_name": "Meow... So Mad!",
+          "skill_desc": "Deals Physical DMG to all friendly targets except this unit, based on \"Final Note\" Charge.",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800211003,
+          "skill_name": "A Cat's Final Note",
+          "skill_desc": "After being attacked, the HP lost is converted into \"Final Note.\" When \"Final Note\" reaches its cap or the poff takes a killing blow, immediately uses \"Meow... So Mad!\" once and leaves combat. When Finality Chorus arrives, the DMG dealt by \"Meow... So Mad!\" increases, and the DMG the poff takes also increases.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8002110,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002110,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002110,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002110,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002110,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002110,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002110,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

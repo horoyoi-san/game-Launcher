@@ -1,0 +1,937 @@
+{
+  "id": 1005014,
+  "name": "望みなき凛冽たる風の幻滅者・虚妄の母",
+  "desc": "「星核」から溢れる裂界エネルギーと同化し、大守護者は虚数エネルギーを操る歌者に幻化した。そして、それこそ彼女が約束した「新世界」の代弁者である。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5812.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1005010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 125,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 1005014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "砕骨の寒流",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "滅世紀の兆し",
+          "skill_desc": "指定した味方単体をロックオンし、次の行動でこのターゲットに「裂魂の寒流」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "裂魂の寒流",
+          "skill_desc": "指定した味方単体に大量の氷属性ダメージを与え、高確率で攻撃を受けた味方を凍結状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "冷酷なる滅世者の呼喚",
+          "skill_desc": "「無尽なる冬の槊」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "創世者の決意",
+          "skill_desc": "虚数属性に変わり、自身の速度および与ダメージアップ。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "創世のコード",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与え、高確率で攻撃を受けた味方を禁錮状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "創世紀のプレリュード",
+          "skill_desc": "チャージ状態に入り、次の行動で味方全体に「創世の絶唱」を発動。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "創世の絶唱",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "狂雪の災い",
+          "skill_desc": "凍結または禁錮状態の味方1人につき、自身及び召喚物の与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "破竹の勢い",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母の受けるダメージが大幅に低下するが、弱点撃破された後、行動順がさらに遅延し、受けるダメージがさらにアップする。同時に味方全体のSPを全回復し、必殺技を発動できるようにする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "望みなき凛冽たる風",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が自身の弱点属性を「無尽なる冬の槊」に<u>転移</u>させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "転移",
+              "desc": "弱点属性をターゲットに移す。弱点属性はターゲットが倒された後に戻り、さらに靭性値を削られる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "退路なし",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が「裂魂の寒流」または「創世のコード」を発動する時、「無尽なる冬の槊」がロックオンしたターゲットに対して<u>追加発動</u>する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "追加発動",
+              "desc": "単体攻撃スキルを発動した後、ターゲットを再選択してそのスキルを再度発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "強靭な志",
+          "skill_desc": "敵全体の受けるダメージがダウンする。ただし、保有する弱点属性1つにつき、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100501401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -120,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "砕骨の寒流",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "滅世紀の兆し",
+          "skill_desc": "指定した味方単体をロックオンし、次の行動でこのターゲットに「裂魂の寒流」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "裂魂の寒流",
+          "skill_desc": "指定した味方単体に大量の氷属性ダメージを与え、高確率で攻撃を受けた味方を凍結状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "冷酷なる滅世者の呼喚",
+          "skill_desc": "「無尽なる冬の槊」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "創世者の決意",
+          "skill_desc": "虚数属性に変わり、自身の速度および与ダメージアップ。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "創世のコード",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与え、高確率で攻撃を受けた味方を禁錮状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "創世紀のプレリュード",
+          "skill_desc": "チャージ状態に入り、次の行動で味方全体に「創世の絶唱」を発動。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "創世の絶唱",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "狂雪の災い",
+          "skill_desc": "凍結または禁錮状態の味方1人につき、自身及び召喚物の与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "破竹の勢い",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母の受けるダメージが大幅に低下するが、弱点撃破された後、行動順がさらに遅延し、受けるダメージがさらにアップする。同時に味方全体のSPを全回復し、必殺技を発動できるようにする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "望みなき凛冽たる風",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が自身の弱点属性を「無尽なる冬の槊」に<u>転移</u>させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "転移",
+              "desc": "弱点属性をターゲットに移す。弱点属性はターゲットが倒された後に戻り、さらに靭性値を削られる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "退路なし",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が「裂魂の寒流」または「創世のコード」を発動する時、「無尽なる冬の槊」がロックオンしたターゲットに対して<u>追加発動</u>する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "追加発動",
+              "desc": "単体攻撃スキルを発動した後、ターゲットを再選択してそのスキルを再度発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "強靭な志",
+          "skill_desc": "敵全体の受けるダメージがダウンする。ただし、保有する弱点属性1つにつき、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100501402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -90,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "砕骨の寒流",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "滅世紀の兆し",
+          "skill_desc": "指定した味方単体をロックオンし、次の行動でこのターゲットに「裂魂の寒流」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "裂魂の寒流",
+          "skill_desc": "指定した味方単体に大量の氷属性ダメージを与え、高確率で攻撃を受けた味方を凍結状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "冷酷なる滅世者の呼喚",
+          "skill_desc": "「無尽なる冬の槊」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "創世者の決意",
+          "skill_desc": "虚数属性に変わり、自身の速度および与ダメージアップ。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "創世のコード",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与え、高確率で攻撃を受けた味方を禁錮状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "創世紀のプレリュード",
+          "skill_desc": "チャージ状態に入り、次の行動で味方全体に「創世の絶唱」を発動。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "創世の絶唱",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "狂雪の災い",
+          "skill_desc": "凍結または禁錮状態の味方1人につき、自身及び召喚物の与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "破竹の勢い",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母の受けるダメージが大幅に低下するが、弱点撃破された後、行動順がさらに遅延し、受けるダメージがさらにアップする。同時に味方全体のSPを全回復し、必殺技を発動できるようにする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "望みなき凛冽たる風",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が自身の弱点属性を「無尽なる冬の槊」に<u>転移</u>させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "転移",
+              "desc": "弱点属性をターゲットに移す。弱点属性はターゲットが倒された後に戻り、さらに靭性値を削られる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "退路なし",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が「裂魂の寒流」または「創世のコード」を発動する時、「無尽なる冬の槊」がロックオンしたターゲットに対して<u>追加発動</u>する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "追加発動",
+              "desc": "単体攻撃スキルを発動した後、ターゲットを再選択してそのスキルを再度発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "強靭な志",
+          "skill_desc": "敵全体の受けるダメージがダウンする。ただし、保有する弱点属性1つにつき、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100501403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "砕骨の寒流",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "滅世紀の兆し",
+          "skill_desc": "指定した味方単体をロックオンし、次の行動でこのターゲットに「裂魂の寒流」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "裂魂の寒流",
+          "skill_desc": "指定した味方単体に大量の氷属性ダメージを与え、高確率で攻撃を受けた味方を凍結状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "冷酷なる滅世者の呼喚",
+          "skill_desc": "「無尽なる冬の槊」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "創世者の決意",
+          "skill_desc": "虚数属性に変わり、自身の速度および与ダメージアップ。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "創世のコード",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与え、高確率で攻撃を受けた味方を禁錮状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "創世紀のプレリュード",
+          "skill_desc": "チャージ状態に入り、次の行動で味方全体に「創世の絶唱」を発動。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "創世の絶唱",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "狂雪の災い",
+          "skill_desc": "凍結または禁錮状態の味方1人につき、自身及び召喚物の与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "破竹の勢い",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母の受けるダメージが大幅に低下するが、弱点撃破された後、行動順がさらに遅延し、受けるダメージがさらにアップする。同時に味方全体のSPを全回復し、必殺技を発動できるようにする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "望みなき凛冽たる風",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が自身の弱点属性を「無尽なる冬の槊」に<u>転移</u>させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "転移",
+              "desc": "弱点属性をターゲットに移す。弱点属性はターゲットが倒された後に戻り、さらに靭性値を削られる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "退路なし",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が「裂魂の寒流」または「創世のコード」を発動する時、「無尽なる冬の槊」がロックオンしたターゲットに対して<u>追加発動</u>する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "追加発動",
+              "desc": "単体攻撃スキルを発動した後、ターゲットを再選択してそのスキルを再度発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "強靭な志",
+          "skill_desc": "敵全体の受けるダメージがダウンする。ただし、保有する弱点属性1つにつき、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100501404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100501401,
+          "skill_name": "砕骨の寒流",
+          "skill_desc": "指定した味方単体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501402,
+          "skill_name": "滅世紀の兆し",
+          "skill_desc": "指定した味方単体をロックオンし、次の行動でこのターゲットに「裂魂の寒流」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501403,
+          "skill_name": "裂魂の寒流",
+          "skill_desc": "指定した味方単体に大量の氷属性ダメージを与え、高確率で攻撃を受けた味方を凍結状態にする。",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100501404,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501405,
+          "skill_name": "冷酷なる滅世者の呼喚",
+          "skill_desc": "「無尽なる冬の槊」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501406,
+          "skill_name": "創世者の決意",
+          "skill_desc": "虚数属性に変わり、自身の速度および与ダメージアップ。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501407,
+          "skill_name": "創世のコード",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与え、高確率で攻撃を受けた味方を禁錮状態にする。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100501408,
+          "skill_name": "創世紀のプレリュード",
+          "skill_desc": "チャージ状態に入り、次の行動で味方全体に「創世の絶唱」を発動。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501409,
+          "skill_name": "創世の絶唱",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100501410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501411,
+          "skill_name": "狂雪の災い",
+          "skill_desc": "凍結または禁錮状態の味方1人につき、自身及び召喚物の与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501413,
+          "skill_name": "破竹の勢い",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母の受けるダメージが大幅に低下するが、弱点撃破された後、行動順がさらに遅延し、受けるダメージがさらにアップする。同時に味方全体のSPを全回復し、必殺技を発動できるようにする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501414,
+          "skill_name": "望みなき凛冽たる風",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が自身の弱点属性を「無尽なる冬の槊」に<u>転移</u>させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000304": {
+              "name": "転移",
+              "desc": "弱点属性をターゲットに移す。弱点属性はターゲットが倒された後に戻り、さらに靭性値を削られる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501415,
+          "skill_name": "退路なし",
+          "skill_desc": "望みなき凛冽たる風の幻滅者・虚妄の母が「裂魂の寒流」または「創世のコード」を発動する時、「無尽なる冬の槊」がロックオンしたターゲットに対して<u>追加発動</u>する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000302": {
+              "name": "追加発動",
+              "desc": "単体攻撃スキルを発動した後、ターゲットを再選択してそのスキルを再度発動できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 100501416,
+          "skill_name": "強靭な志",
+          "skill_desc": "敵全体の受けるダメージがダウンする。ただし、保有する弱点属性1つにつき、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100501417,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1005014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1005014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

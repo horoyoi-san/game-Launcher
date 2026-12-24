@@ -1,0 +1,123 @@
+{
+  "id": 2032041,
+  "name": "구름을 삼키는 머리",
+  "desc": "심수의 머리, 별빛을 마시고 구름을 삼킨다",
+  "monster_camp_id": null,
+  "attack_base": 15,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 325.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/BossIconTemporary.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 86,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2032041,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203204101,
+          "skill_name": "식운",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203204102,
+          "skill_name": "태허 토납",
+          "skill_desc": "공명 상태일 때 발동된다. 모든 아군에게 바람 속성 피해를 가하며, 피격된 아군은 높은 확률로 <u>노발대발</u> 상태에 빠진다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350101": {
+              "name": "노발대발",
+              "desc": "조종 불가, 랜덤으로 적을 자동 공격한다. 해당 목표가 스킬 발동에 의해 디버프 효과가 해제된 경우, [노발대발] 상태가 우선적으로 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203204103,
+          "skill_name": "방비",
+          "skill_desc": "[방비] 상태에 진입한다. 약점이 격파되지 않을 시 받는 피해가 감소한다. 약점이 격파될 시 행동 게이지가 추가로 감소하고, 약점이 격파된 후 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2032041,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032041,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032041,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032041,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032041,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032041,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032041,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

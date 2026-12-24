@@ -34,10 +34,11 @@ export function ExportDiscRecommendations(content) {
 }
 
 /**
+ * @param {string} version
  * @returns {$CancellablePromise<string>}
  */
-export function FetchUpstreamOffsetsFile() {
-    return $Call.ByID(1836340507);
+export function FetchUpstreamOffsetsFile(version) {
+    return $Call.ByID(1836340507, version);
 }
 
 /**
@@ -162,6 +163,15 @@ export function GetSophonVersions(gameIDs, region) {
  */
 export function Join(...paths) {
     return $Call.ByID(1363496178, paths);
+}
+
+/**
+ * @returns {$CancellablePromise<string[]>}
+ */
+export function ListNAPOffsetVersions() {
+    return $Call.ByID(2662602599).then(/** @type {($result: any) => any} */(($result) => {
+        return $$createType4($result);
+    }));
 }
 
 /**

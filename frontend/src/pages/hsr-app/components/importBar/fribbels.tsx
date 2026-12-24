@@ -11,6 +11,7 @@ import { AvatarJson } from "@hsr/types";
 import {
     parseFribbelsData,
     converterFribbelsProfileToAvatarStore,
+    getHsrImageUrl,
     type FribbelsProfileItem,
 } from "@hsr/helper";
 import { getLocaleName } from "@hsr/helper/getName";
@@ -151,13 +152,13 @@ const FribbelsCharacterCard = memo(function FribbelsCharacterCard({
                                 unoptimized
                                 width={376}
                                 height={512}
-                                src={`${process.env.CDN_URL}/${avatar.Image?.AvatarIconPath}`}
+                                src={getHsrImageUrl(avatar.Image?.AvatarIconPath)}
                                 alt={getLocaleName(locale, avatar.Name)}
                                 loading="lazy"
                                 className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                                 onError={(e) => {
                                     if (avatar.Image?.DefaultAvatarHeadIconPath) {
-                                        (e.currentTarget as HTMLImageElement).src = `${process.env.CDN_URL}/${avatar.Image.DefaultAvatarHeadIconPath}`;
+                                        (e.currentTarget as HTMLImageElement).src = getHsrImageUrl(avatar.Image.DefaultAvatarHeadIconPath);
                                     }
                                 }}
                             />
@@ -377,7 +378,7 @@ const FribbelsCharacterCard = memo(function FribbelsCharacterCard({
                                     unoptimized
                                     width={72}
                                     height={96}
-                                    src={`${process.env.CDN_URL}/${activeLc.Image?.ImagePath}`}
+                                    src={getHsrImageUrl(activeLc.Image?.ImagePath)}
                                     alt={transI18n("lightcone")}
                                     loading="lazy"
                                     className="h-full w-auto object-contain"

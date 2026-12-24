@@ -1,0 +1,455 @@
+{
+  "id": 8034020,
+  "name": "「<unbreak>10</unbreak>인의 스톤하트」 착취의 단백석",
+  "desc": "전략투자부 고위 간부이자 「<unbreak>10</unbreak>인의 스톤하트」 중 한 명. 초석으로 나누어 받은 권능을 빌려 「보존」 관련 자산을 제멋대로 유용하며 거리낌없이 탕진한다.\\n출신이 베일에 싸인 그는 「종말」의 길을 걸으면서 외모가 점점 어린아이에 가까워졌다. 한때 스텔라론 헌터의 영입 제안을 받았으며, 지금은 운명을 다시 쓰기 위해 당신과 사투를 벌인다",
+  "monster_camp_id": 9,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 4650,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8034020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 110,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8034020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803402008,
+          "skill_name": "리스크 격리",
+          "skill_desc": "오팔은 [세금 방패]를 보유하며, 약점 격파 상태가 아닐 때 받는 피해가 감소한다. 오팔이 [구조조정 완료] 상태에 진입할 시 「에이스 직원」을 소환하여 [총애받는 자]와 [앰버의 빛]을 부여하고 자신은 선택 불가 상태에 진입한다. 필드에 「에이스 직원」이 없을 때 오팔은 다시 선택 가능 상태에 진입하며 행동 게이지가 증가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402007,
+          "skill_name": "굴러들어 오는 세금",
+          "skill_desc": "「일반 직원」을 소환하고 [과세 표준]과 [앰버의 빛]을 부여한다. [재편 중] 상태이며, 필드에 「일반 직원」이 없을 시 즉시 [자산 재편]을 발동한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402003,
+          "skill_name": "불법 자금 조달",
+          "skill_desc": "흡수한 「일반 직원」 수에 따라 자신의 강인성 스택 수가 증가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402005,
+          "skill_name": "월권을 제재하는 망치",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402004,
+          "skill_name": "자산 재편",
+          "skill_desc": "오팔이 [재편 중]을 해제하고 [재편 완료] 상태에 진입하며, 속도가 증가한다. 해당 상태는 약점 격파 시 해제된다. [재편 완료] 해제 시, 오팔의 HP를 감소시키고 「일반 직원」과 「우수 직원」을 처치하며, 오팔이 받는 피해를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402002,
+          "skill_name": "강제 청산",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402001,
+          "skill_name": "포트폴리오 콤보",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402009,
+          "skill_name": "굴러들어 오는 세금",
+          "skill_desc": "「일반 직원」을 소환하고 [과세 표준]과 [앰버의 빛]을 부여한다. [재편 중] 상태이며, 필드에 「일반 직원」이 없을 시 즉시 [완전 형태]를 발동한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402006,
+          "skill_name": "혈세 징수",
+          "skill_desc": "흡수한 「일반 직원」 수에 따라 자신의 강인성 스택 수가 증가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402010,
+          "skill_name": "강경 제재",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402011,
+          "skill_name": "죽음의 소용돌이",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402012,
+          "skill_name": "완전 형태",
+          "skill_desc": "오팔이 [재편 중]을 해제하고 [재편 완료] 상태에 진입하며, 속도가 증가한다. 해당 상태는 약점 격파 시 해제된다. [재편 완료] 해제 시, 오팔의 HP를 감소시키고 「일반 직원」과 「우수 직원」을 처치하며, 오팔이 받는 피해를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803402001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.65,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 420,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803402008,
+          "skill_name": "리스크 격리",
+          "skill_desc": "오팔은 [세금 방패]를 보유하며, 약점 격파 상태가 아닐 때 받는 피해가 감소한다. 오팔이 [구조조정 완료] 상태에 진입할 시 「에이스 직원」을 소환하여 [총애받는 자]와 [앰버의 빛]을 부여하고 자신은 선택 불가 상태에 진입한다. 필드에 「에이스 직원」이 없을 때 오팔은 다시 선택 가능 상태에 진입하며 행동 게이지가 증가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402007,
+          "skill_name": "굴러들어 오는 세금",
+          "skill_desc": "「일반 직원」을 소환하고 [과세 표준]과 [앰버의 빛]을 부여한다. [재편 중] 상태이며, 필드에 「일반 직원」이 없을 시 즉시 [자산 재편]을 발동한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402003,
+          "skill_name": "불법 자금 조달",
+          "skill_desc": "흡수한 「일반 직원」 수에 따라 자신의 강인성 스택 수가 증가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402005,
+          "skill_name": "월권을 제재하는 망치",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402004,
+          "skill_name": "자산 재편",
+          "skill_desc": "오팔이 [재편 중]을 해제하고 [재편 완료] 상태에 진입하며, 속도가 증가한다. 해당 상태는 약점 격파 시 해제된다. [재편 완료] 해제 시, 오팔의 HP를 감소시키고 「일반 직원」과 「우수 직원」을 처치하며, 오팔이 받는 피해를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402002,
+          "skill_name": "강제 청산",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402001,
+          "skill_name": "포트폴리오 콤보",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402009,
+          "skill_name": "굴러들어 오는 세금",
+          "skill_desc": "「일반 직원」을 소환하고 [과세 표준]과 [앰버의 빛]을 부여한다. [재편 중] 상태이며, 필드에 「일반 직원」이 없을 시 즉시 [완전 형태]를 발동한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402006,
+          "skill_name": "혈세 징수",
+          "skill_desc": "흡수한 「일반 직원」 수에 따라 자신의 강인성 스택 수가 증가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402010,
+          "skill_name": "강경 제재",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402011,
+          "skill_name": "죽음의 소용돌이",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402012,
+          "skill_name": "완전 형태",
+          "skill_desc": "오팔이 [재편 중]을 해제하고 [재편 완료] 상태에 진입하며, 속도가 증가한다. 해당 상태는 약점 격파 시 해제된다. [재편 완료] 해제 시, 오팔의 HP를 감소시키고 「일반 직원」과 「우수 직원」을 처치하며, 오팔이 받는 피해를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803402002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.25,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803402008,
+          "skill_name": "리스크 격리",
+          "skill_desc": "오팔은 [세금 방패]를 보유하며, 약점 격파 상태가 아닐 때 받는 피해가 감소한다. 오팔이 [구조조정 완료] 상태에 진입할 시 「에이스 직원」을 소환하여 [총애받는 자]와 [앰버의 빛]을 부여하고 자신은 선택 불가 상태에 진입한다. 필드에 「에이스 직원」이 없을 때 오팔은 다시 선택 가능 상태에 진입하며 행동 게이지가 증가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402007,
+          "skill_name": "굴러들어 오는 세금",
+          "skill_desc": "「일반 직원」을 소환하고 [과세 표준]과 [앰버의 빛]을 부여한다. [재편 중] 상태이며, 필드에 「일반 직원」이 없을 시 즉시 [자산 재편]을 발동한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402003,
+          "skill_name": "불법 자금 조달",
+          "skill_desc": "흡수한 「일반 직원」 수에 따라 자신의 강인성 스택 수가 증가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402005,
+          "skill_name": "월권을 제재하는 망치",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402004,
+          "skill_name": "자산 재편",
+          "skill_desc": "오팔이 [재편 중]을 해제하고 [재편 완료] 상태에 진입하며, 속도가 증가한다. 해당 상태는 약점 격파 시 해제된다. [재편 완료] 해제 시, 오팔의 HP를 감소시키고 「일반 직원」과 「우수 직원」을 처치하며, 오팔이 받는 피해를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402002,
+          "skill_name": "강제 청산",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402001,
+          "skill_name": "포트폴리오 콤보",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402009,
+          "skill_name": "굴러들어 오는 세금",
+          "skill_desc": "「일반 직원」을 소환하고 [과세 표준]과 [앰버의 빛]을 부여한다. [재편 중] 상태이며, 필드에 「일반 직원」이 없을 시 즉시 [완전 형태]를 발동한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402006,
+          "skill_name": "혈세 징수",
+          "skill_desc": "흡수한 「일반 직원」 수에 따라 자신의 강인성 스택 수가 증가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803402010,
+          "skill_name": "강경 제재",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402011,
+          "skill_name": "죽음의 소용돌이",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803402012,
+          "skill_name": "완전 형태",
+          "skill_desc": "오팔이 [재편 중]을 해제하고 [재편 완료] 상태에 진입하며, 속도가 증가한다. 해당 상태는 약점 격파 시 해제된다. [재편 완료] 해제 시, 오팔의 HP를 감소시키고 「일반 직원」과 「우수 직원」을 처치하며, 오팔이 받는 피해를 증가시킨다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8034020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

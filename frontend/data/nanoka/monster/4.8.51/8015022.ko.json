@@ -1,0 +1,1157 @@
+{
+  "id": 8015022,
+  "name": "기회를 노리는 선동자",
+  "desc": "「파멸」과 「풍요」의 힘을 겸비하여 생멸이 순환하는 육신이자 불멸의 거목이 되살아난 후 맺은 첫 번째 「열매」다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 7440,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8015020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 120,
+  "stance_base": 1140,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8015022,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "탄지•성풍",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "진운 소멸",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "규근•풍요의 기세",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [풍요의 현련]의 공격을 발동한다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "규근•파멸의 기세",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [파멸의 현련]의 공격을 발동한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "탄지•명뢰",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "파성쇄월•풍요의 기세",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가하고, [풍요 형태]로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "파성쇄월•파멸의 기세",
+          "skill_desc": "모든 아군에게 번개 속성 피해를 가하고, [파멸 형태]로 전환된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "성노",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "현근화생",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "규근•만곡",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 모든 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [현련]의 공격을 발동한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "공겁",
+          "skill_desc": "모든 아군을 고정하고, [현련]의 다음번 행동은 [영겁의 재난]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "영겁의 재난",
+          "skill_desc": "고정된 목표에게 허수 속성 피해를 가하며, 고정된 목표가 많을수록 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "파멸 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "풍요 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "견고한 수비",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "이화접목",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "고목에 핀 꽃",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "공화양염",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801502201,
+      "attack_modify_ratio": 1.333333,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "탄지•성풍",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "진운 소멸",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "규근•풍요의 기세",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [풍요의 현련]의 공격을 발동한다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "규근•파멸의 기세",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [파멸의 현련]의 공격을 발동한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "탄지•명뢰",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "파성쇄월•풍요의 기세",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가하고, [풍요 형태]로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "파성쇄월•파멸의 기세",
+          "skill_desc": "모든 아군에게 번개 속성 피해를 가하고, [파멸 형태]로 전환된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "성노",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "현근화생",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "규근•만곡",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 모든 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [현련]의 공격을 발동한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "공겁",
+          "skill_desc": "모든 아군을 고정하고, [현련]의 다음번 행동은 [영겁의 재난]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "영겁의 재난",
+          "skill_desc": "고정된 목표에게 허수 속성 피해를 가하며, 고정된 목표가 많을수록 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "파멸 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "풍요 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "견고한 수비",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "이화접목",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "고목에 핀 꽃",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "공화양염",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801502202,
+      "attack_modify_ratio": 1.333333,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "탄지•성풍",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "진운 소멸",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "규근•풍요의 기세",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [풍요의 현련]의 공격을 발동한다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "규근•파멸의 기세",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [파멸의 현련]의 공격을 발동한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "탄지•명뢰",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "파성쇄월•풍요의 기세",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가하고, [풍요 형태]로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "파성쇄월•파멸의 기세",
+          "skill_desc": "모든 아군에게 번개 속성 피해를 가하고, [파멸 형태]로 전환된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "성노",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "현근화생",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "규근•만곡",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 모든 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [현련]의 공격을 발동한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "공겁",
+          "skill_desc": "모든 아군을 고정하고, [현련]의 다음번 행동은 [영겁의 재난]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "영겁의 재난",
+          "skill_desc": "고정된 목표에게 허수 속성 피해를 가하며, 고정된 목표가 많을수록 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "파멸 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "풍요 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "견고한 수비",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "이화접목",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "고목에 핀 꽃",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "공화양염",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801502203,
+      "attack_modify_ratio": 1.333333,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "탄지•성풍",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "진운 소멸",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "규근•풍요의 기세",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [풍요의 현련]의 공격을 발동한다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "규근•파멸의 기세",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [파멸의 현련]의 공격을 발동한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "탄지•명뢰",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "파성쇄월•풍요의 기세",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가하고, [풍요 형태]로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "파성쇄월•파멸의 기세",
+          "skill_desc": "모든 아군에게 번개 속성 피해를 가하고, [파멸 형태]로 전환된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "성노",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "현근화생",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "규근•만곡",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 모든 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [현련]의 공격을 발동한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "공겁",
+          "skill_desc": "모든 아군을 고정하고, [현련]의 다음번 행동은 [영겁의 재난]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "영겁의 재난",
+          "skill_desc": "고정된 목표에게 허수 속성 피해를 가하며, 고정된 목표가 많을수록 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "파멸 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "풍요 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "견고한 수비",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "이화접목",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "고목에 핀 꽃",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "공화양염",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801502204,
+      "attack_modify_ratio": 1.333333,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801502201,
+          "skill_name": "탄지•성풍",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502202,
+          "skill_name": "진운 소멸",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502203,
+          "skill_name": "규근•풍요의 기세",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [풍요의 현련]의 공격을 발동한다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502204,
+          "skill_name": "규근•파멸의 기세",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가하고 피격된 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [파멸의 현련]의 공격을 발동한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502205,
+          "skill_name": "탄지•명뢰",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801502206,
+          "skill_name": "파성쇄월•풍요의 기세",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가하고, [풍요 형태]로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502207,
+          "skill_name": "파성쇄월•파멸의 기세",
+          "skill_desc": "모든 아군에게 번개 속성 피해를 가하고, [파멸 형태]로 전환된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502208,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502209,
+          "skill_name": "성노",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502210,
+          "skill_name": "현근화생",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801502211,
+          "skill_name": "쌍생",
+          "skill_desc": "[풍요의 현련]과 [파멸의 현련]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502212,
+          "skill_name": "규근•만곡",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 모든 아군의 행동 게이지를 감소시키며, 동시에 필드 위 행동 가능한 [현련]의 공격을 발동한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502213,
+          "skill_name": "공겁",
+          "skill_desc": "모든 아군을 고정하고, [현련]의 다음번 행동은 [영겁의 재난]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502214,
+          "skill_name": "영겁의 재난",
+          "skill_desc": "고정된 목표에게 허수 속성 피해를 가하며, 고정된 목표가 많을수록 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 30,
+          "extra": {}
+        },
+        {
+          "id": 801502215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502216,
+          "skill_name": "파멸 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502217,
+          "skill_name": "풍요 버프",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502218,
+          "skill_name": "견고한 수비",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502219,
+          "skill_name": "이화접목",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502220,
+          "skill_name": "고목에 핀 꽃",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502221,
+          "skill_name": "공화양염",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801502223,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8015022,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015022,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

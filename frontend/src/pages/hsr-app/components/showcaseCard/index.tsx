@@ -14,6 +14,7 @@ import {
   calcPromotion, 
   calcSubAffixBonusRaw, 
   convertToRoman, 
+  getHsrImageUrl,
   getNameChar, 
   replaceByParam,
   canvasToBlobWorker,
@@ -64,7 +65,7 @@ export default function ShowCaseInfo() {
   useEffect(() => {
     if (!avatarSelected?.Image?.AvatarCutinFrontImgPath) return;
     const fac = new FastAverageColor();
-    const src = `${process.env.CDN_URL}/${avatarSelected.Image.AvatarCutinFrontImgPath}`;
+    const src = getHsrImageUrl(avatarSelected.Image.AvatarCutinFrontImgPath);
     const corsSrc = src.includes("?") ? `${src}&_cors=1` : `${src}?_cors=1`;
     let isCancelled = false;
     let objectUrl = "";
@@ -844,7 +845,7 @@ export default function ShowCaseInfo() {
                   <NextImage
                     ref={imgRef}
                     unoptimized
-                    src={`${process.env.CDN_URL}/${avatarSelected?.Image?.AvatarCutinFrontImgPath}`}
+                    src={getHsrImageUrl(avatarSelected?.Image?.AvatarCutinFrontImgPath)}
                     className="object-contain scale-[2] overflow-hidden"
                     alt="Character Preview"
                     width={1024}
@@ -915,7 +916,7 @@ export default function ShowCaseInfo() {
                               }}
                             >
                               <NextImage
-                                src={`${process.env.CDN_URL}/${rank.Icon}`}
+                                src={getHsrImageUrl(rank.Icon)}
                                 alt="Rank Icon"
                                 width={125}
                                 height={125}
@@ -983,7 +984,7 @@ export default function ShowCaseInfo() {
                               }}
                             >
                               <NextImage
-                                src={`${process.env.CDN_URL}/${exRank.Icon}`}
+                                src={getHsrImageUrl(exRank.Icon)}
                                 alt="EX Rank Icon"
                                 width={125}
                                 height={125}
@@ -1167,7 +1168,7 @@ export default function ShowCaseInfo() {
                         <NextImage
                           className="absolute object-contain rounded-xl z-9 w-[95%]"
                           unoptimized
-                          src={`${process.env.CDN_URL}/spriteoutput/lightconemaxfigures/${avatarProfile?.lightcone.item_id}.webp`}
+                          src={getHsrImageUrl(mapLightCone?.[avatarProfile.lightcone.item_id]?.Image?.ImagePath || `spriteoutput/lightconemaxfigures/${avatarProfile.lightcone.item_id}.webp`)}
                           alt={transI18n("lightcone")}
                           width={904}
                           height={1206}

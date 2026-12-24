@@ -1,0 +1,710 @@
+{
+  "id": 2024014,
+  "name": "Abundant Ebon Deer",
+  "desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.\\nOnce destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3022.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 115,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2024014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to a single target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more damage for every \"Ambrosial Arbor Branches\" on the field. After the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "Back to Life",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.338462,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to a single target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more damage for every \"Ambrosial Arbor Branches\" on the field. After the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "Back to Life",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.338462,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to a single target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more damage for every \"Ambrosial Arbor Branches\" on the field. After the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "Back to Life",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.769231,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 125,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 1080,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to a single target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more damage for every \"Ambrosial Arbor Branches\" on the field. After the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "Back to Life",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.307692,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 125,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 1080,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to a single target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more damage for every \"Ambrosial Arbor Branches\" on the field. After the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "Back to Life",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401406,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.538462,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 60,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401401,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401402,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401403,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401404,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401405,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to a single target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401406,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401407,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401408,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "Uses this ability immediately when there are 2 Lavish Fruits on the field. Deals Lightning DMG to all targets. Deals more damage for every \"Ambrosial Arbor Branches\" on the field. After the ability is used, remove all \"Ambrosial Arbor Branches\" on the field.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401409,
+          "skill_name": "Back to Life",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2024014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

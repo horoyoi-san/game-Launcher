@@ -1,0 +1,280 @@
+{
+  "id": 3021041,
+  "name": "「盾」",
+  "desc": "「盾」の彫刻。純美の魂がまとわりついており、槍と盾が寄り添っている。盾は命あるものを守る決心である。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 418.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3021040.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Minion",
+  "speed_base": 100,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3021041,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302104101,
+          "skill_name": "守護の冕旒",
+          "skill_desc": "敵のアルジェンティにバリアを付与する。「魂の解放」状態にある時、敵全体にバリアを付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302104102,
+          "skill_name": "迅速欲望の摸本",
+          "skill_desc": "HPが0になる攻撃を受けた時、攻撃したキャラにバリアを付与する。「魂の解放」状態にある時、味方全体にバリアを付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302104101,
+      "attack_modify_ratio": 0.4,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.444444,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 60,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302104101,
+          "skill_name": "守護の冕旒",
+          "skill_desc": "敵のアルジェンティにバリアを付与する。「魂の解放」状態にある時、敵全体にバリアを付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302104102,
+          "skill_name": "迅速欲望の摸本",
+          "skill_desc": "HPが0になる攻撃を受けた時、攻撃したキャラにバリアを付与する。「魂の解放」状態にある時、味方全体にバリアを付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302104102,
+      "attack_modify_ratio": 0.4,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.533333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 60,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302104101,
+          "skill_name": "守護の冕旒",
+          "skill_desc": "敵のアルジェンティにバリアを付与する。「魂の解放」状態にある時、敵全体にバリアを付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302104102,
+          "skill_name": "迅速欲望の摸本",
+          "skill_desc": "HPが0になる攻撃を受けた時、攻撃したキャラにバリアを付与する。「魂の解放」状態にある時、味方全体にバリアを付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302104103,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.444444,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302104101,
+          "skill_name": "守護の冕旒",
+          "skill_desc": "敵のアルジェンティにバリアを付与する。「魂の解放」状態にある時、敵全体にバリアを付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302104102,
+          "skill_name": "迅速欲望の摸本",
+          "skill_desc": "HPが0になる攻撃を受けた時、攻撃したキャラにバリアを付与する。「魂の解放」状態にある時、味方全体にバリアを付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3021041,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021041,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021041,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021041,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021041,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021041,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021041,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}
