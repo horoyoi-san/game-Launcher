@@ -8,6 +8,12 @@ const sourceData = process.argv[2] ?? path.join(frontendRoot, "data");
 const outputData = path.join(frontendRoot, "public", "hsr", "data");
 let converted = 0;
 
+for (const requiredFile of ["metadata_core.json.br", "avatar_index.json.br"]) {
+    if (!existsSync(path.join(sourceData, requiredFile)) && !existsSync(path.join(sourceData, requiredFile.replace(/\.br$/, "")))) {
+        throw new Error(`Required HSR data file is missing: ${requiredFile}`);
+    }
+}
+
 function visit(directory, prefix = "") {
     for (const entry of readdirSync(directory, { withFileTypes: true })) {
         if (entry.name.startsWith(".")) continue;
