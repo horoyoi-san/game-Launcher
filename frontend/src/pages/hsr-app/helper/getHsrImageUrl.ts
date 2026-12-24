@@ -72,8 +72,21 @@ function getLocalFallbackForCdnAsset(imagePath: string): string | undefined {
     return undefined;
 }
 
+function normalizeSkillIconPath(imagePath: string): string {
+    return imagePath.replace(
+        /(^|\/)spriteoutput\/skillicons\/avatar\/\d+\/skillicon_(\d+)(_[^/?#]+)(?=[?#]|$)/i,
+        (match, prefix: string, rawIconId: string, suffix: string) => {
+            const iconId = Number(rawIconId);
+            if (iconId < 10000) return match;
+            const normalizedId = String(iconId - 10000);
+            return `${prefix}spriteoutput/skillicons/avatar/${normalizedId}/skillicon_${rawIconId}${suffix}`;
+        },
+    );
+}
+
 export function resolveHsrImageSource(imagePath: string): HsrImageSource {
-    const localPath = getLocalAssetPath(imagePath);
+    const normalizedImagePath = normalizeSkillIconPath(imagePath);
+    const localPath = getLocalAssetPath(normalizedImagePath);
     if (localPath) {
         const cdnPath = cdnRoot && getCdnPathForLocalAsset(localPath);
         if (cdnPath) {
@@ -83,22 +96,22 @@ export function resolveHsrImageSource(imagePath: string): HsrImageSource {
         }
     }
 
-    if (/^(?:https?:)?\/\//i.test(imagePath)) {
+    if (/^(?:https?:)?\/\//i.test(normalizedImagePath)) {
         return {
-            src: imagePath,
-            fallback: fallbackByCdnUrl.get(imagePath) ?? getLocalFallbackForCdnAsset(imagePath),
+            src: normalizedImagePath,
+            fallback: fallbackByCdnUrl.get(normalizedImagePath) ?? getLocalFallbackForCdnAsset(normalizedImagePath),
         };
     }
 
-    const isLocalRootPath = imagePath.startsWith("/")
-        && !imagePath.startsWith("/spriteoutput/")
-        && !imagePath.startsWith("/ui/");
-    const cdnPath = imagePath.replace(/^\/+/, "");
-    const src = cdnRoot && !isLocalRootPath ? `${cdnRoot}/${cdnPath}` : imagePath;
+    const isLocalRootPath = normalizedImagePath.startsWith("/")
+        && !normalizedImagePath.startsWith("/spriteoutput/")
+        && !normalizedImagePath.startsWith("/ui/");
+    const cdnPath = normalizedImagePath.replace(/^\/+/, "");
+    const src = cdnRoot && !isLocalRootPath ? `${cdnRoot}/${cdnPath}` : normalizedImagePath;
 
     return {
         src,
-        fallback: fallbackByCdnUrl.get(imagePath)
+        fallback: fallbackByCdnUrl.get(normalizedImagePath)
             ?? fallbackByCdnUrl.get(src)
             ?? getLocalFallbackForCdnAsset(src),
     };

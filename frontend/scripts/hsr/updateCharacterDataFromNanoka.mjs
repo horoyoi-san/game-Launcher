@@ -87,8 +87,8 @@ const nanokaIconSource = (iconName) => {
   return `${/^SkillIcon_/i.test(filename) ? "skillicons" : "trace"}/${filename}`;
 };
 const skillIconAvatarId = (iconName, pointId) => {
-  const iconId = iconName.match(/^skillicon_(\d+)_/)?.[1];
-  return iconId ? iconId.replace(/^1(?=8\d{3}$)/, "") : String(pointId).slice(0, -3);
+  const iconId = nanokaIconFilename(iconName).toLowerCase().match(/^skillicon_(\d+)_/)?.[1];
+  return iconId ?? String(pointId).slice(0, -3);
 };
 const imagePaths = (id, useLocalAssets = false) => {
   if (useLocalAssets) {
@@ -167,13 +167,14 @@ function downloadRequestsForAvatar(id, detail) {
   const iconNames = new Set(forms.flatMap(collectFormIcons));
   for (const iconName of iconNames) {
     const filename = nanokaIconFilename(iconName);
-    const skillIcon = filename.match(/^SkillIcon_(\d+)_/i);
-    const iconId = skillIcon?.[1] ?? "shared";
+    const sourceFilename = String(iconName).replace(/\.png$/i, ".webp").toLowerCase();
+    const skillIcon = sourceFilename.match(/^skillicon_(\d+)_/i);
+    const iconId = nanokaIconFilename(sourceFilename).match(/^skillicon_(\d+)_/i)?.[1] ?? "shared";
     requests.push({
       sourcePath: nanokaIconSource(iconName),
       outputPath: `${base}/icons/${filename.toLowerCase()}`,
       cdnPath: skillIcon
-        ? `spriteoutput/skillicons/avatar/${iconId}/${filename.toLowerCase()}`
+        ? `spriteoutput/skillicons/avatar/${iconId}/${sourceFilename}`
         : `spriteoutput/ui/avatar/icon/${filename.toLowerCase()}`,
     });
   }

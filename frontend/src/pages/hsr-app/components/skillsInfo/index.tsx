@@ -23,6 +23,7 @@ const traceImageAspectRatios: Record<string, number> = {
     Shaman: 150 / 100,
     Warlock: 150 / 100,
     Warrior: 150 / 100,
+    Finality: 150 / 100,
 };
 
 export default function SkillsInfo() {
@@ -179,13 +180,13 @@ export default function SkillsInfo() {
                                         className="pointer-events-none absolute left-1/2 top-1/2 z-0 h-[80%] w-[80%] -translate-x-1/2 -translate-y-1/2 object-contain"
                                     />
                                     {traceButtons.map((btn, index) => {
-                                        if (!avatarSelected?.SkillTrees?.[btn.id]) {
+                                        if (!avatarSkillTree?.[btn.id]) {
                                             return null
                                         }
                                         const isSelected = skillIDSelected === btn.id;
                                         const isLearned = !!avatarData?.data.skills?.[avatarSkillTree?.[btn.id]?.["1"]?.PointID];
 
-                                        const isMajor = btn.size === "big" || btn.size === "memory" || btn.size === "elation";
+                                        const isMajor = btn.size === "big" || btn.size === "memory" || btn.size === "elation" || btn.size === "finality";
 
                                         return (
                                             <div
@@ -193,12 +194,13 @@ export default function SkillsInfo() {
                                                 id={btn.id}
                                                 className={`
                                                     absolute rounded-full border cursor-pointer transition-all duration-150 ease-out flex justify-center items-center select-none overflow-visible
-                                                    ${btn.size === "small" ? "aspect-square w-[5%] border-black/70 bg-white" : ""}
-                                                    ${btn.size === "medium" ? "aspect-square w-[8.3%] border-black/70 bg-white" : ""}
-                                                    ${btn.size === "big" ? "aspect-square w-[8%] border-[#9c8960]/90 bg-[#302d29]/95 shadow-[inset_0_0_0_2px_rgba(181,158,110,0.22),0_2px_5px_rgba(0,0,0,0.5)]" : ""}
-                                                    ${btn.size === "special" ? "aspect-square w-[8%] border-black/70 bg-white" : ""}
-                                                    ${btn.size === "memory" ? "aspect-square w-[8%] border-[#9c8960]/90 bg-[#302d29]/95 shadow-[inset_0_0_0_2px_rgba(181,158,110,0.22),0_2px_5px_rgba(0,0,0,0.5)]" : ""}
-                                                    ${btn.size === "elation" ? "aspect-square w-[8%] border-[#9c8960]/90 bg-[#302d29]/95 shadow-[inset_0_0_0_2px_rgba(181,158,110,0.22),0_2px_5px_rgba(0,0,0,0.5)]" : ""}
+                                                    ${btn.size === "small" ? "aspect-square w-[4%] border-black/70 bg-white" : ""}
+                                                    ${btn.size === "medium" ? "aspect-square w-[6%] border-black/70 bg-white" : ""}
+                                                    ${btn.size === "big" ? "aspect-square w-[5%] border-[#9c8960]/90 bg-[#302d29]/95 shadow-[inset_0_0_0_2px_rgba(181,158,110,0.22),0_2px_5px_rgba(0,0,0,0.5)]" : ""}
+                                                    ${btn.size === "special" ? "aspect-square w-[5%] border-black/70 bg-white" : ""}
+                                                    ${btn.size === "memory" ? "aspect-square w-[5%] border-[#9c8960]/90 bg-[#302d29]/95 shadow-[inset_0_0_0_2px_rgba(181,158,110,0.22),0_2px_5px_rgba(0,0,0,0.5)]" : ""}
+                                                    ${btn.size === "elation" ? "aspect-square w-[5%] border-[#9c8960]/90 bg-[#302d29]/95 shadow-[inset_0_0_0_2px_rgba(181,158,110,0.22),0_2px_5px_rgba(0,0,0,0.5)]" : ""}
+                                                    ${btn.size === "finality" ? "aspect-square w-[5%] border-[#9c8960]/90 bg-[#302d29]/95 shadow-[inset_0_0_0_2px_rgba(181,158,110,0.22),0_2px_5px_rgba(0,0,0,0.5)]" : ""}
                                                     ${isSelected ? "ring-3 ring-cyan-400 ring-offset-2 ring-offset-base-100 shadow-[0_0_12px_rgba(34,211,238,0.8)] z-20" : "hover:ring-2 hover:ring-primary/40 z-10"}
                                                     ${!isLearned ? "opacity-40 grayscale" : isMajor ? "shadow-[0_0_4px_rgba(183,158,105,0.18)]" : "shadow-[0_0_6px_rgba(255,255,255,0.4)]"}
                                                 `}
@@ -214,7 +216,7 @@ export default function SkillsInfo() {
                                                 }}
                                             >
                                                 <Image
-                                                    src={getHsrImageUrl(avatarSelected?.SkillTrees?.[btn.id]?.["1"]?.Icon)}
+                                                    src={getHsrImageUrl(avatarSkillTree?.[btn.id]?.["1"]?.Icon)}
                                                     alt={btn.id.replaceAll("Point", "")}
                                                     priority={true}
                                                     unoptimized
@@ -291,7 +293,7 @@ export default function SkillsInfo() {
                 </div>
             </div>
 
-            {isDetailOpen && skillIDSelected && avatarSelected?.SkillTrees && avatarData && (
+            {isDetailOpen && skillIDSelected && avatarSkillTree && avatarData && (
                 <div className="fixed right-4 top-16 bottom-4 z-[80] flex w-[min(28rem,calc(100vw-var(--launcher-rail-width)-3rem))] flex-col overflow-hidden bg-transparent px-3 pt-1 pb-2 xl:right-10">
                     <div className="mb-2 flex shrink-0 justify-end">
                         <button
@@ -311,7 +313,7 @@ export default function SkillsInfo() {
                         </button>
                     </div>
                     <div className="min-h-0 flex-1 space-y-6 overflow-y-auto pr-2">
-                        {skillIDSelected && avatarSelected?.SkillTrees && avatarData ? (
+                        {skillIDSelected && avatarSkillTree && avatarData ? (
                             <div className="space-y-5">
                                 {skillInfo?.MaxLevel && skillInfo?.MaxLevel > 1 ? (
                                     <div className="space-y-1.5 pb-2">
@@ -407,9 +409,9 @@ export default function SkillsInfo() {
                                                     locale={locale}
                                                     avatarData={avatarData}
                                                     skillInfo={skillInfo}
-                                                    attackTypeLabel={transI18n(dataLevelUpSkill.isServant ? (skill?.AttackType ? "severaltalent" : "servantskill") : (skill?.AttackType ? skill?.AttackType.toLowerCase() : "talent"))}
+                                                    attackTypeLabel={transI18n(skillInfo.PointType === 4 ? "assist" : dataLevelUpSkill.isServant ? (skill?.AttackType ? "severaltalent" : "servantskill") : (skill?.AttackType ? skill?.AttackType.toLowerCase() : "talent"))}
                                                     skillEffectLabel={skill?.SkillEffect ? transI18n(skill.SkillEffect.toLowerCase()) : undefined}
-                                                    isTalent={!dataLevelUpSkill.isServant && (!skill?.AttackType || skill.AttackType.toLowerCase() === "talent")}
+                                                    isTalent={skillInfo.PointType === 4 || (!dataLevelUpSkill.isServant && (!skill?.AttackType || skill.AttackType.toLowerCase() === "talent"))}
                                                 />
                                             </div>
                                         ))}

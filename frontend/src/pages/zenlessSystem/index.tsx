@@ -11,8 +11,18 @@ import useSettingStore from "@/stores/settingStore";
 import { CheckUpdateLauncher } from "@/helper";
 import "./zenlessSystem.css";
 
+const ZENLESS_EXECUTABLES = ["ZenlessZoneZero.exe", "ZenlessZoneZeroBeta.exe"];
+
 function isAbsolutePath(path: string) {
     return /^[a-zA-Z]:[\\/]/.test(path) || path.startsWith("\\\\") || path.startsWith("/");
+}
+
+async function hasZenlessExecutable(gameDir: string) {
+    for (const executableName of ZENLESS_EXECUTABLES) {
+        const executable = await FSService.Join(gameDir, executableName);
+        if (await FSService.FileExists(executable)) return true;
+    }
+    return false;
 }
 
 export default function ZenlessSystemPage() {
@@ -21,7 +31,9 @@ export default function ZenlessSystemPage() {
     const { gameRunning, setGameRunning, serverRunning, setServerRunning } = useLauncherStore();
     const [gameDir, setGameDir] = useState(() => localStorage.getItem("installPath:Zenless") || "");
     const [resolvedGameDir, setResolvedGameDir] = useState("");
+    const [gameExecutableAvailable, setGameExecutableAvailable] = useState(false);
     const [, setSelectingFolder] = useState(false);
+    const [selectingExecutable, setSelectingExecutable] = useState(false);
     const [preparingServer, setPreparingServer] = useState(false);
     const [launching, setLaunching] = useState(false);
     const [serverStatus, setServerStatus] = useState("");
@@ -79,6 +91,30 @@ export default function ZenlessSystemPage() {
 
     useEffect(() => {
         let active = true;
+        if (!resolvedGameDir) {
+            setGameExecutableAvailable(false);
+            return () => {
+                active = false;
+            };
+        }
+        void (async () => {
+            try {
+                const exists = await hasZenlessExecutable(resolvedGameDir);
+                if (active) setGameExecutableAvailable(exists);
+            } catch (error) {
+                if (active) {
+                    setGameExecutableAvailable(false);
+                    toast.error(error instanceof Error ? error.message : "Could not check the Zenless executable");
+                }
+            }
+        })();
+        return () => {
+            active = false;
+        };
+    }, [resolvedGameDir]);
+
+    useEffect(() => {
+        let active = true;
         setPatchCurrent(null);
         if (!resolvedGameDir) return () => {
             active = false;
@@ -104,12 +140,40 @@ export default function ZenlessSystemPage() {
             const selected = await FSService.PickFolder();
             if (!selected) return;
             setGameDir(selected);
+            setGameExecutableAvailable(false);
             localStorage.setItem("installPath:Zenless", selected);
             toast.success("Zenless game folder selected");
         } catch (error) {
             toast.error(error instanceof Error ? error.message : "Could not select the game folder");
         } finally {
             setSelectingFolder(false);
+        }
+    };
+
+    const chooseGameExecutable = async () => {
+        setSelectingExecutable(true);
+        try {
+            const executable = await FSService.PickFile("exe");
+            if (!executable) return;
+            const executableName = executable.split(/[\\/]/).pop()?.toLowerCase();
+            if (!ZENLESS_EXECUTABLES.some((name) => name.toLowerCase() === executableName)) {
+                toast.error("Select ZenlessZoneZero.exe or ZenlessZoneZeroBeta.exe from the installed game folder.");
+                return;
+            }
+            if (!(await FSService.FileExists(executable))) {
+                toast.error("The selected Zenless executable does not exist.");
+                return;
+            }
+            const folder = await FSService.GetDir(executable);
+            setGameDir(folder);
+            setResolvedGameDir(folder);
+            setGameExecutableAvailable(true);
+            localStorage.setItem("installPath:Zenless", folder);
+            toast.success("Zenless game file selected");
+        } catch (error) {
+            toast.error(error instanceof Error ? error.message : "Could not select the Zenless executable");
+        } finally {
+            setSelectingExecutable(false);
         }
     };
 
@@ -147,16 +211,23 @@ export default function ZenlessSystemPage() {
     };
 
     const launchPatchedGame = async () => {
-        if (!resolvedGameDir) {
-            toast.error("Choose the Zenless game folder first");
-            return;
-        }
         if (gameRunning || launching) return;
 
         setLaunching(true);
         try {
+            if (!resolvedGameDir) {
+                await chooseGameExecutable();
+                return;
+            }
             if (!(await FSService.DirExists(resolvedGameDir))) {
-                throw new Error("The selected Zenless game folder does not exist");
+                toast.info("Select the installed ZenlessZoneZero.exe or ZenlessZoneZeroBeta.exe file.");
+                await chooseGameExecutable();
+                return;
+            }
+            if (!(await hasZenlessExecutable(resolvedGameDir))) {
+                toast.info("Select the installed ZenlessZoneZero.exe or ZenlessZoneZeroBeta.exe file.");
+                await chooseGameExecutable();
+                return;
             }
             const [current, patchError] = await GitService.IsNAPPatchCurrent(resolvedGameDir, patchChoice);
             setPatchCurrent(current);
@@ -231,7 +302,7 @@ export default function ZenlessSystemPage() {
                     <div className="sunbringer-system__field-scroll"><span /></div>
                 </section></section>
             <div className="sunbringer-system__bottom-actions">
-                <button type="button" className="sunbringer-system__bottom-start" onClick={() => void launchPatchedGame()} disabled={!resolvedGameDir || launching || gameRunning}><Play size={17} fill="currentColor" />{launching ? "Launching..." : gameRunning ? "Game running" : "Start Game"}</button>
+                <button type="button" className="sunbringer-system__bottom-start" onClick={() => void launchPatchedGame()} disabled={launching || selectingExecutable || gameRunning}><Play size={17} fill="currentColor" />{selectingExecutable ? "Choosing game file..." : launching ? "Launching..." : gameRunning ? "Game running" : gameExecutableAvailable ? "Start Game" : "Select game file"}</button>
                 <button type="button" className="sunbringer-system__bottom-menu" aria-label="Quick menu" onClick={() => setQuickMenuOpen((open) => !open)}><Menu size={20} /></button>
             </div>
             {quickMenuOpen && <div className="sunbringer-system__quick-menu">

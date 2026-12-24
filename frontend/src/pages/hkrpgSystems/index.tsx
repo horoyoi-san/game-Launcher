@@ -38,6 +38,7 @@ export default function HKRPGSystemsPage() {
     const [videoSource, setVideoSource] = useState(() => localStorage.getItem("hkrpgSystemsVideo") || "/video4.mp4");
     const [gameDir, setGameDir] = useState(getStarRailSystemsPath);
     const [resolvedGameDir, setResolvedGameDir] = useState("");
+    const [gameExecutableAvailable, setGameExecutableAvailable] = useState(false);
     const [mode, setMode] = useState<Mode>(() => (localStorage.getItem("hkrpgConnectionMode") as Mode) || "server");
     const [working, setWorking] = useState("");
     const [status, setStatus] = useState("");
@@ -78,6 +79,27 @@ export default function HKRPGSystemsPage() {
         })();
         return () => { active = false; };
     }, [gameDir]);
+
+    useEffect(() => {
+        let active = true;
+        if (!resolvedGameDir) {
+            setGameExecutableAvailable(false);
+            return () => { active = false; };
+        }
+        void (async () => {
+            try {
+                const executable = await FSService.Join(resolvedGameDir, mode === "patch" ? "launcher.exe" : "StarRail.exe");
+                const exists = await FSService.FileExists(executable);
+                if (active) setGameExecutableAvailable(exists);
+            } catch (error) {
+                if (active) {
+                    setGameExecutableAvailable(false);
+                    toast.error(error instanceof Error ? error.message : "Could not check the Star Rail executable");
+                }
+            }
+        })();
+        return () => { active = false; };
+    }, [mode, resolvedGameDir]);
 
     useEffect(() => localStorage.setItem("hkrpgConnectionMode", mode), [mode]);
     useEffect(() => localStorage.setItem("hkrpgSystemsVideo", videoSource), [videoSource]);
@@ -130,8 +152,36 @@ export default function HKRPGSystemsPage() {
         const folder = await FSService.PickFolder();
         if (!folder) return;
         setGameDir(folder);
+        setGameExecutableAvailable(false);
         saveStarRailSystemsPath(folder);
         toast.success("Game Systems location updated");
+    };
+
+    const chooseGameExecutable = async () => {
+        setWorking("select-game");
+        try {
+            const executable = await FSService.PickFile("exe");
+            if (!executable) return;
+            const expectedExecutable = mode === "patch" ? "launcher.exe" : "StarRail.exe";
+            if (executable.split(/[\\/]/).pop()?.toLowerCase() !== expectedExecutable.toLowerCase()) {
+                toast.error(`Select ${expectedExecutable} from the Star Rail installation folder.`);
+                return;
+            }
+            if (!(await FSService.FileExists(executable))) {
+                toast.error("The selected game executable does not exist.");
+                return;
+            }
+            const folder = await FSService.GetDir(executable);
+            setGameDir(folder);
+            saveStarRailSystemsPath(folder);
+            setResolvedGameDir(folder);
+            setGameExecutableAvailable(true);
+            toast.success("Star Rail game location selected");
+        } catch (error) {
+            toast.error(error instanceof Error ? error.message : "Could not select the Star Rail executable");
+        } finally {
+            setWorking("");
+        }
     };
 
     const prepareServer = async () => {
@@ -195,11 +245,21 @@ export default function HKRPGSystemsPage() {
     };
 
     const launch = async () => {
-        if (!resolvedGameDir) { toast.error("Select the game folder first"); return; }
         if (gameRunning) return;
-        setWorking("launch");
-        toast.info(`Starting Honkai: Star Rail with ${mode} mode…`);
         try {
+            if (!resolvedGameDir) {
+                await chooseGameExecutable();
+                return;
+            }
+            const gameExecutable = mode === "patch" ? "launcher.exe" : "StarRail.exe";
+            const executable = await FSService.Join(resolvedGameDir, gameExecutable);
+            if (!(await FSService.FileExists(executable))) {
+                toast.info(`Choose ${gameExecutable} from the Star Rail installation folder.`);
+                await chooseGameExecutable();
+                return;
+            }
+            setWorking("launch");
+            toast.info(`Starting Honkai: Star Rail with ${mode} mode…`);
             if (!serverRunning) {
                 const [ok, error] = await FSService.StartHKRPGServer();
                 if (!ok) throw new Error(error || "Could not start server");
@@ -212,9 +272,6 @@ export default function HKRPGSystemsPage() {
                 setProxyRunning(true);
             }
             await new Promise((resolve) => window.setTimeout(resolve, 2000));
-            const executable = mode === "patch"
-                ? await FSService.Join(resolvedGameDir, "launcher.exe")
-                : await FSService.Join(resolvedGameDir, "StarRail.exe");
             const [ok, error] = mode === "patch"
                 ? await FSService.StartWithConsole(executable)
                 : await FSService.StartApp(executable);
@@ -476,7 +533,7 @@ export default function HKRPGSystemsPage() {
                         )}
                     </div>
                 </div>
-                {panel === "home" && <button className="hkrpg-systems__start" type="button" title={`Starts Honkai: Star Rail using ${mode} mode.`} onClick={() => void launch()} disabled={working !== "" || gameRunning || !resolvedGameDir}><Play size={18} fill="currentColor" />{gameRunning ? "Game running" : "Start game"}</button>}
+                {panel === "home" && <button className="hkrpg-systems__start" type="button" title={gameExecutableAvailable ? `Starts Honkai: Star Rail using ${mode} mode.` : "Select the Star Rail game executable to start."} onClick={() => void launch()} disabled={working !== "" || gameRunning}><Play size={18} fill="currentColor" />{gameRunning ? "Game running" : working === "select-game" ? "Choosing game file…" : working === "launch" ? "Starting game…" : gameExecutableAvailable ? "Start game" : "Select game file"}</button>}
                 {panel === "home" && <div className="hkrpg-systems__quick-menu">
                     <button type="button" className="hkrpg-systems__quick-trigger" aria-label="Open launcher shortcuts" aria-expanded={quickMenuOpen} onClick={() => setQuickMenuOpen((open) => !open)}><Menu size={20} /></button>
                     {quickMenuOpen && <div className="hkrpg-systems__quick-panel" onClick={(event) => { if ((event.target as HTMLElement).closest("button")) setQuickMenuOpen(false); }}>

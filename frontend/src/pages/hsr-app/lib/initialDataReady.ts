@@ -15,6 +15,8 @@ export function isInitialDataReady(
   settings: Pick<SettingsState, "avatarSelected">,
 ): boolean {
   const metadata = data.metadata;
+  const avatarsReady = !!data.avatars &&
+    Object.keys(data.avatars).every(id => !!detail.mapAvatar[id]);
   return !!metadata && !!settings.avatarSelected &&
     detail.baseType === metadata.BaseType &&
     detail.damageType === metadata.DamageType &&
@@ -23,5 +25,5 @@ export function isInitialDataReady(
     detail.skillConfig === metadata.SkillConfig &&
     detail.hardLevelConfig === metadata.HardLevelConfig &&
     detail.eliteConfig === metadata.EliteConfig &&
-    detail.mapAvatar === data.avatars;
+    avatarsReady;
 }

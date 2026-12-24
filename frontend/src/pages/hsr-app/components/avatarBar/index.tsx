@@ -107,7 +107,7 @@ export default function AvatarBar({ onClose, layout = "grid", compact = false }:
     const orderedPaths = Object.entries(baseType)
         .filter(([key]) => key !== "")
         .sort(([a], [b]) => {
-            const order = ["Warrior", "Rogue", "Mage", "Shaman", "Warlock", "Knight", "Priest", "Memory", "Elation"]
+            const order = ["Warrior", "Rogue", "Mage", "Shaman", "Warlock", "Knight", "Priest", "Memory", "Elation", "Finality"]
             return order.indexOf(a) - order.indexOf(b)
         })
 

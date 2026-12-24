@@ -113,8 +113,8 @@ export default function ClientDataFetcher({
   // After the first pass, background refreshes must not tear down editors or modal drafts.
   if (initialized || ready) return <>{children}<BackgroundDataFetcher /></>
 
-  const progress =
-    (queries.filter(q => q.isSuccess).length / queries.length) * 100
+  const allQueriesSucceeded = queries.every(q => q.isSuccess)
+  const progress = Math.min(99, (queries.filter(q => q.isSuccess).length / queries.length) * 100)
 
   if (failed.length > 0) {
     return (
@@ -162,6 +162,16 @@ export default function ClientDataFetcher({
               )}
             </div>
           </div>
+          {allQueriesSucceeded && (
+            <button
+              className="btn btn-sm min-h-9 self-start rounded-full border border-cyan-100/40 bg-[#071329]/80 px-5 text-xs font-bold text-white shadow-[0_0_20px_rgba(104,205,255,0.2)] hover:bg-cyan-900/70"
+              onClick={() => {
+                for (const query of queries) void query.refetch()
+              }}
+            >
+              {transI18n("retryLoadingData")}
+            </button>
+          )}
         </div>
       </LoadingScene>
     )

@@ -102,7 +102,10 @@ export default function DetailPage() {
         const skills = userAvatar?.enhanced
             ? avatarSelected.Enhanced?.[userAvatar.enhanced]?.Skills ?? avatarSelected.Skills
             : avatarSelected.Skills
-        return Object.values(skills ?? {})
+        return [
+            ...Object.values(skills ?? {}),
+            ...Object.values(avatarSelected.Memosprite?.Skills ?? {}),
+        ]
     }, [avatarSelected, userAvatar])
 
     const formatStatValue = (stat: CalculatedStat) =>

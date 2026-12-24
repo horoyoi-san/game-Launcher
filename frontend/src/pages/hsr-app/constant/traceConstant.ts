@@ -18,8 +18,8 @@ export const traceButtonsInfo: Record<string, { id: string, size: string, left: 
         { id: 'Point16', size: 'small', left: '81%', top: '43%' },
         { id: 'Point09', size: 'small', left: '38%', top: '62%' },
         { id: 'Point10', size: 'small', left: '62%', top: '62%' },
-        { id: 'Point17', size: 'small', left: '79%', top: '61%' },
-        { id: 'Point14', size: 'small', left: '21%', top: '61%' },
+        { id: 'Point17', size: 'small', left: '78%', top: '59%' },
+        { id: 'Point14', size: 'small', left: '22%', top: '59%' },
         { id: 'Point22', size: 'elation', left: '50%', top: '4%' }
     ],
     Knight: [
@@ -184,6 +184,27 @@ export const traceButtonsInfo: Record<string, { id: string, size: string, left: 
         { id: 'Point10', size: 'small', left: '25%', top: '68%' },
         { id: 'Point14', size: 'small', left: '83%', top: '55%' },
         { id: 'Point11', size: 'small', left: '17%', top: '55%' }
+    ],
+    Finality: [
+        { id: 'Point03', size: 'big', left: '49%', top: '49%' },
+        { id: 'Point04', size: 'big', left: '62%', top: '50%' },
+        { id: 'Point02', size: 'big', left: '52%', top: '28%' },
+        { id: 'Point05', size: 'big', left: '36%', top: '47%' },
+        { id: 'Point01', size: 'big', left: '46%', top: '68%' },
+        { id: 'Point08', size: 'medium', left: '57%', top: '15%' },
+        { id: 'Point07', size: 'medium', left: '24%', top: '48%' },
+        { id: 'Point06', size: 'medium', left: '60%', top: '72%' },
+        { id: 'Point16', size: 'small', left: '48%', top: '10%' },
+        { id: 'Point17', size: 'small', left: '41%', top: '13%' },
+        { id: 'Point18', size: 'small', left: '42%', top: '24%' },
+        { id: 'Point12', size: 'small', left: '69%', top: '39%' },
+        { id: 'Point13', size: 'small', left: '37%', top: '75%' },
+        { id: 'Point14', size: 'small', left: '69%', top: '56%' },
+        { id: 'Point15', size: 'small', left: '47%', top: '80%' },
+        { id: 'Point09', size: 'small', left: '25%', top: '35%' },
+        { id: 'Point10', size: 'small', left: '28%', top: '25%' },
+        { id: 'Point11', size: 'small', left: '35%', top: '31%' },
+        { id: '24', size: 'finality', left: '43%', top: '36%' }
     ]
 }
 
