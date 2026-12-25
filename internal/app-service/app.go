@@ -1,0 +1,49 @@
+package appService
+
+import (
+	"SilverWolf999-launcher/pkg/constant"
+
+	"github.com/wailsapp/wails/v3/pkg/application"
+)
+
+type AppService struct{}
+
+func (a *AppService) GetCurrentLauncherVersion() (bool, string) {
+	if !constant.LauncherUpdatesEnabled {
+		return true, "Development"
+	}
+	return true, constant.CurrentLauncherVersion
+}
+
+func (a *AppService) CloseApp() (bool, string) {
+	application.Get().Quit()
+	return true, ""
+}
+
+func (a *AppService) HideApp() (bool, string) {
+	window := application.Get().Window.Current()
+	if window == nil {
+		return false, "not found window"
+	}
+	window.Hide()
+	return true, ""
+}
+
+func (a *AppService) MinimizeApp() (bool, string) {
+	window := application.Get().Window.Current()
+	if window == nil {
+		return false, "not found window"
+	}
+	window.Minimise()
+	return true, ""
+}
+
+func (a *AppService) SetWindowSize(width int, height int) (bool, string) {
+	window := application.Get().Window.Current()
+	if window == nil {
+		return false, "not found window"
+	}
+
+	window.SetSize(width, height)
+	return true, ""
+}
