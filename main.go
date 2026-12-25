@@ -7,6 +7,7 @@ import (
 	appService "SilverWolf999-launcher/internal/app-service"
 	fsService "SilverWolf999-launcher/internal/fs-service"
 	gitService "SilverWolf999-launcher/internal/git-service"
+	hkrpgService "SilverWolf999-launcher/internal/hkrpg-service"
 
 	"log"
 	"os"
@@ -23,6 +24,9 @@ var assets embed.FS
 var embeddedAssets embed.FS
 
 func main() {
+	hkrpg := &hkrpgService.HkrpgService{}
+	defer hkrpg.Stop()
+
 	// Remove old executable
 	exePath, err := os.Executable()
 	if err == nil {
@@ -41,6 +45,7 @@ func main() {
 			application.NewService(&fsService.FSService{}),
 			application.NewService(&gitService.GitService{}),
 			application.NewService(&appService.AppService{}),
+			application.NewService(hkrpg),
 		},
 		Assets: application.AssetOptions{
 			Handler: application.AssetFileServerFS(assets),
@@ -90,6 +95,7 @@ func main() {
 
 	err = app.Run()
 	if err != nil {
+		hkrpg.Stop()
 		log.Fatal(err)
 	}
 }

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useNavigate } from "@tanstack/react-router";
 import { Check, Gamepad2 } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { fetchLauncherGameArtwork, launcherGames, type LauncherGameArtwork } from "@/helper/games";
@@ -6,6 +7,7 @@ import { bindHorizontalWheelScroll } from "@/helper/horizontalWheelScroll";
 import useGameSelectionStore from "@/stores/gameSelectionStore";
 
 export default function GameSelectionPage() {
+    const navigate = useNavigate();
     const prefersReducedMotion = useReducedMotion() ?? false;
     const storedGameId = useGameSelectionStore((state) => state.selectedGameId);
     const setStoredGameId = useGameSelectionStore((state) => state.setSelectedGameId);
@@ -218,7 +220,13 @@ export default function GameSelectionPage() {
                                         type="button"
                                         aria-pressed={isSelected}
                                         aria-label={`เลือก ${game.name}`}
-                                        onClick={() => selectGame(game.id)}
+                                        onClick={() => {
+                                            selectGame(game.id);
+                                            void navigate({
+                                                to: "/games/$gameId",
+                                                params: { gameId: game.id.toLowerCase() },
+                                            });
+                                        }}
                                         className={cardClassName}
                                     >
                                         {cardContent}
