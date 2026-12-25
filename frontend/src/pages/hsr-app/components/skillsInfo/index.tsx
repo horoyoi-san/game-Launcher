@@ -305,8 +305,9 @@ export default function SkillsInfo() {
                     )}
                 </div>
 
-                <div className="-mt-40 flex w-full max-w-[20rem] justify-end gap-2">
+                <div className="-mt-15 relative z-30 flex w-full max-w-[20rem] justify-end gap-2">
                     <button
+                        type="button"
                         className="btn btn-sm btn-primary rounded-xl font-bold shadow-xs active-press"
                         onClick={handlerMaxAll}
                     >
