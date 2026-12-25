@@ -173,12 +173,6 @@ export const mappingStats = <Record<string, {name: string, icon: string, unit: s
         unit: "%",
         baseStat: "EnergyRate"
     },
-    "FinalityDamageAddedRatioBase": {
-        name:"Finality DMG Boost",
-        icon:"spriteoutput/ui/avatar/icon/iconfinality.webp",
-        unit: "%",
-        baseStat: "FinalityAdd"
-    }
 }
 
 

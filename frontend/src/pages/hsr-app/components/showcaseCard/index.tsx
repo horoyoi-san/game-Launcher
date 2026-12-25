@@ -22,7 +22,7 @@ import {
   prewarmCardImages
 } from '@hsr/helper';
 import useUserDataStore from '@hsr/stores/userDataStore';
-import { traceShowCaseMap } from '@hsr/constant/traceConstant';
+import { traceButtonsInfo, traceShowCaseMap } from '@hsr/constant/traceConstant';
 import { mappingStats } from '@hsr/constant/constant';
 import { useTranslations } from 'next-intl';
 import { toast } from 'react-toastify';
@@ -106,6 +106,24 @@ export default function ShowCaseInfo() {
     }
     return avatarSelected?.SkillTrees || {}
   }, [avatarSelected, avatars])
+
+  const traceShowcaseRows = useMemo(() => {
+    if (!avatarSelected) return []
+    const pathShowcase = traceShowCaseMap[avatarSelected.BaseType]
+    if (pathShowcase) return Object.values(pathShowcase)
+    if (avatarSelected.BaseType !== "Finality") return []
+
+    const traceButtons = traceButtonsInfo[avatarSelected.BaseType] || []
+    const rows: { id: string; size: string; isLink: boolean }[][] = []
+    for (let index = 0; index < traceButtons.length; index += 5) {
+      rows.push(traceButtons.slice(index, index + 5).map((button) => ({
+        id: button.id,
+        size: button.size === "finality" ? "big" : button.size,
+        isLink: false,
+      })))
+    }
+    return rows
+  }, [avatarSelected])
 
   const avatarData = useMemo(() => {
     if (!avatarSelected) return
@@ -1071,8 +1089,8 @@ export default function ShowCaseInfo() {
                     )}
 
                     <div className="flex flex-col gap-4">
-                      {avatarData && avatarSelected && avatarSkillTree && traceShowCaseMap[avatarSelected?.BaseType || ""]
-                        && Object.values(traceShowCaseMap[avatarSelected?.BaseType || ""] || []).map((item, index) => {
+                      {avatarData && avatarSelected && avatarSkillTree
+                        && traceShowcaseRows.map((item, index) => {
 
                           return (
                             <div key={`row-${index}`} className="flex flex-row items-center">

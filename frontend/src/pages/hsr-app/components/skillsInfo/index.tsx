@@ -132,7 +132,29 @@ export default function SkillsInfo() {
         const newData = structuredClone(avatarData)
         newData.data.skills[skillInfo?.PointID] = status ? 1 : 0
 
-        if (!status && traceLink?.[avatarSelected?.BaseType || ""]?.[skillIDSelected || ""]) {
+        if (!status && avatarSelected?.BaseType === "Finality") {
+            const disabledPointIDs = new Set([skillInfo.PointID])
+            let hasNewDescendants = true
+
+            while (hasNewDescendants) {
+                hasNewDescendants = false
+                Object.values(avatarSkillTree).forEach((pointLevels) => {
+                    const point = pointLevels["1"]
+                    if (
+                        point &&
+                        !disabledPointIDs.has(point.PointID) &&
+                        point.PrePoint.some((prePoint) => disabledPointIDs.has(prePoint))
+                    ) {
+                        disabledPointIDs.add(point.PointID)
+                        hasNewDescendants = true
+                    }
+                })
+            }
+
+            disabledPointIDs.forEach((pointID) => {
+                newData.data.skills[pointID] = 0
+            })
+        } else if (!status && traceLink?.[avatarSelected?.BaseType || ""]?.[skillIDSelected || ""]) {
             traceLink[avatarSelected?.BaseType || ""][skillIDSelected || ""].forEach((pointId) => {
                 if (avatarSkillTree?.[pointId]?.["1"]) {
                     newData.data.skills[avatarSkillTree?.[pointId]?.["1"].PointID] = 0
@@ -283,7 +305,7 @@ export default function SkillsInfo() {
                     )}
                 </div>
 
-                <div className="-mt-8 flex w-full max-w-[56rem] justify-end gap-2">
+                <div className="-mt-40 flex w-full max-w-[20rem] justify-end gap-2">
                     <button
                         className="btn btn-sm btn-primary rounded-xl font-bold shadow-xs active-press"
                         onClick={handlerMaxAll}
