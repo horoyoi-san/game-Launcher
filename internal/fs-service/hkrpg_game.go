@@ -7,6 +7,7 @@ import (
 	"strings"
 	"time"
 
+	"SilverWolf999-launcher/pkg/hiddenexec"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 
@@ -78,6 +79,8 @@ if ($processes) { 'RUNNING' } else {
 	if ($process) { 'RUNNING' }
 }
 `
-	output, err := exec.Command("powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-Command", script).CombinedOutput()
+	command := exec.Command("powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-Command", script)
+	hiddenexec.HideWindow(command)
+	output, err := command.CombinedOutput()
 	return err == nil && strings.TrimSpace(string(output)) == "RUNNING"
 }
