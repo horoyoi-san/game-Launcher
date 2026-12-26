@@ -13,7 +13,7 @@ export function converterToFreeSRJson(
     ce_config: CEConfigStore,
     peak_config: PEAKConfigStore,
 ): FreeSRJson {
-    const { skillConfig } = useDetailDataStore.getState()
+    const { skillConfig, mapAvatar } = useDetailDataStore.getState()
     const { connectionType } = useConnectStore.getState()
     const lightcones: LightconeJson[] = []
     const relics: RelicJson[] = []
@@ -87,10 +87,30 @@ export function converterToFreeSRJson(
     Object.entries(avatars ?? {}).forEach(([avatarId, avatar]) => {
         if (!avatar) return
 
+        const avatarDetail = mapAvatar[String(avatar.avatar_id)] ?? mapAvatar[avatarId]
+        const skillTrees = avatar.enhanced
+            ? avatarDetail?.Enhanced?.[avatar.enhanced]?.SkillTrees ?? avatarDetail?.SkillTrees
+            : avatarDetail?.SkillTrees
+        const skillSlots = new Map<string, { IndexSlot: number; MaxLevel: number }>()
+        for (const treeGroup of Object.values(skillTrees ?? {})) {
+            const point = Object.values(treeGroup)[0]
+            if (!point) continue
+            const config = skillConfig?.[String(point.PointID)]
+            const anchorMatch = String(point.AnchorType).match(/^(?:Point)?(\d+)$/i)
+            const indexSlot = config?.IndexSlot ?? (anchorMatch ? Number(anchorMatch[1]) : undefined)
+            if (indexSlot !== undefined) {
+                skillSlots.set(String(point.PointID), {
+                    IndexSlot: indexSlot,
+                    MaxLevel: config?.MaxLevel ?? point.MaxLevel,
+                })
+            }
+        }
+
         const skillsByAnchorType: Record<string, number> = {}
         for (const [skillId, level] of Object.entries(avatar?.data?.skills || {})) {
-            if (skillConfig?.[skillId]) {
-                skillsByAnchorType[skillConfig[skillId].IndexSlot] = level > skillConfig[skillId].MaxLevel ? skillConfig[skillId].MaxLevel : level
+            const config = skillConfig?.[skillId] ?? skillSlots.get(skillId)
+            if (config) {
+                skillsByAnchorType[config.IndexSlot] = level > config.MaxLevel ? config.MaxLevel : level
             }
         }
         avatarsJson[avatarId] = {
