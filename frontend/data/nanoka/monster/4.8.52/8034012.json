@@ -1,0 +1,1117 @@
+{
+  "id": 8034012,
+  "name": "Daring Diceroller",
+  "desc": "A senior manager in the IPC Strategic Investment Department and one of the Ten Stonehearts. Using his Cornerstone, he obtained a share of the authority of an Emanator of Preservation. He throws his own body into the game as a die, ready to face death in order to walk away alive.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 8137.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 570,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8034012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "Heavy Stakes",
+          "skill_desc": "Deals Imaginary DMG to a single target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "Distributed Investment",
+          "skill_desc": "Deals successive minor Imaginary DMG to random targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "Profit Cut",
+          "skill_desc": "Deals minor Imaginary DMG to all targets and reduce all targets' Energy. In Phase 2 of the battle, additionally reduces targets' Points.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "Time For A Bet",
+          "skill_desc": "Summons \"All or Nothing\" and makes a single target enter the Gamble. Every time an \"All or Nothing\" is attacked by a target that is in the Gamble, the target will receive a random number between 1 and 6. After a target that is in the Gamble has finished their turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while those with a number higher than \"Aventurine of Stratagems\" are considered to have won the Gamble and will have their Ultimate activated. At the same time, targets that have not entered the Gamble are afflicted with the \"Look, Don't Speak\" status, which is dispelled when the Gamble ends.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "Big Spenders' Mad Party",
+          "skill_desc": "Summons \"All or Nothing\" and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. The next time \"Aventurine of Stratagems\" takes a turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the bet and will be attacked, while targets with numbers higher than \"Aventurine of Stratagems\" are considered to have won the bet and will have their Ultimates activated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "The Loser's Time Is Over",
+          "skill_desc": "Deals Imaginary DMG to a target that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "The Winner Takes It All",
+          "skill_desc": "Deals Imaginary DMG to all targets that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "Stratagems' Wagering",
+          "skill_desc": "Every time a target wins the Gamble, they receive the \"Favored by Fortune\" effect that increases their DMG dealt. Every time a target loses the Gamble, they receive the \"Down on Your Luck\" effect that increases DMG taken.3",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "Betting the Flop",
+          "skill_desc": "Activate two \"All or Nothing,\" locks on to a single target, and uses Daring Wager on the locked-on target in the next turn. Defeat all activated \"All or Nothing\" monsters to prevent the use of Daring Wager and to activate a single target's Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "Go All In",
+          "skill_desc": "Activates all \"All or Nothing\" and uses Doomed to Lose in the next action. Defeat all activated \"All or Nothing\" to prevent the use of Doomed to Lose and to activate all targets' Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "Daring Wager",
+          "skill_desc": "Deals Imaginary DMG to a single locked-on target and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "Doomed to Lose",
+          "skill_desc": "Deals Imaginary DMG to all targets and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "Points",
+          "skill_desc": "In the battle, all units gain a set number of Points that resets between Phases. When targets' Points are lower than friendly units', DMG received by friendly units is greatly reduced, and gains Toughness Protection. When targets' Points are equal to friendly units or more, DMG received by friendly units is increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "Call",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "Blind Bet",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing\" or \"All or Nothing: Double Fortune.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803401201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "Heavy Stakes",
+          "skill_desc": "Deals Imaginary DMG to a single target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "Distributed Investment",
+          "skill_desc": "Deals successive minor Imaginary DMG to random targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "Profit Cut",
+          "skill_desc": "Deals minor Imaginary DMG to all targets and reduce all targets' Energy. In Phase 2 of the battle, additionally reduces targets' Points.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "Time For A Bet",
+          "skill_desc": "Summons \"All or Nothing\" and makes a single target enter the Gamble. Every time an \"All or Nothing\" is attacked by a target that is in the Gamble, the target will receive a random number between 1 and 6. After a target that is in the Gamble has finished their turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while those with a number higher than \"Aventurine of Stratagems\" are considered to have won the Gamble and will have their Ultimate activated. At the same time, targets that have not entered the Gamble are afflicted with the \"Look, Don't Speak\" status, which is dispelled when the Gamble ends.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "Big Spenders' Mad Party",
+          "skill_desc": "Summons \"All or Nothing\" and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. The next time \"Aventurine of Stratagems\" takes a turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the bet and will be attacked, while targets with numbers higher than \"Aventurine of Stratagems\" are considered to have won the bet and will have their Ultimates activated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "The Loser's Time Is Over",
+          "skill_desc": "Deals Imaginary DMG to a target that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "The Winner Takes It All",
+          "skill_desc": "Deals Imaginary DMG to all targets that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "Stratagems' Wagering",
+          "skill_desc": "Every time a target wins the Gamble, they receive the \"Favored by Fortune\" effect that increases their DMG dealt. Every time a target loses the Gamble, they receive the \"Down on Your Luck\" effect that increases DMG taken.3",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "Betting the Flop",
+          "skill_desc": "Activate two \"All or Nothing,\" locks on to a single target, and uses Daring Wager on the locked-on target in the next turn. Defeat all activated \"All or Nothing\" monsters to prevent the use of Daring Wager and to activate a single target's Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "Go All In",
+          "skill_desc": "Activates all \"All or Nothing\" and uses Doomed to Lose in the next action. Defeat all activated \"All or Nothing\" to prevent the use of Doomed to Lose and to activate all targets' Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "Daring Wager",
+          "skill_desc": "Deals Imaginary DMG to a single locked-on target and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "Doomed to Lose",
+          "skill_desc": "Deals Imaginary DMG to all targets and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "Points",
+          "skill_desc": "In the battle, all units gain a set number of Points that resets between Phases. When targets' Points are lower than friendly units', DMG received by friendly units is greatly reduced, and gains Toughness Protection. When targets' Points are equal to friendly units or more, DMG received by friendly units is increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "Call",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "Blind Bet",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing\" or \"All or Nothing: Double Fortune.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803401202,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "Heavy Stakes",
+          "skill_desc": "Deals Imaginary DMG to a single target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "Distributed Investment",
+          "skill_desc": "Deals successive minor Imaginary DMG to random targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "Profit Cut",
+          "skill_desc": "Deals minor Imaginary DMG to all targets and reduce all targets' Energy. In Phase 2 of the battle, additionally reduces targets' Points.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "Time For A Bet",
+          "skill_desc": "Summons \"All or Nothing\" and makes a single target enter the Gamble. Every time an \"All or Nothing\" is attacked by a target that is in the Gamble, the target will receive a random number between 1 and 6. After a target that is in the Gamble has finished their turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while those with a number higher than \"Aventurine of Stratagems\" are considered to have won the Gamble and will have their Ultimate activated. At the same time, targets that have not entered the Gamble are afflicted with the \"Look, Don't Speak\" status, which is dispelled when the Gamble ends.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "Big Spenders' Mad Party",
+          "skill_desc": "Summons \"All or Nothing\" and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. The next time \"Aventurine of Stratagems\" takes a turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the bet and will be attacked, while targets with numbers higher than \"Aventurine of Stratagems\" are considered to have won the bet and will have their Ultimates activated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "The Loser's Time Is Over",
+          "skill_desc": "Deals Imaginary DMG to a target that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "The Winner Takes It All",
+          "skill_desc": "Deals Imaginary DMG to all targets that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "Stratagems' Wagering",
+          "skill_desc": "Every time a target wins the Gamble, they receive the \"Favored by Fortune\" effect that increases their DMG dealt. Every time a target loses the Gamble, they receive the \"Down on Your Luck\" effect that increases DMG taken.3",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "Betting the Flop",
+          "skill_desc": "Activate two \"All or Nothing,\" locks on to a single target, and uses Daring Wager on the locked-on target in the next turn. Defeat all activated \"All or Nothing\" monsters to prevent the use of Daring Wager and to activate a single target's Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "Go All In",
+          "skill_desc": "Activates all \"All or Nothing\" and uses Doomed to Lose in the next action. Defeat all activated \"All or Nothing\" to prevent the use of Doomed to Lose and to activate all targets' Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "Daring Wager",
+          "skill_desc": "Deals Imaginary DMG to a single locked-on target and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "Doomed to Lose",
+          "skill_desc": "Deals Imaginary DMG to all targets and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "Points",
+          "skill_desc": "In the battle, all units gain a set number of Points that resets between Phases. When targets' Points are lower than friendly units', DMG received by friendly units is greatly reduced, and gains Toughness Protection. When targets' Points are equal to friendly units or more, DMG received by friendly units is increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "Call",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "Blind Bet",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing\" or \"All or Nothing: Double Fortune.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803401203,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "Heavy Stakes",
+          "skill_desc": "Deals Imaginary DMG to a single target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "Distributed Investment",
+          "skill_desc": "Deals successive minor Imaginary DMG to random targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "Profit Cut",
+          "skill_desc": "Deals minor Imaginary DMG to all targets and reduce all targets' Energy. In Phase 2 of the battle, additionally reduces targets' Points.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "Time For A Bet",
+          "skill_desc": "Summons \"All or Nothing\" and makes a single target enter the Gamble. Every time an \"All or Nothing\" is attacked by a target that is in the Gamble, the target will receive a random number between 1 and 6. After a target that is in the Gamble has finished their turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while those with a number higher than \"Aventurine of Stratagems\" are considered to have won the Gamble and will have their Ultimate activated. At the same time, targets that have not entered the Gamble are afflicted with the \"Look, Don't Speak\" status, which is dispelled when the Gamble ends.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "Big Spenders' Mad Party",
+          "skill_desc": "Summons \"All or Nothing\" and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. The next time \"Aventurine of Stratagems\" takes a turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the bet and will be attacked, while targets with numbers higher than \"Aventurine of Stratagems\" are considered to have won the bet and will have their Ultimates activated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "The Loser's Time Is Over",
+          "skill_desc": "Deals Imaginary DMG to a target that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "The Winner Takes It All",
+          "skill_desc": "Deals Imaginary DMG to all targets that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "Stratagems' Wagering",
+          "skill_desc": "Every time a target wins the Gamble, they receive the \"Favored by Fortune\" effect that increases their DMG dealt. Every time a target loses the Gamble, they receive the \"Down on Your Luck\" effect that increases DMG taken.3",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "Betting the Flop",
+          "skill_desc": "Activate two \"All or Nothing,\" locks on to a single target, and uses Daring Wager on the locked-on target in the next turn. Defeat all activated \"All or Nothing\" monsters to prevent the use of Daring Wager and to activate a single target's Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "Go All In",
+          "skill_desc": "Activates all \"All or Nothing\" and uses Doomed to Lose in the next action. Defeat all activated \"All or Nothing\" to prevent the use of Doomed to Lose and to activate all targets' Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "Daring Wager",
+          "skill_desc": "Deals Imaginary DMG to a single locked-on target and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "Doomed to Lose",
+          "skill_desc": "Deals Imaginary DMG to all targets and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "Points",
+          "skill_desc": "In the battle, all units gain a set number of Points that resets between Phases. When targets' Points are lower than friendly units', DMG received by friendly units is greatly reduced, and gains Toughness Protection. When targets' Points are equal to friendly units or more, DMG received by friendly units is increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "Call",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "Blind Bet",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing\" or \"All or Nothing: Double Fortune.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803401204,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "Heavy Stakes",
+          "skill_desc": "Deals Imaginary DMG to a single target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "Distributed Investment",
+          "skill_desc": "Deals successive minor Imaginary DMG to random targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "Profit Cut",
+          "skill_desc": "Deals minor Imaginary DMG to all targets and reduce all targets' Energy. In Phase 2 of the battle, additionally reduces targets' Points.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "Time For A Bet",
+          "skill_desc": "Summons \"All or Nothing\" and makes a single target enter the Gamble. Every time an \"All or Nothing\" is attacked by a target that is in the Gamble, the target will receive a random number between 1 and 6. After a target that is in the Gamble has finished their turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the Gamble and will be attacked, while those with a number higher than \"Aventurine of Stratagems\" are considered to have won the Gamble and will have their Ultimate activated. At the same time, targets that have not entered the Gamble are afflicted with the \"Look, Don't Speak\" status, which is dispelled when the Gamble ends.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "Big Spenders' Mad Party",
+          "skill_desc": "Summons \"All or Nothing\" and makes all targets enter the gamble. Every time an \"All or Nothing\" is attacked, the target that launched the attack will receive a random number between 1 and 6. The next time \"Aventurine of Stratagems\" takes a turn, targets with numbers lower than \"Aventurine of Stratagems\" are considered to have lost the bet and will be attacked, while targets with numbers higher than \"Aventurine of Stratagems\" are considered to have won the bet and will have their Ultimates activated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "The Loser's Time Is Over",
+          "skill_desc": "Deals Imaginary DMG to a target that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "The Winner Takes It All",
+          "skill_desc": "Deals Imaginary DMG to all targets that lost the Gamble, with a high chance of inflicting Imprisonment on the attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "Stratagems' Wagering",
+          "skill_desc": "Every time a target wins the Gamble, they receive the \"Favored by Fortune\" effect that increases their DMG dealt. Every time a target loses the Gamble, they receive the \"Down on Your Luck\" effect that increases DMG taken.3",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "Betting the Flop",
+          "skill_desc": "Activate two \"All or Nothing,\" locks on to a single target, and uses Daring Wager on the locked-on target in the next turn. Defeat all activated \"All or Nothing\" monsters to prevent the use of Daring Wager and to activate a single target's Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "Go All In",
+          "skill_desc": "Activates all \"All or Nothing\" and uses Doomed to Lose in the next action. Defeat all activated \"All or Nothing\" to prevent the use of Doomed to Lose and to activate all targets' Ultimate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "Daring Wager",
+          "skill_desc": "Deals Imaginary DMG to a single locked-on target and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "Doomed to Lose",
+          "skill_desc": "Deals Imaginary DMG to all targets and has a high chance of inflicting Imprisonment.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "Points",
+          "skill_desc": "In the battle, all units gain a set number of Points that resets between Phases. When targets' Points are lower than friendly units', DMG received by friendly units is greatly reduced, and gains Toughness Protection. When targets' Points are equal to friendly units or more, DMG received by friendly units is increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "Call",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "Blind Bet",
+          "skill_desc": "At the start of the Phase or when summons are defeated, summons up to <unbreak>#1[i]</unbreak> \"All or Nothing\" or \"All or Nothing: Double Fortune.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8034012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1.1
+    }
+  ]
+}

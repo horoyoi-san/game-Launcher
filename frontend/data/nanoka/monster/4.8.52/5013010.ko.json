@@ -1,0 +1,781 @@
+{
+  "id": 5013010,
+  "name": "로큰롤 매니악",
+  "desc": "열광적인 로큰롤 팬. 음악의 꿈을 좇기 위해 어둠의 길에 발을 들이는 것도 마다하지 않는다. 하지만 결국은 팬일 뿐이다.\\n가장 싫어하는 것은 「베이시스트 농담」.\\n일부 삼류 매체는 그의 외형 때문에 「베이스가 그의 본체」라고 추측하지만, 이는 순전히 헛소문이며, 실제로는 베이스가 협박당한 것이다",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 0.25,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5013010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 132,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5013010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "레프트 스트로크!",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "라이트 스트로크!",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "공연 리허설",
+          "skill_desc": "차지 상태에 진입하고 다음 행동 시 [로큰롤 타임!]을 발동한다. 아하 타임 발동 시 즉시 차지 상태를 해제하고 아군에게 <u>웃음 포인트</u>를 제공하며, 자신이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "로큰롤 타임!",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "불타올라라!",
+          "skill_desc": "자신이 [광란의 연주] 상태가 아닐 경우, 자신을 제외한 적의 속도가 증가하며, 자신이 [광란의 연주] 상태일 경우, 자신을 제외한 적에게 허수 속성 피해를 가하고 일정 확률로 [<u>도취</u>] 상태에 빠뜨리며, 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            },
+            "501301001": {
+              "name": "도취",
+              "desc": "행동할 수 없으며, 턴 시작 시 상태 부여자가 차지 상태가 아닐 경우 상태 부여자가 휩쓸기 공격을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "음악에 미치다",
+          "skill_desc": "아하 타임 발동 시 자신은 [광란의 연주] 상태를 획득하며, [불타올라라!]가 더 환락적인 효과를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.555556,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "레프트 스트로크!",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "라이트 스트로크!",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "공연 리허설",
+          "skill_desc": "차지 상태에 진입하고 다음 행동 시 [로큰롤 타임!]을 발동한다. 아하 타임 발동 시 즉시 차지 상태를 해제하고 아군에게 <u>웃음 포인트</u>를 제공하며, 자신이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "로큰롤 타임!",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "불타올라라!",
+          "skill_desc": "자신이 [광란의 연주] 상태가 아닐 경우, 자신을 제외한 적의 속도가 증가하며, 자신이 [광란의 연주] 상태일 경우, 자신을 제외한 적에게 허수 속성 피해를 가하고 일정 확률로 [<u>도취</u>] 상태에 빠뜨리며, 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            },
+            "501301001": {
+              "name": "도취",
+              "desc": "행동할 수 없으며, 턴 시작 시 상태 부여자가 차지 상태가 아닐 경우 상태 부여자가 휩쓸기 공격을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "음악에 미치다",
+          "skill_desc": "아하 타임 발동 시 자신은 [광란의 연주] 상태를 획득하며, [불타올라라!]가 더 환락적인 효과를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 4.583333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "레프트 스트로크!",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "라이트 스트로크!",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "공연 리허설",
+          "skill_desc": "차지 상태에 진입하고 다음 행동 시 [로큰롤 타임!]을 발동한다. 아하 타임 발동 시 즉시 차지 상태를 해제하고 아군에게 <u>웃음 포인트</u>를 제공하며, 자신이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "로큰롤 타임!",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "불타올라라!",
+          "skill_desc": "자신이 [광란의 연주] 상태가 아닐 경우, 자신을 제외한 적의 속도가 증가하며, 자신이 [광란의 연주] 상태일 경우, 자신을 제외한 적에게 허수 속성 피해를 가하고 일정 확률로 [<u>도취</u>] 상태에 빠뜨리며, 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            },
+            "501301001": {
+              "name": "도취",
+              "desc": "행동할 수 없으며, 턴 시작 시 상태 부여자가 차지 상태가 아닐 경우 상태 부여자가 휩쓸기 공격을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "음악에 미치다",
+          "skill_desc": "아하 타임 발동 시 자신은 [광란의 연주] 상태를 획득하며, [불타올라라!]가 더 환락적인 효과를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301003,
+      "attack_modify_ratio": 0.666667,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "레프트 스트로크!",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "라이트 스트로크!",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "공연 리허설",
+          "skill_desc": "차지 상태에 진입하고 다음 행동 시 [로큰롤 타임!]을 발동한다. 아하 타임 발동 시 즉시 차지 상태를 해제하고 아군에게 <u>웃음 포인트</u>를 제공하며, 자신이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "로큰롤 타임!",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "불타올라라!",
+          "skill_desc": "자신이 [광란의 연주] 상태가 아닐 경우, 자신을 제외한 적의 속도가 증가하며, 자신이 [광란의 연주] 상태일 경우, 자신을 제외한 적에게 허수 속성 피해를 가하고 일정 확률로 [<u>도취</u>] 상태에 빠뜨리며, 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            },
+            "501301001": {
+              "name": "도취",
+              "desc": "행동할 수 없으며, 턴 시작 시 상태 부여자가 차지 상태가 아닐 경우 상태 부여자가 휩쓸기 공격을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "음악에 미치다",
+          "skill_desc": "아하 타임 발동 시 자신은 [광란의 연주] 상태를 획득하며, [불타올라라!]가 더 환락적인 효과를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301004,
+      "attack_modify_ratio": 2.222716,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.238972,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "레프트 스트로크!",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "라이트 스트로크!",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "공연 리허설",
+          "skill_desc": "차지 상태에 진입하고 다음 행동 시 [로큰롤 타임!]을 발동한다. 아하 타임 발동 시 즉시 차지 상태를 해제하고 아군에게 <u>웃음 포인트</u>를 제공하며, 자신이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "로큰롤 타임!",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "불타올라라!",
+          "skill_desc": "자신이 [광란의 연주] 상태가 아닐 경우, 자신을 제외한 적의 속도가 증가하며, 자신이 [광란의 연주] 상태일 경우, 자신을 제외한 적에게 허수 속성 피해를 가하고 일정 확률로 [<u>도취</u>] 상태에 빠뜨리며, 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            },
+            "501301001": {
+              "name": "도취",
+              "desc": "행동할 수 없으며, 턴 시작 시 상태 부여자가 차지 상태가 아닐 경우 상태 부여자가 휩쓸기 공격을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "음악에 미치다",
+          "skill_desc": "아하 타임 발동 시 자신은 [광란의 연주] 상태를 획득하며, [불타올라라!]가 더 환락적인 효과를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 501301005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 3.75,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 5,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301001,
+          "skill_name": "레프트 스트로크!",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301002,
+          "skill_name": "라이트 스트로크!",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301003,
+          "skill_name": "공연 리허설",
+          "skill_desc": "차지 상태에 진입하고 다음 행동 시 [로큰롤 타임!]을 발동한다. 아하 타임 발동 시 즉시 차지 상태를 해제하고 아군에게 <u>웃음 포인트</u>를 제공하며, 자신이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301004,
+          "skill_name": "로큰롤 타임!",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301005,
+          "skill_name": "불타올라라!",
+          "skill_desc": "자신이 [광란의 연주] 상태가 아닐 경우, 자신을 제외한 적의 속도가 증가하며, 자신이 [광란의 연주] 상태일 경우, 자신을 제외한 적에게 허수 속성 피해를 가하고 일정 확률로 [<u>도취</u>] 상태에 빠뜨리며, 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            },
+            "501301001": {
+              "name": "도취",
+              "desc": "행동할 수 없으며, 턴 시작 시 상태 부여자가 차지 상태가 아닐 경우 상태 부여자가 휩쓸기 공격을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301006,
+          "skill_name": "음악에 미치다",
+          "skill_desc": "아하 타임 발동 시 자신은 [광란의 연주] 상태를 획득하며, [불타올라라!]가 더 환락적인 효과를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5013010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

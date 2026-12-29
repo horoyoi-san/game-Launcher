@@ -1,0 +1,306 @@
+{
+  "id": 8024013,
+  "name": "スウォーム・真蟄虫",
+  "desc": "成熟体の真蟄虫。博識学会のデュロワ士爵は、星海を漫遊し<unbreak>30</unbreak>巻からなる『諸界異虫記』を書いた。これまでに確認された物を食い荒らす十数種類の虫と、星系間に存在するそれらの亜種が無数に記されている。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 7672.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8024013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802401301,
+          "skill_name": "蟲のブレス",
+          "skill_desc": "指定した味方単体に少量の風属性ダメージを与え、高確率で攻撃を受けた味方を2層の風化状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401302,
+          "skill_name": "戦争兵器",
+          "skill_desc": "指定した味方単体に少量の風属性ダメージを与える。攻撃を受けたターゲットが風化状態であった場合、風化ダメージを1回与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802401303,
+          "skill_name": "ハリケーン",
+          "skill_desc": "味方全体に風属性ダメージを与え、高確率で攻撃を受けた味方を風化状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401304,
+          "skill_name": "増殖",
+          "skill_desc": "真蟄虫の群れを増やす。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802401305,
+          "skill_name": "強襲準備",
+          "skill_desc": "チャージ状態に入り、次の行動で「スウォーム強襲」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802401306,
+          "skill_name": "スウォーム強襲",
+          "skill_desc": "フィールド上のすべての真蟄虫の群れの行動制限系デバフと弱点撃破状態を解除し、味方に風属性ダメージを与え、攻撃を受けるたびに1層の風化状態に陥るようにする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401307,
+          "skill_name": "スウォーム強襲",
+          "skill_desc": "フィールド上のすべての真蟄虫の群れの行動制限系デバフと弱点撃破状態を解除し、味方に風属性ダメージを与え、攻撃を受けるたびに1層の風化状態に陥るようにする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401308,
+          "skill_name": "継承フェロモン",
+          "skill_desc": "フィールド上に真蟄虫の群れが1つ増えるごとに、すべての真蟄虫の群れがダメージアップを1層獲得する。フィールド上では1つの「継承フェロモン」のみが効果を発揮する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802401309,
+          "skill_name": "虫の断末魔",
+          "skill_desc": "HPが0になる攻撃を受けた時、敵全体に風属性ダメージを与え、高い確率で攻撃を受けた敵の被ダメージを少しアップさせる。",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401311,
+          "skill_name": "増殖",
+          "skill_desc": "真蟄虫の群れを増やす。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802401301,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802401301,
+          "skill_name": "蟲のブレス",
+          "skill_desc": "指定した味方単体に少量の風属性ダメージを与え、高確率で攻撃を受けた味方を2層の風化状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401302,
+          "skill_name": "戦争兵器",
+          "skill_desc": "指定した味方単体に少量の風属性ダメージを与える。攻撃を受けたターゲットが風化状態であった場合、風化ダメージを1回与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802401303,
+          "skill_name": "ハリケーン",
+          "skill_desc": "味方全体に風属性ダメージを与え、高確率で攻撃を受けた味方を風化状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401304,
+          "skill_name": "増殖",
+          "skill_desc": "真蟄虫の群れを増やす。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802401305,
+          "skill_name": "強襲準備",
+          "skill_desc": "チャージ状態に入り、次の行動で「スウォーム強襲」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802401306,
+          "skill_name": "スウォーム強襲",
+          "skill_desc": "フィールド上のすべての真蟄虫の群れの行動制限系デバフと弱点撃破状態を解除し、味方に風属性ダメージを与え、攻撃を受けるたびに1層の風化状態に陥るようにする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401307,
+          "skill_name": "スウォーム強襲",
+          "skill_desc": "フィールド上のすべての真蟄虫の群れの行動制限系デバフと弱点撃破状態を解除し、味方に風属性ダメージを与え、攻撃を受けるたびに1層の風化状態に陥るようにする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401308,
+          "skill_name": "継承フェロモン",
+          "skill_desc": "フィールド上に真蟄虫の群れが1つ増えるごとに、すべての真蟄虫の群れがダメージアップを1層獲得する。フィールド上では1つの「継承フェロモン」のみが効果を発揮する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802401309,
+          "skill_name": "虫の断末魔",
+          "skill_desc": "HPが0になる攻撃を受けた時、敵全体に風属性ダメージを与え、高い確率で攻撃を受けた敵の被ダメージを少しアップさせる。",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802401311,
+          "skill_name": "増殖",
+          "skill_desc": "真蟄虫の群れを増やす。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8024013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8024013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8024013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8024013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8024013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8024013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8024013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

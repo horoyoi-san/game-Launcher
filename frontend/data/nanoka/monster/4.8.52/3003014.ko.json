@@ -1,0 +1,637 @@
+{
+  "id": 3003014,
+  "name": "나쁜꿈 극단의 오버쿡",
+  "desc": "페나코니의 서비스 기계. 꿈세계의 감정 교란으로 인해 통제 불능에 빠졌다.\\n원래는 음식을 조리하는 요리 기계였다. 통제 불능에 빠진 후에도 여전히 식자재를 가열하기 위한 맹렬한 화염을 내뿜으며, 식객도 함께 재로 만들어 버리려고 한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 930,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3003010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3003014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301401,
+          "skill_name": "강력한 뒤집기",
+          "skill_desc": "단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301402,
+          "skill_name": "토네이도 뒤집기",
+          "skill_desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301403,
+          "skill_name": "화로 폭발",
+          "skill_desc": "차지 상태에 진입하고, [화로 가열]이 일정 스택까지 중첩되기 전까지 행동할 때마다 [맹렬한 볶기]를 발동한다. 이미 차지 상태일 시 현재 [화로 가열]의 스택 수가 감소한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301404,
+          "skill_name": "맹렬한 볶기",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301405,
+          "skill_name": "주방 사고",
+          "skill_desc": "차지 상태 진입 후 [화로 가열]의 스택 수가 일정 수준에 달하면, 즉시 모든 적에게 대량의 화염 속성 피해를 가하고 자신의 방어력을 감소시킨다. 동시에 모든 [화로 가열] 스택 수가 제거된다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301406,
+          "skill_name": "불에서 탄생한 최상의 요리",
+          "skill_desc": "차지 상태가 아닐 시 [화로 가열] 스택 수가 일정 수준 중첩되면 즉시 행동하고 [화로 폭발]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301407,
+          "skill_name": "맹화 화로",
+          "skill_desc": "자신이 공격할 시 높은 확률로 목표에게 감속 상태를 부여한다. 자신이 피격되거나 지속 피해를 받을 시 [화로 가열]이 1스택 중첩된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301401,
+          "skill_name": "강력한 뒤집기",
+          "skill_desc": "단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301402,
+          "skill_name": "토네이도 뒤집기",
+          "skill_desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301403,
+          "skill_name": "화로 폭발",
+          "skill_desc": "차지 상태에 진입하고, [화로 가열]이 일정 스택까지 중첩되기 전까지 행동할 때마다 [맹렬한 볶기]를 발동한다. 이미 차지 상태일 시 현재 [화로 가열]의 스택 수가 감소한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301404,
+          "skill_name": "맹렬한 볶기",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301405,
+          "skill_name": "주방 사고",
+          "skill_desc": "차지 상태 진입 후 [화로 가열]의 스택 수가 일정 수준에 달하면, 즉시 모든 적에게 대량의 화염 속성 피해를 가하고 자신의 방어력을 감소시킨다. 동시에 모든 [화로 가열] 스택 수가 제거된다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301406,
+          "skill_name": "불에서 탄생한 최상의 요리",
+          "skill_desc": "차지 상태가 아닐 시 [화로 가열] 스택 수가 일정 수준 중첩되면 즉시 행동하고 [화로 폭발]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301407,
+          "skill_name": "맹화 화로",
+          "skill_desc": "자신이 공격할 시 높은 확률로 목표에게 감속 상태를 부여한다. 자신이 피격되거나 지속 피해를 받을 시 [화로 가열]이 1스택 중첩된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301401,
+          "skill_name": "강력한 뒤집기",
+          "skill_desc": "단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301402,
+          "skill_name": "토네이도 뒤집기",
+          "skill_desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301403,
+          "skill_name": "화로 폭발",
+          "skill_desc": "차지 상태에 진입하고, [화로 가열]이 일정 스택까지 중첩되기 전까지 행동할 때마다 [맹렬한 볶기]를 발동한다. 이미 차지 상태일 시 현재 [화로 가열]의 스택 수가 감소한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301404,
+          "skill_name": "맹렬한 볶기",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301405,
+          "skill_name": "주방 사고",
+          "skill_desc": "차지 상태 진입 후 [화로 가열]의 스택 수가 일정 수준에 달하면, 즉시 모든 적에게 대량의 화염 속성 피해를 가하고 자신의 방어력을 감소시킨다. 동시에 모든 [화로 가열] 스택 수가 제거된다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301406,
+          "skill_name": "불에서 탄생한 최상의 요리",
+          "skill_desc": "차지 상태가 아닐 시 [화로 가열] 스택 수가 일정 수준 중첩되면 즉시 행동하고 [화로 폭발]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301407,
+          "skill_name": "맹화 화로",
+          "skill_desc": "자신이 공격할 시 높은 확률로 목표에게 감속 상태를 부여한다. 자신이 피격되거나 지속 피해를 받을 시 [화로 가열]이 1스택 중첩된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301401,
+          "skill_name": "강력한 뒤집기",
+          "skill_desc": "단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301402,
+          "skill_name": "토네이도 뒤집기",
+          "skill_desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301403,
+          "skill_name": "화로 폭발",
+          "skill_desc": "차지 상태에 진입하고, [화로 가열]이 일정 스택까지 중첩되기 전까지 행동할 때마다 [맹렬한 볶기]를 발동한다. 이미 차지 상태일 시 현재 [화로 가열]의 스택 수가 감소한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301404,
+          "skill_name": "맹렬한 볶기",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301405,
+          "skill_name": "주방 사고",
+          "skill_desc": "차지 상태 진입 후 [화로 가열]의 스택 수가 일정 수준에 달하면, 즉시 모든 적에게 대량의 화염 속성 피해를 가하고 자신의 방어력을 감소시킨다. 동시에 모든 [화로 가열] 스택 수가 제거된다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301406,
+          "skill_name": "불에서 탄생한 최상의 요리",
+          "skill_desc": "차지 상태가 아닐 시 [화로 가열] 스택 수가 일정 수준 중첩되면 즉시 행동하고 [화로 폭발]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301407,
+          "skill_name": "맹화 화로",
+          "skill_desc": "자신이 공격할 시 높은 확률로 목표에게 감속 상태를 부여한다. 자신이 피격되거나 지속 피해를 받을 시 [화로 가열]이 1스택 중첩된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301401,
+          "skill_name": "강력한 뒤집기",
+          "skill_desc": "단일 아군에게 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301402,
+          "skill_name": "토네이도 뒤집기",
+          "skill_desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301403,
+          "skill_name": "화로 폭발",
+          "skill_desc": "차지 상태에 진입하고, [화로 가열]이 일정 스택까지 중첩되기 전까지 행동할 때마다 [맹렬한 볶기]를 발동한다. 이미 차지 상태일 시 현재 [화로 가열]의 스택 수가 감소한다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301404,
+          "skill_name": "맹렬한 볶기",
+          "skill_desc": "모든 아군에게 대량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301405,
+          "skill_name": "주방 사고",
+          "skill_desc": "차지 상태 진입 후 [화로 가열]의 스택 수가 일정 수준에 달하면, 즉시 모든 적에게 대량의 화염 속성 피해를 가하고 자신의 방어력을 감소시킨다. 동시에 모든 [화로 가열] 스택 수가 제거된다",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301406,
+          "skill_name": "불에서 탄생한 최상의 요리",
+          "skill_desc": "차지 상태가 아닐 시 [화로 가열] 스택 수가 일정 수준 중첩되면 즉시 행동하고 [화로 폭발]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301407,
+          "skill_name": "맹화 화로",
+          "skill_desc": "자신이 공격할 시 높은 확률로 목표에게 감속 상태를 부여한다. 자신이 피격되거나 지속 피해를 받을 시 [화로 가열]이 1스택 중첩된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3003014,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003014,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003014,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003014,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003014,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003014,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003014,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    }
+  ]
+}

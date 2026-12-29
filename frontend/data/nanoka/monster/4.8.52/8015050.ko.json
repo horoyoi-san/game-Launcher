@@ -1,0 +1,417 @@
+{
+  "id": 8015050,
+  "name": "만색회공의 주인, 아삿 프라마드•<unbreak>「괴」</unbreak>",
+  "desc": "「아삿 프라마드」라는 이름의 절멸 대군은 「환락」을 파멸시킬 게임을 설계하고 있다.\\n그는 저항할 힘이 없는 행성을 침략하고, 그저 생명을 조롱하고 「환락」을 우롱하고자, 황금 피로 파멸을 위해 태어난 혈통을 창조한다.\\n그러나 이것만으로는 만족하지 못한 그는, 「환락」을 없애버리겠다는 원대한 계획을 실현하기 위해 에이언즈를 깨우고 가장 철저한 파멸을 완성하기로 결심한다——설령 그 대가가 자신일지라도 말이다.\\n마침내 열차가 다시 도착하면서 때가 무르익었다. 그는 훔친 신분으로 판에 뛰어들어 가장 장엄하고 철저한 게임의 결말을 만들어 내려 한다",
+  "monster_camp_id": 6,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 14880,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8015050.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 140,
+  "stance_base": 1200,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 8015050,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801505001,
+          "skill_name": "존재의 촌극",
+          "skill_desc": "모든 아군에게 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505002,
+          "skill_name": "조롱의 시선",
+          "skill_desc": "지정된 단일 아군에게 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505003,
+          "skill_name": "존재를 제거하는 공놀이",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고, 높은 확률로 랜덤 단일 아군을 [강렬한 진탕]에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505004,
+          "skill_name": "환락을 끝내 적막으로",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801505005,
+          "skill_name": "공허의 환희",
+          "skill_desc": "모든 아군에게 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505006,
+          "skill_name": "삼중의 멸시",
+          "skill_desc": "모든 아군에게 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505007,
+          "skill_name": "삼면화신",
+          "skill_desc": "이번 전투에서 「만색회공의 주인, 아삿 프라마드」는 [성], [주], [괴] 세 개의 면을 가지며, 각각 고유한 스킬을 보유한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505008,
+          "skill_name": "지옥에서 온 농담",
+          "skill_desc": "행동 서열에 [쇼타임]을 추가한다. [쇼타임]이 행동할 때마다 「만색회공의 주인, 아삿 프라마드」의 <u>제어류 디버프 상태</u>와 약점 격파 상태를 해제하고 [여정의 끝이 파멸에 닿길]을 발동한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "제어류 디버프 상태",
+              "desc": "빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽, 감금, 공포, 행동 고정, 행복 꼭두각시, 몸을 불태우는 원념, 마비",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801505009,
+          "skill_name": "삼면합일",
+          "skill_desc": "해당 단계에서 [성], [주], [괴]는 HP를 공유하고, [성], [주] 면은 선택 불가 상태가 된다. [쇼타임]이 행동할 때마다 「만색회공의 주인, 아삿 프라마드」의 <u>제어류 디버프 상태</u>와 약점 격파 상태를 해제하고, [환락을 끝내 적막으로]를 발동한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "제어류 디버프 상태",
+              "desc": "빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽, 감금, 공포, 행동 고정, 행복 꼭두각시, 몸을 불태우는 원념, 마비",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801505010,
+          "skill_name": "오프닝 게스트",
+          "skill_desc": "행동 서열에 [무대 등장]을 추가하고, [무대 등장]이 행동할 때마다 [희극학자]를 소환한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801505011,
+          "skill_name": "빌드업 시간",
+          "skill_desc": "차지 상태에 진입한다. 아군 캐릭터에게 총 4스택의 [<u>펀치라인</u>]을 부여한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "펀치라인",
+              "desc": "아군 캐릭터가 [펀치라인] 발동 시 아삿 프라마드가 모든 아군에게 대량의 피해를 가하고, 높은 확률로 아군을 [강렬한 진탕] 상태에 빠트리며, 동시에 [펀치라인]을 1스택 해제한다. 아군이 실드나 [배리어]를 보유하지 않은 경우 추가로 [영혼 흡취]를 1스택 부여한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801505012,
+          "skill_name": "펀치라인의 광연",
+          "skill_desc": "모든 [<u>펀치라인</u>]을 기폭한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "펀치라인",
+              "desc": "아군 캐릭터가 [펀치라인] 발동 시 아삿 프라마드가 모든 아군에게 대량의 피해를 가하고, 높은 확률로 아군을 [강렬한 진탕] 상태에 빠트리며, 동시에 [펀치라인]을 1스택 해제한다. 아군이 실드나 [배리어]를 보유하지 않은 경우 추가로 [영혼 흡취]를 1스택 부여한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801505013,
+          "skill_name": "운명을 수렴하는 승부",
+          "skill_desc": "주사위를 여러 개 던진다. 그중 하나를 선택해 아군에게 적용하고, 나머지 효과는 적에게 적용한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505014,
+          "skill_name": "여정의 끝이 파멸에 닿길",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801505001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.375,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801505001,
+          "skill_name": "존재의 촌극",
+          "skill_desc": "모든 아군에게 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505002,
+          "skill_name": "조롱의 시선",
+          "skill_desc": "지정된 단일 아군에게 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505003,
+          "skill_name": "존재를 제거하는 공놀이",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고, 높은 확률로 랜덤 단일 아군을 [강렬한 진탕]에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505004,
+          "skill_name": "환락을 끝내 적막으로",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801505005,
+          "skill_name": "공허의 환희",
+          "skill_desc": "모든 아군에게 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505006,
+          "skill_name": "삼중의 멸시",
+          "skill_desc": "모든 아군에게 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505007,
+          "skill_name": "삼면화신",
+          "skill_desc": "이번 전투에서 「만색회공의 주인, 아삿 프라마드」는 [성], [주], [괴] 세 개의 면을 가지며, 각각 고유한 스킬을 보유한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505008,
+          "skill_name": "지옥에서 온 농담",
+          "skill_desc": "행동 서열에 [쇼타임]을 추가한다. [쇼타임]이 행동할 때마다 「만색회공의 주인, 아삿 프라마드」의 <u>제어류 디버프 상태</u>와 약점 격파 상태를 해제하고 [여정의 끝이 파멸에 닿길]을 발동한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "제어류 디버프 상태",
+              "desc": "빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽, 감금, 공포, 행동 고정, 행복 꼭두각시, 몸을 불태우는 원념, 마비",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801505009,
+          "skill_name": "삼면합일",
+          "skill_desc": "해당 단계에서 [성], [주], [괴]는 HP를 공유하고, [성], [주] 면은 선택 불가 상태가 된다. [쇼타임]이 행동할 때마다 「만색회공의 주인, 아삿 프라마드」의 <u>제어류 디버프 상태</u>와 약점 격파 상태를 해제하고, [환락을 끝내 적막으로]를 발동한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "제어류 디버프 상태",
+              "desc": "빙결, 얽힘, 속박, 지배, 노발대발, 강렬한 진탕, 이몽, 감금, 공포, 행동 고정, 행복 꼭두각시, 몸을 불태우는 원념, 마비",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801505010,
+          "skill_name": "오프닝 게스트",
+          "skill_desc": "행동 서열에 [무대 등장]을 추가하고, [무대 등장]이 행동할 때마다 [희극학자]를 소환한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801505011,
+          "skill_name": "빌드업 시간",
+          "skill_desc": "차지 상태에 진입한다. 아군 캐릭터에게 총 4스택의 [<u>펀치라인</u>]을 부여한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "펀치라인",
+              "desc": "아군 캐릭터가 [펀치라인] 발동 시 아삿 프라마드가 모든 아군에게 대량의 피해를 가하고, 높은 확률로 아군을 [강렬한 진탕] 상태에 빠트리며, 동시에 [펀치라인]을 1스택 해제한다. 아군이 실드나 [배리어]를 보유하지 않은 경우 추가로 [영혼 흡취]를 1스택 부여한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801505012,
+          "skill_name": "펀치라인의 광연",
+          "skill_desc": "모든 [<u>펀치라인</u>]을 기폭한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "펀치라인",
+              "desc": "아군 캐릭터가 [펀치라인] 발동 시 아삿 프라마드가 모든 아군에게 대량의 피해를 가하고, 높은 확률로 아군을 [강렬한 진탕] 상태에 빠트리며, 동시에 [펀치라인]을 1스택 해제한다. 아군이 실드나 [배리어]를 보유하지 않은 경우 추가로 [영혼 흡취]를 1스택 부여한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801505013,
+          "skill_name": "운명을 수렴하는 승부",
+          "skill_desc": "주사위를 여러 개 던진다. 그중 하나를 선택해 아군에게 적용하고, 나머지 효과는 적에게 적용한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801505014,
+          "skill_name": "여정의 끝이 파멸에 닿길",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8015050,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015050,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015050,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015050,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015050,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015050,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015050,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.9
+    }
+  ]
+}

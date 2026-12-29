@@ -1,0 +1,616 @@
+{
+  "id": 3024011,
+  "name": "아젠티(완벽)",
+  "desc": "코드가 영향을 받은 완벽한 홀로그램. 원본 레퍼런스는 「미(美)의 기사단」의 고전적인 기사",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401101,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401102,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401103,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈]의 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401104,
+          "skill_name": "사랑의 영혼이 말하길",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 승화시킨다. 영혼이 승화된 조각상의 스킬 효과는 강화되고 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401105,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401106,
+          "skill_name": "죄와 정화",
+          "skill_desc": "적의 모든 조각상 속의 미(美)의 영혼을 승화시킨다. 영혼이 승화된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401108,
+          "skill_name": "기사단",
+          "skill_desc": "[창끝]을 4개 소환한다. 필드 위에 이미 조각상이 있다면 조각상의 모든 HP를 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401110,
+          "skill_name": "거룩한 희생",
+          "skill_desc": "[미(美)의 용기 찬가]를 사용할 때마다 자신이 가하는 피해가 증가한다. 피해 증가 효과는 중첩 가능하다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 256,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 420,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401101,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401102,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401103,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈]의 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401104,
+          "skill_name": "사랑의 영혼이 말하길",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 승화시킨다. 영혼이 승화된 조각상의 스킬 효과는 강화되고 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401105,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401106,
+          "skill_name": "죄와 정화",
+          "skill_desc": "적의 모든 조각상 속의 미(美)의 영혼을 승화시킨다. 영혼이 승화된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401108,
+          "skill_name": "기사단",
+          "skill_desc": "[창끝]을 4개 소환한다. 필드 위에 이미 조각상이 있다면 조각상의 모든 HP를 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401110,
+          "skill_name": "거룩한 희생",
+          "skill_desc": "[미(美)의 용기 찬가]를 사용할 때마다 자신이 가하는 피해가 증가한다. 피해 증가 효과는 중첩 가능하다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401102,
+      "attack_modify_ratio": 0.4,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 5.433333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 16,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 720,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401101,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401102,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401103,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈]의 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401104,
+          "skill_name": "사랑의 영혼이 말하길",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 승화시킨다. 영혼이 승화된 조각상의 스킬 효과는 강화되고 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401105,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401106,
+          "skill_name": "죄와 정화",
+          "skill_desc": "적의 모든 조각상 속의 미(美)의 영혼을 승화시킨다. 영혼이 승화된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401108,
+          "skill_name": "기사단",
+          "skill_desc": "[창끝]을 4개 소환한다. 필드 위에 이미 조각상이 있다면 조각상의 모든 HP를 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401110,
+          "skill_name": "거룩한 희생",
+          "skill_desc": "[미(美)의 용기 찬가]를 사용할 때마다 자신이 가하는 피해가 증가한다. 피해 증가 효과는 중첩 가능하다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401103,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.533333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401101,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401102,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401103,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈]의 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401104,
+          "skill_name": "사랑의 영혼이 말하길",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 승화시킨다. 영혼이 승화된 조각상의 스킬 효과는 강화되고 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401105,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401106,
+          "skill_name": "죄와 정화",
+          "skill_desc": "적의 모든 조각상 속의 미(美)의 영혼을 승화시킨다. 영혼이 승화된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401108,
+          "skill_name": "기사단",
+          "skill_desc": "[창끝]을 4개 소환한다. 필드 위에 이미 조각상이 있다면 조각상의 모든 HP를 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401110,
+          "skill_name": "거룩한 희생",
+          "skill_desc": "[미(美)의 용기 찬가]를 사용할 때마다 자신이 가하는 피해가 증가한다. 피해 증가 효과는 중첩 가능하다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401104,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401101,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401102,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401103,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈]의 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401104,
+          "skill_name": "사랑의 영혼이 말하길",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 승화시킨다. 영혼이 승화된 조각상의 스킬 효과는 강화되고 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401105,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401106,
+          "skill_name": "죄와 정화",
+          "skill_desc": "적의 모든 조각상 속의 미(美)의 영혼을 승화시킨다. 영혼이 승화된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401108,
+          "skill_name": "기사단",
+          "skill_desc": "[창끝]을 4개 소환한다. 필드 위에 이미 조각상이 있다면 조각상의 모든 HP를 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401110,
+          "skill_name": "거룩한 희생",
+          "skill_desc": "[미(美)의 용기 찬가]를 사용할 때마다 자신이 가하는 피해가 증가한다. 피해 증가 효과는 중첩 가능하다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

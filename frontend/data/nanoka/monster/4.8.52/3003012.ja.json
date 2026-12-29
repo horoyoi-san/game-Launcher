@@ -1,0 +1,545 @@
+{
+  "id": 3003012,
+  "name": "ナイトメア劇団・エクセスウェルダン（バグ）",
+  "desc": "コードが影響を受けた後、バグってしまった投影。夢境での感情の干渉により、暴走してしまったピノコニーのサービスロボットを参照にしている。\\n本来は料理ロボットだった。暴走した後も食材を炙るために炎を吐き続け、客人さえも黒焦げにしようと企んでいる。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2511,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3003010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3003012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301201,
+          "skill_name": "全力鍋振り",
+          "skill_desc": "味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301202,
+          "skill_name": "旋風鍋振り",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301203,
+          "skill_name": "コンロ爆発",
+          "skill_desc": "チャージ状態に入り、速度がアップする。「コンロ加熱」が一定数累積するまで、行動するたびに「爆裂炒め」を発動する。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301204,
+          "skill_name": "爆裂炒め",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301205,
+          "skill_name": "厨房事故",
+          "skill_desc": "チャージ状態に入った後、「コンロ加熱」が一定層数に達した時、敵全体に大量の炎属性ダメージを与え、自身の防御力をダウンさせ、「コンロ加熱」の層数を全部リセットする。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301206,
+          "skill_name": "ファイヤーグルメ",
+          "skill_desc": "チャージ状態でないとき、「かまど加温」を一定数まで累積するとただちに行動し、「かまど爆発」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301207,
+          "skill_name": "猛火コンロ",
+          "skill_desc": "自身が攻撃を行う時、高確率で味方に減速状態を付与する。自身が攻撃を受ける、または持続ダメージを受ける時、「コンロ加熱」を1層獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -20,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301201,
+          "skill_name": "全力鍋振り",
+          "skill_desc": "味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301202,
+          "skill_name": "旋風鍋振り",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301203,
+          "skill_name": "コンロ爆発",
+          "skill_desc": "チャージ状態に入り、速度がアップする。「コンロ加熱」が一定数累積するまで、行動するたびに「爆裂炒め」を発動する。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301204,
+          "skill_name": "爆裂炒め",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301205,
+          "skill_name": "厨房事故",
+          "skill_desc": "チャージ状態に入った後、「コンロ加熱」が一定層数に達した時、敵全体に大量の炎属性ダメージを与え、自身の防御力をダウンさせ、「コンロ加熱」の層数を全部リセットする。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301206,
+          "skill_name": "ファイヤーグルメ",
+          "skill_desc": "チャージ状態でないとき、「かまど加温」を一定数まで累積するとただちに行動し、「かまど爆発」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301207,
+          "skill_name": "猛火コンロ",
+          "skill_desc": "自身が攻撃を行う時、高確率で味方に減速状態を付与する。自身が攻撃を受ける、または持続ダメージを受ける時、「コンロ加熱」を1層獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301202,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 7.407407,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301201,
+          "skill_name": "全力鍋振り",
+          "skill_desc": "味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301202,
+          "skill_name": "旋風鍋振り",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301203,
+          "skill_name": "コンロ爆発",
+          "skill_desc": "チャージ状態に入り、速度がアップする。「コンロ加熱」が一定数累積するまで、行動するたびに「爆裂炒め」を発動する。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301204,
+          "skill_name": "爆裂炒め",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301205,
+          "skill_name": "厨房事故",
+          "skill_desc": "チャージ状態に入った後、「コンロ加熱」が一定層数に達した時、敵全体に大量の炎属性ダメージを与え、自身の防御力をダウンさせ、「コンロ加熱」の層数を全部リセットする。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301206,
+          "skill_name": "ファイヤーグルメ",
+          "skill_desc": "チャージ状態でないとき、「かまど加温」を一定数まで累積するとただちに行動し、「かまど爆発」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301207,
+          "skill_name": "猛火コンロ",
+          "skill_desc": "自身が攻撃を行う時、高確率で味方に減速状態を付与する。自身が攻撃を受ける、または持続ダメージを受ける時、「コンロ加熱」を1層獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301203,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301201,
+          "skill_name": "全力鍋振り",
+          "skill_desc": "味方単体に炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301202,
+          "skill_name": "旋風鍋振り",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301203,
+          "skill_name": "コンロ爆発",
+          "skill_desc": "チャージ状態に入り、速度がアップする。「コンロ加熱」が一定数累積するまで、行動するたびに「爆裂炒め」を発動する。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301204,
+          "skill_name": "爆裂炒め",
+          "skill_desc": "味方全体に大量の炎属性ダメージを与える。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301205,
+          "skill_name": "厨房事故",
+          "skill_desc": "チャージ状態に入った後、「コンロ加熱」が一定層数に達した時、敵全体に大量の炎属性ダメージを与え、自身の防御力をダウンさせ、「コンロ加熱」の層数を全部リセットする。",
+          "damage_type": "Fire",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301206,
+          "skill_name": "ファイヤーグルメ",
+          "skill_desc": "チャージ状態でないとき、「かまど加温」を一定数まで累積するとただちに行動し、「かまど爆発」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301207,
+          "skill_name": "猛火コンロ",
+          "skill_desc": "自身が攻撃を行う時、高確率で味方に減速状態を付与する。自身が攻撃を受ける、または持続ダメージを受ける時、「コンロ加熱」を1層獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3003012,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003012,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003012,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003012,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003012,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003012,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003012,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "id": 4033021,
+  "name": "同心の双雄・血盟戦約のブラックウォーリア",
+  "desc": "伝説のドロス強盗の双子。武芸に優れ、息の合った連携を見せる。1人が2人に勝てるわけもなく、数多くの英雄が涙を飲みながら敗れ去った。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 930,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4033020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4033021,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403302101,
+          "skill_name": "戦慄の威嚇",
+          "skill_desc": "「ブラックウォーリア」と戦う味方に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302102,
+          "skill_name": "絶体絶命の死闘",
+          "skill_desc": "味方全体をそれぞれ2つの戦場に分けて戦わせる。異なる戦場にいる味方と敵はもう一方の戦場のターゲットを攻撃できない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403302103,
+          "skill_name": "雲を裂き岩を砕く",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302104,
+          "skill_name": "破心滅道",
+          "skill_desc": "「ブラックウォーリア」と戦う味方に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302105,
+          "skill_name": "血盟の兵士",
+          "skill_desc": "「暗黒の潮の造物」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403302106,
+          "skill_name": "決まった末路",
+          "skill_desc": "攻撃が味方にダメージを与えた時、命中された味方の減少したHPの一部が<u>「侵蝕」</u>に転換される。<u>「侵蝕」</u>効果を受けた味方の与ダメージが大幅にダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302108,
+          "skill_name": "不屈の激戦",
+          "skill_desc": "各段階で、自身が倒された時、行動順が遅延され、「休眠」状態に入る。次の行動時に「不屈の激戦」を発動し、一定のHPを回復して起き上がる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 403302101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403302104,
+          "skill_name": "破心滅道",
+          "skill_desc": "「ブラックウォーリア」と戦う味方に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302101,
+          "skill_name": "戦慄の威嚇",
+          "skill_desc": "「ブラックウォーリア」と戦う味方に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302102,
+          "skill_name": "絶体絶命の死闘",
+          "skill_desc": "味方全体をそれぞれ2つの戦場に分けて戦わせる。異なる戦場にいる味方と敵はもう一方の戦場のターゲットを攻撃できない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403302103,
+          "skill_name": "雲を裂き岩を砕く",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302105,
+          "skill_name": "血盟の兵士",
+          "skill_desc": "「暗黒の潮の造物」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403302106,
+          "skill_name": "決まった末路",
+          "skill_desc": "攻撃が味方にダメージを与えた時、命中された味方の減少したHPの一部が<u>「侵蝕」</u>に転換される。<u>「侵蝕」</u>効果を受けた味方の与ダメージが大幅にダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302108,
+          "skill_name": "不屈の激戦",
+          "skill_desc": "各段階で、自身が倒された時、行動順が遅延され、「休眠」状態に入る。次の行動時に「不屈の激戦」を発動し、一定のHPを回復して起き上がる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4033021,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033021,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033021,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033021,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033021,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033021,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033021,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 0.7
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

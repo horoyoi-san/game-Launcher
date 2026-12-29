@@ -1,0 +1,255 @@
+{
+  "id": 5013062,
+  "name": "데이브레이크 스쿼드•던랜스",
+  "desc": "성격이 요란한 전사로, 팀의 맏이지만 사실 머리가 썩 좋지는 않다. 스스로 팀의 꼬맹이들을 보호해야 할 책임이 있다고 생각하지만, 결국 항상 엉뚱한 짓을 하는 개그 캐릭터가 되고 만다.\\n「모기나 벌레한테서 너희를 지켜주겠다고 말하긴 했지만 이 벌레는 좀 지나치게 거대하잖아…. 가까이 오지 마 으아아아악!!!!」\\n영야를 몰아내라! 횃불같이 빛나리! 찬란한 기원, 던랜스!\\n밤은 끝을 맞이하고, 여명이 강림하리라! 데이브레이크 스쿼드, 등장!",
+  "monster_camp_id": 17,
+  "attack_base": 15,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5115,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5013060.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5013062,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.8
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501306201,
+          "skill_name": "데이브레이커",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501306202,
+          "skill_name": "데이브레이크 휠",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 501306203,
+          "skill_name": "여명의 의지",
+          "skill_desc": "자신에게 [데이브레이크 필드]를 부여한다. 해당 상태에서 데이브레이크 스쿼드는 자신의 속성 피해에 면역되고 지속적으로 [데이브레이크 쉐도우 소드]를 발동하며, 동시에 제어류 디버프 상태에 면역되고, 자신의 강인성은 감소하지 않는다. 데이브레이크 스쿼드가 [데이브레이크 필드] 상태일 때 일정 횟수 공격을 받으면 [데이브레이크 퇴각]을 발동하며, 공격으로 <u>환락 피해</u>를 가했을 경우 이번 공격은 카운트를 <unbreak>#3[i]</unbreak>pt 증가시키는 것으로 변경된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000028": {
+              "name": "환락 피해",
+              "desc": "집계된 웃음 포인트가 많을수록, 환락도 및 캐릭터 레벨이 높을수록 가하는 환락 피해가 증가한다.\\n환락 피해는 피해 증가류 효과의 영향을 받지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501306204,
+          "skill_name": "데이브레이크 쉐도우 소드",
+          "skill_desc": "지정된 단일 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501306205,
+          "skill_name": "데이브레이크 퇴각",
+          "skill_desc": "[데이브레이크 필드]를 해제하고 일정 HP를 잃으며, 자신에게 [실의]를 부여하고 받는 피해가 증가하며, 자신의 허수 속성 저항이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5013062,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013062,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013062,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013062,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013062,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013062,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013062,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

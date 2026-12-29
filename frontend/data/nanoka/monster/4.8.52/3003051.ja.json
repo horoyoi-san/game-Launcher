@@ -1,0 +1,676 @@
+{
+  "id": 3003051,
+  "name": "「宴に酔いしれる現在」",
+  "desc": "スウィート・ドリーム劇団でゲストを楽しませるソムリエ。本来は「調和セレモニー」で美酒を奉げるはずだったが、今では「秩序」に縛られ、「現在」を題材にした演目を上演している。今この時とは夜を徹した宴である。グラスの中では愉悦への渇望が漂い、祝宴の主には美酒が奉げられる。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1023,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3003050.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 110,
+  "stance_base": 180,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3003051,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300305101,
+          "skill_name": "君がため聖なる血を流さん",
+          "skill_desc": "高確率で指定した味方単体を「<u>宴荒らしの罪</u>」または「<u>宴の罪</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305102,
+          "skill_name": "君がため宴を開かん",
+          "skill_desc": "高確率で味方全体を「<u>宴荒らしの罪</u>」または「<u>宴の罪</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305103,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 300305104,
+          "skill_name": "君がため溢れんばかりの幸福を",
+          "skill_desc": "チャージ状態に入り、高確率で味方全体を「<u>宴荒らしの罪</u>」と「<u>宴の罪</u>」状態にする。次の行動で「君がため一切の罪を濯がん」を発動する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305105,
+          "skill_name": "君がため一切の罪を濯がん",
+          "skill_desc": "味方それぞれが受けている全持続ダメージ系デバフがダメージを1回発生する。味方全体の持続ダメージ系デバフを解除する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 300305106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300305107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300305101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.590909,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300305101,
+          "skill_name": "君がため聖なる血を流さん",
+          "skill_desc": "高確率で指定した味方単体を「<u>宴荒らしの罪</u>」または「<u>宴の罪</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305102,
+          "skill_name": "君がため宴を開かん",
+          "skill_desc": "高確率で味方全体を「<u>宴荒らしの罪</u>」または「<u>宴の罪</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305103,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 300305104,
+          "skill_name": "君がため溢れんばかりの幸福を",
+          "skill_desc": "チャージ状態に入り、高確率で味方全体を「<u>宴荒らしの罪</u>」と「<u>宴の罪</u>」状態にする。次の行動で「君がため一切の罪を濯がん」を発動する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305105,
+          "skill_name": "君がため一切の罪を濯がん",
+          "skill_desc": "味方それぞれが受けている全持続ダメージ系デバフがダメージを1回発生する。味方全体の持続ダメージ系デバフを解除する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 300305106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300305107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300305102,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300305101,
+          "skill_name": "君がため聖なる血を流さん",
+          "skill_desc": "高確率で指定した味方単体を「<u>宴荒らしの罪</u>」または「<u>宴の罪</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305102,
+          "skill_name": "君がため宴を開かん",
+          "skill_desc": "高確率で味方全体を「<u>宴荒らしの罪</u>」または「<u>宴の罪</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305103,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 300305104,
+          "skill_name": "君がため溢れんばかりの幸福を",
+          "skill_desc": "チャージ状態に入り、高確率で味方全体を「<u>宴荒らしの罪</u>」と「<u>宴の罪</u>」状態にする。次の行動で「君がため一切の罪を濯がん」を発動する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305105,
+          "skill_name": "君がため一切の罪を濯がん",
+          "skill_desc": "味方それぞれが受けている全持続ダメージ系デバフがダメージを1回発生する。味方全体の持続ダメージ系デバフを解除する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 300305106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300305107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300305103,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.590909,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 240,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300305101,
+          "skill_name": "君がため聖なる血を流さん",
+          "skill_desc": "高確率で指定した味方単体を「<u>宴荒らしの罪</u>」または「<u>宴の罪</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305102,
+          "skill_name": "君がため宴を開かん",
+          "skill_desc": "高確率で味方全体を「<u>宴荒らしの罪</u>」または「<u>宴の罪</u>」状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305103,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 300305104,
+          "skill_name": "君がため溢れんばかりの幸福を",
+          "skill_desc": "チャージ状態に入り、高確率で味方全体を「<u>宴荒らしの罪</u>」と「<u>宴の罪</u>」状態にする。次の行動で「君がため一切の罪を濯がん」を発動する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "23003051": {
+              "name": "宴荒らしの罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに風属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            },
+            "23003052": {
+              "name": "宴の罪",
+              "desc": "一定ターンの間、ターンが回ってくるたびに雷属性ダメージを受ける。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300305105,
+          "skill_name": "君がため一切の罪を濯がん",
+          "skill_desc": "味方それぞれが受けている全持続ダメージ系デバフがダメージを1回発生する。味方全体の持続ダメージ系デバフを解除する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 300305106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300305107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3003051,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003051,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003051,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003051,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003051,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003051,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003051,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    }
+  ]
+}

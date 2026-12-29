@@ -1,0 +1,583 @@
+{
+  "id": 5034010,
+  "name": "Blood of the Fallen God: Yabuli",
+  "desc": "The head of the Technology Department who secretly controlled the Intelligentsia Guild. She abandoned her fragile human shell, transferring her consciousness into a massive \"tree-like brain\" just to pry into the secrets of the leviathans.\\nYabuli's obsession with power beyond human limits ultimately led to her demise. She was completely assimilated by the Voracity, reverting to an embryonic state and metamorphosing into an unspeakable monster.",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2092.5,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 180,
+  "stance_base": 1080,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5034010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503401001,
+          "skill_name": "Mark of Predation",
+          "skill_desc": "Deals minor Quantum DMG to one designated target character, and inflicts 1 stack of the <u>\"Fallen God's Decay\"</u> state on them.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401001": {
+              "name": "Fallen God's Decay",
+              "desc": "After each use of abilities, decreases by 1 stack. Upon reaching a certain number of stacks, the character enters the \"Phantom Illusion\" state. The \"Phantom Illusion\" state is dispelled when its duration ends or upon receiving a killing blow. Ally characters in the \"Phantom Illusion\" state and their summons become <u>Departed</u>, and \"Frenzied Beast's Seed Germ\" is summoned to take the place of the Departed character and continue combat. \"Frenzied Beast's Seed Germ\" is considered as an ally character.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401002,
+          "skill_name": "Howl of Hunger",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503401003,
+          "skill_name": "Macroecosystem",
+          "skill_desc": "Devours \"Frenzied Beast's Seed Germ\" to increase DMG dealt by this unit and restore HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401004,
+          "skill_name": "All Are Within Me",
+          "skill_desc": "Deals massive Quantum DMG to all targets, and has a high chance to inflict an <u>\"Essence Devour\"</u> state on all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401005,
+          "skill_name": "Linked Cluster Stress Response",
+          "skill_desc": "Being attacked during the ceremony advances the action of \"Frenzied Beast's Seed Germs,\" and \"Blood of the Fallen God\" is unaffected by action advance effects.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401006,
+          "skill_name": "Myriad Aspects of the Beast Eye",
+          "skill_desc": "Gains 1 Eye of Voracity after every action. At the end of the turn, if Eye of Voracity reaches a certain amount, immediately uses \"All Are Within Me.\" When gaining \"Blood-Brain Barrier,\" SPD greatly increases.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401007,
+          "skill_name": "Dream of Embryos",
+          "skill_desc": "Adds \"Lysisgenesis\" to the Action Order. Each time \"Lysisgenesis\" takes action, summons a \"Frenzied Beast's Seed Germ.\" While \"Blood of the Fallen God\" is on the field, attacks from \"Frenzied Beast's Seed Germ\" will additionally inflict <u>\"Fallen God's Decay\"</u> and <u>\"Essence Devour.\"</u> When \"Frenzied Beast's Seed Germ\" is defeated, the HP of \"Blood of the Fallen God\" will decrease. When attacked, causes \"Frenzied Beast's Seed Germs\" to lock onto the attacking character. When all target characters are under the \"Phantom Illusion\" state, the battle fails.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "Departed",
+              "desc": "Targets in the Departed state cannot be designated as ability targets and will not appear in the Action Order.",
+              "param": []
+            },
+            "503401001": {
+              "name": "Fallen God's Decay",
+              "desc": "After each use of abilities, decreases by 1 stack. Upon reaching a certain number of stacks, the character enters the \"Phantom Illusion\" state. The \"Phantom Illusion\" state is dispelled when its duration ends or upon receiving a killing blow. Ally characters in the \"Phantom Illusion\" state and their summons become <u>Departed</u>, and \"Frenzied Beast's Seed Germ\" is summoned to take the place of the Departed character and continue combat. \"Frenzied Beast's Seed Germ\" is considered as an ally character.",
+              "param": []
+            },
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401008,
+          "skill_name": "Blood-Brain Barrier",
+          "skill_desc": "When HP drops to a certain value, this unit gains \"Blood-Brain Barrier,\" Toughness cannot be reduced, and all DMG taken is greatly reduced. Elation DMG's efficiency at dispelling \"Blood-Brain Barrier\" greatly increases. Upon gaining \"Blood-Brain Barrier,\" adds \"Homeostatic Imbalance\" to the Action Order. Defeating \"Frenzied Beast's Seed Germ\" increases \"Homeostatic Imbalance's\" Charge. When \"Homeostatic Imbalance\" takes action, it deals DMG to \"Blood-Brain Barrier\" based on the Charge accumulated. When \"Blood-Brain Barrier\" is dispelled, this unit takes a massive amount of DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503401001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.777778,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503401001,
+          "skill_name": "Mark of Predation",
+          "skill_desc": "Deals minor Quantum DMG to one designated target character, and inflicts 1 stack of the <u>\"Fallen God's Decay\"</u> state on them.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401001": {
+              "name": "Fallen God's Decay",
+              "desc": "After each use of abilities, decreases by 1 stack. Upon reaching a certain number of stacks, the character enters the \"Phantom Illusion\" state. The \"Phantom Illusion\" state is dispelled when its duration ends or upon receiving a killing blow. Ally characters in the \"Phantom Illusion\" state and their summons become <u>Departed</u>, and \"Frenzied Beast's Seed Germ\" is summoned to take the place of the Departed character and continue combat. \"Frenzied Beast's Seed Germ\" is considered as an ally character.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401002,
+          "skill_name": "Howl of Hunger",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503401003,
+          "skill_name": "Macroecosystem",
+          "skill_desc": "Devours \"Frenzied Beast's Seed Germ\" to increase DMG dealt by this unit and restore HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401004,
+          "skill_name": "All Are Within Me",
+          "skill_desc": "Deals massive Quantum DMG to all targets, and has a high chance to inflict an <u>\"Essence Devour\"</u> state on all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401005,
+          "skill_name": "Linked Cluster Stress Response",
+          "skill_desc": "Being attacked during the ceremony advances the action of \"Frenzied Beast's Seed Germs,\" and \"Blood of the Fallen God\" is unaffected by action advance effects.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401006,
+          "skill_name": "Myriad Aspects of the Beast Eye",
+          "skill_desc": "Gains 1 Eye of Voracity after every action. At the end of the turn, if Eye of Voracity reaches a certain amount, immediately uses \"All Are Within Me.\" When gaining \"Blood-Brain Barrier,\" SPD greatly increases.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401007,
+          "skill_name": "Dream of Embryos",
+          "skill_desc": "Adds \"Lysisgenesis\" to the Action Order. Each time \"Lysisgenesis\" takes action, summons a \"Frenzied Beast's Seed Germ.\" While \"Blood of the Fallen God\" is on the field, attacks from \"Frenzied Beast's Seed Germ\" will additionally inflict <u>\"Fallen God's Decay\"</u> and <u>\"Essence Devour.\"</u> When \"Frenzied Beast's Seed Germ\" is defeated, the HP of \"Blood of the Fallen God\" will decrease. When attacked, causes \"Frenzied Beast's Seed Germs\" to lock onto the attacking character. When all target characters are under the \"Phantom Illusion\" state, the battle fails.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "Departed",
+              "desc": "Targets in the Departed state cannot be designated as ability targets and will not appear in the Action Order.",
+              "param": []
+            },
+            "503401001": {
+              "name": "Fallen God's Decay",
+              "desc": "After each use of abilities, decreases by 1 stack. Upon reaching a certain number of stacks, the character enters the \"Phantom Illusion\" state. The \"Phantom Illusion\" state is dispelled when its duration ends or upon receiving a killing blow. Ally characters in the \"Phantom Illusion\" state and their summons become <u>Departed</u>, and \"Frenzied Beast's Seed Germ\" is summoned to take the place of the Departed character and continue combat. \"Frenzied Beast's Seed Germ\" is considered as an ally character.",
+              "param": []
+            },
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401008,
+          "skill_name": "Blood-Brain Barrier",
+          "skill_desc": "When HP drops to a certain value, this unit gains \"Blood-Brain Barrier,\" Toughness cannot be reduced, and all DMG taken is greatly reduced. Elation DMG's efficiency at dispelling \"Blood-Brain Barrier\" greatly increases. Upon gaining \"Blood-Brain Barrier,\" adds \"Homeostatic Imbalance\" to the Action Order. Defeating \"Frenzied Beast's Seed Germ\" increases \"Homeostatic Imbalance's\" Charge. When \"Homeostatic Imbalance\" takes action, it deals DMG to \"Blood-Brain Barrier\" based on the Charge accumulated. When \"Blood-Brain Barrier\" is dispelled, this unit takes a massive amount of DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503401002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503401001,
+          "skill_name": "Mark of Predation",
+          "skill_desc": "Deals minor Quantum DMG to one designated target character, and inflicts 1 stack of the <u>\"Fallen God's Decay\"</u> state on them.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401001": {
+              "name": "Fallen God's Decay",
+              "desc": "After each use of abilities, decreases by 1 stack. Upon reaching a certain number of stacks, the character enters the \"Phantom Illusion\" state. The \"Phantom Illusion\" state is dispelled when its duration ends or upon receiving a killing blow. Ally characters in the \"Phantom Illusion\" state and their summons become <u>Departed</u>, and \"Frenzied Beast's Seed Germ\" is summoned to take the place of the Departed character and continue combat. \"Frenzied Beast's Seed Germ\" is considered as an ally character.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401002,
+          "skill_name": "Howl of Hunger",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503401003,
+          "skill_name": "Macroecosystem",
+          "skill_desc": "Devours \"Frenzied Beast's Seed Germ\" to increase DMG dealt by this unit and restore HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401004,
+          "skill_name": "All Are Within Me",
+          "skill_desc": "Deals massive Quantum DMG to all targets, and has a high chance to inflict an <u>\"Essence Devour\"</u> state on all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401005,
+          "skill_name": "Linked Cluster Stress Response",
+          "skill_desc": "Being attacked during the ceremony advances the action of \"Frenzied Beast's Seed Germs,\" and \"Blood of the Fallen God\" is unaffected by action advance effects.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401006,
+          "skill_name": "Myriad Aspects of the Beast Eye",
+          "skill_desc": "Gains 1 Eye of Voracity after every action. At the end of the turn, if Eye of Voracity reaches a certain amount, immediately uses \"All Are Within Me.\" When gaining \"Blood-Brain Barrier,\" SPD greatly increases.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401007,
+          "skill_name": "Dream of Embryos",
+          "skill_desc": "Adds \"Lysisgenesis\" to the Action Order. Each time \"Lysisgenesis\" takes action, summons a \"Frenzied Beast's Seed Germ.\" While \"Blood of the Fallen God\" is on the field, attacks from \"Frenzied Beast's Seed Germ\" will additionally inflict <u>\"Fallen God's Decay\"</u> and <u>\"Essence Devour.\"</u> When \"Frenzied Beast's Seed Germ\" is defeated, the HP of \"Blood of the Fallen God\" will decrease. When attacked, causes \"Frenzied Beast's Seed Germs\" to lock onto the attacking character. When all target characters are under the \"Phantom Illusion\" state, the battle fails.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "Departed",
+              "desc": "Targets in the Departed state cannot be designated as ability targets and will not appear in the Action Order.",
+              "param": []
+            },
+            "503401001": {
+              "name": "Fallen God's Decay",
+              "desc": "After each use of abilities, decreases by 1 stack. Upon reaching a certain number of stacks, the character enters the \"Phantom Illusion\" state. The \"Phantom Illusion\" state is dispelled when its duration ends or upon receiving a killing blow. Ally characters in the \"Phantom Illusion\" state and their summons become <u>Departed</u>, and \"Frenzied Beast's Seed Germ\" is summoned to take the place of the Departed character and continue combat. \"Frenzied Beast's Seed Germ\" is considered as an ally character.",
+              "param": []
+            },
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401008,
+          "skill_name": "Blood-Brain Barrier",
+          "skill_desc": "When HP drops to a certain value, this unit gains \"Blood-Brain Barrier,\" Toughness cannot be reduced, and all DMG taken is greatly reduced. Elation DMG's efficiency at dispelling \"Blood-Brain Barrier\" greatly increases. Upon gaining \"Blood-Brain Barrier,\" adds \"Homeostatic Imbalance\" to the Action Order. Defeating \"Frenzied Beast's Seed Germ\" increases \"Homeostatic Imbalance's\" Charge. When \"Homeostatic Imbalance\" takes action, it deals DMG to \"Blood-Brain Barrier\" based on the Charge accumulated. When \"Blood-Brain Barrier\" is dispelled, this unit takes a massive amount of DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503401003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.222222,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -20,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503401001,
+          "skill_name": "Mark of Predation",
+          "skill_desc": "Deals minor Quantum DMG to one designated target character, and inflicts 1 stack of the <u>\"Fallen God's Decay\"</u> state on them.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401001": {
+              "name": "Fallen God's Decay",
+              "desc": "After each use of abilities, decreases by 1 stack. Upon reaching a certain number of stacks, the character enters the \"Phantom Illusion\" state. The \"Phantom Illusion\" state is dispelled when its duration ends or upon receiving a killing blow. Ally characters in the \"Phantom Illusion\" state and their summons become <u>Departed</u>, and \"Frenzied Beast's Seed Germ\" is summoned to take the place of the Departed character and continue combat. \"Frenzied Beast's Seed Germ\" is considered as an ally character.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401002,
+          "skill_name": "Howl of Hunger",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503401003,
+          "skill_name": "Macroecosystem",
+          "skill_desc": "Devours \"Frenzied Beast's Seed Germ\" to increase DMG dealt by this unit and restore HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401004,
+          "skill_name": "All Are Within Me",
+          "skill_desc": "Deals massive Quantum DMG to all targets, and has a high chance to inflict an <u>\"Essence Devour\"</u> state on all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401005,
+          "skill_name": "Linked Cluster Stress Response",
+          "skill_desc": "Being attacked during the ceremony advances the action of \"Frenzied Beast's Seed Germs,\" and \"Blood of the Fallen God\" is unaffected by action advance effects.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401006,
+          "skill_name": "Myriad Aspects of the Beast Eye",
+          "skill_desc": "Gains 1 Eye of Voracity after every action. At the end of the turn, if Eye of Voracity reaches a certain amount, immediately uses \"All Are Within Me.\" When gaining \"Blood-Brain Barrier,\" SPD greatly increases.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503401007,
+          "skill_name": "Dream of Embryos",
+          "skill_desc": "Adds \"Lysisgenesis\" to the Action Order. Each time \"Lysisgenesis\" takes action, summons a \"Frenzied Beast's Seed Germ.\" While \"Blood of the Fallen God\" is on the field, attacks from \"Frenzied Beast's Seed Germ\" will additionally inflict <u>\"Fallen God's Decay\"</u> and <u>\"Essence Devour.\"</u> When \"Frenzied Beast's Seed Germ\" is defeated, the HP of \"Blood of the Fallen God\" will decrease. When attacked, causes \"Frenzied Beast's Seed Germs\" to lock onto the attacking character. When all target characters are under the \"Phantom Illusion\" state, the battle fails.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000016": {
+              "name": "Departed",
+              "desc": "Targets in the Departed state cannot be designated as ability targets and will not appear in the Action Order.",
+              "param": []
+            },
+            "503401001": {
+              "name": "Fallen God's Decay",
+              "desc": "After each use of abilities, decreases by 1 stack. Upon reaching a certain number of stacks, the character enters the \"Phantom Illusion\" state. The \"Phantom Illusion\" state is dispelled when its duration ends or upon receiving a killing blow. Ally characters in the \"Phantom Illusion\" state and their summons become <u>Departed</u>, and \"Frenzied Beast's Seed Germ\" is summoned to take the place of the Departed character and continue combat. \"Frenzied Beast's Seed Germ\" is considered as an ally character.",
+              "param": []
+            },
+            "503401002": {
+              "name": "Essence Devour",
+              "desc": "Maximum Restorable HP decreases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503401008,
+          "skill_name": "Blood-Brain Barrier",
+          "skill_desc": "When HP drops to a certain value, this unit gains \"Blood-Brain Barrier,\" Toughness cannot be reduced, and all DMG taken is greatly reduced. Elation DMG's efficiency at dispelling \"Blood-Brain Barrier\" greatly increases. Upon gaining \"Blood-Brain Barrier,\" adds \"Homeostatic Imbalance\" to the Action Order. Defeating \"Frenzied Beast's Seed Germ\" increases \"Homeostatic Imbalance's\" Charge. When \"Homeostatic Imbalance\" takes action, it deals DMG to \"Blood-Brain Barrier\" based on the Charge accumulated. When \"Blood-Brain Barrier\" is dispelled, this unit takes a massive amount of DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5034010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5034010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 2
+    }
+  ]
+}

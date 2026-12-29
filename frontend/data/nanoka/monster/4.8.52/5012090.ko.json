@@ -1,0 +1,376 @@
+{
+  "id": 5012090,
+  "name": "SD 민간용 메카아머",
+  "desc": "이상 낙원의 범용 메카아머. 「SD」는 「[S]orry, I [d]on't know」를 의미한다",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 418.5,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5012090.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 80,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 5012090,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501209001,
+          "skill_name": "힘 강화 중",
+          "skill_desc": "[힘 강화!] 상태에 진입하며, 다음 턴에 [풍차 안면 강타 펀치]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501209002,
+          "skill_name": "풍차 안면 강타 펀치",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가하고, 아군이 <u>웃음 포인트</u>를 획득하게 하며, 일정 확률로 피격된 아군을 [강렬한 진탕] 상태에 빠트린다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501209003,
+          "skill_name": "피아 식별 기능 고장",
+          "skill_desc": "[힘 강화!] 상태일 때 피격되면 즉시 행동하고, 낮은 확률로 자신과 인접한 랜덤 적 1기에게 물리 속성 피해를 가하며, 아군이 <u>웃음 포인트</u>를 획득하게 한다. 그렇지 않을 시 랜덤 아군 1명에게 [풍차 안면 강타 펀치]를 발동한다. 만약 이번에 받은 피해가 환락 피해일 경우 반드시 적을 공격한다. 해당 효과는 [힘 강화!] 상태 지속 시간 내에 최대 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 501209001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 5,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501209001,
+          "skill_name": "힘 강화 중",
+          "skill_desc": "[힘 강화!] 상태에 진입하며, 다음 턴에 [풍차 안면 강타 펀치]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501209002,
+          "skill_name": "풍차 안면 강타 펀치",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가하고, 아군이 <u>웃음 포인트</u>를 획득하게 하며, 일정 확률로 피격된 아군을 [강렬한 진탕] 상태에 빠트린다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501209003,
+          "skill_name": "피아 식별 기능 고장",
+          "skill_desc": "[힘 강화!] 상태일 때 피격되면 즉시 행동하고, 낮은 확률로 자신과 인접한 랜덤 적 1기에게 물리 속성 피해를 가하며, 아군이 <u>웃음 포인트</u>를 획득하게 한다. 그렇지 않을 시 랜덤 아군 1명에게 [풍차 안면 강타 펀치]를 발동한다. 만약 이번에 받은 피해가 환락 피해일 경우 반드시 적을 공격한다. 해당 효과는 [힘 강화!] 상태 지속 시간 내에 최대 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 501209002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.555556,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501209001,
+          "skill_name": "힘 강화 중",
+          "skill_desc": "[힘 강화!] 상태에 진입하며, 다음 턴에 [풍차 안면 강타 펀치]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501209002,
+          "skill_name": "풍차 안면 강타 펀치",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가하고, 아군이 <u>웃음 포인트</u>를 획득하게 하며, 일정 확률로 피격된 아군을 [강렬한 진탕] 상태에 빠트린다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501209003,
+          "skill_name": "피아 식별 기능 고장",
+          "skill_desc": "[힘 강화!] 상태일 때 피격되면 즉시 행동하고, 낮은 확률로 자신과 인접한 랜덤 적 1기에게 물리 속성 피해를 가하며, 아군이 <u>웃음 포인트</u>를 획득하게 한다. 그렇지 않을 시 랜덤 아군 1명에게 [풍차 안면 강타 펀치]를 발동한다. 만약 이번에 받은 피해가 환락 피해일 경우 반드시 적을 공격한다. 해당 효과는 [힘 강화!] 상태 지속 시간 내에 최대 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5012090,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012090,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    }
+  ]
+}

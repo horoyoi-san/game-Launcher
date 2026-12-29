@@ -1,0 +1,369 @@
+{
+  "id": 1014012,
+  "name": "スヴァローグ（スペック）",
+  "desc": "コードが影響を受けた後の正常な投影。旧世界の古い遺物、地髄開拓団の時代に残した自動コントロールユニットを参考にしている。知能を持たない大半のロボットと違って、スヴァローグは複雑な思考能力を持っている。\\n戦闘中、スヴァローグ（スペック）はいろんな機械ユニットとマニピュレーターを呼び出して敵を制御し、重い一撃を与える。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 697.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1014010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 1014012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401201,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401202,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与え、攻撃された味方の行動順を遅らす。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401203,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401204,
+          "skill_name": "過飽和爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。このデバフは累積できる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401205,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401206,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401207,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401210,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401211,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401212,
+          "skill_name": "ダメージ増幅",
+          "skill_desc": "敵全体の与ダメージをアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401213,
+          "skill_name": "応急支援",
+          "skill_desc": "ランダムに「自動機兵・ジューク」と「自動機兵・サバーカ」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401214,
+          "skill_name": "戦術支援",
+          "skill_desc": "「自動機兵・ヴォルク」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 390,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401201,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401202,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与え、攻撃された味方の行動順を遅らす。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401203,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401204,
+          "skill_name": "過飽和爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。このデバフは累積できる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401205,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401206,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401207,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401210,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401211,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401212,
+          "skill_name": "ダメージ増幅",
+          "skill_desc": "敵全体の与ダメージをアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401213,
+          "skill_name": "応急支援",
+          "skill_desc": "ランダムに「自動機兵・ジューク」と「自動機兵・サバーカ」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401214,
+          "skill_name": "戦術支援",
+          "skill_desc": "「自動機兵・ヴォルク」を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1014012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.66
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": 3022011,
+  "name": "Echo of Faded Dreams",
+  "desc": "The echoes of the memories someone once held of their beloved family. Across the long night, they will accompany him in the past, present, and future.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 465,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3022010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 120,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3022011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302201101,
+          "skill_name": "Afflitto",
+          "skill_desc": "Deals minor Imaginary DMG to one target and delays their action slightly.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302201102,
+          "skill_name": "Come In Incubo",
+          "skill_desc": "All DMG dealt to this unit is taken by Cacophonic Conductor instead.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3022011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3022011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

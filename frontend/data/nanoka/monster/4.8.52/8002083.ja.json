@@ -1,0 +1,125 @@
+{
+  "id": 8002083,
+  "name": "魔猪",
+  "desc": "群星に迷い込んだ異空間の生物。温かく、甘く、食べられない。生命の大半を食べることと逃げることに費やす。出会えることは旅人にとって吉兆とされている。",
+  "monster_camp_id": null,
+  "attack_base": 40.008891,
+  "critical_damage_base": 0.2,
+  "defence_base": 315,
+  "hp_base": 160.0344,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8002050.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 83,
+  "stance_base": 30,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 8002083,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800208301,
+          "skill_name": "こ…こわい",
+          "skill_desc": "プーマンはびっくりした、2ターン後に戦闘から逃げだす。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800208302,
+          "skill_name": "に…にげろ",
+          "skill_desc": "プーマンは恐怖に満ちている、1ターン後に戦闘から逃げだす。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800208303,
+          "skill_name": "ふぅ…逃げ切った",
+          "skill_desc": "プーマンは逃げ出し、瞬く間に姿を消した。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800208304,
+          "skill_name": "ま…守ってあげる",
+          "skill_desc": "戦闘に入る時、敵全体に「ま…守ってあげる」を発動する。「ま…守ってあげる」1層につき、攻撃によるダメージを1回防げる。「ま…守ってあげる」の層数は敵全体で共有される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8002083,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002083,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002083,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002083,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002083,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002083,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002083,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

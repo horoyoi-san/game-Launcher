@@ -1,0 +1,231 @@
+{
+  "id": 3025015,
+  "name": "「하모니 성가대」 신주의 날",
+  "desc": "「하모니 성가대」 만인의 염원 도미니쿠스. 「화합」 시페의 여러 화신 중 하나이며, 「질서」의 간섭으로 예전과는 다른 모습으로 나타난다. 소원에 대한 집단의식의 응답으로서, 그가 지휘하는 송가는 수많은 소원에 따라 세계를 재구축하고 새로운 법칙을 세운다. 그리고 소원을 비는 자들은 모두 그 힘의 원천이 된다",
+  "monster_camp_id": 7,
+  "attack_base": 19.565217,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5580,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3025010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 144,
+  "stance_base": 540,
+  "stance_count": 9,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3025015,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302501501,
+          "skill_name": "그라치오소",
+          "skill_desc": "지정된 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501502,
+          "skill_name": "마에스토소",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501503,
+          "skill_name": "바네지안도",
+          "skill_desc": "높은 확률로 지정된 단일 아군을 [<u>이몽</u>] 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025011": {
+              "name": "이몽",
+              "desc": "일정 턴 동안 행동할 수 없으며, 턴이 시작될 때마다 소량의 HP를 회복한다. 피격 시 받는 피해가 대폭 증가하고, 피격되면 [이몽] 상태가 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501504,
+          "skill_name": "아첼레란도",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [볼테지안도]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501505,
+          "skill_name": "아크레셴도",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [템페스토소]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501506,
+          "skill_name": "볼테지안도",
+          "skill_desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬 발동에 실패한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501507,
+          "skill_name": "볼테지안도",
+          "skill_desc": "행동 가능한 모든 「옛꿈의 메아리」가 지정된 단일 아군에게 허수 속성 피해를 가하도록 한다. 행동 가능한 「옛꿈의 메아리」가 없으면, 해당 스킬 발동에 실패한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501508,
+          "skill_name": "템페스토소",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고, 행동 가능한 모든 「옛꿈의 메아리」가 모든 아군에게 허수 속성 피해를 가하도록 한다. 스킬 발동 후, 「옛꿈의 메아리」의 강인성을 회복한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501509,
+          "skill_name": "알라르간도",
+          "skill_desc": "자신이 [그대는 참빛 속에서] 상태에 진입하고 실드를 획득한다. 가하는 피해가 증가하고 받는 피해가 감소하며, 강인성이 감소되지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501510,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501511,
+          "skill_name": "태초에 말씀이 있었노라",
+          "skill_desc": "차지 상태에 진입한다. 7턴 후에 [태초에 행동이 있었노라]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501512,
+          "skill_name": "태초에 행동이 있었노라",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다. 해당 피해는 목표의 방어력을 무시한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501513,
+          "skill_name": "창조 작업",
+          "skill_desc": "「『철학의 태아』 선데이」가 모든 속성의 약점을 보유한다. 「『철학의 태아』 선데이」가 [태초에 힘이 있었노라] 상태일 시 아군이 행동할 때마다 즉시 행동하고, 아군이 가하는 행동 게이지 감소 효과에 면역된다. 자신의 약점이 격파되면 행동 게이지가 추가로 감소하며, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "빛 가운데 행하면",
+              "desc": "모든 아군이 받는 피해를 상쇄할 수 있는 실드. 실드 소진 또는 효과가 사라지기 전까지 적의 공격은 아군의 HP를 감소시킬 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501514,
+          "skill_name": "코메 운 소뇨",
+          "skill_desc": "「『하모니 성가대』 신주의 날」이 「옛꿈의 메아리」를 4기 소환하며, 「옛꿈의 메아리」가 받는 피해를 전부 「『하모니 성가대』 신주의 날」이 받게 된다. 자신과 「옛꿈의 메아리」의 약점이 격파되면 행동 게이지가 추가로 감소한다. 또한, 자신의 강인성이 1스택 격파될 때마다 아군에게 [<u>빛 가운데 행하면</u>]을 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "빛 가운데 행하면",
+              "desc": "모든 아군이 받는 피해를 상쇄할 수 있는 실드. 실드 소진 또는 효과가 사라지기 전까지 적의 공격은 아군의 HP를 감소시킬 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501515,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3025015,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025015,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025015,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025015,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025015,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025015,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025015,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

@@ -1,0 +1,980 @@
+{
+  "id": 4053010,
+  "name": "Lady of Crashing Waves",
+  "desc": "Daughters of the sea, their souls and flesh corroded by the sins of \"Destruction,\" now dance and chant for the coming Dark Sun as hollow, twisted husks.\\nThe remnant black tide flows from past ages into this world's tides—\\nEnchanting waves, you drank calamity for your sovereign, and your visage is adorned with wine-stained petals and shattered pearls—\\nYou lie drunken in the frenzied abattoir, and in this grave of blood and honeyed ruin, you sing your elegy into the void.",
+  "monster_camp_id": 15,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4053010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 144,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4053010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405301001,
+          "skill_name": "Intoxicating Corruption",
+          "skill_desc": "Deals minor Ice DMG to one designated target and their adjacent targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301002,
+          "skill_name": "Honeyed Brew Sprinkled Like Stars",
+          "skill_desc": "Deals minor Ice DMG to all targets and has a high chance to decrease the targets' DEF and All-Type RES.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301003,
+          "skill_name": "Melody of Invitation",
+          "skill_desc": "Summons \"Servant of Tides.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405301004,
+          "skill_name": "Heed The Ocean's Gift",
+          "skill_desc": "Enters \"Yearning for a Shared Dance\" state. Uses \"Embrace From the Waves\" in every action. If not in \"<u>Revel in Destruction</u>\" state, <u>friendly units that can enter the \"Revel in Destruction\" state</u> will enter the \"<u>Revel in Destruction</u>\" state. This causes some DMG taken to be received in the form of DoT over a certain number of turns.\\nA \"Revel in Destruction\" countdown appears in the Action Order. When the countdown turn begins, all friendly units will have their \"<u>Revel in Destruction</u>\" state dispelled.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301003": {
+              "name": "Enemy units that can enter \"Revel in Destruction\" state",
+              "desc": "Enemy units that can enter \"Revel in Destruction\" state: Servant of Tides, Lady of Crashing Waves, Mirage Fizzle Kid, Cyclonic Swarm Mother.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301005,
+          "skill_name": "Embrace From the Waves",
+          "skill_desc": "Deals minor Ice DMG to all targets. When in the \"<u>Revel in Destruction</u>\" state, inflicts \"<u>Black Tide Fever</u>\" on the targets attacked, causing some DMG dealt to be taken in the form of DoT over a certain number of turns.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301002": {
+              "name": "Black Tide Fever",
+              "desc": "\"Black Tide Fever\" is a type of DoT debuff. The DoT originates from a part of the DMG that the target takes. When stacked, it resets the duration of \"Black Tide Fever.\" In \"Black Tide Fever,\" targets receive Wind Shear, Burn, Shock, and Bleed DoT at the start of their turns. The enemies' \"Black Tide Fever\" is immediately dispelled when the \"Revel in Destruction\" state ends. Allies' \"Black Tide Fever\" is immediately dispelled when their HP is fully restored. The targets will not take the DoT damage after this state is dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301006,
+          "skill_name": "Respite By The Waters",
+          "skill_desc": "Advances action after taking a certain number of attacks from Basic ATK, Skill, Ultimate, or Memosprite Skill. When in the \"<u>Revel in Destruction</u>\" state, decreases the number of attacks required to advance action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301007,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405301001,
+          "skill_name": "Intoxicating Corruption",
+          "skill_desc": "Deals minor Ice DMG to one designated target and their adjacent targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301002,
+          "skill_name": "Honeyed Brew Sprinkled Like Stars",
+          "skill_desc": "Deals minor Ice DMG to all targets and has a high chance to decrease the targets' DEF and All-Type RES.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301003,
+          "skill_name": "Melody of Invitation",
+          "skill_desc": "Summons \"Servant of Tides.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405301004,
+          "skill_name": "Heed The Ocean's Gift",
+          "skill_desc": "Enters \"Yearning for a Shared Dance\" state. Uses \"Embrace From the Waves\" in every action. If not in \"<u>Revel in Destruction</u>\" state, <u>friendly units that can enter the \"Revel in Destruction\" state</u> will enter the \"<u>Revel in Destruction</u>\" state. This causes some DMG taken to be received in the form of DoT over a certain number of turns.\\nA \"Revel in Destruction\" countdown appears in the Action Order. When the countdown turn begins, all friendly units will have their \"<u>Revel in Destruction</u>\" state dispelled.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301003": {
+              "name": "Enemy units that can enter \"Revel in Destruction\" state",
+              "desc": "Enemy units that can enter \"Revel in Destruction\" state: Servant of Tides, Lady of Crashing Waves, Mirage Fizzle Kid, Cyclonic Swarm Mother.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301005,
+          "skill_name": "Embrace From the Waves",
+          "skill_desc": "Deals minor Ice DMG to all targets. When in the \"<u>Revel in Destruction</u>\" state, inflicts \"<u>Black Tide Fever</u>\" on the targets attacked, causing some DMG dealt to be taken in the form of DoT over a certain number of turns.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301002": {
+              "name": "Black Tide Fever",
+              "desc": "\"Black Tide Fever\" is a type of DoT debuff. The DoT originates from a part of the DMG that the target takes. When stacked, it resets the duration of \"Black Tide Fever.\" In \"Black Tide Fever,\" targets receive Wind Shear, Burn, Shock, and Bleed DoT at the start of their turns. The enemies' \"Black Tide Fever\" is immediately dispelled when the \"Revel in Destruction\" state ends. Allies' \"Black Tide Fever\" is immediately dispelled when their HP is fully restored. The targets will not take the DoT damage after this state is dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301006,
+          "skill_name": "Respite By The Waters",
+          "skill_desc": "Advances action after taking a certain number of attacks from Basic ATK, Skill, Ultimate, or Memosprite Skill. When in the \"<u>Revel in Destruction</u>\" state, decreases the number of attacks required to advance action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301007,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405301002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 5.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405301001,
+          "skill_name": "Intoxicating Corruption",
+          "skill_desc": "Deals minor Ice DMG to one designated target and their adjacent targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301002,
+          "skill_name": "Honeyed Brew Sprinkled Like Stars",
+          "skill_desc": "Deals minor Ice DMG to all targets and has a high chance to decrease the targets' DEF and All-Type RES.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301003,
+          "skill_name": "Melody of Invitation",
+          "skill_desc": "Summons \"Servant of Tides.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405301004,
+          "skill_name": "Heed The Ocean's Gift",
+          "skill_desc": "Enters \"Yearning for a Shared Dance\" state. Uses \"Embrace From the Waves\" in every action. If not in \"<u>Revel in Destruction</u>\" state, <u>friendly units that can enter the \"Revel in Destruction\" state</u> will enter the \"<u>Revel in Destruction</u>\" state. This causes some DMG taken to be received in the form of DoT over a certain number of turns.\\nA \"Revel in Destruction\" countdown appears in the Action Order. When the countdown turn begins, all friendly units will have their \"<u>Revel in Destruction</u>\" state dispelled.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301003": {
+              "name": "Enemy units that can enter \"Revel in Destruction\" state",
+              "desc": "Enemy units that can enter \"Revel in Destruction\" state: Servant of Tides, Lady of Crashing Waves, Mirage Fizzle Kid, Cyclonic Swarm Mother.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301005,
+          "skill_name": "Embrace From the Waves",
+          "skill_desc": "Deals minor Ice DMG to all targets. When in the \"<u>Revel in Destruction</u>\" state, inflicts \"<u>Black Tide Fever</u>\" on the targets attacked, causing some DMG dealt to be taken in the form of DoT over a certain number of turns.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301002": {
+              "name": "Black Tide Fever",
+              "desc": "\"Black Tide Fever\" is a type of DoT debuff. The DoT originates from a part of the DMG that the target takes. When stacked, it resets the duration of \"Black Tide Fever.\" In \"Black Tide Fever,\" targets receive Wind Shear, Burn, Shock, and Bleed DoT at the start of their turns. The enemies' \"Black Tide Fever\" is immediately dispelled when the \"Revel in Destruction\" state ends. Allies' \"Black Tide Fever\" is immediately dispelled when their HP is fully restored. The targets will not take the DoT damage after this state is dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301006,
+          "skill_name": "Respite By The Waters",
+          "skill_desc": "Advances action after taking a certain number of attacks from Basic ATK, Skill, Ultimate, or Memosprite Skill. When in the \"<u>Revel in Destruction</u>\" state, decreases the number of attacks required to advance action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301007,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405301003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 6,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405301001,
+          "skill_name": "Intoxicating Corruption",
+          "skill_desc": "Deals minor Ice DMG to one designated target and their adjacent targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301002,
+          "skill_name": "Honeyed Brew Sprinkled Like Stars",
+          "skill_desc": "Deals minor Ice DMG to all targets and has a high chance to decrease the targets' DEF and All-Type RES.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301003,
+          "skill_name": "Melody of Invitation",
+          "skill_desc": "Summons \"Servant of Tides.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405301004,
+          "skill_name": "Heed The Ocean's Gift",
+          "skill_desc": "Enters \"Yearning for a Shared Dance\" state. Uses \"Embrace From the Waves\" in every action. If not in \"<u>Revel in Destruction</u>\" state, <u>friendly units that can enter the \"Revel in Destruction\" state</u> will enter the \"<u>Revel in Destruction</u>\" state. This causes some DMG taken to be received in the form of DoT over a certain number of turns.\\nA \"Revel in Destruction\" countdown appears in the Action Order. When the countdown turn begins, all friendly units will have their \"<u>Revel in Destruction</u>\" state dispelled.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301003": {
+              "name": "Enemy units that can enter \"Revel in Destruction\" state",
+              "desc": "Enemy units that can enter \"Revel in Destruction\" state: Servant of Tides, Lady of Crashing Waves, Mirage Fizzle Kid, Cyclonic Swarm Mother.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301005,
+          "skill_name": "Embrace From the Waves",
+          "skill_desc": "Deals minor Ice DMG to all targets. When in the \"<u>Revel in Destruction</u>\" state, inflicts \"<u>Black Tide Fever</u>\" on the targets attacked, causing some DMG dealt to be taken in the form of DoT over a certain number of turns.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301002": {
+              "name": "Black Tide Fever",
+              "desc": "\"Black Tide Fever\" is a type of DoT debuff. The DoT originates from a part of the DMG that the target takes. When stacked, it resets the duration of \"Black Tide Fever.\" In \"Black Tide Fever,\" targets receive Wind Shear, Burn, Shock, and Bleed DoT at the start of their turns. The enemies' \"Black Tide Fever\" is immediately dispelled when the \"Revel in Destruction\" state ends. Allies' \"Black Tide Fever\" is immediately dispelled when their HP is fully restored. The targets will not take the DoT damage after this state is dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301006,
+          "skill_name": "Respite By The Waters",
+          "skill_desc": "Advances action after taking a certain number of attacks from Basic ATK, Skill, Ultimate, or Memosprite Skill. When in the \"<u>Revel in Destruction</u>\" state, decreases the number of attacks required to advance action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301007,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405301004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405301001,
+          "skill_name": "Intoxicating Corruption",
+          "skill_desc": "Deals minor Ice DMG to one designated target and their adjacent targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301002,
+          "skill_name": "Honeyed Brew Sprinkled Like Stars",
+          "skill_desc": "Deals minor Ice DMG to all targets and has a high chance to decrease the targets' DEF and All-Type RES.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301003,
+          "skill_name": "Melody of Invitation",
+          "skill_desc": "Summons \"Servant of Tides.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405301004,
+          "skill_name": "Heed The Ocean's Gift",
+          "skill_desc": "Enters \"Yearning for a Shared Dance\" state. Uses \"Embrace From the Waves\" in every action. If not in \"<u>Revel in Destruction</u>\" state, <u>friendly units that can enter the \"Revel in Destruction\" state</u> will enter the \"<u>Revel in Destruction</u>\" state. This causes some DMG taken to be received in the form of DoT over a certain number of turns.\\nA \"Revel in Destruction\" countdown appears in the Action Order. When the countdown turn begins, all friendly units will have their \"<u>Revel in Destruction</u>\" state dispelled.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301003": {
+              "name": "Enemy units that can enter \"Revel in Destruction\" state",
+              "desc": "Enemy units that can enter \"Revel in Destruction\" state: Servant of Tides, Lady of Crashing Waves, Mirage Fizzle Kid, Cyclonic Swarm Mother.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301005,
+          "skill_name": "Embrace From the Waves",
+          "skill_desc": "Deals minor Ice DMG to all targets. When in the \"<u>Revel in Destruction</u>\" state, inflicts \"<u>Black Tide Fever</u>\" on the targets attacked, causing some DMG dealt to be taken in the form of DoT over a certain number of turns.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301002": {
+              "name": "Black Tide Fever",
+              "desc": "\"Black Tide Fever\" is a type of DoT debuff. The DoT originates from a part of the DMG that the target takes. When stacked, it resets the duration of \"Black Tide Fever.\" In \"Black Tide Fever,\" targets receive Wind Shear, Burn, Shock, and Bleed DoT at the start of their turns. The enemies' \"Black Tide Fever\" is immediately dispelled when the \"Revel in Destruction\" state ends. Allies' \"Black Tide Fever\" is immediately dispelled when their HP is fully restored. The targets will not take the DoT damage after this state is dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301006,
+          "skill_name": "Respite By The Waters",
+          "skill_desc": "Advances action after taking a certain number of attacks from Basic ATK, Skill, Ultimate, or Memosprite Skill. When in the \"<u>Revel in Destruction</u>\" state, decreases the number of attacks required to advance action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301007,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405301005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 16,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -180,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405301001,
+          "skill_name": "Intoxicating Corruption",
+          "skill_desc": "Deals minor Ice DMG to one designated target and their adjacent targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301002,
+          "skill_name": "Honeyed Brew Sprinkled Like Stars",
+          "skill_desc": "Deals minor Ice DMG to all targets and has a high chance to decrease the targets' DEF and All-Type RES.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301003,
+          "skill_name": "Melody of Invitation",
+          "skill_desc": "Summons \"Servant of Tides.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405301004,
+          "skill_name": "Heed The Ocean's Gift",
+          "skill_desc": "Enters \"Yearning for a Shared Dance\" state. Uses \"Embrace From the Waves\" in every action. If not in \"<u>Revel in Destruction</u>\" state, <u>friendly units that can enter the \"Revel in Destruction\" state</u> will enter the \"<u>Revel in Destruction</u>\" state. This causes some DMG taken to be received in the form of DoT over a certain number of turns.\\nA \"Revel in Destruction\" countdown appears in the Action Order. When the countdown turn begins, all friendly units will have their \"<u>Revel in Destruction</u>\" state dispelled.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301003": {
+              "name": "Enemy units that can enter \"Revel in Destruction\" state",
+              "desc": "Enemy units that can enter \"Revel in Destruction\" state: Servant of Tides, Lady of Crashing Waves, Mirage Fizzle Kid, Cyclonic Swarm Mother.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301005,
+          "skill_name": "Embrace From the Waves",
+          "skill_desc": "Deals minor Ice DMG to all targets. When in the \"<u>Revel in Destruction</u>\" state, inflicts \"<u>Black Tide Fever</u>\" on the targets attacked, causing some DMG dealt to be taken in the form of DoT over a certain number of turns.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301002": {
+              "name": "Black Tide Fever",
+              "desc": "\"Black Tide Fever\" is a type of DoT debuff. The DoT originates from a part of the DMG that the target takes. When stacked, it resets the duration of \"Black Tide Fever.\" In \"Black Tide Fever,\" targets receive Wind Shear, Burn, Shock, and Bleed DoT at the start of their turns. The enemies' \"Black Tide Fever\" is immediately dispelled when the \"Revel in Destruction\" state ends. Allies' \"Black Tide Fever\" is immediately dispelled when their HP is fully restored. The targets will not take the DoT damage after this state is dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301006,
+          "skill_name": "Respite By The Waters",
+          "skill_desc": "Advances action after taking a certain number of attacks from Basic ATK, Skill, Ultimate, or Memosprite Skill. When in the \"<u>Revel in Destruction</u>\" state, decreases the number of attacks required to advance action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301007,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405301006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 16,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405301001,
+          "skill_name": "Intoxicating Corruption",
+          "skill_desc": "Deals minor Ice DMG to one designated target and their adjacent targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301002,
+          "skill_name": "Honeyed Brew Sprinkled Like Stars",
+          "skill_desc": "Deals minor Ice DMG to all targets and has a high chance to decrease the targets' DEF and All-Type RES.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405301003,
+          "skill_name": "Melody of Invitation",
+          "skill_desc": "Summons \"Servant of Tides.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405301004,
+          "skill_name": "Heed The Ocean's Gift",
+          "skill_desc": "Enters \"Yearning for a Shared Dance\" state. Uses \"Embrace From the Waves\" in every action. If not in \"<u>Revel in Destruction</u>\" state, <u>friendly units that can enter the \"Revel in Destruction\" state</u> will enter the \"<u>Revel in Destruction</u>\" state. This causes some DMG taken to be received in the form of DoT over a certain number of turns.\\nA \"Revel in Destruction\" countdown appears in the Action Order. When the countdown turn begins, all friendly units will have their \"<u>Revel in Destruction</u>\" state dispelled.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301003": {
+              "name": "Enemy units that can enter \"Revel in Destruction\" state",
+              "desc": "Enemy units that can enter \"Revel in Destruction\" state: Servant of Tides, Lady of Crashing Waves, Mirage Fizzle Kid, Cyclonic Swarm Mother.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301005,
+          "skill_name": "Embrace From the Waves",
+          "skill_desc": "Deals minor Ice DMG to all targets. When in the \"<u>Revel in Destruction</u>\" state, inflicts \"<u>Black Tide Fever</u>\" on the targets attacked, causing some DMG dealt to be taken in the form of DoT over a certain number of turns.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            },
+            "405301002": {
+              "name": "Black Tide Fever",
+              "desc": "\"Black Tide Fever\" is a type of DoT debuff. The DoT originates from a part of the DMG that the target takes. When stacked, it resets the duration of \"Black Tide Fever.\" In \"Black Tide Fever,\" targets receive Wind Shear, Burn, Shock, and Bleed DoT at the start of their turns. The enemies' \"Black Tide Fever\" is immediately dispelled when the \"Revel in Destruction\" state ends. Allies' \"Black Tide Fever\" is immediately dispelled when their HP is fully restored. The targets will not take the DoT damage after this state is dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301006,
+          "skill_name": "Respite By The Waters",
+          "skill_desc": "Advances action after taking a certain number of attacks from Basic ATK, Skill, Ultimate, or Memosprite Skill. When in the \"<u>Revel in Destruction</u>\" state, decreases the number of attacks required to advance action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "Revel in Destruction",
+              "desc": "Number of hits to advance action decreases. When taking DMG or using certain abilities to deal DMG, some DMG will be taken in the form of \"Black Tide Fever\" over a specific number of turns. When the \"Revel in Destruction\" countdown's turn begins, all enemy units will have their \"Revel in Destruction\" state dispelled.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405301007,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4053010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

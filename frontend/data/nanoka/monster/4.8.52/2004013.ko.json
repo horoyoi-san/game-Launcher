@@ -1,0 +1,205 @@
+{
+  "id": 2004013,
+  "name": "「스텔라론 헌터」 카프카(환상)",
+  "desc": "「스텔라론 헌터」의 일원. 알 수 없는 미소를 가진 미모의 킬러. 다양한 무기를 활용하고 남을 조종하는 데 능하다. 그녀는 어떤 계획을 실현하기 위해 은하열차를 이곳으로 이끌었다…… 이곳에 나타난 건 당신의 기억을 바탕으로 시뮬레이션한 환영이다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6510,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2004010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 108,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 2004013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200401301,
+          "skill_name": "소란스러운 밤",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가하며, 피격된 아군은 일정 확률로 감전 상태에 빠진다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401302,
+          "skill_name": "달빛의 어루만짐",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 번개 속성 피해를 가하며, 주목표가 감전 상태일 경우 부목표도 감전 상태에 빠진다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401303,
+          "skill_name": "소리 없이 날카로운 조소",
+          "skill_desc": "모든 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401304,
+          "skill_name": "언령",
+          "skill_desc": "높은 확률로 지정된 단일 아군을 [지배] 상태에 빠트린다. 대상은 행동 게이지가 증가하며 즉시 랜덤으로 다른 아군 1명을 공격한다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401305,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401306,
+          "skill_name": "압박",
+          "skill_desc": "행동 서열에 [외주]가 추가된다. [외주]가 행동을 할 때마다 스타피스 컴퍼니 직원 <unbreak>#1[i]</unbreak>명을 소환한다. 필드 위 직원은 최대 <unbreak>#2[i]</unbreak>명까지 존재할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401307,
+          "skill_name": "심리 암시",
+          "skill_desc": "여러 명의 아군을 [심리 암시] 상태에 빠트린다. 행동 서열에 [제시]를 추가하고, 다음번 [제시] 행동 시 [심리 암시]에 빠진 캐릭터는 [지배] 상태에 빠진다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401308,
+          "skill_name": "전율",
+          "skill_desc": "피격된 목표가 감전 상태일 경우 바로 감전 피해를 1회 가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401309,
+          "skill_name": "잔혹",
+          "skill_desc": "카프카를 제외한 적 혹은 [지배] 상태의 아군이 감전 상태의 아군 주목표에게 공격을 가할 시, 번개 속성 공격을 추가로 1회 발동한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401310,
+          "skill_name": "추모",
+          "skill_desc": "아군이 감전 상태를 발동할 때마다 카프카 자신의 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401311,
+          "skill_name": "압박",
+          "skill_desc": "행동 서열에 [외주]가 추가된다. [외주]가 행동을 할 때마다 스타피스 컴퍼니 직원 <unbreak>#1[i]</unbreak>명을 소환한다. 필드 위 직원은 최대 <unbreak>#2[i]</unbreak>명까지 존재할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401312,
+          "skill_name": "박탈",
+          "skill_desc": "카프카가 행동할 때 필드 위의 스타피스 컴퍼니 직원이 [성과 점수]를 보유한 경우, 카프카는 성과 점수를 빼앗고 [달빛의 어루만짐]을 발동할 수 있다. [성과 점수]는 카프카가 이번 공격으로 가하는 피해를 대폭 증가시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401313,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2004013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

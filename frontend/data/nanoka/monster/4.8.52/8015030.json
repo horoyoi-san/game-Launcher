@@ -1,0 +1,1282 @@
+{
+  "id": 8015030,
+  "name": "Lord of Saṃvartasthāyi, Asat Pramad",
+  "desc": "The three faces of Paranirmitavaśavartin, and the true appearance of the Lord Ravager that wields authority over all possibilities.\\nAll things in myriad forms pass through \"Formation,\" \"Existence,\" and \"Decay,\" until they turn to \"Annihilation.\" Elation and time are mortal enemies. Beneath the endless erosion of the ages, all things shall fade into silence.\\nTo execute the Sky's decree of the Destruction, fulfilling the ambition of extinguishing all minds who bear emotions in the world.",
+  "monster_camp_id": 6,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 14880,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8015030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 140,
+  "stance_base": 1200,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 8015030,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801503001,
+          "skill_name": "Existential Farce",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503002,
+          "skill_name": "Mocked Gaze",
+          "skill_desc": "Deals DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503003,
+          "skill_name": "Nihility's Joy",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503004,
+          "skill_name": "Triple Contempt",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503005,
+          "skill_name": "Meme Setup",
+          "skill_desc": "Enters Charging state. Applies a total of 4 stacks of \"<u>Meme'd</u>\" to target characters.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503006,
+          "skill_name": "Meme Carnival",
+          "skill_desc": "Detonate all \"<u>Meme'd</u>.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503007,
+          "skill_name": "Gambit of Converging Fates",
+          "skill_desc": "Roll several dice. Select one to take effect on targets, while the remaining effects take effect on friendly units.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801503008,
+          "skill_name": "Board-Clearing Ball Game",
+          "skill_desc": "Deals Imaginary DMG to all targets, and has a high chance to inflict \"Strong Reverberation\" on a random target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503009,
+          "skill_name": "May This Journey Lead You to Destruction",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503010,
+          "skill_name": "Let Elation Hang in Silence",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503011,
+          "skill_name": "Three-Faced Incarnation",
+          "skill_desc": "In this battle, \"Lord of Saṃvartasthāyi, Asat Pramad\" has three faces: \"Formation,\" \"Existence,\" and \"Decay.\" Each face has its own unique ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503012,
+          "skill_name": "Jokes From Hell",
+          "skill_desc": "Adds \"The Game Is On\" to the Action Order. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"May This Journey Lead You to Destruction.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503013,
+          "skill_name": "Three Faces as One",
+          "skill_desc": "During this phase, \"Formation,\" \"Existence,\" and \"Decay\" share HP, and the \"Formation\" and \"Existence\" faces cannot be targeted. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"Let Elation Hang in Silence.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503014,
+          "skill_name": "Warm-Up Act",
+          "skill_desc": "Adds \"Take the Stage\" to the Action Order. Every time \"Take the Stage\" takes action, summons \"Comediologist.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801503001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801503001,
+          "skill_name": "Existential Farce",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503002,
+          "skill_name": "Mocked Gaze",
+          "skill_desc": "Deals DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503003,
+          "skill_name": "Nihility's Joy",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503004,
+          "skill_name": "Triple Contempt",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503005,
+          "skill_name": "Meme Setup",
+          "skill_desc": "Enters Charging state. Applies a total of 4 stacks of \"<u>Meme'd</u>\" to target characters.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503006,
+          "skill_name": "Meme Carnival",
+          "skill_desc": "Detonate all \"<u>Meme'd</u>.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503007,
+          "skill_name": "Gambit of Converging Fates",
+          "skill_desc": "Roll several dice. Select one to take effect on targets, while the remaining effects take effect on friendly units.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801503008,
+          "skill_name": "Board-Clearing Ball Game",
+          "skill_desc": "Deals Imaginary DMG to all targets, and has a high chance to inflict \"Strong Reverberation\" on a random target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503009,
+          "skill_name": "May This Journey Lead You to Destruction",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503010,
+          "skill_name": "Let Elation Hang in Silence",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503011,
+          "skill_name": "Three-Faced Incarnation",
+          "skill_desc": "In this battle, \"Lord of Saṃvartasthāyi, Asat Pramad\" has three faces: \"Formation,\" \"Existence,\" and \"Decay.\" Each face has its own unique ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503012,
+          "skill_name": "Jokes From Hell",
+          "skill_desc": "Adds \"The Game Is On\" to the Action Order. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"May This Journey Lead You to Destruction.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503013,
+          "skill_name": "Three Faces as One",
+          "skill_desc": "During this phase, \"Formation,\" \"Existence,\" and \"Decay\" share HP, and the \"Formation\" and \"Existence\" faces cannot be targeted. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"Let Elation Hang in Silence.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503014,
+          "skill_name": "Warm-Up Act",
+          "skill_desc": "Adds \"Take the Stage\" to the Action Order. Every time \"Take the Stage\" takes action, summons \"Comediologist.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801503002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801503001,
+          "skill_name": "Existential Farce",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503002,
+          "skill_name": "Mocked Gaze",
+          "skill_desc": "Deals DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503003,
+          "skill_name": "Nihility's Joy",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503004,
+          "skill_name": "Triple Contempt",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503005,
+          "skill_name": "Meme Setup",
+          "skill_desc": "Enters Charging state. Applies a total of 4 stacks of \"<u>Meme'd</u>\" to target characters.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503006,
+          "skill_name": "Meme Carnival",
+          "skill_desc": "Detonate all \"<u>Meme'd</u>.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503007,
+          "skill_name": "Gambit of Converging Fates",
+          "skill_desc": "Roll several dice. Select one to take effect on targets, while the remaining effects take effect on friendly units.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801503008,
+          "skill_name": "Board-Clearing Ball Game",
+          "skill_desc": "Deals Imaginary DMG to all targets, and has a high chance to inflict \"Strong Reverberation\" on a random target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503009,
+          "skill_name": "May This Journey Lead You to Destruction",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503010,
+          "skill_name": "Let Elation Hang in Silence",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503011,
+          "skill_name": "Three-Faced Incarnation",
+          "skill_desc": "In this battle, \"Lord of Saṃvartasthāyi, Asat Pramad\" has three faces: \"Formation,\" \"Existence,\" and \"Decay.\" Each face has its own unique ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503012,
+          "skill_name": "Jokes From Hell",
+          "skill_desc": "Adds \"The Game Is On\" to the Action Order. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"May This Journey Lead You to Destruction.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503013,
+          "skill_name": "Three Faces as One",
+          "skill_desc": "During this phase, \"Formation,\" \"Existence,\" and \"Decay\" share HP, and the \"Formation\" and \"Existence\" faces cannot be targeted. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"Let Elation Hang in Silence.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503014,
+          "skill_name": "Warm-Up Act",
+          "skill_desc": "Adds \"Take the Stage\" to the Action Order. Every time \"Take the Stage\" takes action, summons \"Comediologist.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801503003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.375,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801503001,
+          "skill_name": "Existential Farce",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503002,
+          "skill_name": "Mocked Gaze",
+          "skill_desc": "Deals DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503003,
+          "skill_name": "Nihility's Joy",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503004,
+          "skill_name": "Triple Contempt",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503005,
+          "skill_name": "Meme Setup",
+          "skill_desc": "Enters Charging state. Applies a total of 4 stacks of \"<u>Meme'd</u>\" to target characters.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503006,
+          "skill_name": "Meme Carnival",
+          "skill_desc": "Detonate all \"<u>Meme'd</u>.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503007,
+          "skill_name": "Gambit of Converging Fates",
+          "skill_desc": "Roll several dice. Select one to take effect on targets, while the remaining effects take effect on friendly units.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801503008,
+          "skill_name": "Board-Clearing Ball Game",
+          "skill_desc": "Deals Imaginary DMG to all targets, and has a high chance to inflict \"Strong Reverberation\" on a random target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503009,
+          "skill_name": "May This Journey Lead You to Destruction",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503010,
+          "skill_name": "Let Elation Hang in Silence",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503011,
+          "skill_name": "Three-Faced Incarnation",
+          "skill_desc": "In this battle, \"Lord of Saṃvartasthāyi, Asat Pramad\" has three faces: \"Formation,\" \"Existence,\" and \"Decay.\" Each face has its own unique ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503012,
+          "skill_name": "Jokes From Hell",
+          "skill_desc": "Adds \"The Game Is On\" to the Action Order. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"May This Journey Lead You to Destruction.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503013,
+          "skill_name": "Three Faces as One",
+          "skill_desc": "During this phase, \"Formation,\" \"Existence,\" and \"Decay\" share HP, and the \"Formation\" and \"Existence\" faces cannot be targeted. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"Let Elation Hang in Silence.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503014,
+          "skill_name": "Warm-Up Act",
+          "skill_desc": "Adds \"Take the Stage\" to the Action Order. Every time \"Take the Stage\" takes action, summons \"Comediologist.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801503004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801503001,
+          "skill_name": "Existential Farce",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503002,
+          "skill_name": "Mocked Gaze",
+          "skill_desc": "Deals DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503003,
+          "skill_name": "Nihility's Joy",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503004,
+          "skill_name": "Triple Contempt",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503005,
+          "skill_name": "Meme Setup",
+          "skill_desc": "Enters Charging state. Applies a total of 4 stacks of \"<u>Meme'd</u>\" to target characters.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503006,
+          "skill_name": "Meme Carnival",
+          "skill_desc": "Detonate all \"<u>Meme'd</u>.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503007,
+          "skill_name": "Gambit of Converging Fates",
+          "skill_desc": "Roll several dice. Select one to take effect on targets, while the remaining effects take effect on friendly units.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801503008,
+          "skill_name": "Board-Clearing Ball Game",
+          "skill_desc": "Deals Imaginary DMG to all targets, and has a high chance to inflict \"Strong Reverberation\" on a random target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503009,
+          "skill_name": "May This Journey Lead You to Destruction",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503010,
+          "skill_name": "Let Elation Hang in Silence",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503011,
+          "skill_name": "Three-Faced Incarnation",
+          "skill_desc": "In this battle, \"Lord of Saṃvartasthāyi, Asat Pramad\" has three faces: \"Formation,\" \"Existence,\" and \"Decay.\" Each face has its own unique ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503012,
+          "skill_name": "Jokes From Hell",
+          "skill_desc": "Adds \"The Game Is On\" to the Action Order. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"May This Journey Lead You to Destruction.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503013,
+          "skill_name": "Three Faces as One",
+          "skill_desc": "During this phase, \"Formation,\" \"Existence,\" and \"Decay\" share HP, and the \"Formation\" and \"Existence\" faces cannot be targeted. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"Let Elation Hang in Silence.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503014,
+          "skill_name": "Warm-Up Act",
+          "skill_desc": "Adds \"Take the Stage\" to the Action Order. Every time \"Take the Stage\" takes action, summons \"Comediologist.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801503005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801503001,
+          "skill_name": "Existential Farce",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503002,
+          "skill_name": "Mocked Gaze",
+          "skill_desc": "Deals DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503003,
+          "skill_name": "Nihility's Joy",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503004,
+          "skill_name": "Triple Contempt",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503005,
+          "skill_name": "Meme Setup",
+          "skill_desc": "Enters Charging state. Applies a total of 4 stacks of \"<u>Meme'd</u>\" to target characters.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503006,
+          "skill_name": "Meme Carnival",
+          "skill_desc": "Detonate all \"<u>Meme'd</u>.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503007,
+          "skill_name": "Gambit of Converging Fates",
+          "skill_desc": "Roll several dice. Select one to take effect on targets, while the remaining effects take effect on friendly units.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801503008,
+          "skill_name": "Board-Clearing Ball Game",
+          "skill_desc": "Deals Imaginary DMG to all targets, and has a high chance to inflict \"Strong Reverberation\" on a random target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503009,
+          "skill_name": "May This Journey Lead You to Destruction",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503010,
+          "skill_name": "Let Elation Hang in Silence",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503011,
+          "skill_name": "Three-Faced Incarnation",
+          "skill_desc": "In this battle, \"Lord of Saṃvartasthāyi, Asat Pramad\" has three faces: \"Formation,\" \"Existence,\" and \"Decay.\" Each face has its own unique ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503012,
+          "skill_name": "Jokes From Hell",
+          "skill_desc": "Adds \"The Game Is On\" to the Action Order. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"May This Journey Lead You to Destruction.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503013,
+          "skill_name": "Three Faces as One",
+          "skill_desc": "During this phase, \"Formation,\" \"Existence,\" and \"Decay\" share HP, and the \"Formation\" and \"Existence\" faces cannot be targeted. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"Let Elation Hang in Silence.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503014,
+          "skill_name": "Warm-Up Act",
+          "skill_desc": "Adds \"Take the Stage\" to the Action Order. Every time \"Take the Stage\" takes action, summons \"Comediologist.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801503006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.375,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801503001,
+          "skill_name": "Existential Farce",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503002,
+          "skill_name": "Mocked Gaze",
+          "skill_desc": "Deals DMG to one designated target.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503003,
+          "skill_name": "Nihility's Joy",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503004,
+          "skill_name": "Triple Contempt",
+          "skill_desc": "Deals DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503005,
+          "skill_name": "Meme Setup",
+          "skill_desc": "Enters Charging state. Applies a total of 4 stacks of \"<u>Meme'd</u>\" to target characters.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503006,
+          "skill_name": "Meme Carnival",
+          "skill_desc": "Detonate all \"<u>Meme'd</u>.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "280150301": {
+              "name": "Meme'd",
+              "desc": "When an ally character uses \"Meme'd,\" Asat Pramad deals massive DMG to all ally targets, has a high chance to inflict \"Strong Reverberation\" on ally targets, and removes 1 stack of \"Meme'd.\" If the ally target does not have a Shield or \"Barrier,\" additionally applies 1 stack of \"Prana-Siphon.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503007,
+          "skill_name": "Gambit of Converging Fates",
+          "skill_desc": "Roll several dice. Select one to take effect on targets, while the remaining effects take effect on friendly units.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801503008,
+          "skill_name": "Board-Clearing Ball Game",
+          "skill_desc": "Deals Imaginary DMG to all targets, and has a high chance to inflict \"Strong Reverberation\" on a random target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503009,
+          "skill_name": "May This Journey Lead You to Destruction",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503010,
+          "skill_name": "Let Elation Hang in Silence",
+          "skill_desc": "Deals massive Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801503011,
+          "skill_name": "Three-Faced Incarnation",
+          "skill_desc": "In this battle, \"Lord of Saṃvartasthāyi, Asat Pramad\" has three faces: \"Formation,\" \"Existence,\" and \"Decay.\" Each face has its own unique ability.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 801503012,
+          "skill_name": "Jokes From Hell",
+          "skill_desc": "Adds \"The Game Is On\" to the Action Order. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"May This Journey Lead You to Destruction.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503013,
+          "skill_name": "Three Faces as One",
+          "skill_desc": "During this phase, \"Formation,\" \"Existence,\" and \"Decay\" share HP, and the \"Formation\" and \"Existence\" faces cannot be targeted. Every time \"The Game Is On\" takes action, dispels Lord of Saṃvartasthāyi, Asat Pramad's <u>Crowd Control debuffs</u> and Weakness Broken state, and uses \"Let Elation Hang in Silence.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801503014,
+          "skill_name": "Warm-Up Act",
+          "skill_desc": "Adds \"Take the Stage\" to the Action Order. Every time \"Take the Stage\" takes action, summons \"Comediologist.\"",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8015030,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015030,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015030,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015030,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015030,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015030,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8015030,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.9
+    }
+  ]
+}

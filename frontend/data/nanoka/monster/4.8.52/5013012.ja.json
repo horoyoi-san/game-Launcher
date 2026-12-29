@@ -1,0 +1,274 @@
+{
+  "id": 5013012,
+  "name": "ロックの狂人（バグ）",
+  "desc": "コードが影響を受けた後、バグってしまった投影。ロックの狂人を参考にしている。ロックの熱狂的なアマチュア愛好家。音楽の夢を追いかけるため、邪道に踏み入ったが結局はアマチュアである。\\n「ベーシストジョーク」が大嫌い。\\n一部の三流メディアは彼の姿から、「ベースこそ彼の本体」だと推測しているが、これはただのデマである。実際、ベースは無理やりやらされたものだ。",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 0.25,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5013010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 132,
+  "stance_base": 450,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5013012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501301201,
+          "skill_name": "左ストローク！",
+          "skill_desc": "味方パーティの左側から3ターゲットを薙ぎ払い、少量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301202,
+          "skill_name": "右ストローク！",
+          "skill_desc": "味方パーティの右側から3ターゲットを薙ぎ払い、少量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501301203,
+          "skill_name": "リハーサル",
+          "skill_desc": "チャージ状態になり、次の行動時に「ロックンロール・タイム！」を発動する。アッハタイムが発動するとチャージ状態が即座に解除され、<u>爆笑ネタ</u>を獲得して自身の受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301204,
+          "skill_name": "ロックタイム！",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 501301205,
+          "skill_name": "ぶち上がれ！",
+          "skill_desc": "自身が「狂奏」状態でない場合、自身以外の敵の速度と与ダメージをアップさせ、即座に行動させる。自身が「狂奏」状態の場合、自身以外の敵に虚数属性ダメージを与え、確率で「<u>陶酔</u>」状態にし、<u>「爆笑ネタ」</u>を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            },
+            "501301001": {
+              "name": "陶酔",
+              "desc": "行動できない。ターンが回ってくる時、付与者がチャージ状態でない場合、付与者が薙ぎ払い攻撃を発動する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501301206,
+          "skill_name": "ミュージックマニア",
+          "skill_desc": "アッハタイムが発動する時、自身が「狂奏」状態になり、「ぶち上がれ！」の愉悦効果が強化される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5013012,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013012,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013012,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013012,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013012,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013012,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5013012,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

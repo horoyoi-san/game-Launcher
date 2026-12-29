@@ -1,0 +1,208 @@
+{
+  "id": 1014016,
+  "name": "스바로그",
+  "desc": "구세계의 고대 유물. 지오매로우 개척단 시대가 남긴 자동 제어 유닛. 무지하고 명령만 따르는 대부분의 로봇과 달리 스바로그는 복잡한 사고 능력을 갖추고 있다.\\n전투 중 스바로그는 기계팔을 소환해 적을 포획하고 제어하며, 목표에 큰 타격을 준다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1255.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1014010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 750,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 1014016,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401601,
+          "skill_name": "제거의 주먹",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401602,
+          "skill_name": "연소 레이저",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가하며, 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401603,
+          "skill_name": "거대한 손 틈",
+          "skill_desc": "지정된 단일 아군이 [구속] 상태에 빠진다. [구속] 상태에서는 행동할 수 없으며 목표로 지정될 수 없다. 보조 기계팔 유닛의 약점이 격파되면 아군의 [구속] 상태는 즉시 해제된다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401604,
+          "skill_name": "과포화 폭격",
+          "skill_desc": "모든 아군에게 대량의 물리 피해를 가하며 높은 확률로 피격된 아군의 방어력이 감소한다. 해당 디버프 효과는 중첩 가능하다",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401605,
+          "skill_name": "제어장 폭발",
+          "skill_desc": "보조 기계팔 유닛이 폭발하며 지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401606,
+          "skill_name": "과부하 경고",
+          "skill_desc": "보조 기계팔 유닛이 [과부하 시간제한] 상태에 진입하며, 해당 상태 진입 후 다음번 행동 시 [제어장 폭발]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401608,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401609,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401610,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401611,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401612,
+          "skill_name": "출력 증폭",
+          "skill_desc": "모든 적이 가하는 피해를 소폭 증가시키며, 피해 증가 효과는 중첩 가능하다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401613,
+          "skill_name": "응급 지원",
+          "skill_desc": "랜덤으로 [자동 기갑병•비틀], [자동 기갑병•워하운드]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401614,
+          "skill_name": "전술 지원",
+          "skill_desc": "[자동 기갑병•다이어울프]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1014016,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014016,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014016,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014016,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014016,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014016,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014016,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

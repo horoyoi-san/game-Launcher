@@ -1,0 +1,218 @@
+{
+  "id": 4063011,
+  "name": "黄金の血の記憶の精霊・オフィス（バグ）",
+  "desc": "コードが影響を受けた後、バグってしまった投影。黄金の血の記憶の精霊・オフィスを参考にしている。ガーデン・オブ・リコレクションのミーム生命体が、「壊滅」の黄金の血と混ざり合って生まれた、いびつな怪物。翼の生えた蛇の姿を取りつつあり、鬼神を装って人を惑わすに十分な姿である。\\nもともと歪んでいた理性は暗黒の潮の影響で完全に狂い、強烈な自己防衛の衝動はいつの間にか幻想的な色合いに染まってしまった。",
+  "monster_camp_id": 18,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1488,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4063010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4063011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406301101,
+          "skill_name": "血罪の鞭打ち",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406301102,
+          "skill_name": "血罪の唾",
+          "skill_desc": "指定した味方単体および隣接する味方に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406301103,
+          "skill_name": "威嚇警戒",
+          "skill_desc": "チャージ状態に入り、「纏絡」を獲得する。同時に「纏絡」と同じ層数の「ダメージアップ」を獲得する。「ダメージアップ」の層数は「纏絡」と常に一致する。次に行動する時、「纏絡」を所持している場合、「血罪の渦」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 406301104,
+          "skill_name": "血罪の渦",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、ターゲットの減少したHPの一部を「侵蝕」に変換する。所持している「纏絡」の層数が多いほどダメージが高くなり、発動後は「纏絡」をすべて失う。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406301105,
+          "skill_name": "ねじり打ち",
+          "skill_desc": "味方全体に少量の虚数属性ダメージを与える。ターゲットの減少したHPの一部を「侵蝕」に変換する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 406301106,
+          "skill_name": "ひねり溜め",
+          "skill_desc": "味方からの攻撃を受けた後、「纏絡」の層数が0でない場合、「ねじり打ち」を発動し「纏絡」を1層失う。任意のターゲットのターンに、この効果は味方1体につき1回まで発動できる。「纏絡」の層数が0になった時、チャージ状態を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4063011,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4063011,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4063011,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4063011,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4063011,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4063011,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4063011,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

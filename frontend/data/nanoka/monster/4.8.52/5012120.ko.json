@@ -1,0 +1,425 @@
+{
+  "id": 5012120,
+  "name": "「합금 폼시터」",
+  "desc": "「스타레일 FES」를 위해 보안과 청소 서비스를 제공하는 메카아머.\\n녀석들은 부지런하고 용감하며, 책임질 줄 알고 옳은 일에는 물러서지 않는다. 이상 낙원을 다시 깨끗하고 깔끔하게 만들 것이다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5012120.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 160,
+  "stance_base": 180,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5012120,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501212001,
+          "skill_name": "소탕",
+          "skill_desc": "지정된 단일 아군 목표에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501212002,
+          "skill_name": "오수 뿌리기",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가하고, 피격된 아군은 방어력이 감소한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501212003,
+          "skill_name": "회로 고장",
+          "skill_desc": "치명적인 공격을 받으면 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 501212001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501212001,
+          "skill_name": "소탕",
+          "skill_desc": "지정된 단일 아군 목표에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501212002,
+          "skill_name": "오수 뿌리기",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가하고, 피격된 아군은 방어력이 감소한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501212003,
+          "skill_name": "회로 고장",
+          "skill_desc": "치명적인 공격을 받으면 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 501212002,
+      "attack_modify_ratio": 2.222716,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.286833,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501212001,
+          "skill_name": "소탕",
+          "skill_desc": "지정된 단일 아군 목표에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501212002,
+          "skill_name": "오수 뿌리기",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가하고, 피격된 아군은 방어력이 감소한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501212003,
+          "skill_name": "회로 고장",
+          "skill_desc": "치명적인 공격을 받으면 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 501212003,
+      "attack_modify_ratio": 2.222716,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.466,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501212001,
+          "skill_name": "소탕",
+          "skill_desc": "지정된 단일 아군 목표에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501212002,
+          "skill_name": "오수 뿌리기",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가하고, 피격된 아군은 방어력이 감소한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501212003,
+          "skill_name": "회로 고장",
+          "skill_desc": "치명적인 공격을 받으면 아군이 <u>웃음 포인트</u>를 획득한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5012120,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012120,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012120,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012120,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012120,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012120,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012120,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    }
+  ]
+}

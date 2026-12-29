@@ -1,0 +1,307 @@
+{
+  "id": 5012100,
+  "name": "마법 소녀 기습 극단",
+  "desc": "이상 낙원의 보안 부대이자 아이돌 그룹 마법 소녀 기습 극단.\\n옛 벤자이텐고쿠 시대, 마녀들은 퇴마의 춤과 노래로 세상에 숨겨진 어둠을 소멸시켰다.\\n세월이 흘러, 이 마녀들은 오늘날의 이상 낙원에서 제령, 진압, 대테러, 예능을 하나로 통합한 직업——「마법 소녀」가 되었다.\\n귀여운 겉모습과 달리, 마법 소녀는 종종 이상 낙원의 가장 사악한 존재들과 맞서야 하기에 사석에서는 대체로 성격이 좋지 않은 편이다",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5012100.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 5012100,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501210001,
+          "skill_name": "연애❤번개 치는 날",
+          "skill_desc": "지정된 단일 아군에게 소량의 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501210002,
+          "skill_name": "보슬비❤네가 그리워",
+          "skill_desc": "치명적인 공격을 받을 시 [비 내림] 상태일 경우, 연속으로 랜덤 단일 아군에게 소량의 번개 속성 피해를 가하고, 공격 단수마다 높은 확률로 피격된 목표를 감전 상태에 빠트린다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501210003,
+          "skill_name": "첫 키스❤날씨 맑음",
+          "skill_desc": "치명적인 공격을 받을 시 [맑음] 상태일 경우, 모든 아군의 치명타 피해를 증가시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501210004,
+          "skill_name": "반함❤비 온 뒤 맑음",
+          "skill_desc": "전투 진입 시 [비 내림] 상태다. 환락 피해를 받거나 임의의 유닛이 환락 스킬 발동 시 [맑음] 상태에 진입하며, 행동 게이지가 감소하고 아군이 <u>웃음 포인트</u>를 획득하게 한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 501210001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501210001,
+          "skill_name": "연애❤번개 치는 날",
+          "skill_desc": "지정된 단일 아군에게 소량의 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501210002,
+          "skill_name": "보슬비❤네가 그리워",
+          "skill_desc": "치명적인 공격을 받을 시 [비 내림] 상태일 경우, 연속으로 랜덤 단일 아군에게 소량의 번개 속성 피해를 가하고, 공격 단수마다 높은 확률로 피격된 목표를 감전 상태에 빠트린다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501210003,
+          "skill_name": "첫 키스❤날씨 맑음",
+          "skill_desc": "치명적인 공격을 받을 시 [맑음] 상태일 경우, 모든 아군의 치명타 피해를 증가시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 501210004,
+          "skill_name": "반함❤비 온 뒤 맑음",
+          "skill_desc": "전투 진입 시 [비 내림] 상태다. 환락 피해를 받거나 임의의 유닛이 환락 스킬 발동 시 [맑음] 상태에 진입하며, 행동 게이지가 감소하고 아군이 <u>웃음 포인트</u>를 획득하게 한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5012100,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012100,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012100,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012100,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012100,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012100,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5012100,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    }
+  ]
+}

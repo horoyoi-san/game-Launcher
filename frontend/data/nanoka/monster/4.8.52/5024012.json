@@ -1,0 +1,208 @@
+{
+  "id": 5024012,
+  "name": "Paramount Bliss Inverted: Illwish Archlotus",
+  "desc": "The director of Fulwish TV, fused with the flesh of Shuhu that was brought into Planarcadia.\\nDuring the last Phantasmoon Games fifteen years ago, a serial killer known as the \"Herald of Death\" caused countless casualties. His actions left numerous residents without parents, siblings, and classmates.\\nPhysical scars can heal, but scars of the mind and soul can never be mended again. The people formed a \"Victims' Mutual Aid Society\" in an attempt to heal this wound.\\nFulwish perfected a \"Happiness Surgery.\" Once administered, everyone would eternally forget their suffering and remain happy. The source of this surgery was pieces of Shuhu's flesh.\\nFifteen years later, the \"Victims' Mutual Aid Society\" evolved into the renowned \"Research Society of Happy Smiles.\" This simple little surgery, disguised as a cosmetic procedure or medical treatment, infected countless people in Planarcadia and allowed Shuhu's cells to slumber within the populace.\\nAs the president of the Research Society of Happy Smiles, Fulwish harbored hatred toward the Phantasmoon Games that spawned the Herald of Death, and thus transformed into \"Paramount Bliss Inverted: Illwish Archlotus,\" launching her revenge against this world.",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1255.5,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5024012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502401201,
+          "skill_name": "Rift Pistil",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 502401203,
+          "skill_name": "Siphon Woe",
+          "skill_desc": "Drains the HP of all targets with the <u>\"Happiness\"</u> or <u>\"Happiness Puppet\"</u> effects and converts it into this unit's HP.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "502401001": {
+              "name": "Happiness",
+              "desc": "Gains stacks at the start of each turn. Loses 1 stack when an enemy summons \"Illwish Lotus\" or after attacking an enemy target. Loses 1 additional stack after eliminating an enemy target. At the end of a turn, if stacks are at or above a certain amount, will be converted into a \"Happiness Puppet.\" When stacks reach 0, this state is dispelled and the \"Inverted Severance\" effect is applied.",
+              "param": []
+            },
+            "502401002": {
+              "name": "Happiness Puppet",
+              "desc": "Cannot take action. At the start of each turn, randomly enters either \"Outrage\" or \"Dominance\" state and gains Punchline. Has a chance to trigger \"Right on Target,\" granting allies more Punchline.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401204,
+          "skill_name": "Illwish Spray",
+          "skill_desc": "Deals Lightning DMG to multiple random target characters and applies the <u>\"Happiness\"</u> effect. When <u>\"Happiness\"</u> reaches <unbreak>#2[i]</unbreak> stack(s) at the end of a turn, the target will be converted into a <u>\"Happiness Puppet\"</u>. If <u>\"Happiness\"</u> is reduced to 0 stacks, it will be removed and replaced with the <u>\"Inverted Severance\"</u> effect.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "502401001": {
+              "name": "Happiness",
+              "desc": "Gains stacks at the start of each turn. Loses 1 stack when an enemy summons \"Illwish Lotus\" or after attacking an enemy target. Loses 1 additional stack after eliminating an enemy target. At the end of a turn, if stacks are at or above a certain amount, will be converted into a \"Happiness Puppet.\" When stacks reach 0, this state is dispelled and the \"Inverted Severance\" effect is applied.",
+              "param": []
+            },
+            "502401002": {
+              "name": "Happiness Puppet",
+              "desc": "Cannot take action. At the start of each turn, randomly enters either \"Outrage\" or \"Dominance\" state and gains Punchline. Has a chance to trigger \"Right on Target,\" granting allies more Punchline.",
+              "param": []
+            },
+            "502401003": {
+              "name": "Inverted Severance",
+              "desc": "Increases CRIT DMG and becomes immune to the \"Happiness Puppet\" effect for the duration.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401205,
+          "skill_name": "Incipient Bloom",
+          "skill_desc": "Enters the Charging state. Uses \"Euphoric Embrace\" in the next turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502401206,
+          "skill_name": "Euphoric Embrace",
+          "skill_desc": "Deals massive Lightning DMG to all target characters. If this unit is in the <u>\"Wicked Grin\"</u> state, inflicts the <u>\"Happiness Puppet\"</u> state on all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "502401002": {
+              "name": "Happiness Puppet",
+              "desc": "Cannot take action. At the start of each turn, randomly enters either \"Outrage\" or \"Dominance\" state and gains Punchline. Has a chance to trigger \"Right on Target,\" granting allies more Punchline.",
+              "param": []
+            },
+            "502401004": {
+              "name": "Wicked Grin",
+              "desc": "DMG dealt increases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401207,
+          "skill_name": "Laughter's End",
+          "skill_desc": "After a certain number of friendly units are defeated, triggers \"Laughter's End\" that increases the DMG taken by all friendly units and removes the <u>\"Wicked Grin\"</u> effect from \"Paramount Bliss Inverted: Illwish Archlotus.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "502401004": {
+              "name": "Wicked Grin",
+              "desc": "DMG dealt increases. This effect is stackable.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401208,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5024012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": 6042020,
+  "name": "終末のカエルシンバル",
+  "desc": "篝火協会が使っている小型の伝達装置。よく奇妙なすみに入り込むため、音声追跡システムが搭載されている。\\n終焉の侵蝕を受けて異変が起き、動き回る終焉波の放射器になってしまった。そのカエルの鳴き声のような音で、人の心を乱すことができる。",
+  "monster_camp_id": 22,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6042020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 6042020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 604202001,
+          "skill_name": "窮地のシンバルドラム",
+          "skill_desc": "指定した味方単体に量子属性ダメージを与え、高確率で攻撃を受けた味方を「濁音-軽度」状態にする。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 604202002,
+          "skill_name": "終末の蛙鳴",
+          "skill_desc": "HPが0になる攻撃を受けた時、「ノイズ」状態である場合、味方全体に量子属性ダメージを与え、高確率で攻撃を受けた味方を「濁音・猛烈」状態にする。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 604202003,
+          "skill_name": "終焉の反響",
+          "skill_desc": "戦闘に入る時、「ノイズ」状態になる。持続ダメージ、または<color=#8492fa><u>遡時ダメージ</u></color>を受けた時、「ノイズ」状態を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000039": {
+              "name": "遡時ダメージ",
+              "desc": "終焉の影響を受けたキャラが与えるダメージ。逆撃破ダメージは遡時ダメージに属する。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 604202001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 604202001,
+          "skill_name": "窮地のシンバルドラム",
+          "skill_desc": "指定した味方単体に量子属性ダメージを与え、高確率で攻撃を受けた味方を「濁音-軽度」状態にする。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 604202002,
+          "skill_name": "終末の蛙鳴",
+          "skill_desc": "HPが0になる攻撃を受けた時、「ノイズ」状態である場合、味方全体に量子属性ダメージを与え、高確率で攻撃を受けた味方を「濁音・猛烈」状態にする。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 604202003,
+          "skill_name": "終焉の反響",
+          "skill_desc": "戦闘に入る時、「ノイズ」状態になる。持続ダメージ、または<color=#8492fa><u>遡時ダメージ</u></color>を受けた時、「ノイズ」状態を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000039": {
+              "name": "遡時ダメージ",
+              "desc": "終焉の影響を受けたキャラが与えるダメージ。逆撃破ダメージは遡時ダメージに属する。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6042020,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    }
+  ]
+}

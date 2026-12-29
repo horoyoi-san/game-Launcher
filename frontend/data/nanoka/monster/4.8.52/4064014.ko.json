@@ -1,0 +1,173 @@
+{
+  "id": 4064014,
+  "name": "황금 피 기억 정령•망각을 재정하는 형태",
+  "desc": "수많은 황금 피 기억 정령들의 잔해 속에 남아 있던 한 줄기의 광기가 {RUBY_B#긴 밤의 달}에버나이트{RUBY_E#}에게 추출되어, 더욱 기괴하고 뒤틀린 괴물로 융합되었다.\\n이 괴물은 창조주의 지시에 따라 무엇을 기억하고 무엇을 잊어야 할지를 재정하며, 무의미한 기억들을 삼켜 세월 속에 침묵하게 할 것이다.\\n「새로운 생명이 움트기 위해선, 그 씨앗이 죽어야만 한다」",
+  "monster_camp_id": 18,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 7672.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4064010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 150,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4064014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406401401,
+          "skill_name": "혈죄의 잇자국",
+          "skill_desc": "지정된 단일 아군에게 대량의 허수 속성 피해를 가하고, 목표가 실드를 보유한 경우 자신의 강인성이 감소한다. 해당 강인성 감소 효과는 강인성을 1pt 미만으로 감소시키지 않는다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406401403,
+          "skill_name": "혈죄의 응시",
+          "skill_desc": "지정된 아군 캐릭터를 고정하고 자신의 속도를 증가시키며, 일정 턴 내에 해당 목표에게 [혈죄의 잇자국]과 [혈죄의 톱형]을 발동한다. 해당 스킬 발동 후 다시 1회 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 406401404,
+          "skill_name": "혈죄의 톱형",
+          "skill_desc": "지정된 단일 아군에게 대량의 허수 속성 피해를 가하고, 목표의 감소한 일부 HP가 [<u>침식</u>]으로 전환된다. 목표가 실드를 보유한 경우 자신의 강인성이 감소한다. 해당 강인성 감소 효과는 강인성을 1pt 미만으로 감소시키지 않는다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401405,
+          "skill_name": "혈죄의 가시",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가하고, 목표의 감소한 일부 HP가 [<u>침식</u>]으로 전환된다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401406,
+          "skill_name": "원흉 지목",
+          "skill_desc": "차지 상태에 진입하고, 다음 행동 시 [혈죄의 참수]를 발동하며, 아군 캐릭터 1명을 선택하여 [혈죄의 참수]의 가장 높은 피해와 [<u>혈죄의 부식</u>]을 받게 한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401407,
+          "skill_name": "혈죄의 참수",
+          "skill_desc": "[원흉 지목]에 선택된 캐릭터 이외의 아군 캐릭터에게 허수 속성 피해를 가하고, [원흉 지목]에 선택된 아군 캐릭터에게 대량의 허수 속성 피해를 가한다. 또한 해당 캐릭터가 받은 실드에 상쇄되지 않은 피해량에 따라 대상에게 [<u>혈죄의 부식</u>]을 부여한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "240620202": {
+              "name": "혈죄의 부식",
+              "desc": "턴 시작 시 고정 수치의 허수 속성 피해를 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401408,
+          "skill_name": "신속 판결",
+          "skill_desc": "약점이 격파되지 않을 시 받는 피해가 감소하고, 약점이 격파될 시 행동 게이지가 추가로 감소하며, 자신에게 대량의 허수 속성 피해를 가한다. 약점이 격파된 후 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4064014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "id": 2024020,
+  "name": "{RUBY_B#ふえん}浮煙{RUBY_E#}",
+  "desc": "大歳陽「燎原」の欠片。多くの歳陽の欠片を融合し、「燎原」の気迫をこの世に再現しようとしている。",
+  "monster_camp_id": 2,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2024020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 100,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 1,
+  "child": [
+    {
+      "id": 2024020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402001,
+          "skill_name": "分霊",
+          "skill_desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402002,
+          "skill_name": "先手",
+          "skill_desc": "敵全体を即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402003,
+          "skill_name": "躊躇",
+          "skill_desc": "スキルを発動しようとしたが、何も起こらなかった。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202402001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -35,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402001,
+          "skill_name": "分霊",
+          "skill_desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402002,
+          "skill_name": "先手",
+          "skill_desc": "敵全体を即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402003,
+          "skill_name": "躊躇",
+          "skill_desc": "スキルを発動しようとしたが、何も起こらなかった。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202402002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402001,
+          "skill_name": "分霊",
+          "skill_desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402002,
+          "skill_name": "先手",
+          "skill_desc": "敵全体を即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402003,
+          "skill_name": "躊躇",
+          "skill_desc": "スキルを発動しようとしたが、何も起こらなかった。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202402003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402001,
+          "skill_name": "分霊",
+          "skill_desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402002,
+          "skill_name": "先手",
+          "skill_desc": "敵全体を即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402003,
+          "skill_name": "躊躇",
+          "skill_desc": "スキルを発動しようとしたが、何も起こらなかった。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202402004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402001,
+          "skill_name": "分霊",
+          "skill_desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402002,
+          "skill_name": "先手",
+          "skill_desc": "敵全体を即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402003,
+          "skill_name": "躊躇",
+          "skill_desc": "スキルを発動しようとしたが、何も起こらなかった。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202402005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402001,
+          "skill_name": "分霊",
+          "skill_desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402002,
+          "skill_name": "先手",
+          "skill_desc": "敵全体を即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402003,
+          "skill_name": "躊躇",
+          "skill_desc": "スキルを発動しようとしたが、何も起こらなかった。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202402006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 260,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402001,
+          "skill_name": "分霊",
+          "skill_desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402002,
+          "skill_name": "先手",
+          "skill_desc": "敵全体を即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402003,
+          "skill_name": "躊躇",
+          "skill_desc": "スキルを発動しようとしたが、何も起こらなかった。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202402007,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 100,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402001,
+          "skill_name": "分霊",
+          "skill_desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402002,
+          "skill_name": "先手",
+          "skill_desc": "敵全体を即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402003,
+          "skill_name": "躊躇",
+          "skill_desc": "スキルを発動しようとしたが、何も起こらなかった。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202402008,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -75,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 202402001,
+          "skill_name": "分霊",
+          "skill_desc": "自身はターゲットとして選択されず、攻撃も受けない。フィールド上の敵が倒された時にHPを失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402002,
+          "skill_name": "先手",
+          "skill_desc": "敵全体を即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202402003,
+          "skill_name": "躊躇",
+          "skill_desc": "スキルを発動しようとしたが、何も起こらなかった。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2024020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": 5022020,
+  "name": "楽変天人・終",
+  "desc": "「極楽顛倒・邪願蓮主」に侵食された人間。\\n六情に触れず、六欲にも染まらず、ただひたすら歓喜の心を生み出していく。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 372,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5023010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 144,
+  "stance_base": 240,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5022020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502202001,
+          "skill_name": "狂喜の吐息",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502202002,
+          "skill_name": "愉快な笑い声",
+          "skill_desc": "ランダムな味方単体に連続で風属性ダメージを与え、1段の攻撃につき確率で攻撃を受けた味方に「<u>極楽</u>」効果を付与する。このスキルを発動する時、フィールドに他の「楽変天人」がいる場合、他の「楽変天人」も一緒にこのスキルを発動する。",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {
+            "502301001": {
+              "name": "極楽",
+              "desc": "この効果を持っている時に楽変天人のスキル「極楽螺旋」による攻撃を受けると、行動が遅延し、SPが減少する。通常攻撃を1回行うとこの効果は解除され、高確率で追加のSPを獲得する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502202003,
+          "skill_name": "笑みの蕾",
+          "skill_desc": "「蕾」状態に入る。次の行動で味方全体に「極楽螺旋」を発動する。",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502202004,
+          "skill_name": "極楽螺旋",
+          "skill_desc": "味方全体にダメージを与える。ターゲットに「<u>極楽</u>」効果がある場合、「<u>極楽</u>」効果を解除し、ターゲットの行動順を遅延させ、SPを減少させる。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "502301001": {
+              "name": "極楽",
+              "desc": "この効果を持っている時に楽変天人のスキル「極楽螺旋」による攻撃を受けると、行動が遅延し、SPが減少する。通常攻撃を1回行うとこの効果は解除され、高確率で追加のSPを獲得する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502202005,
+          "skill_name": "邪願裂変",
+          "skill_desc": "HPが0になるダメージを受ける時、2体の「楽変天人・始」に分裂し、味方が一定数の<u>爆笑ネタ</u>を獲得する。「楽変天人・始」がHPが0になるダメージを受ける時、2体の「楽変天人・終」に分裂し、味方が一定数の<u>爆笑ネタ</u>を獲得する。「楽変天人・終」はそれ以上分裂しない。",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "爆笑ネタ",
+              "desc": "爆笑ネタは味方全体で共有する。愉悦ダメージを与える時、カウントされた爆笑ネタが多いほど、愉悦ダメージがアップする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5022020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5022020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5022020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5022020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5022020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5022020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5022020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

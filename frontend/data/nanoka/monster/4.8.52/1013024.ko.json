@@ -1,0 +1,296 @@
+{
+  "id": 1013024,
+  "name": "자동 기갑병•다이어울프(완벽)",
+  "desc": "코드가 영향을 받은 완벽한 홀로그램. 원본 레퍼런스는 구세계가 남긴 과학 기술을 조각조각 이어 붙여 만든 자동 로봇 유닛. 보기 드문 인간형 기계이며, 오른팔에는 모두 체인톱이 장착되어 있어 채집이나 건축 작업에 사용됐던 것처럼 보인다.\\n전투 시 자동 기갑병 「다이어울프」(완벽)의 체인톱은 적에게 열상을 입혀 적의 HP를 지속적으로 감소시킨다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 465,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1013020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 172,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 1013024,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101302401,
+          "skill_name": "벌채 지령",
+          "skill_desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 주며 해당 목표를 명중할 때마다 해당 목표를 일정 확률로 열상 상태에 빠트린다",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 101302402,
+          "skill_name": "목표 고정",
+          "skill_desc": "지정된 단일 아군을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101302403,
+          "skill_name": "조준 지령",
+          "skill_desc": "아군 2명을 고정하고 다음번 행동은 대상에게 [벌채 지령]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101302404,
+          "skill_name": "협력 지령",
+          "skill_desc": "아군 2명을 고정하고 다음번 행동은 해당 아군에게 [벌채 지령]을 발동한다. 이와 동시에 [자동 기갑병•그리즐리]는 차지 상태에 진입한다. 다음번 행동은 모든 아군에게 [섬멸 지령]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101302405,
+          "skill_name": "해체 지령",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101302406,
+          "skill_name": "해체 제거",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 주며 높은 확률로 열상 상태를 1스택 부여한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101302407,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101302408,
+          "skill_name": "작전 가속",
+          "skill_desc": "자신의 속도가 대폭 증가한다. [협력 지령]을 발동할 때마다 자신의 속도가 소폭 증가하며, 속도 증가 효과는 중첩 가능하다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101302409,
+          "skill_name": "속도 재구성",
+          "skill_desc": "처치된 후 [속도 복구] 상태에 진입해 일정 턴 후 일어난다. 자신의 속도가 소폭 증가하며, 속도 증가 효과는 중첩 가능하다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1013024,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1013024,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1013024,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1013024,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1013024,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1013024,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1013024,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 2
+    }
+  ]
+}

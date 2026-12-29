@@ -1,0 +1,120 @@
+{
+  "id": 3004024,
+  "name": "Thousand-Faced Skott (Corrupted)",
+  "desc": "Skott, who gathered all the filming resources to become the greatest protagonist of all protagonists. With his consciousness and soul scattered by a Servant, he seeks revenge from the Trailblazer in a thousand different appearances.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1627.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3004023.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 80,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3004024,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402401,
+          "skill_name": "Wolf's Resilience",
+          "skill_desc": "In this battle, \"Thousand-Faced Skott\" shares HP with all other \"Skott\" units.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402402,
+          "skill_name": "Wolf's Temptation",
+          "skill_desc": "Adds \"Roar of the Lone Wolf\" on the Action Order. Every time \"Roar of the Lone Wolf\" takes action, dispels all Crowd Control debuffs and Weakness Broken states on all \"Skott\" units on the field, switches all \"Mocked\" states on all \"Skott\" units on the field to \"Rabid\" states, and uses \"To the Lone Wolf: Ignoble Life.\" Every time a \"Skott\" is Weakness Broken, the action of \"Roar of the Lone Wolf\" is slightly delayed.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402403,
+          "skill_name": "To the Lone Wolf: Ignoble Life",
+          "skill_desc": "Increases all friendly units' ATK. Reduces all target units' Energy and Skill Points and deals Quantum and Fire DMG to all target units, with a chance to apply Slow and a high chance to inflict \"Burn.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402404,
+          "skill_name": "Pay to Work",
+          "skill_desc": "Black Mud will appear in battle to enhance the Boss. After enhancement, \"Wrathful Skott (Corrupted)\" will immediately use \"Wolf's Overtime.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3004024,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004024,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

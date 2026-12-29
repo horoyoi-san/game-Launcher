@@ -1,0 +1,229 @@
+{
+  "id": 1014015,
+  "name": "Svarog",
+  "desc": "An ancient relic from the Old World, that was originally used as an automated control unit by the Geomarrow Development Group. Unlike the vast majority of machines that lack intellect and can only act on command, Svarog is capable of much more complex thinking.\\nIn battle, Svarog summons mechanical arms to grab and control his enemies, delivering devastating attacks.",
+  "monster_camp_id": null,
+  "attack_base": 12,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 13950,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1014010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 1014015,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401501,
+          "skill_name": "Banishing Punch",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401502,
+          "skill_name": "Burning Beam",
+          "skill_desc": "Deals Physical DMG to a single target and delays their action.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401503,
+          "skill_name": "Oppressive Embrace",
+          "skill_desc": "Restrains a single target, preventing them from taking action or being targeted. The Restraint is dispelled if the Auxiliary Robot Arm Unit suffers Weakness Break.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401504,
+          "skill_name": "Oversaturated Bombardment",
+          "skill_desc": "Deals massive Physical DMG to all targets, with a high chance to reduce their DEF. This debuff can stack.",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401505,
+          "skill_name": "Controlled Blasting",
+          "skill_desc": "The Auxiliary Robot Arm Unit explodes, dealing massive Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401506,
+          "skill_name": "Overload Warning",
+          "skill_desc": "Auxiliary Robot Arm Unit enters Overload Countdown, causing the next action to cast Controlled Blasting.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401507,
+          "skill_name": "Boost Deployment",
+          "skill_desc": "Summons Auxiliary Robot Arm Unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401508,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401509,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401510,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401511,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401512,
+          "skill_name": "Power Amplification",
+          "skill_desc": "Slightly increases the DMG dealt by all friendly units. This DMG boosting effect is stackable.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401513,
+          "skill_name": "Emergency Support",
+          "skill_desc": "Summons Automaton Beetle and Automaton Hound at random.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401514,
+          "skill_name": "Tactical Support",
+          "skill_desc": "Summons Automaton Direwolf.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401515,
+          "skill_name": "Boost Deployment",
+          "skill_desc": "Summons 2 Auxiliary Robot Arm Units.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401516,
+          "skill_name": "Boost Deployment",
+          "skill_desc": "Summons 2 Auxiliary Robot Arm Units with 1 in the Overload state.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1014015,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014015,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014015,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014015,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014015,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014015,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014015,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

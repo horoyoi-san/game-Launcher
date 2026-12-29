@@ -1,0 +1,326 @@
+{
+  "id": 5023022,
+  "name": "God-Devourer Offspring (Bug)",
+  "desc": "A false projection produced by compromised codes, forged in reference to the God-Devourer Offspring. A monstrous legion born from Asat Pramad's splitting of the power of the Voracity — the prototype of what would become the imagenae. From Ahatopia's slumbering core, he sensed the Voracity's relentless, insatiable hunger, its power pulsing in perfect harmony with the Path of Destruction. Intrigued by this restless force, he began his own dark creation — erasing human heads, leaving only grinning, devouring maws that roar, demand, and consume endlessly, never satisfied.",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5023020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5023022,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502302201,
+          "skill_name": "Rite of Gorging",
+          "skill_desc": "Deals minor Fire DMG to one designated target, with a high chance to reduce the attacked target's DEF.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502302202,
+          "skill_name": "Feast of the Living Offering",
+          "skill_desc": "Causes one designated target character to enter the \"Devour\" state, reducing their Maximum Restorable HP and stealing a certain percentage of the character's ATK.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502302203,
+          "skill_name": "Rite of Expiation",
+          "skill_desc": "When the \"Devour\" state applied by this unit is dispelled, increases the ATK of the target unit who has dispelled the \"Devour\" state.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502302204,
+          "skill_name": "Banquet of Beasts",
+          "skill_desc": "Deals minor Fire DMG to all targets.",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 502302205,
+          "skill_name": "Sacred Regurgitation",
+          "skill_desc": "Each time after this unit is attacked by a target unit, increases the Maximum Restorable HP of the target character inflicted with the \"Devour\" state by this unit, and returns a certain percentage of ATK. After receiving a certain number of attacks from target units, or when its Weakness is Broken, dispels the \"Devour\" state applied by this unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 502302201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502302201,
+          "skill_name": "Rite of Gorging",
+          "skill_desc": "Deals minor Fire DMG to one designated target, with a high chance to reduce the attacked target's DEF.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502302202,
+          "skill_name": "Feast of the Living Offering",
+          "skill_desc": "Causes one designated target character to enter the \"Devour\" state, reducing their Maximum Restorable HP and stealing a certain percentage of the character's ATK.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502302203,
+          "skill_name": "Rite of Expiation",
+          "skill_desc": "When the \"Devour\" state applied by this unit is dispelled, increases the ATK of the target unit who has dispelled the \"Devour\" state.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502302204,
+          "skill_name": "Banquet of Beasts",
+          "skill_desc": "Deals minor Fire DMG to all targets.",
+          "damage_type": "Fire",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 502302205,
+          "skill_name": "Sacred Regurgitation",
+          "skill_desc": "Each time after this unit is attacked by a target unit, increases the Maximum Restorable HP of the target character inflicted with the \"Devour\" state by this unit, and returns a certain percentage of ATK. After receiving a certain number of attacks from target units, or when its Weakness is Broken, dispels the \"Devour\" state applied by this unit.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5023022,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023022,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023022,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023022,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023022,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023022,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023022,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

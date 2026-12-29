@@ -1,0 +1,904 @@
+{
+  "id": 3003015,
+  "name": "ハーモニーバナ{RUBY_B#し}師{RUBY_E#}（バナ{RUBY_B#けん}研{RUBY_E#}）",
+  "desc": "元々はハーモニー学部の教材を搭載していた「エクセスウェルダン」。ミームウィルスの影響で、教材がバナ材に変わってしまった。ステージ上でのバナ燥感で燃え上がるバナフォニーを奏でて、教えに背く悪い学生をバナナの炭にすると誓っている。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 13950,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3003013.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 900,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3003015,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301501,
+          "skill_name": "体罰、バナッシュメント！",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301502,
+          "skill_name": "連座、バナッシュメント！",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」状態でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301503,
+          "skill_name": "アバナイ！抜き打ちテスト！",
+          "skill_desc": "「空きコマチャンネル」状態から「講義チャンネル」状態に変更する。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 300301504,
+          "skill_name": "バナい！臨時休講！",
+          "skill_desc": "「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わる時、味方全体の攻撃力がアップする。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301505,
+          "skill_name": "バナ育事故",
+          "skill_desc": "一定回数の攻撃を受けた後、「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わり、弱点撃破状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301506,
+          "skill_name": "バナのお仕置き",
+          "skill_desc": "自身が攻撃を行う時、確率でターゲットに減速状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301507,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301508,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301509,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301510,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301511,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301501,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301501,
+          "skill_name": "体罰、バナッシュメント！",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301502,
+          "skill_name": "連座、バナッシュメント！",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」状態でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301503,
+          "skill_name": "アバナイ！抜き打ちテスト！",
+          "skill_desc": "「空きコマチャンネル」状態から「講義チャンネル」状態に変更する。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 300301504,
+          "skill_name": "バナい！臨時休講！",
+          "skill_desc": "「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わる時、味方全体の攻撃力がアップする。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301505,
+          "skill_name": "バナ育事故",
+          "skill_desc": "一定回数の攻撃を受けた後、「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わり、弱点撃破状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301506,
+          "skill_name": "バナのお仕置き",
+          "skill_desc": "自身が攻撃を行う時、確率でターゲットに減速状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301507,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301508,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301509,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301510,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301511,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301502,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301501,
+          "skill_name": "体罰、バナッシュメント！",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301502,
+          "skill_name": "連座、バナッシュメント！",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」状態でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301503,
+          "skill_name": "アバナイ！抜き打ちテスト！",
+          "skill_desc": "「空きコマチャンネル」状態から「講義チャンネル」状態に変更する。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 300301504,
+          "skill_name": "バナい！臨時休講！",
+          "skill_desc": "「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わる時、味方全体の攻撃力がアップする。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301505,
+          "skill_name": "バナ育事故",
+          "skill_desc": "一定回数の攻撃を受けた後、「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わり、弱点撃破状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301506,
+          "skill_name": "バナのお仕置き",
+          "skill_desc": "自身が攻撃を行う時、確率でターゲットに減速状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301507,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301508,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301509,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301510,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301511,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301503,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301501,
+          "skill_name": "体罰、バナッシュメント！",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301502,
+          "skill_name": "連座、バナッシュメント！",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」状態でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301503,
+          "skill_name": "アバナイ！抜き打ちテスト！",
+          "skill_desc": "「空きコマチャンネル」状態から「講義チャンネル」状態に変更する。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 300301504,
+          "skill_name": "バナい！臨時休講！",
+          "skill_desc": "「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わる時、味方全体の攻撃力がアップする。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301505,
+          "skill_name": "バナ育事故",
+          "skill_desc": "一定回数の攻撃を受けた後、「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わり、弱点撃破状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301506,
+          "skill_name": "バナのお仕置き",
+          "skill_desc": "自身が攻撃を行う時、確率でターゲットに減速状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301507,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301508,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301509,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301510,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301511,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301504,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301501,
+          "skill_name": "体罰、バナッシュメント！",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301502,
+          "skill_name": "連座、バナッシュメント！",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」状態でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301503,
+          "skill_name": "アバナイ！抜き打ちテスト！",
+          "skill_desc": "「空きコマチャンネル」状態から「講義チャンネル」状態に変更する。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 300301504,
+          "skill_name": "バナい！臨時休講！",
+          "skill_desc": "「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わる時、味方全体の攻撃力がアップする。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301505,
+          "skill_name": "バナ育事故",
+          "skill_desc": "一定回数の攻撃を受けた後、「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わり、弱点撃破状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301506,
+          "skill_name": "バナのお仕置き",
+          "skill_desc": "自身が攻撃を行う時、確率でターゲットに減速状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301507,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301508,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301509,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301510,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301511,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301505,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.066667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301501,
+          "skill_name": "体罰、バナッシュメント！",
+          "skill_desc": "味方単体および隣接する味方に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301502,
+          "skill_name": "連座、バナッシュメント！",
+          "skill_desc": "味方全体に少量の炎属性ダメージを与え、高確率で「燃焼」状態にする。「講義チャンネル」状態でのみ使用可能。",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301503,
+          "skill_name": "アバナイ！抜き打ちテスト！",
+          "skill_desc": "「空きコマチャンネル」状態から「講義チャンネル」状態に変更する。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 300301504,
+          "skill_name": "バナい！臨時休講！",
+          "skill_desc": "「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わる時、味方全体の攻撃力がアップする。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301505,
+          "skill_name": "バナ育事故",
+          "skill_desc": "一定回数の攻撃を受けた後、「講義チャンネル」状態から「空きコマチャンネル」状態に切り替わり、弱点撃破状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301506,
+          "skill_name": "バナのお仕置き",
+          "skill_desc": "自身が攻撃を行う時、確率でターゲットに減速状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301507,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301508,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301509,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301510,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301511,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3003015,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003015,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003015,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003015,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003015,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003015,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003015,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    }
+  ]
+}

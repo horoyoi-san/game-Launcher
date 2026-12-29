@@ -1,0 +1,327 @@
+{
+  "id": 4053020,
+  "name": "{RUBY_B#ぐふう}颶風{RUBY_E#}の{RUBY_B#はは}母{RUBY_E#}",
+  "desc": "海の娘たちは「壊滅」の罪に魂も肉体も蝕まれ、歪な抜け殻だけを残した…今世、彼女たちは虚無に消えゆくことなく、「海洋」の刃に従い、黒き太陽へと襲いかかる荒波となった。\\n終末の雨が天より降り注ぎ、万物の滅亡を告げる——\\n荒波を生み出すハリケーンは、子供らの絶望を貪り尽くし、やがて狂気に染まっていく——\\n幾億もの死胎が海へと葬られ、涙は洪水のごとく荒れ狂い、憎しみを岸辺へと叩きつけた。",
+  "monster_camp_id": 15,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4053020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 165,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4053020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405302001,
+          "skill_name": "深淵を嫌う黒",
+          "skill_desc": "指定した味方単体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302002,
+          "skill_name": "岸辺に落ちる産声",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302003,
+          "skill_name": "風、雨、そして雷の懐妊",
+          "skill_desc": "アクションバーに「孵化」を追加し、自身に「<u>育みの狂潮</u>」を付与する。「孵化」は行動する時に「洪水と荒波の分娩」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240530201": {
+              "name": "育みの狂潮",
+              "desc": "状態中、「颶風の母」が攻撃を受ける時に受けるダメージがダウンする。自身が「帆を休めよ」の効果で行動順が早まる時、HPを消費して「泡沫の稚児」を召喚し、「孵化」の行動順を小幅遅延する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405302004,
+          "skill_name": "誕生から落ち続ける雨",
+          "skill_desc": "味方全体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302005,
+          "skill_name": "洪水と荒波の分娩",
+          "skill_desc": "「泡沫の稚児」を召喚し、「台風の目の巣」を付与する。フィールド上に「泡沫の稚児」がいる場合、「颶風の母」はすべての「泡沫の稚児」が倒されるまで「誕生から落ち続ける雨」を発動し続ける。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405302006,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 405302001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405302001,
+          "skill_name": "深淵を嫌う黒",
+          "skill_desc": "指定した味方単体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302002,
+          "skill_name": "岸辺に落ちる産声",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302003,
+          "skill_name": "風、雨、そして雷の懐妊",
+          "skill_desc": "アクションバーに「孵化」を追加し、自身に「<u>育みの狂潮</u>」を付与する。「孵化」は行動する時に「洪水と荒波の分娩」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240530201": {
+              "name": "育みの狂潮",
+              "desc": "状態中、「颶風の母」が攻撃を受ける時に受けるダメージがダウンする。自身が「帆を休めよ」の効果で行動順が早まる時、HPを消費して「泡沫の稚児」を召喚し、「孵化」の行動順を小幅遅延する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405302004,
+          "skill_name": "誕生から落ち続ける雨",
+          "skill_desc": "味方全体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302005,
+          "skill_name": "洪水と荒波の分娩",
+          "skill_desc": "「泡沫の稚児」を召喚し、「台風の目の巣」を付与する。フィールド上に「泡沫の稚児」がいる場合、「颶風の母」はすべての「泡沫の稚児」が倒されるまで「誕生から落ち続ける雨」を発動し続ける。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405302006,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4053020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

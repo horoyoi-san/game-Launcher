@@ -1,0 +1,1127 @@
+{
+  "id": 3025013,
+  "name": "万籟共奏の指揮者",
+  "desc": "「ハルモニア聖歌隊」衆願のドミニクス、「調和」のシペの数ある化身の1つ。「秩序」の干渉により、今までとは異なる姿で顕現した。人々の「思い」に対する答えとして、彼の指揮する賛歌は幾千万もの願いに沿って世界を作り変え、新たな法則を確立する。そして、すべての祈願者がその力の源となる。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 16275,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3025010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 150,
+  "stance_base": 240,
+  "stance_count": 10,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3025013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302501301,
+          "skill_name": "グラツィオーソ",
+          "skill_desc": "指定した味方単体に少量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501302,
+          "skill_name": "マエストーソ",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501303,
+          "skill_name": "ヴァネジアンド",
+          "skill_desc": "高確率で指定した味方単体を「<u>異夢</u>」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025011": {
+              "name": "異夢",
+              "desc": "一定ターンの間、行動不能になる。また、ターンが回って来るたびに少量のHPを回復する。攻撃を受ける時、被ダメージが大アップし、攻撃を受けた後に「異夢」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501304,
+          "skill_name": "ヴァリエーション",
+          "skill_desc": "チャージ状態に入り、次のターンで「夢の中で踊る」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501305,
+          "skill_name": "メリスマ",
+          "skill_desc": "チャージ状態に入り、次のターンで「雨の中に歌えば」を発動し、すべての「往日の夢のこだま」の靭性を回復させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501306,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501307,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501308,
+          "skill_name": "雨の中に歌えば",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、行動可能なすべての「往日の夢のこだま」が味方全体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501309,
+          "skill_name": "無限音域",
+          "skill_desc": "「和光同塵」状態に入り、バリアを獲得する。与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501311,
+          "skill_name": "初めに言葉ありき",
+          "skill_desc": "チャージ状態に入り、7ターン後に「初めに行為ありき」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501312,
+          "skill_name": "初めに行為ありき",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。このダメージはターゲットの防御力を無視する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302501313,
+          "skill_name": "嬰ニの鐘",
+          "skill_desc": "「万籟共奏の指揮者」は「初めに力ありき」状態の時、味方が行動するたびに即座に行動し、味方の付与する行動遅延効果を抵抗でき、さらに自身が弱点撃破されても「初めに力ありき」のカウントはリセットされない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501314,
+          "skill_name": "夢からの目覚め",
+          "skill_desc": "「万籟共奏の指揮者」が「往日の夢のこだま」を4体召喚する。「往日の夢のこだま」が受けるすべてのダメージは「万籟共奏の指揮者」が代わりに受ける。「万籟共奏の指揮者」のターンが終了する時、弱点撃破状態の「往日の夢のこだま」の靭性を回復する。自身の靭性が1層撃破されるたびに、味方に「<u>光の中を歩んで</u>」を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501315,
+          "skill_name": "苦楽を共に",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501316,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501317,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501318,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501319,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302501301,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302501301,
+          "skill_name": "グラツィオーソ",
+          "skill_desc": "指定した味方単体に少量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501302,
+          "skill_name": "マエストーソ",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501303,
+          "skill_name": "ヴァネジアンド",
+          "skill_desc": "高確率で指定した味方単体を「<u>異夢</u>」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025011": {
+              "name": "異夢",
+              "desc": "一定ターンの間、行動不能になる。また、ターンが回って来るたびに少量のHPを回復する。攻撃を受ける時、被ダメージが大アップし、攻撃を受けた後に「異夢」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501304,
+          "skill_name": "ヴァリエーション",
+          "skill_desc": "チャージ状態に入り、次のターンで「夢の中で踊る」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501305,
+          "skill_name": "メリスマ",
+          "skill_desc": "チャージ状態に入り、次のターンで「雨の中に歌えば」を発動し、すべての「往日の夢のこだま」の靭性を回復させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501306,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501307,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501308,
+          "skill_name": "雨の中に歌えば",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、行動可能なすべての「往日の夢のこだま」が味方全体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501309,
+          "skill_name": "無限音域",
+          "skill_desc": "「和光同塵」状態に入り、バリアを獲得する。与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501311,
+          "skill_name": "初めに言葉ありき",
+          "skill_desc": "チャージ状態に入り、7ターン後に「初めに行為ありき」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501312,
+          "skill_name": "初めに行為ありき",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。このダメージはターゲットの防御力を無視する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302501313,
+          "skill_name": "嬰ニの鐘",
+          "skill_desc": "「万籟共奏の指揮者」は「初めに力ありき」状態の時、味方が行動するたびに即座に行動し、味方の付与する行動遅延効果を抵抗でき、さらに自身が弱点撃破されても「初めに力ありき」のカウントはリセットされない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501314,
+          "skill_name": "夢からの目覚め",
+          "skill_desc": "「万籟共奏の指揮者」が「往日の夢のこだま」を4体召喚する。「往日の夢のこだま」が受けるすべてのダメージは「万籟共奏の指揮者」が代わりに受ける。「万籟共奏の指揮者」のターンが終了する時、弱点撃破状態の「往日の夢のこだま」の靭性を回復する。自身の靭性が1層撃破されるたびに、味方に「<u>光の中を歩んで</u>」を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501315,
+          "skill_name": "苦楽を共に",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501316,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501317,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501318,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501319,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302501302,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302501301,
+          "skill_name": "グラツィオーソ",
+          "skill_desc": "指定した味方単体に少量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501302,
+          "skill_name": "マエストーソ",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501303,
+          "skill_name": "ヴァネジアンド",
+          "skill_desc": "高確率で指定した味方単体を「<u>異夢</u>」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025011": {
+              "name": "異夢",
+              "desc": "一定ターンの間、行動不能になる。また、ターンが回って来るたびに少量のHPを回復する。攻撃を受ける時、被ダメージが大アップし、攻撃を受けた後に「異夢」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501304,
+          "skill_name": "ヴァリエーション",
+          "skill_desc": "チャージ状態に入り、次のターンで「夢の中で踊る」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501305,
+          "skill_name": "メリスマ",
+          "skill_desc": "チャージ状態に入り、次のターンで「雨の中に歌えば」を発動し、すべての「往日の夢のこだま」の靭性を回復させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501306,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501307,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501308,
+          "skill_name": "雨の中に歌えば",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、行動可能なすべての「往日の夢のこだま」が味方全体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501309,
+          "skill_name": "無限音域",
+          "skill_desc": "「和光同塵」状態に入り、バリアを獲得する。与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501311,
+          "skill_name": "初めに言葉ありき",
+          "skill_desc": "チャージ状態に入り、7ターン後に「初めに行為ありき」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501312,
+          "skill_name": "初めに行為ありき",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。このダメージはターゲットの防御力を無視する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302501313,
+          "skill_name": "嬰ニの鐘",
+          "skill_desc": "「万籟共奏の指揮者」は「初めに力ありき」状態の時、味方が行動するたびに即座に行動し、味方の付与する行動遅延効果を抵抗でき、さらに自身が弱点撃破されても「初めに力ありき」のカウントはリセットされない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501314,
+          "skill_name": "夢からの目覚め",
+          "skill_desc": "「万籟共奏の指揮者」が「往日の夢のこだま」を4体召喚する。「往日の夢のこだま」が受けるすべてのダメージは「万籟共奏の指揮者」が代わりに受ける。「万籟共奏の指揮者」のターンが終了する時、弱点撃破状態の「往日の夢のこだま」の靭性を回復する。自身の靭性が1層撃破されるたびに、味方に「<u>光の中を歩んで</u>」を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501315,
+          "skill_name": "苦楽を共に",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501316,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501317,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501318,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501319,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302501303,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302501301,
+          "skill_name": "グラツィオーソ",
+          "skill_desc": "指定した味方単体に少量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501302,
+          "skill_name": "マエストーソ",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501303,
+          "skill_name": "ヴァネジアンド",
+          "skill_desc": "高確率で指定した味方単体を「<u>異夢</u>」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025011": {
+              "name": "異夢",
+              "desc": "一定ターンの間、行動不能になる。また、ターンが回って来るたびに少量のHPを回復する。攻撃を受ける時、被ダメージが大アップし、攻撃を受けた後に「異夢」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501304,
+          "skill_name": "ヴァリエーション",
+          "skill_desc": "チャージ状態に入り、次のターンで「夢の中で踊る」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501305,
+          "skill_name": "メリスマ",
+          "skill_desc": "チャージ状態に入り、次のターンで「雨の中に歌えば」を発動し、すべての「往日の夢のこだま」の靭性を回復させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501306,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501307,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501308,
+          "skill_name": "雨の中に歌えば",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、行動可能なすべての「往日の夢のこだま」が味方全体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501309,
+          "skill_name": "無限音域",
+          "skill_desc": "「和光同塵」状態に入り、バリアを獲得する。与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501311,
+          "skill_name": "初めに言葉ありき",
+          "skill_desc": "チャージ状態に入り、7ターン後に「初めに行為ありき」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501312,
+          "skill_name": "初めに行為ありき",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。このダメージはターゲットの防御力を無視する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302501313,
+          "skill_name": "嬰ニの鐘",
+          "skill_desc": "「万籟共奏の指揮者」は「初めに力ありき」状態の時、味方が行動するたびに即座に行動し、味方の付与する行動遅延効果を抵抗でき、さらに自身が弱点撃破されても「初めに力ありき」のカウントはリセットされない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501314,
+          "skill_name": "夢からの目覚め",
+          "skill_desc": "「万籟共奏の指揮者」が「往日の夢のこだま」を4体召喚する。「往日の夢のこだま」が受けるすべてのダメージは「万籟共奏の指揮者」が代わりに受ける。「万籟共奏の指揮者」のターンが終了する時、弱点撃破状態の「往日の夢のこだま」の靭性を回復する。自身の靭性が1層撃破されるたびに、味方に「<u>光の中を歩んで</u>」を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501315,
+          "skill_name": "苦楽を共に",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501316,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501317,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501318,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501319,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302501304,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302501301,
+          "skill_name": "グラツィオーソ",
+          "skill_desc": "指定した味方単体に少量の虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501302,
+          "skill_name": "マエストーソ",
+          "skill_desc": "味方全体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302501303,
+          "skill_name": "ヴァネジアンド",
+          "skill_desc": "高確率で指定した味方単体を「<u>異夢</u>」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025011": {
+              "name": "異夢",
+              "desc": "一定ターンの間、行動不能になる。また、ターンが回って来るたびに少量のHPを回復する。攻撃を受ける時、被ダメージが大アップし、攻撃を受けた後に「異夢」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501304,
+          "skill_name": "ヴァリエーション",
+          "skill_desc": "チャージ状態に入り、次のターンで「夢の中で踊る」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501305,
+          "skill_name": "メリスマ",
+          "skill_desc": "チャージ状態に入り、次のターンで「雨の中に歌えば」を発動し、すべての「往日の夢のこだま」の靭性を回復させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501306,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501307,
+          "skill_name": "夢の中で踊る",
+          "skill_desc": "行動可能なすべての「往日の夢のこだま」が指定した味方単体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501308,
+          "skill_name": "雨の中に歌えば",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、行動可能なすべての「往日の夢のこだま」が味方全体に虚数属性ダメージを与える。行動可能な「往日の夢のこだま」がいない場合は発動に失敗し、同時に大量の靭性が削られる。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302501309,
+          "skill_name": "無限音域",
+          "skill_desc": "「和光同塵」状態に入り、バリアを獲得する。与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501311,
+          "skill_name": "初めに言葉ありき",
+          "skill_desc": "チャージ状態に入り、7ターン後に「初めに行為ありき」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501312,
+          "skill_name": "初めに行為ありき",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与える。このダメージはターゲットの防御力を無視する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 302501313,
+          "skill_name": "嬰ニの鐘",
+          "skill_desc": "「万籟共奏の指揮者」は「初めに力ありき」状態の時、味方が行動するたびに即座に行動し、味方の付与する行動遅延効果を抵抗でき、さらに自身が弱点撃破されても「初めに力ありき」のカウントはリセットされない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501314,
+          "skill_name": "夢からの目覚め",
+          "skill_desc": "「万籟共奏の指揮者」が「往日の夢のこだま」を4体召喚する。「往日の夢のこだま」が受けるすべてのダメージは「万籟共奏の指揮者」が代わりに受ける。「万籟共奏の指揮者」のターンが終了する時、弱点撃破状態の「往日の夢のこだま」の靭性を回復する。自身の靭性が1層撃破されるたびに、味方に「<u>光の中を歩んで</u>」を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23025014": {
+              "name": "光の中を歩んで",
+              "desc": "味方全体の受けたダメージを防ぐバリア。バリアの耐久値が0になる、または消える前に敵の攻撃は味方のHPを削ることはできない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302501315,
+          "skill_name": "苦楽を共に",
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501316,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501317,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501318,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501319,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302501320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3025013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3025013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

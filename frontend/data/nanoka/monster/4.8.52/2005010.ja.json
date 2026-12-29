@@ -1,0 +1,182 @@
+{
+  "id": 2005010,
+  "name": "暴走した飛霄",
+  "desc": "危機を救うため「紅月」を呑み込み、制御できない怒りに陥った天撃将軍。\\n戦場で殺し合った過去から生まれた心の魔に意識を奪われ、疲れを知らない闘神の化身となった。彼女の友人として、また彼女の目に映る敵として、あなたたちが出せる「解毒剤」はただ1つ…戦い続けることのみだ。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1488,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2035010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 130,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2005010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200501001,
+          "skill_name": "銃剣・刃",
+          "skill_desc": "指定した味方単体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200501002,
+          "skill_name": "巨斧・爪",
+          "skill_desc": "指定した味方単体に風属性ダメージを与え、高確率で攻撃を受けた味方を<u>虚弱</u>状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200501003,
+          "skill_name": "束縛の天梯",
+          "skill_desc": "自身を強化し、追加ターンを獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200501004,
+          "skill_name": "風雷の鎧",
+          "skill_desc": "蝕月心獣のすべての部位と共鳴し、その弱点撃破状態を解除する。次の行動まで攻撃されず、次の行動で味方全体に「乾坤呑噬」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200501005,
+          "skill_name": "乾坤呑噬",
+          "skill_desc": "味方全体に大量の風属性ダメージを与え、残りの弱点撃破されていない部位の数に応じて強化する。弱点撃破されていない部位1つにつき、このスキルの与ダメージがアップし、対応する部位の強化効果を得る。",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 200501006,
+          "skill_name": "辻風",
+          "skill_desc": "味方全体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200501007,
+          "skill_name": "心獣合撃",
+          "skill_desc": "「『飛霄』の影」は追加ターンの行動で蝕月心獣の部位と共鳴する。共鳴すると、心獣の部位が一定量の靭性値を回復し、攻撃を受ける時に削られる靭性値がアップする。次の行動が強化行動になり、「星雲を喰らう頭」との共鳴は高確率で味方全体を<u>怒噪</u>状態にし、「天地を裂く爪」との共鳴は自身の与ダメージを大幅にアップし、「塵を払う尾」との共鳴は高確率で味方全体を<u>虚弱</u>状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220350101": {
+              "name": "怒噪",
+              "desc": "操作不能になり、自動でランダムな敵を攻撃する。スキルを受けデバフが解除される時、「怒噪」状態の解除が優先される。",
+              "param": []
+            },
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200501008,
+          "skill_name": "守備",
+          "skill_desc": "「守備」状態に入る。弱点が撃破されていない時、受けるダメージがダウンする。弱点が撃破された時、行動順の遅延量がアップする。弱点撃破状態の時、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200501009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2005010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2005010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

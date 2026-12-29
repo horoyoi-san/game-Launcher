@@ -1,0 +1,478 @@
+{
+  "id": 5024010,
+  "name": "{RUBY_B#ごくらくてんとう}極楽顛倒{RUBY_E#}・{RUBY_B#じゃがんれんしゅ}邪願蓮主{RUBY_E#}",
+  "desc": "満願テレビの局長であり、二相楽園に持ち込まれた倏忽の血肉とひとつになった姿。\\n<unbreak>15</unbreak>年前の幻月遊儀で、「死告魔」と呼ばれる連続殺人鬼が世間に甚大な被害をもたらした。彼の凶行により多くの人が親や兄弟、同級生を失ったのである。\\n肉体の傷は癒やせても、心と魂の傷が埋まることは永遠にない。人々は「被害者の会」を結成し、その痛みを癒やそうとした。\\n満願は「ハッピー・オペ」を改良した。これを受ければ誰もが永遠に痛みを忘れ、幸せでいられるのだ。しかしその手術の源こそ、倏忽の血肉の欠片であった。\\n<unbreak>15</unbreak>年の歳月が流れ、「被害者の会」は「ハッピースマイル研究会」という巨大組織へと変貌を遂げる。この簡単で小さな手術は、整形や医療行為などを通じて、二相楽園の無数の人々に広まり、倏忽の細胞は人々の中で眠ることとなった。\\nハッピースマイル研究会の会長である満願は、死告魔を生み出した幻月遊儀を憎んでいる。そして、この世界に復讐するために「極楽顛倒・邪願蓮主」と化したのだ。",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 4464,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5024010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502401001,
+          "skill_name": "裂空の刺蕊",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 502401003,
+          "skill_name": "凶夢吸収",
+          "skill_desc": "<u>「幸福」</u>または<u>「幸福傀儡」</u>効果を持つすべての味方のHPを吸収し、自身のHPに転換する。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "502401001": {
+              "name": "幸福",
+              "desc": "ターン開始時に層数が増加し、敵が「邪願蓮華」を召喚する時および敵を攻撃した後に1層減少する。敵を1体倒した後、さらに1層減少する。ターン終了時に一定の層数以上の場合、「幸福傀儡」に転換される。一方0層になった時は、この状態が解除され、「顛倒離断」効果を付与される。",
+              "param": []
+            },
+            "502401002": {
+              "name": "幸福傀儡",
+              "desc": "行動できない。ターンが回ってきた時、ランダムで「怒噪」または「支配」状態になり、爆笑ネタを獲得する。確率で「会心の一撃」を与え、味方がさらに多くの爆笑ネタを獲得する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401004,
+          "skill_name": "邪願散華",
+          "skill_desc": "ランダムな味方複数のキャラに雷属性ダメージを与え、<u>「幸福」</u>効果を付与する。ターン終了時、<u>「幸福」</u>が<unbreak>#2[i]</unbreak>層に達すると、対象を<u>「幸福傀儡」</u>に転換する。<u>「幸福」</u>が0層になると、<u>「幸福」</u>を解除し、<u>「顛倒離断」</u>効果を付与する。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "502401001": {
+              "name": "幸福",
+              "desc": "ターン開始時に層数が増加し、敵が「邪願蓮華」を召喚する時および敵を攻撃した後に1層減少する。敵を1体倒した後、さらに1層減少する。ターン終了時に一定の層数以上の場合、「幸福傀儡」に転換される。一方0層になった時は、この状態が解除され、「顛倒離断」効果を付与される。",
+              "param": []
+            },
+            "502401002": {
+              "name": "幸福傀儡",
+              "desc": "行動できない。ターンが回ってきた時、ランダムで「怒噪」または「支配」状態になり、爆笑ネタを獲得する。確率で「会心の一撃」を与え、味方がさらに多くの爆笑ネタを獲得する。",
+              "param": []
+            },
+            "502401003": {
+              "name": "顛倒離断",
+              "desc": "会心ダメージアップ。継続時間中は「幸福傀儡」効果の影響を受けない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401005,
+          "skill_name": "未開",
+          "skill_desc": "チャージ状態に入り、次のターンで「極楽の抱擁」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502401006,
+          "skill_name": "極楽の抱擁",
+          "skill_desc": "味方キャラ全体に大量の雷属性ダメージを与え、自身が<u>「邪笑」</u>状態の場合、すべてのターゲットに<u>「幸福傀儡」</u>状態を付与する。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "502401002": {
+              "name": "幸福傀儡",
+              "desc": "行動できない。ターンが回ってきた時、ランダムで「怒噪」または「支配」状態になり、爆笑ネタを獲得する。確率で「会心の一撃」を与え、味方がさらに多くの爆笑ネタを獲得する。",
+              "param": []
+            },
+            "502401004": {
+              "name": "邪笑",
+              "desc": "与ダメージアップ。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401007,
+          "skill_name": "止笑",
+          "skill_desc": "一定数の敵を倒した後、「止笑」が発動する。敵全体の受けるダメージがアップし、「極楽顛倒・邪願蓮主」の<u>「邪笑」</u>効果を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "502401004": {
+              "name": "邪笑",
+              "desc": "与ダメージアップ。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 502401001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.28125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502401001,
+          "skill_name": "裂空の刺蕊",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 502401003,
+          "skill_name": "凶夢吸収",
+          "skill_desc": "<u>「幸福」</u>または<u>「幸福傀儡」</u>効果を持つすべての味方のHPを吸収し、自身のHPに転換する。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "502401001": {
+              "name": "幸福",
+              "desc": "ターン開始時に層数が増加し、敵が「邪願蓮華」を召喚する時および敵を攻撃した後に1層減少する。敵を1体倒した後、さらに1層減少する。ターン終了時に一定の層数以上の場合、「幸福傀儡」に転換される。一方0層になった時は、この状態が解除され、「顛倒離断」効果を付与される。",
+              "param": []
+            },
+            "502401002": {
+              "name": "幸福傀儡",
+              "desc": "行動できない。ターンが回ってきた時、ランダムで「怒噪」または「支配」状態になり、爆笑ネタを獲得する。確率で「会心の一撃」を与え、味方がさらに多くの爆笑ネタを獲得する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401004,
+          "skill_name": "邪願散華",
+          "skill_desc": "ランダムな味方複数のキャラに雷属性ダメージを与え、<u>「幸福」</u>効果を付与する。ターン終了時、<u>「幸福」</u>が<unbreak>#2[i]</unbreak>層に達すると、対象を<u>「幸福傀儡」</u>に転換する。<u>「幸福」</u>が0層になると、<u>「幸福」</u>を解除し、<u>「顛倒離断」</u>効果を付与する。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "502401001": {
+              "name": "幸福",
+              "desc": "ターン開始時に層数が増加し、敵が「邪願蓮華」を召喚する時および敵を攻撃した後に1層減少する。敵を1体倒した後、さらに1層減少する。ターン終了時に一定の層数以上の場合、「幸福傀儡」に転換される。一方0層になった時は、この状態が解除され、「顛倒離断」効果を付与される。",
+              "param": []
+            },
+            "502401002": {
+              "name": "幸福傀儡",
+              "desc": "行動できない。ターンが回ってきた時、ランダムで「怒噪」または「支配」状態になり、爆笑ネタを獲得する。確率で「会心の一撃」を与え、味方がさらに多くの爆笑ネタを獲得する。",
+              "param": []
+            },
+            "502401003": {
+              "name": "顛倒離断",
+              "desc": "会心ダメージアップ。継続時間中は「幸福傀儡」効果の影響を受けない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401005,
+          "skill_name": "未開",
+          "skill_desc": "チャージ状態に入り、次のターンで「極楽の抱擁」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502401006,
+          "skill_name": "極楽の抱擁",
+          "skill_desc": "味方キャラ全体に大量の雷属性ダメージを与え、自身が<u>「邪笑」</u>状態の場合、すべてのターゲットに<u>「幸福傀儡」</u>状態を付与する。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "502401002": {
+              "name": "幸福傀儡",
+              "desc": "行動できない。ターンが回ってきた時、ランダムで「怒噪」または「支配」状態になり、爆笑ネタを獲得する。確率で「会心の一撃」を与え、味方がさらに多くの爆笑ネタを獲得する。",
+              "param": []
+            },
+            "502401004": {
+              "name": "邪笑",
+              "desc": "与ダメージアップ。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401007,
+          "skill_name": "止笑",
+          "skill_desc": "一定数の敵を倒した後、「止笑」が発動する。敵全体の受けるダメージがアップし、「極楽顛倒・邪願蓮主」の<u>「邪笑」</u>効果を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "502401004": {
+              "name": "邪笑",
+              "desc": "与ダメージアップ。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 502401002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502401001,
+          "skill_name": "裂空の刺蕊",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 502401003,
+          "skill_name": "凶夢吸収",
+          "skill_desc": "<u>「幸福」</u>または<u>「幸福傀儡」</u>効果を持つすべての味方のHPを吸収し、自身のHPに転換する。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "502401001": {
+              "name": "幸福",
+              "desc": "ターン開始時に層数が増加し、敵が「邪願蓮華」を召喚する時および敵を攻撃した後に1層減少する。敵を1体倒した後、さらに1層減少する。ターン終了時に一定の層数以上の場合、「幸福傀儡」に転換される。一方0層になった時は、この状態が解除され、「顛倒離断」効果を付与される。",
+              "param": []
+            },
+            "502401002": {
+              "name": "幸福傀儡",
+              "desc": "行動できない。ターンが回ってきた時、ランダムで「怒噪」または「支配」状態になり、爆笑ネタを獲得する。確率で「会心の一撃」を与え、味方がさらに多くの爆笑ネタを獲得する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401004,
+          "skill_name": "邪願散華",
+          "skill_desc": "ランダムな味方複数のキャラに雷属性ダメージを与え、<u>「幸福」</u>効果を付与する。ターン終了時、<u>「幸福」</u>が<unbreak>#2[i]</unbreak>層に達すると、対象を<u>「幸福傀儡」</u>に転換する。<u>「幸福」</u>が0層になると、<u>「幸福」</u>を解除し、<u>「顛倒離断」</u>効果を付与する。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "502401001": {
+              "name": "幸福",
+              "desc": "ターン開始時に層数が増加し、敵が「邪願蓮華」を召喚する時および敵を攻撃した後に1層減少する。敵を1体倒した後、さらに1層減少する。ターン終了時に一定の層数以上の場合、「幸福傀儡」に転換される。一方0層になった時は、この状態が解除され、「顛倒離断」効果を付与される。",
+              "param": []
+            },
+            "502401002": {
+              "name": "幸福傀儡",
+              "desc": "行動できない。ターンが回ってきた時、ランダムで「怒噪」または「支配」状態になり、爆笑ネタを獲得する。確率で「会心の一撃」を与え、味方がさらに多くの爆笑ネタを獲得する。",
+              "param": []
+            },
+            "502401003": {
+              "name": "顛倒離断",
+              "desc": "会心ダメージアップ。継続時間中は「幸福傀儡」効果の影響を受けない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401005,
+          "skill_name": "未開",
+          "skill_desc": "チャージ状態に入り、次のターンで「極楽の抱擁」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502401006,
+          "skill_name": "極楽の抱擁",
+          "skill_desc": "味方キャラ全体に大量の雷属性ダメージを与え、自身が<u>「邪笑」</u>状態の場合、すべてのターゲットに<u>「幸福傀儡」</u>状態を付与する。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "502401002": {
+              "name": "幸福傀儡",
+              "desc": "行動できない。ターンが回ってきた時、ランダムで「怒噪」または「支配」状態になり、爆笑ネタを獲得する。確率で「会心の一撃」を与え、味方がさらに多くの爆笑ネタを獲得する。",
+              "param": []
+            },
+            "502401004": {
+              "name": "邪笑",
+              "desc": "与ダメージアップ。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401007,
+          "skill_name": "止笑",
+          "skill_desc": "一定数の敵を倒した後、「止笑」が発動する。敵全体の受けるダメージがアップし、「極楽顛倒・邪願蓮主」の<u>「邪笑」</u>効果を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "502401004": {
+              "name": "邪笑",
+              "desc": "与ダメージアップ。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5024010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5024010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

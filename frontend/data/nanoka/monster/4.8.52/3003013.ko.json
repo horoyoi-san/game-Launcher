@@ -1,0 +1,555 @@
+{
+  "id": 3003013,
+  "name": "나나교무진의 조화 교수나나",
+  "desc": "원래는 조화 학부 교재가 탑재된 「오버쿡」이었으나 밈 바이러스의 영향을 받아 교재가 나나재로 바뀌었다. 무대 위의 초조나나한 마음은 나나교향곡을 빚어내고, 교훈나나를 듣지 않는 나쁜 원숭이 학생들을 석탄나나로 만들어 버린다",
+  "monster_camp_id": 10,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2232,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3003013.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 130,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3003013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301301,
+          "skill_name": "체벌, 교훈나나 맛 좀 봐라!",
+          "skill_desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가하며, 높은 확률로 대상을 [연소] 상태에 빠트린다. [수업 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301302,
+          "skill_name": "연좌, 화염나나 맛 좀 봐라!",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가하고, 높은 확률로 모든 아군을 [연소] 상태에 빠트린다. [수업 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301303,
+          "skill_name": "이런 원숭이, 긴급 보충 수업!",
+          "skill_desc": "랜덤 단일 적과 자신을 [수업 채널] 상태로 변경하고 [<u>보충 수업</u>] 상태를 부여한다. [휴식 시간 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "230030131": {
+              "name": "보충 수업",
+              "desc": "보충 수업 상태에서 피격 시 채널을 변경하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300301304,
+          "skill_name": "좋았어 원숭이, 방학 활동!",
+          "skill_desc": "모든 아군의 공격력을 증가시킨다. [휴식 시간 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301305,
+          "skill_name": "나나큘럼 방해",
+          "skill_desc": "피격 후 [수업 채널] 상태에서 [휴식 시간 채널] 상태로 변경된다. [휴식 시간 채널] 상태에서 피격 시 채널이 변경되지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301306,
+          "skill_name": "원숭이로 만들어주마나나",
+          "skill_desc": "자신이 공격할 시 일정 확률로 목표에게 감속 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301301,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.541667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301301,
+          "skill_name": "체벌, 교훈나나 맛 좀 봐라!",
+          "skill_desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가하며, 높은 확률로 대상을 [연소] 상태에 빠트린다. [수업 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301302,
+          "skill_name": "연좌, 화염나나 맛 좀 봐라!",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가하고, 높은 확률로 모든 아군을 [연소] 상태에 빠트린다. [수업 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301303,
+          "skill_name": "이런 원숭이, 긴급 보충 수업!",
+          "skill_desc": "랜덤 단일 적과 자신을 [수업 채널] 상태로 변경하고 [<u>보충 수업</u>] 상태를 부여한다. [휴식 시간 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "230030131": {
+              "name": "보충 수업",
+              "desc": "보충 수업 상태에서 피격 시 채널을 변경하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300301304,
+          "skill_name": "좋았어 원숭이, 방학 활동!",
+          "skill_desc": "모든 아군의 공격력을 증가시킨다. [휴식 시간 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301305,
+          "skill_name": "나나큘럼 방해",
+          "skill_desc": "피격 후 [수업 채널] 상태에서 [휴식 시간 채널] 상태로 변경된다. [휴식 시간 채널] 상태에서 피격 시 채널이 변경되지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301306,
+          "skill_name": "원숭이로 만들어주마나나",
+          "skill_desc": "자신이 공격할 시 일정 확률로 목표에게 감속 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301302,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300301301,
+          "skill_name": "체벌, 교훈나나 맛 좀 봐라!",
+          "skill_desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가하며, 높은 확률로 대상을 [연소] 상태에 빠트린다. [수업 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301302,
+          "skill_name": "연좌, 화염나나 맛 좀 봐라!",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가하고, 높은 확률로 모든 아군을 [연소] 상태에 빠트린다. [수업 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301303,
+          "skill_name": "이런 원숭이, 긴급 보충 수업!",
+          "skill_desc": "랜덤 단일 적과 자신을 [수업 채널] 상태로 변경하고 [<u>보충 수업</u>] 상태를 부여한다. [휴식 시간 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "230030131": {
+              "name": "보충 수업",
+              "desc": "보충 수업 상태에서 피격 시 채널을 변경하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300301304,
+          "skill_name": "좋았어 원숭이, 방학 활동!",
+          "skill_desc": "모든 아군의 공격력을 증가시킨다. [휴식 시간 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301305,
+          "skill_name": "나나큘럼 방해",
+          "skill_desc": "피격 후 [수업 채널] 상태에서 [휴식 시간 채널] 상태로 변경된다. [휴식 시간 채널] 상태에서 피격 시 채널이 변경되지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301306,
+          "skill_name": "원숭이로 만들어주마나나",
+          "skill_desc": "자신이 공격할 시 일정 확률로 목표에게 감속 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300301303,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.416667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 300301301,
+          "skill_name": "체벌, 교훈나나 맛 좀 봐라!",
+          "skill_desc": "단일 아군 및 인접한 목표에게 소량의 화염 속성 피해를 가하며, 높은 확률로 대상을 [연소] 상태에 빠트린다. [수업 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301302,
+          "skill_name": "연좌, 화염나나 맛 좀 봐라!",
+          "skill_desc": "모든 아군에게 소량의 화염 속성 피해를 가하고, 높은 확률로 모든 아군을 [연소] 상태에 빠트린다. [수업 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 300301303,
+          "skill_name": "이런 원숭이, 긴급 보충 수업!",
+          "skill_desc": "랜덤 단일 적과 자신을 [수업 채널] 상태로 변경하고 [<u>보충 수업</u>] 상태를 부여한다. [휴식 시간 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "230030131": {
+              "name": "보충 수업",
+              "desc": "보충 수업 상태에서 피격 시 채널을 변경하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 300301304,
+          "skill_name": "좋았어 원숭이, 방학 활동!",
+          "skill_desc": "모든 아군의 공격력을 증가시킨다. [휴식 시간 채널] 상태에서만 사용할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 300301305,
+          "skill_name": "나나큘럼 방해",
+          "skill_desc": "피격 후 [수업 채널] 상태에서 [휴식 시간 채널] 상태로 변경된다. [휴식 시간 채널] 상태에서 피격 시 채널이 변경되지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301306,
+          "skill_name": "원숭이로 만들어주마나나",
+          "skill_desc": "자신이 공격할 시 일정 확률로 목표에게 감속 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300301307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3003013,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003013,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003013,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003013,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003013,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003013,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3003013,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 182010
+        },
+        {
+          "item_id": 183006
+        }
+      ]
+    }
+  ]
+}

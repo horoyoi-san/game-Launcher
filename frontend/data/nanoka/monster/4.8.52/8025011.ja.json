@@ -1,0 +1,877 @@
+{
+  "id": 8025011,
+  "name": "天覆う星喰らいの虫",
+  "desc": "ルアン・メェイが培養した「繁殖」の使令のクローン。原型は蟲の王の顎を継承した巨大な蟲でしばしば不完全な姿でこの世界に出現する。天体をも引き裂く死の光を口器に集めて子孫を育てる温床とするために星を砕く。宇宙の蝗害における諸界の悪夢の1つだった。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 14880,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8025010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 120,
+  "stance_base": 600,
+  "stance_count": 3,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8025011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802501101,
+          "skill_name": "王虫砲",
+          "skill_desc": "指定した味方単体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501102,
+          "skill_name": "瓦解蟄毒",
+          "skill_desc": "指定した味方単体に量子ダメージを与え、高確率で攻撃を受けた味方をもつれ状態にする。同時に「蝕蟄虫」を1体召喚する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 802501103,
+          "skill_name": "熱解死光",
+          "skill_desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501104,
+          "skill_name": "共食い",
+          "skill_desc": "「虫卵」を消費して召喚物のスウォームを強化する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501106,
+          "skill_name": "壊星の卵",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802501107,
+          "skill_name": "卵の世話",
+          "skill_desc": "チャージ状態に入り、靭性保護と一定層数の「虫卵」を獲得する、次の行動まで継続。次の行動で味方全体に「壊星の卵」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501110,
+          "skill_name": "蟲海の併呑",
+          "skill_desc": "攻撃を受けた後、 召喚物のスウォームを召喚する。弱点撃破される時、敵全体に量子属性ダメージを与え、自身以外の敵の受けるダメージをアップさせ、弱点撃破状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501111,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501112,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501113,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501114,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501115,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501116,
+          "skill_name": "無限繁殖",
+          "skill_desc": "ターンが終了する時に一定数の「虫卵」を獲得する。「虫の断末魔」または「蝕む断末魔」を受ける時、「虫卵」を1層失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802501101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802501101,
+          "skill_name": "王虫砲",
+          "skill_desc": "指定した味方単体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501102,
+          "skill_name": "瓦解蟄毒",
+          "skill_desc": "指定した味方単体に量子ダメージを与え、高確率で攻撃を受けた味方をもつれ状態にする。同時に「蝕蟄虫」を1体召喚する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 802501103,
+          "skill_name": "熱解死光",
+          "skill_desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501104,
+          "skill_name": "共食い",
+          "skill_desc": "「虫卵」を消費して召喚物のスウォームを強化する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501106,
+          "skill_name": "壊星の卵",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802501107,
+          "skill_name": "卵の世話",
+          "skill_desc": "チャージ状態に入り、靭性保護と一定層数の「虫卵」を獲得する、次の行動まで継続。次の行動で味方全体に「壊星の卵」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501110,
+          "skill_name": "蟲海の併呑",
+          "skill_desc": "攻撃を受けた後、 召喚物のスウォームを召喚する。弱点撃破される時、敵全体に量子属性ダメージを与え、自身以外の敵の受けるダメージをアップさせ、弱点撃破状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501111,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501112,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501113,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501114,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501115,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501116,
+          "skill_name": "無限繁殖",
+          "skill_desc": "ターンが終了する時に一定数の「虫卵」を獲得する。「虫の断末魔」または「蝕む断末魔」を受ける時、「虫卵」を1層失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802501102,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802501101,
+          "skill_name": "王虫砲",
+          "skill_desc": "指定した味方単体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501102,
+          "skill_name": "瓦解蟄毒",
+          "skill_desc": "指定した味方単体に量子ダメージを与え、高確率で攻撃を受けた味方をもつれ状態にする。同時に「蝕蟄虫」を1体召喚する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 802501103,
+          "skill_name": "熱解死光",
+          "skill_desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501104,
+          "skill_name": "共食い",
+          "skill_desc": "「虫卵」を消費して召喚物のスウォームを強化する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501106,
+          "skill_name": "壊星の卵",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802501107,
+          "skill_name": "卵の世話",
+          "skill_desc": "チャージ状態に入り、靭性保護と一定層数の「虫卵」を獲得する、次の行動まで継続。次の行動で味方全体に「壊星の卵」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501110,
+          "skill_name": "蟲海の併呑",
+          "skill_desc": "攻撃を受けた後、 召喚物のスウォームを召喚する。弱点撃破される時、敵全体に量子属性ダメージを与え、自身以外の敵の受けるダメージをアップさせ、弱点撃破状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501111,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501112,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501113,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501114,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501115,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501116,
+          "skill_name": "無限繁殖",
+          "skill_desc": "ターンが終了する時に一定数の「虫卵」を獲得する。「虫の断末魔」または「蝕む断末魔」を受ける時、「虫卵」を1層失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802501103,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802501101,
+          "skill_name": "王虫砲",
+          "skill_desc": "指定した味方単体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501102,
+          "skill_name": "瓦解蟄毒",
+          "skill_desc": "指定した味方単体に量子ダメージを与え、高確率で攻撃を受けた味方をもつれ状態にする。同時に「蝕蟄虫」を1体召喚する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 802501103,
+          "skill_name": "熱解死光",
+          "skill_desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501104,
+          "skill_name": "共食い",
+          "skill_desc": "「虫卵」を消費して召喚物のスウォームを強化する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501106,
+          "skill_name": "壊星の卵",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802501107,
+          "skill_name": "卵の世話",
+          "skill_desc": "チャージ状態に入り、靭性保護と一定層数の「虫卵」を獲得する、次の行動まで継続。次の行動で味方全体に「壊星の卵」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501110,
+          "skill_name": "蟲海の併呑",
+          "skill_desc": "攻撃を受けた後、 召喚物のスウォームを召喚する。弱点撃破される時、敵全体に量子属性ダメージを与え、自身以外の敵の受けるダメージをアップさせ、弱点撃破状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501111,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501112,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501113,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501114,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501115,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501116,
+          "skill_name": "無限繁殖",
+          "skill_desc": "ターンが終了する時に一定数の「虫卵」を獲得する。「虫の断末魔」または「蝕む断末魔」を受ける時、「虫卵」を1層失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802501104,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 120,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802501101,
+          "skill_name": "王虫砲",
+          "skill_desc": "指定した味方単体に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501102,
+          "skill_name": "瓦解蟄毒",
+          "skill_desc": "指定した味方単体に量子ダメージを与え、高確率で攻撃を受けた味方をもつれ状態にする。同時に「蝕蟄虫」を1体召喚する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 802501103,
+          "skill_name": "熱解死光",
+          "skill_desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501104,
+          "skill_name": "共食い",
+          "skill_desc": "「虫卵」を消費して召喚物のスウォームを強化する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501106,
+          "skill_name": "壊星の卵",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802501107,
+          "skill_name": "卵の世話",
+          "skill_desc": "チャージ状態に入り、靭性保護と一定層数の「虫卵」を獲得する、次の行動まで継続。次の行動で味方全体に「壊星の卵」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501110,
+          "skill_name": "蟲海の併呑",
+          "skill_desc": "攻撃を受けた後、 召喚物のスウォームを召喚する。弱点撃破される時、敵全体に量子属性ダメージを与え、自身以外の敵の受けるダメージをアップさせ、弱点撃破状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501111,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501112,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501113,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501114,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501115,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501116,
+          "skill_name": "無限繁殖",
+          "skill_desc": "ターンが終了する時に一定数の「虫卵」を獲得する。「虫の断末魔」または「蝕む断末魔」を受ける時、「虫卵」を1層失う。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8025011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

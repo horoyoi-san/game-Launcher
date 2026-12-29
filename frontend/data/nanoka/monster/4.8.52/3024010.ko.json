@@ -1,0 +1,1427 @@
+{
+  "id": 3024010,
+  "name": "아젠티",
+  "desc": "「미의 기사단」의 고전적인 기사. 실종된 「미(美)」의 에이언즈 이드릴라를 경건한 마음으로 흠모하고 있다.\\n정직하고 당당하며, 우주를 유람하면서 이드릴라의 명성을 널리 알린다",
+  "monster_camp_id": 7,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401001,
+      "attack_modify_ratio": 0.909091,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401003,
+      "attack_modify_ratio": 0.909091,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -44,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -120,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -24,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401007,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 216,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 1020,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401008,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 216,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 1020,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401009,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 216,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401013,
+      "attack_modify_ratio": 2.222716,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.537667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401014,
+      "attack_modify_ratio": 2.222716,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.595,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401015,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.066667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 36,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -120,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401001,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401002,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401003,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401004,
+          "skill_name": "강인한 영혼",
+          "skill_desc": "조각상 속의 미(美)의 영혼을 1개 해방하고, 영혼이 해방된 조각상의 스킬 효과가 강화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401005,
+          "skill_name": "미(美)의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401007,
+          "skill_name": "창과 방패",
+          "skill_desc": "랜덤으로 [창끝], [방패], [수훈] 조각상을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

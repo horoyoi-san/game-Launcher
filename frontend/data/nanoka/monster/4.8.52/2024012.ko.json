@@ -1,0 +1,667 @@
+{
+  "id": 2024012,
+  "name": "풍요 현록(완벽)",
+  "desc": "코드가 영향을 받은 완벽한 홀로그램. 원본 레퍼런스는 「불멸의 거목」에서 탄생해 그 뿌리를 지키는 상서로운 동물. 자취 닿는 곳에 은택이 피어나니, 메마른 가지에 생기가 흐르리라.\\n태고 시대의 전쟁에서 자멸한 후 「불멸의 거목」은 마침내 스텔라론의 보수를 받고 다시 자란다. 이때 선인들이 만든 진기한 동물들은 옛꿈을 다시 찾듯 속속들이 찾아온다",
+  "monster_camp_id": 2,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 697.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2024012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401201,
+          "skill_name": "꽃자루 • 소슬바람",
+          "skill_desc": "불멸의 거목 우듬지 [소슬바람의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401202,
+          "skill_name": "꽃자루 • 담황색 잎",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401203,
+          "skill_name": "꽃자루 • 무성한 꽃",
+          "skill_desc": "불멸의 거목 우듬지 [무성한 꽃의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401204,
+          "skill_name": "꽃자루 • 탐스러운 과실",
+          "skill_desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401205,
+          "skill_name": "울부짖음",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401206,
+          "skill_name": "부드러운 바람",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401207,
+          "skill_name": "교란",
+          "skill_desc": "방어력이 증가하고 자신의 강인성이 감소되지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401208,
+          "skill_name": "반룡촉",
+          "skill_desc": "필드 위에 [탐스러운 과실] 2개가 존재하면, 즉시 해당 스킬을 발동해 모든 아군에게 대량의 번개 속성 피해를 가한다. 필드 위에 [불멸의 거목 우듬지]의 수가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [탐스러운 과실의 가지]가 제거된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401209,
+          "skill_name": "영생",
+          "skill_desc": "즉시 HP를 회복하고 [신수 환생]을 1스택 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401210,
+          "skill_name": "꽃자루 • 덩굴 유인",
+          "skill_desc": "불멸의 거목 우듬지 [소슬바람의 가지] 2개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401211,
+          "skill_name": "꽃자루 • 버드나무 가지",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401212,
+          "skill_name": "꽃자루 • 무성한 초목",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개, 불멸의 거목 우듬지 [무성한 꽃의 가지] 1개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401213,
+          "skill_name": "꽃자루 • 뒤엉킨 덩굴",
+          "skill_desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지] 2개, 불멸의 거목 우듬지 [담황색 잎의 가지] 1개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401214,
+          "skill_name": "생기 충만",
+          "skill_desc": "풍요 현록이 적으로부터 버프 효과를 획득할 때마다, 풍요 현록과 모든 불멸의 거목 우듬지가 가하는 피해가 소폭 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 256,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 660,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401201,
+          "skill_name": "꽃자루 • 소슬바람",
+          "skill_desc": "불멸의 거목 우듬지 [소슬바람의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401202,
+          "skill_name": "꽃자루 • 담황색 잎",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401203,
+          "skill_name": "꽃자루 • 무성한 꽃",
+          "skill_desc": "불멸의 거목 우듬지 [무성한 꽃의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401204,
+          "skill_name": "꽃자루 • 탐스러운 과실",
+          "skill_desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401205,
+          "skill_name": "울부짖음",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401206,
+          "skill_name": "부드러운 바람",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401207,
+          "skill_name": "교란",
+          "skill_desc": "방어력이 증가하고 자신의 강인성이 감소되지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401208,
+          "skill_name": "반룡촉",
+          "skill_desc": "필드 위에 [탐스러운 과실] 2개가 존재하면, 즉시 해당 스킬을 발동해 모든 아군에게 대량의 번개 속성 피해를 가한다. 필드 위에 [불멸의 거목 우듬지]의 수가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [탐스러운 과실의 가지]가 제거된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401209,
+          "skill_name": "영생",
+          "skill_desc": "즉시 HP를 회복하고 [신수 환생]을 1스택 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401210,
+          "skill_name": "꽃자루 • 덩굴 유인",
+          "skill_desc": "불멸의 거목 우듬지 [소슬바람의 가지] 2개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401211,
+          "skill_name": "꽃자루 • 버드나무 가지",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401212,
+          "skill_name": "꽃자루 • 무성한 초목",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개, 불멸의 거목 우듬지 [무성한 꽃의 가지] 1개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401213,
+          "skill_name": "꽃자루 • 뒤엉킨 덩굴",
+          "skill_desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지] 2개, 불멸의 거목 우듬지 [담황색 잎의 가지] 1개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401214,
+          "skill_name": "생기 충만",
+          "skill_desc": "풍요 현록이 적으로부터 버프 효과를 획득할 때마다, 풍요 현록과 모든 불멸의 거목 우듬지가 가하는 피해가 소폭 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401202,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 4,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -120,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401201,
+          "skill_name": "꽃자루 • 소슬바람",
+          "skill_desc": "불멸의 거목 우듬지 [소슬바람의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401202,
+          "skill_name": "꽃자루 • 담황색 잎",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401203,
+          "skill_name": "꽃자루 • 무성한 꽃",
+          "skill_desc": "불멸의 거목 우듬지 [무성한 꽃의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401204,
+          "skill_name": "꽃자루 • 탐스러운 과실",
+          "skill_desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401205,
+          "skill_name": "울부짖음",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401206,
+          "skill_name": "부드러운 바람",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401207,
+          "skill_name": "교란",
+          "skill_desc": "방어력이 증가하고 자신의 강인성이 감소되지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401208,
+          "skill_name": "반룡촉",
+          "skill_desc": "필드 위에 [탐스러운 과실] 2개가 존재하면, 즉시 해당 스킬을 발동해 모든 아군에게 대량의 번개 속성 피해를 가한다. 필드 위에 [불멸의 거목 우듬지]의 수가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [탐스러운 과실의 가지]가 제거된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401209,
+          "skill_name": "영생",
+          "skill_desc": "즉시 HP를 회복하고 [신수 환생]을 1스택 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401210,
+          "skill_name": "꽃자루 • 덩굴 유인",
+          "skill_desc": "불멸의 거목 우듬지 [소슬바람의 가지] 2개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401211,
+          "skill_name": "꽃자루 • 버드나무 가지",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401212,
+          "skill_name": "꽃자루 • 무성한 초목",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개, 불멸의 거목 우듬지 [무성한 꽃의 가지] 1개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401213,
+          "skill_name": "꽃자루 • 뒤엉킨 덩굴",
+          "skill_desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지] 2개, 불멸의 거목 우듬지 [담황색 잎의 가지] 1개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401214,
+          "skill_name": "생기 충만",
+          "skill_desc": "풍요 현록이 적으로부터 버프 효과를 획득할 때마다, 풍요 현록과 모든 불멸의 거목 우듬지가 가하는 피해가 소폭 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401203,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.733333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 330,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401201,
+          "skill_name": "꽃자루 • 소슬바람",
+          "skill_desc": "불멸의 거목 우듬지 [소슬바람의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401202,
+          "skill_name": "꽃자루 • 담황색 잎",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401203,
+          "skill_name": "꽃자루 • 무성한 꽃",
+          "skill_desc": "불멸의 거목 우듬지 [무성한 꽃의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401204,
+          "skill_name": "꽃자루 • 탐스러운 과실",
+          "skill_desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401205,
+          "skill_name": "울부짖음",
+          "skill_desc": "지정된 단일 아군에게 번개 속성 피해를 가한다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401206,
+          "skill_name": "부드러운 바람",
+          "skill_desc": "모든 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401207,
+          "skill_name": "교란",
+          "skill_desc": "방어력이 증가하고 자신의 강인성이 감소되지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401208,
+          "skill_name": "반룡촉",
+          "skill_desc": "필드 위에 [탐스러운 과실] 2개가 존재하면, 즉시 해당 스킬을 발동해 모든 아군에게 대량의 번개 속성 피해를 가한다. 필드 위에 [불멸의 거목 우듬지]의 수가 많을수록 가하는 피해가 증가한다. 스킬 발동 후, 필드 위 모든 [탐스러운 과실의 가지]가 제거된다",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401209,
+          "skill_name": "영생",
+          "skill_desc": "즉시 HP를 회복하고 [신수 환생]을 1스택 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401210,
+          "skill_name": "꽃자루 • 덩굴 유인",
+          "skill_desc": "불멸의 거목 우듬지 [소슬바람의 가지] 2개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401211,
+          "skill_name": "꽃자루 • 버드나무 가지",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401212,
+          "skill_name": "꽃자루 • 무성한 초목",
+          "skill_desc": "불멸의 거목 우듬지 [담황색 잎의 가지] 2개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개, 불멸의 거목 우듬지 [무성한 꽃의 가지] 1개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401213,
+          "skill_name": "꽃자루 • 뒤엉킨 덩굴",
+          "skill_desc": "불멸의 거목 우듬지 [탐스러운 과실의 가지] 2개, 불멸의 거목 우듬지 [담황색 잎의 가지] 1개, 불멸의 거목 우듬지 [소슬바람의 가지] 1개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401214,
+          "skill_name": "생기 충만",
+          "skill_desc": "풍요 현록이 적으로부터 버프 효과를 획득할 때마다, 풍요 현록과 모든 불멸의 거목 우듬지가 가하는 피해가 소폭 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2024012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.66
+    }
+  ]
+}

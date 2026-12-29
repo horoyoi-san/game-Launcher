@@ -1,0 +1,297 @@
+{
+  "id": 6042020,
+  "name": "멸망의 개구리 심벌즈",
+  "desc": "모닥불 협회에서 사용하는 소형 메시지 전달 장치. 종종 이상한 구석으로 숨어들기 때문에 음향 위치 추적 시스템이 장착되어 있다.\\n종말의 침식을 받아 변이를 일으켰고, 움직이는 종말파 방사기가 되었다. 개구리 울음소리 같은 소음으로 사람의 정신을 혼란스럽게 한다",
+  "monster_camp_id": 22,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6042020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 6042020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 604202001,
+          "skill_name": "막다른 길의 심벌즈와 북",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하며, 높은 확률로 피격된 아군을 [탁음-경미] 상태에 빠트린다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 604202002,
+          "skill_name": "멸망의 개구리 울음소리",
+          "skill_desc": "치명적인 공격을 받을 시 [노이즈] 상태일 경우, 모든 아군에게 양자 속성 피해를 가하고, 높은 확률로 피격된 아군을 [탁음-강렬] 상태에 빠트린다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 604202003,
+          "skill_name": "종말의 메아리",
+          "skill_desc": "전투 진입 시 [노이즈] 상태가 된다. 지속 피해 또는 <color=#8492fa><u>시간 역행 피해</u></color>를 받을 시, [노이즈] 상태가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000039": {
+              "name": "시간 역행 피해",
+              "desc": "종말의 영향을 받은 캐릭터가 가하는 피해. 역격파 피해는 시간 역행 피해에 속한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 604202001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 604202001,
+          "skill_name": "막다른 길의 심벌즈와 북",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하며, 높은 확률로 피격된 아군을 [탁음-경미] 상태에 빠트린다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 604202002,
+          "skill_name": "멸망의 개구리 울음소리",
+          "skill_desc": "치명적인 공격을 받을 시 [노이즈] 상태일 경우, 모든 아군에게 양자 속성 피해를 가하고, 높은 확률로 피격된 아군을 [탁음-강렬] 상태에 빠트린다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 604202003,
+          "skill_name": "종말의 메아리",
+          "skill_desc": "전투 진입 시 [노이즈] 상태가 된다. 지속 피해 또는 <color=#8492fa><u>시간 역행 피해</u></color>를 받을 시, [노이즈] 상태가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000039": {
+              "name": "시간 역행 피해",
+              "desc": "종말의 영향을 받은 캐릭터가 가하는 피해. 역격파 피해는 시간 역행 피해에 속한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6042020,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6042020,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    }
+  ]
+}

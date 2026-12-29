@@ -1,0 +1,290 @@
+{
+  "id": 3024030,
+  "name": "Harbinger of Death: Swarm Nightmare",
+  "desc": "As though the Glamoth Iron Cavalry armor was corroded by Propagation, beneath the shell covered in strange matter lies only a wish twisted by the Stellaron. Deep within the dreamscape, the Swarm Disaster resurfaces in this form.",
+  "monster_camp_id": 8,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 7440,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024030,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302403001,
+          "skill_name": "Malignform Elytra",
+          "skill_desc": "Deals minor Fire DMG to one designated target.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403002,
+          "skill_name": "Rapacious Appendages",
+          "skill_desc": "Deals minor Fire DMG to one designated target and any adjacent targets.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403003,
+          "skill_name": "Encroach, Mangle, Sate",
+          "skill_desc": "Deals Fire DMG to one designated target.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403004,
+          "skill_name": "Rend, Putrefy, Engorge",
+          "skill_desc": "Enters \"Gene Duplication\" state, increasing this unit's SPD. Summons \"Juvenile Sting\" and apply \"Rapid Evolution\" state to it. A target character and their summoned target can immediately take action and enter the \"Nemesis\" state, increasing their Break Effect. When targets not in the \"Nemesis\" state attack friendly units in the \"Rapid Evolution\" state, they cannot deal CRIT Hit effects.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403005,
+          "skill_name": "Primordial Tide, Swarm of Death",
+          "skill_desc": "Deals massive Fire DMG to all targets.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403006,
+          "skill_name": "Primal Hunger",
+          "skill_desc": "Increases the SPD of \"Juvenile Sting\" summoned by this unit.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403007,
+          "skill_name": "Whirling Carapace",
+          "skill_desc": "When \"Harbinger of Death: Swarm Nightmare\" is attacked, a portion of its reduced HP is converted into \"Corrosion.\" When \"Harbinger of Death: Swarm Nightmare\" uses \"Primordial Tide, Swarm of Death,\" it will recover HP equal to the corrosion amount.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403008,
+          "skill_name": "Symbiosis, Swarm, Gnaw",
+          "skill_desc": "After entering the \"Gene Duplication\" state, the field enters Combustion. \"Gene Duplication\" is dispelled when all summoned \"Juvenile Sting\" are defeated. When \"Gene Duplication\" is dispelled, \"Harbinger of Death: Swarm Nightmare\" receives increased DMG, and dispels the \"Corrosion\" state.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403009,
+          "skill_name": "Universal Blight, Howl of the Life Eater",
+          "skill_desc": "After entering the \"Gene Duplication\" state, whenever this unit uses an attack, it additionally deals minor Fire DMG based on the number of \"Juvenile Sting\" remaining. When any \"Juvenile Sting\" uses an attack, \"Harbinger of Death: Swarm Nightmare\" gains a stack of \"Mortal Instinct.\" When \"Mortal Instinct\" reaches a certain number of stacks, \"Harbinger of Death: Swarm Nightmare\" will immediately take action, uses \"Primordial Tide, Swarm of Death\" and clear all \"Mortal Instinct\" stacks. \"Juvenile Sting\" will prioritize attacking ally characters in the \"Nemesis\" state.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302403001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302403004,
+          "skill_name": "Rend, Putrefy, Engorge",
+          "skill_desc": "Enters \"Gene Duplication\" state, increasing this unit's SPD. Summons \"Juvenile Sting\" and apply \"Rapid Evolution\" state to it. A target character and their summoned target can immediately take action and enter the \"Nemesis\" state, increasing their Break Effect. When targets not in the \"Nemesis\" state attack friendly units in the \"Rapid Evolution\" state, they cannot deal CRIT Hit effects.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403005,
+          "skill_name": "Primordial Tide, Swarm of Death",
+          "skill_desc": "Deals massive Fire DMG to all targets.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403001,
+          "skill_name": "Malignform Elytra",
+          "skill_desc": "Deals minor Fire DMG to one designated target.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403002,
+          "skill_name": "Rapacious Appendages",
+          "skill_desc": "Deals minor Fire DMG to one designated target and any adjacent targets.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403003,
+          "skill_name": "Encroach, Mangle, Sate",
+          "skill_desc": "Deals Fire DMG to one designated target.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403006,
+          "skill_name": "Primal Hunger",
+          "skill_desc": "Increases the SPD of \"Juvenile Sting\" summoned by this unit.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403007,
+          "skill_name": "Whirling Carapace",
+          "skill_desc": "When \"Harbinger of Death: Swarm Nightmare\" is attacked, a portion of its reduced HP is converted into \"Corrosion.\" When \"Harbinger of Death: Swarm Nightmare\" uses \"Primordial Tide, Swarm of Death,\" it will recover HP equal to the corrosion amount.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403008,
+          "skill_name": "Symbiosis, Swarm, Gnaw",
+          "skill_desc": "After entering the \"Gene Duplication\" state, the field enters Combustion. \"Gene Duplication\" is dispelled when all summoned \"Juvenile Sting\" are defeated. When \"Gene Duplication\" is dispelled, \"Harbinger of Death: Swarm Nightmare\" receives increased DMG, and dispels the \"Corrosion\" state.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403009,
+          "skill_name": "Universal Blight, Howl of the Life Eater",
+          "skill_desc": "After entering the \"Gene Duplication\" state, whenever this unit uses an attack, it additionally deals minor Fire DMG based on the number of \"Juvenile Sting\" remaining. When any \"Juvenile Sting\" uses an attack, \"Harbinger of Death: Swarm Nightmare\" gains a stack of \"Mortal Instinct.\" When \"Mortal Instinct\" reaches a certain number of stacks, \"Harbinger of Death: Swarm Nightmare\" will immediately take action, uses \"Primordial Tide, Swarm of Death\" and clear all \"Mortal Instinct\" stacks. \"Juvenile Sting\" will prioritize attacking ally characters in the \"Nemesis\" state.",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302403010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024030,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024030,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024030,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024030,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024030,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024030,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024030,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

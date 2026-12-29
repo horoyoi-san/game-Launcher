@@ -1,0 +1,441 @@
+{
+  "id": 8033020,
+  "name": "「등대」",
+  "desc": "아스트로폴리스의 슈퍼 히어로. 지식학회의 성과인 최첨단 과학 기술로 무장한 채 전력을 다해 악을 척결하며 도시의 평화를 지키고 있다. 5년 동안, 그는 크고 작은 재난 속에서 아스트로폴리스의 주민들을 수차례 구해냈다.\\n일각에서는 이러한 위업을 절대 혼자 힘으로 해냈을 리 없으며, 이른바 「등대」라는 자도 엔터테인먼트 산업 복합체가 포장해 낸 거짓된 우상에 불과하다고 지적한다. 하지만 사람들은 위기에 빠졌을 때 누군가가 모든 것을 짊어져 주기를 간절히 바라고 있다——그들은 그저 「등대」의 갑옷 아래에 더욱 어두운 비밀이 숨겨져 있다는 사실을 알지 못했을 뿐이다……",
+  "monster_camp_id": 9,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1302,
+  "initial_delay_ratio": null,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8033020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 8033020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803302001,
+          "skill_name": "휩쓰는 빛",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302003,
+          "skill_name": "불굴의 정의",
+          "skill_desc": "[제악] 상태에 진입하며, 자신은 일정 스택의 [모두의 소원]을 획득하고 모든 적에게 [약점 무효] 효과를 부여하며, 다음 행동 시 [악의 근절]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302004,
+          "skill_name": "악의 근절",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가하고, 피격된 아군의 행동 게이지를 감소시킨다. 해당 스킬 발동 시 자신이 보유한 [모두의 소원] 효과 1스택당 [악의 근절]의 피해 배율이 일정 비율 증가하며, 이후 [모두의 소원] 스택을 초기화하고 모든 적의 [약점 무효]와 [격려] 효과를 해제한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302005,
+          "skill_name": "항로 인도",
+          "skill_desc": "[제악] 상태일 때 모든 적은 「등대」의 [모두의 소원] 스택 수와 동일한 [격려] 효과를 획득하며, 스택당 보유자가 받는 피해가 감소한다. 「등대」가 아군의 공격을 받으면 [모두의 소원]이 1스택 감소하고, 임의의 적이 아군에게 공격을 발동한 후 [모두의 소원]이 1스택 증가한다. 「등대」의 [모두의 소원] 스택이 0이 되면 자신의 제어류 디버프 상태와 [제악] 상태를 해제하고, 행동 게이지가 감소하며 모든 적에게 [타락] 효과를 부여하는 동시에 모든 적의 [격려] 효과를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302002,
+          "skill_name": "정의 전선",
+          "skill_desc": "[아스트로폴리스 가드]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803302001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 4.642857,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803302001,
+          "skill_name": "휩쓰는 빛",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302003,
+          "skill_name": "불굴의 정의",
+          "skill_desc": "[제악] 상태에 진입하며, 자신은 일정 스택의 [모두의 소원]을 획득하고 모든 적에게 [약점 무효] 효과를 부여하며, 다음 행동 시 [악의 근절]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302004,
+          "skill_name": "악의 근절",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가하고, 피격된 아군의 행동 게이지를 감소시킨다. 해당 스킬 발동 시 자신이 보유한 [모두의 소원] 효과 1스택당 [악의 근절]의 피해 배율이 일정 비율 증가하며, 이후 [모두의 소원] 스택을 초기화하고 모든 적의 [약점 무효]와 [격려] 효과를 해제한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302005,
+          "skill_name": "항로 인도",
+          "skill_desc": "[제악] 상태일 때 모든 적은 「등대」의 [모두의 소원] 스택 수와 동일한 [격려] 효과를 획득하며, 스택당 보유자가 받는 피해가 감소한다. 「등대」가 아군의 공격을 받으면 [모두의 소원]이 1스택 감소하고, 임의의 적이 아군에게 공격을 발동한 후 [모두의 소원]이 1스택 증가한다. 「등대」의 [모두의 소원] 스택이 0이 되면 자신의 제어류 디버프 상태와 [제악] 상태를 해제하고, 행동 게이지가 감소하며 모든 적에게 [타락] 효과를 부여하는 동시에 모든 적의 [격려] 효과를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302002,
+          "skill_name": "정의 전선",
+          "skill_desc": "[아스트로폴리스 가드]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803302002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.535714,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -4,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803302001,
+          "skill_name": "휩쓰는 빛",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302003,
+          "skill_name": "불굴의 정의",
+          "skill_desc": "[제악] 상태에 진입하며, 자신은 일정 스택의 [모두의 소원]을 획득하고 모든 적에게 [약점 무효] 효과를 부여하며, 다음 행동 시 [악의 근절]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302004,
+          "skill_name": "악의 근절",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가하고, 피격된 아군의 행동 게이지를 감소시킨다. 해당 스킬 발동 시 자신이 보유한 [모두의 소원] 효과 1스택당 [악의 근절]의 피해 배율이 일정 비율 증가하며, 이후 [모두의 소원] 스택을 초기화하고 모든 적의 [약점 무효]와 [격려] 효과를 해제한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302005,
+          "skill_name": "항로 인도",
+          "skill_desc": "[제악] 상태일 때 모든 적은 「등대」의 [모두의 소원] 스택 수와 동일한 [격려] 효과를 획득하며, 스택당 보유자가 받는 피해가 감소한다. 「등대」가 아군의 공격을 받으면 [모두의 소원]이 1스택 감소하고, 임의의 적이 아군에게 공격을 발동한 후 [모두의 소원]이 1스택 증가한다. 「등대」의 [모두의 소원] 스택이 0이 되면 자신의 제어류 디버프 상태와 [제악] 상태를 해제하고, 행동 게이지가 감소하며 모든 적에게 [타락] 효과를 부여하는 동시에 모든 적의 [격려] 효과를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302002,
+          "skill_name": "정의 전선",
+          "skill_desc": "[아스트로폴리스 가드]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803302003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.714286,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803302001,
+          "skill_name": "휩쓰는 빛",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302003,
+          "skill_name": "불굴의 정의",
+          "skill_desc": "[제악] 상태에 진입하며, 자신은 일정 스택의 [모두의 소원]을 획득하고 모든 적에게 [약점 무효] 효과를 부여하며, 다음 행동 시 [악의 근절]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302004,
+          "skill_name": "악의 근절",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가하고, 피격된 아군의 행동 게이지를 감소시킨다. 해당 스킬 발동 시 자신이 보유한 [모두의 소원] 효과 1스택당 [악의 근절]의 피해 배율이 일정 비율 증가하며, 이후 [모두의 소원] 스택을 초기화하고 모든 적의 [약점 무효]와 [격려] 효과를 해제한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 803302005,
+          "skill_name": "항로 인도",
+          "skill_desc": "[제악] 상태일 때 모든 적은 「등대」의 [모두의 소원] 스택 수와 동일한 [격려] 효과를 획득하며, 스택당 보유자가 받는 피해가 감소한다. 「등대」가 아군의 공격을 받으면 [모두의 소원]이 1스택 감소하고, 임의의 적이 아군에게 공격을 발동한 후 [모두의 소원]이 1스택 증가한다. 「등대」의 [모두의 소원] 스택이 0이 되면 자신의 제어류 디버프 상태와 [제악] 상태를 해제하고, 행동 게이지가 감소하며 모든 적에게 [타락] 효과를 부여하는 동시에 모든 적의 [격려] 효과를 해제한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803302002,
+          "skill_name": "정의 전선",
+          "skill_desc": "[아스트로폴리스 가드]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8033020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8033020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    }
+  ]
+}

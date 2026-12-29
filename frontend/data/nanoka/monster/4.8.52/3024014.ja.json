@@ -1,0 +1,176 @@
+{
+  "id": 3024014,
+  "name": "アルジェンティ",
+  "desc": "「純美の騎士団」の古典的な騎士。行方不明になっている「純美」の星神イドリラを敬虔に慕っていた。\\n正直で、堂々とした性格の人。宇宙を漫遊し、イドリラの名を広めている。",
+  "monster_camp_id": null,
+  "attack_base": 7.2,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 9300,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401401,
+          "skill_name": "敬虔と誠実",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401402,
+          "skill_name": "敬虔と誠実に至るまで",
+          "skill_desc": "指定した味方単体および隣接する味方に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401403,
+          "skill_name": "槍と盾",
+          "skill_desc": "ランダムで「槍先」、「盾」、「叙勲」の彫刻を召喚する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401404,
+          "skill_name": "愛の霊はこう語った",
+          "skill_desc": "彫刻の中の純美の魂を1つ昇華する。魂を昇華された彫刻のスキル効果が強化され、即座に行動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401405,
+          "skill_name": "純美の勇気賛歌",
+          "skill_desc": "味方全体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401406,
+          "skill_name": "罪と浄化",
+          "skill_desc": "すべての彫刻の中の純美の魂を昇華する。魂を昇華された彫刻のスキル効果が強化される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401407,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401408,
+          "skill_name": "騎士団",
+          "skill_desc": "「槍先」を4体召喚する。フィールド上にすでに彫刻がある場合、そのHPを全回復する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401410,
+          "skill_name": "厳かなる殉身",
+          "skill_desc": "「純美の勇気賛歌」を発動するたびに、自身の与ダメージがアップする。与ダメージアップ効果は累積できる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

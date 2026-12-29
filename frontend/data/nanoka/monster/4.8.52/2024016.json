@@ -1,0 +1,1172 @@
+{
+  "id": 2024016,
+  "name": "Unwaning Ageless Immortal",
+  "desc": "An auspicious spiritual beast wrought into being by the Ambrosial Arbor and protects its roots. Its arrival brings along exuberant vegetation and promises good fortune.\\nOnce destroyed during ancient wars, the Ambrosial Arbor is mended by the Stellaron and finally revives. Rare creatures and legendary beasts made by celestials of the past all return to this world, like an old dream coming alive again.",
+  "monster_camp_id": 2,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 26040,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 720,
+  "stance_count": 3,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2024016,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. This unit's Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "After \"Twig of Lavish Fruits\" uses an ability, \"Unwaning Ageless Immortal\" gains 1 Charge. When Charge reaches its limit, immediately uses this ability, dealing Lightning DMG to all targets. The more \"<u>Ambrosial Arbor branches</u>\" on the field, the higher the DMG dealt.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "Back to Life",
+          "skill_desc": "All summons restore HP equal to a set percentage of \"Unwaning Ageless Immortal\"'s Max HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "Heavenbound One And All",
+          "skill_desc": "When combat begins, summons \"<u>Abominations of Abundance</u>\" and \"<u>Ambrosial Arbor branch</u>.\"\\nWhen a summon is defeated, deals minor True DMG to this unit, slightly reduces this unit's Toughness, then immediately summons new \"<u>Abominations of Abundance</u>\" or \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            },
+            "220240162": {
+              "name": "Abominations of Abundance",
+              "desc": "In this battle, the \"Mara-Struck Soldier\" and \"Disciples of Sanctus Medicus: Ballistarius\" summoned by the \"Unwaning Ageless Immortal\" are collectively referred to as \"Abominations of Abundance.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "Heavenbound One And All: Enhanced",
+          "skill_desc": "Upon phase change, summons \"Celestial Cherub,\" \"Celestial Maiden,\" and \"<u>Ambrosial Arbor branch</u>,\" and applies \"Right-Hand Man\" to \"Celestial Cherub\" and \"Celestial Maiden.\" While the \"Right-Hand Men\" are on the field, DMG taken by the \"Unwaning Ageless Immortal\" is greatly reduced.\\nWhen summons are defeated, deals minor True DMG to this unit and reduces this unit's Toughness by a minor amount. If the defeated unit is a \"Right-Hand Man,\" instead deals massive True DMG to this unit and reduces this unit's Toughness by a massive amount, then immediately summons a new \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "Power of Ascension",
+          "skill_desc": "When \"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" and \"Twig of Glorious Blooms\" are on the field, they produce unique <u>Halo</u> effects on other units respectively.\\n\"Twig of Wintry Wind\": DMG dealt by ally units inflicted with the \"Outrage\" state to all enemy units other than \"Twig of Wintry Wind\" is greatly reduced.\\n\"Twig of Marple Leaf\": All enemy units other than \"Twig of Marple Leaf\" have their actions Advanced Forward slightly after being attacked.\\n\"Twig of Glorious Blooms\": At the start of their turn, all enemy units other than \"Twig of Glorious Blooms\" and \"Unwaning Ageless Immortal\" recover a minor amount of HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "Halo",
+              "desc": "\"Halo\" effects remain active on specific units on the field. Multiple identical \"Halo\" effects cannot stack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "Power of Sustenance",
+          "skill_desc": "After a target unit defeats an \"<u>Ambrosial Arbor branch</u>\", they gain 1 stack of \"Power of Sustenance,\" increasing DMG dealt.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "Power Leak",
+          "skill_desc": "\"Unwaning Ageless Immortal\" will Transfer its Weakness Type to \"Right-Hand Men.\" When a \"Right-Hand Man\" is defeated, it Transfers its Weakness Type to \"Unwaning Ageless Immortal\" and other \"Right-Hand Man\" units.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401601,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. This unit's Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "After \"Twig of Lavish Fruits\" uses an ability, \"Unwaning Ageless Immortal\" gains 1 Charge. When Charge reaches its limit, immediately uses this ability, dealing Lightning DMG to all targets. The more \"<u>Ambrosial Arbor branches</u>\" on the field, the higher the DMG dealt.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "Back to Life",
+          "skill_desc": "All summons restore HP equal to a set percentage of \"Unwaning Ageless Immortal\"'s Max HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "Heavenbound One And All",
+          "skill_desc": "When combat begins, summons \"<u>Abominations of Abundance</u>\" and \"<u>Ambrosial Arbor branch</u>.\"\\nWhen a summon is defeated, deals minor True DMG to this unit, slightly reduces this unit's Toughness, then immediately summons new \"<u>Abominations of Abundance</u>\" or \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            },
+            "220240162": {
+              "name": "Abominations of Abundance",
+              "desc": "In this battle, the \"Mara-Struck Soldier\" and \"Disciples of Sanctus Medicus: Ballistarius\" summoned by the \"Unwaning Ageless Immortal\" are collectively referred to as \"Abominations of Abundance.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "Heavenbound One And All: Enhanced",
+          "skill_desc": "Upon phase change, summons \"Celestial Cherub,\" \"Celestial Maiden,\" and \"<u>Ambrosial Arbor branch</u>,\" and applies \"Right-Hand Man\" to \"Celestial Cherub\" and \"Celestial Maiden.\" While the \"Right-Hand Men\" are on the field, DMG taken by the \"Unwaning Ageless Immortal\" is greatly reduced.\\nWhen summons are defeated, deals minor True DMG to this unit and reduces this unit's Toughness by a minor amount. If the defeated unit is a \"Right-Hand Man,\" instead deals massive True DMG to this unit and reduces this unit's Toughness by a massive amount, then immediately summons a new \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "Power of Ascension",
+          "skill_desc": "When \"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" and \"Twig of Glorious Blooms\" are on the field, they produce unique <u>Halo</u> effects on other units respectively.\\n\"Twig of Wintry Wind\": DMG dealt by ally units inflicted with the \"Outrage\" state to all enemy units other than \"Twig of Wintry Wind\" is greatly reduced.\\n\"Twig of Marple Leaf\": All enemy units other than \"Twig of Marple Leaf\" have their actions Advanced Forward slightly after being attacked.\\n\"Twig of Glorious Blooms\": At the start of their turn, all enemy units other than \"Twig of Glorious Blooms\" and \"Unwaning Ageless Immortal\" recover a minor amount of HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "Halo",
+              "desc": "\"Halo\" effects remain active on specific units on the field. Multiple identical \"Halo\" effects cannot stack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "Power of Sustenance",
+          "skill_desc": "After a target unit defeats an \"<u>Ambrosial Arbor branch</u>\", they gain 1 stack of \"Power of Sustenance,\" increasing DMG dealt.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "Power Leak",
+          "skill_desc": "\"Unwaning Ageless Immortal\" will Transfer its Weakness Type to \"Right-Hand Men.\" When a \"Right-Hand Man\" is defeated, it Transfers its Weakness Type to \"Unwaning Ageless Immortal\" and other \"Right-Hand Man\" units.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401602,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. This unit's Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "After \"Twig of Lavish Fruits\" uses an ability, \"Unwaning Ageless Immortal\" gains 1 Charge. When Charge reaches its limit, immediately uses this ability, dealing Lightning DMG to all targets. The more \"<u>Ambrosial Arbor branches</u>\" on the field, the higher the DMG dealt.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "Back to Life",
+          "skill_desc": "All summons restore HP equal to a set percentage of \"Unwaning Ageless Immortal\"'s Max HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "Heavenbound One And All",
+          "skill_desc": "When combat begins, summons \"<u>Abominations of Abundance</u>\" and \"<u>Ambrosial Arbor branch</u>.\"\\nWhen a summon is defeated, deals minor True DMG to this unit, slightly reduces this unit's Toughness, then immediately summons new \"<u>Abominations of Abundance</u>\" or \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            },
+            "220240162": {
+              "name": "Abominations of Abundance",
+              "desc": "In this battle, the \"Mara-Struck Soldier\" and \"Disciples of Sanctus Medicus: Ballistarius\" summoned by the \"Unwaning Ageless Immortal\" are collectively referred to as \"Abominations of Abundance.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "Heavenbound One And All: Enhanced",
+          "skill_desc": "Upon phase change, summons \"Celestial Cherub,\" \"Celestial Maiden,\" and \"<u>Ambrosial Arbor branch</u>,\" and applies \"Right-Hand Man\" to \"Celestial Cherub\" and \"Celestial Maiden.\" While the \"Right-Hand Men\" are on the field, DMG taken by the \"Unwaning Ageless Immortal\" is greatly reduced.\\nWhen summons are defeated, deals minor True DMG to this unit and reduces this unit's Toughness by a minor amount. If the defeated unit is a \"Right-Hand Man,\" instead deals massive True DMG to this unit and reduces this unit's Toughness by a massive amount, then immediately summons a new \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "Power of Ascension",
+          "skill_desc": "When \"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" and \"Twig of Glorious Blooms\" are on the field, they produce unique <u>Halo</u> effects on other units respectively.\\n\"Twig of Wintry Wind\": DMG dealt by ally units inflicted with the \"Outrage\" state to all enemy units other than \"Twig of Wintry Wind\" is greatly reduced.\\n\"Twig of Marple Leaf\": All enemy units other than \"Twig of Marple Leaf\" have their actions Advanced Forward slightly after being attacked.\\n\"Twig of Glorious Blooms\": At the start of their turn, all enemy units other than \"Twig of Glorious Blooms\" and \"Unwaning Ageless Immortal\" recover a minor amount of HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "Halo",
+              "desc": "\"Halo\" effects remain active on specific units on the field. Multiple identical \"Halo\" effects cannot stack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "Power of Sustenance",
+          "skill_desc": "After a target unit defeats an \"<u>Ambrosial Arbor branch</u>\", they gain 1 stack of \"Power of Sustenance,\" increasing DMG dealt.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "Power Leak",
+          "skill_desc": "\"Unwaning Ageless Immortal\" will Transfer its Weakness Type to \"Right-Hand Men.\" When a \"Right-Hand Man\" is defeated, it Transfers its Weakness Type to \"Unwaning Ageless Immortal\" and other \"Right-Hand Man\" units.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401603,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. This unit's Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "After \"Twig of Lavish Fruits\" uses an ability, \"Unwaning Ageless Immortal\" gains 1 Charge. When Charge reaches its limit, immediately uses this ability, dealing Lightning DMG to all targets. The more \"<u>Ambrosial Arbor branches</u>\" on the field, the higher the DMG dealt.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "Back to Life",
+          "skill_desc": "All summons restore HP equal to a set percentage of \"Unwaning Ageless Immortal\"'s Max HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "Heavenbound One And All",
+          "skill_desc": "When combat begins, summons \"<u>Abominations of Abundance</u>\" and \"<u>Ambrosial Arbor branch</u>.\"\\nWhen a summon is defeated, deals minor True DMG to this unit, slightly reduces this unit's Toughness, then immediately summons new \"<u>Abominations of Abundance</u>\" or \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            },
+            "220240162": {
+              "name": "Abominations of Abundance",
+              "desc": "In this battle, the \"Mara-Struck Soldier\" and \"Disciples of Sanctus Medicus: Ballistarius\" summoned by the \"Unwaning Ageless Immortal\" are collectively referred to as \"Abominations of Abundance.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "Heavenbound One And All: Enhanced",
+          "skill_desc": "Upon phase change, summons \"Celestial Cherub,\" \"Celestial Maiden,\" and \"<u>Ambrosial Arbor branch</u>,\" and applies \"Right-Hand Man\" to \"Celestial Cherub\" and \"Celestial Maiden.\" While the \"Right-Hand Men\" are on the field, DMG taken by the \"Unwaning Ageless Immortal\" is greatly reduced.\\nWhen summons are defeated, deals minor True DMG to this unit and reduces this unit's Toughness by a minor amount. If the defeated unit is a \"Right-Hand Man,\" instead deals massive True DMG to this unit and reduces this unit's Toughness by a massive amount, then immediately summons a new \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "Power of Ascension",
+          "skill_desc": "When \"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" and \"Twig of Glorious Blooms\" are on the field, they produce unique <u>Halo</u> effects on other units respectively.\\n\"Twig of Wintry Wind\": DMG dealt by ally units inflicted with the \"Outrage\" state to all enemy units other than \"Twig of Wintry Wind\" is greatly reduced.\\n\"Twig of Marple Leaf\": All enemy units other than \"Twig of Marple Leaf\" have their actions Advanced Forward slightly after being attacked.\\n\"Twig of Glorious Blooms\": At the start of their turn, all enemy units other than \"Twig of Glorious Blooms\" and \"Unwaning Ageless Immortal\" recover a minor amount of HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "Halo",
+              "desc": "\"Halo\" effects remain active on specific units on the field. Multiple identical \"Halo\" effects cannot stack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "Power of Sustenance",
+          "skill_desc": "After a target unit defeats an \"<u>Ambrosial Arbor branch</u>\", they gain 1 stack of \"Power of Sustenance,\" increasing DMG dealt.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "Power Leak",
+          "skill_desc": "\"Unwaning Ageless Immortal\" will Transfer its Weakness Type to \"Right-Hand Men.\" When a \"Right-Hand Man\" is defeated, it Transfers its Weakness Type to \"Unwaning Ageless Immortal\" and other \"Right-Hand Man\" units.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 202401604,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401605,
+          "skill_name": "Wavering Bleat",
+          "skill_desc": "Deals Lightning DMG to one designated target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401606,
+          "skill_name": "Caress of Wind",
+          "skill_desc": "Deals minor Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401607,
+          "skill_name": "Hardy Leaf Sheath",
+          "skill_desc": "Increases DEF. This unit's Toughness cannot be reduced.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401608,
+          "skill_name": "Flamboyant Gore",
+          "skill_desc": "After \"Twig of Lavish Fruits\" uses an ability, \"Unwaning Ageless Immortal\" gains 1 Charge. When Charge reaches its limit, immediately uses this ability, dealing Lightning DMG to all targets. The more \"<u>Ambrosial Arbor branches</u>\" on the field, the higher the DMG dealt.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401609,
+          "skill_name": "Back to Life",
+          "skill_desc": "All summons restore HP equal to a set percentage of \"Unwaning Ageless Immortal\"'s Max HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401601,
+          "skill_name": "Pedicel: Wintry Wind",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Wintry Wind.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401602,
+          "skill_name": "Pedicel: Marple Leaf",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Marple Leaf.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401603,
+          "skill_name": "Pedicel: Glorious Blooms",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Glorious Blooms.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401604,
+          "skill_name": "Pedicel: Lavish Fruits",
+          "skill_desc": "Summons Ambrosial Arbor branch \"Twig of Lavish Fruits.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401610,
+          "skill_name": "Heavenbound One And All",
+          "skill_desc": "When combat begins, summons \"<u>Abominations of Abundance</u>\" and \"<u>Ambrosial Arbor branch</u>.\"\\nWhen a summon is defeated, deals minor True DMG to this unit, slightly reduces this unit's Toughness, then immediately summons new \"<u>Abominations of Abundance</u>\" or \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            },
+            "220240162": {
+              "name": "Abominations of Abundance",
+              "desc": "In this battle, the \"Mara-Struck Soldier\" and \"Disciples of Sanctus Medicus: Ballistarius\" summoned by the \"Unwaning Ageless Immortal\" are collectively referred to as \"Abominations of Abundance.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401611,
+          "skill_name": "Heavenbound One And All: Enhanced",
+          "skill_desc": "Upon phase change, summons \"Celestial Cherub,\" \"Celestial Maiden,\" and \"<u>Ambrosial Arbor branch</u>,\" and applies \"Right-Hand Man\" to \"Celestial Cherub\" and \"Celestial Maiden.\" While the \"Right-Hand Men\" are on the field, DMG taken by the \"Unwaning Ageless Immortal\" is greatly reduced.\\nWhen summons are defeated, deals minor True DMG to this unit and reduces this unit's Toughness by a minor amount. If the defeated unit is a \"Right-Hand Man,\" instead deals massive True DMG to this unit and reduces this unit's Toughness by a massive amount, then immediately summons a new \"<u>Ambrosial Arbor branch</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401612,
+          "skill_name": "Power of Ascension",
+          "skill_desc": "When \"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" and \"Twig of Glorious Blooms\" are on the field, they produce unique <u>Halo</u> effects on other units respectively.\\n\"Twig of Wintry Wind\": DMG dealt by ally units inflicted with the \"Outrage\" state to all enemy units other than \"Twig of Wintry Wind\" is greatly reduced.\\n\"Twig of Marple Leaf\": All enemy units other than \"Twig of Marple Leaf\" have their actions Advanced Forward slightly after being attacked.\\n\"Twig of Glorious Blooms\": At the start of their turn, all enemy units other than \"Twig of Glorious Blooms\" and \"Unwaning Ageless Immortal\" recover a minor amount of HP.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240163": {
+              "name": "Halo",
+              "desc": "\"Halo\" effects remain active on specific units on the field. Multiple identical \"Halo\" effects cannot stack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401613,
+          "skill_name": "Power of Sustenance",
+          "skill_desc": "After a target unit defeats an \"<u>Ambrosial Arbor branch</u>\", they gain 1 stack of \"Power of Sustenance,\" increasing DMG dealt.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220240161": {
+              "name": "Ambrosial Arbor branch",
+              "desc": "\"Twig of Wintry Wind,\" \"Twig of Marple Leaf,\" \"Twig of Glorious Blooms,\" and \"Twig of Lavish Fruits\" are collectively known as the \"Ambrosial Arbor branch.\"",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 202401614,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401615,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401616,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401617,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401618,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401619,
+          "skill_name": "Power Leak",
+          "skill_desc": "\"Unwaning Ageless Immortal\" will Transfer its Weakness Type to \"Right-Hand Men.\" When a \"Right-Hand Man\" is defeated, it Transfers its Weakness Type to \"Unwaning Ageless Immortal\" and other \"Right-Hand Man\" units.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2024016,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024016,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

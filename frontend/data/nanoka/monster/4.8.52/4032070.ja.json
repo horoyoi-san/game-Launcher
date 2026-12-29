@@ -1,0 +1,313 @@
+{
+  "id": 4032070,
+  "name": "操られたロゴス",
+  "desc": "世界の形、探求への欲望、そしてそれらに形を与えた果てしない空間——そのすべてから、あらゆる知恵を抱く知性が生まれた。それはもはや傀儡ではない。霊知の葬儀の中で命を終え、鉄で築かれた墓のみをこの世に残すだろう。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1488,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4032070.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 132,
+  "stance_base": null,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4032070,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 403207001,
+          "skill_name": "混沌へ",
+          "skill_desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403207002,
+          "skill_name": "愚かなる探求",
+          "skill_desc": "味方単体をロックオンし、「反乱を起こさん」状態になる。「反創造主」は次の行動で「暴政に屈することなかれ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403207003,
+          "skill_name": "誤謬と虚妄の抹消",
+          "skill_desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403207007,
+          "skill_name": "不生不滅",
+          "skill_desc": "「反創造主」以外のユニットがもたらす行動順を変化させる効果に抵抗できる。HPが0になる攻撃を受けた後、「ロゴス」は倒れずに「重傷」状態に入る。同時に、味方全体のEPを回復し、「<u>行動ロック</u>」状態を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "403501001": {
+              "name": "行動ロック",
+              "desc": "自身または他の味方や敵のターンが終了しても、自身の行動値は変わらない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403207004,
+          "skill_name": "破壊と再生",
+          "skill_desc": "味方全体に量子属性ダメージを与え、味方のSPを1減らす。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403207005,
+          "skill_name": "愚か者の反逆",
+          "skill_desc": "「反乱を起こさん」状態になり、「反創造主」は次の行動で「神の冠はいずれ砕け散る」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403207006,
+          "skill_name": "永劫回帰",
+          "skill_desc": "自身が「重傷」状態になった時、次の行動でHPを全回復し、「重傷」状態を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 403207001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 3.90625,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 12,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 403207001,
+          "skill_name": "混沌へ",
+          "skill_desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403207002,
+          "skill_name": "愚かなる探求",
+          "skill_desc": "味方単体をロックオンし、「反乱を起こさん」状態になる。「反創造主」は次の行動で「暴政に屈することなかれ」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403207003,
+          "skill_name": "誤謬と虚妄の抹消",
+          "skill_desc": "指定した味方単体および隣接する味方に量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403207007,
+          "skill_name": "不生不滅",
+          "skill_desc": "「反創造主」以外のユニットがもたらす行動順を変化させる効果に抵抗できる。HPが0になる攻撃を受けた後、「ロゴス」は倒れずに「重傷」状態に入る。同時に、味方全体のEPを回復し、「<u>行動ロック</u>」状態を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "403501001": {
+              "name": "行動ロック",
+              "desc": "自身または他の味方や敵のターンが終了しても、自身の行動値は変わらない。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403207004,
+          "skill_name": "破壊と再生",
+          "skill_desc": "味方全体に量子属性ダメージを与え、味方のSPを1減らす。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403207005,
+          "skill_name": "愚か者の反逆",
+          "skill_desc": "「反乱を起こさん」状態になり、「反創造主」は次の行動で「神の冠はいずれ砕け散る」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403207006,
+          "skill_name": "永劫回帰",
+          "skill_desc": "自身が「重傷」状態になった時、次の行動でHPを全回復し、「重傷」状態を解除する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4032070,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032070,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032070,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032070,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032070,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032070,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032070,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    }
+  ]
+}

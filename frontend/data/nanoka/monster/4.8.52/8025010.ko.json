@@ -1,0 +1,500 @@
+{
+  "id": 8025010,
+  "name": "쇄성의 왕충•스카라카바즈(모조)",
+  "desc": "완•매가 육성한 「번식」의 사도 복제 개체. 불완전한 모습으로 세상에 잠시 나타났다. 원형은 충황의 턱을 물려받은 거대 좀이다. 입에 천체도 찢는 광선을 모을 수 있으며, 부서진 뭇별을 번식의 온상으로 삼는다. 곤충 떼 재난 중에 각 행성이 겪은 악몽 중 하나였다",
+  "monster_camp_id": 8,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2232,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8025010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 120,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8025010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802501001,
+          "skill_name": "충왕포",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501002,
+          "skill_name": "분열독",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하며, 피격된 아군을 높은 확률로 얽힘 상태에 빠트린다. 동시에 [침식 칩충]을 1마리 소환한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 802501003,
+          "skill_name": "열분해 광선",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501005,
+          "skill_name": "번식하는 충갑",
+          "skill_desc": "다음 행동까지 [증식] 상태에 진입한다. 그동안 입는 피해량이 대폭 감소하고 피격될 때마다 [침식 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501006,
+          "skill_name": "부서진 별의 알",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802501007,
+          "skill_name": "재난을 낳는 충갑",
+          "skill_desc": "차지 후 다음 행동까지 [증식] 상태에 진입한다. 다음 행동 시 모든 아군에게 [부서진 별의 알]을 발동한다. 상태 지속 기간에 받는 피해가 대폭 감소하며, 피격될 때마다 [침식 칩충] 또는 [불완전 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802501001,
+      "attack_modify_ratio": 0.909091,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.75,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802501001,
+          "skill_name": "충왕포",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501002,
+          "skill_name": "분열독",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하며, 피격된 아군을 높은 확률로 얽힘 상태에 빠트린다. 동시에 [침식 칩충]을 1마리 소환한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 802501003,
+          "skill_name": "열분해 광선",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501005,
+          "skill_name": "번식하는 충갑",
+          "skill_desc": "다음 행동까지 [증식] 상태에 진입한다. 그동안 입는 피해량이 대폭 감소하고 피격될 때마다 [침식 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501006,
+          "skill_name": "부서진 별의 알",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802501007,
+          "skill_name": "재난을 낳는 충갑",
+          "skill_desc": "차지 후 다음 행동까지 [증식] 상태에 진입한다. 다음 행동 시 모든 아군에게 [부서진 별의 알]을 발동한다. 상태 지속 기간에 받는 피해가 대폭 감소하며, 피격될 때마다 [침식 칩충] 또는 [불완전 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802501002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.770833,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802501001,
+          "skill_name": "충왕포",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501002,
+          "skill_name": "분열독",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하며, 피격된 아군을 높은 확률로 얽힘 상태에 빠트린다. 동시에 [침식 칩충]을 1마리 소환한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 802501003,
+          "skill_name": "열분해 광선",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501005,
+          "skill_name": "번식하는 충갑",
+          "skill_desc": "다음 행동까지 [증식] 상태에 진입한다. 그동안 입는 피해량이 대폭 감소하고 피격될 때마다 [침식 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501006,
+          "skill_name": "부서진 별의 알",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802501007,
+          "skill_name": "재난을 낳는 충갑",
+          "skill_desc": "차지 후 다음 행동까지 [증식] 상태에 진입한다. 다음 행동 시 모든 아군에게 [부서진 별의 알]을 발동한다. 상태 지속 기간에 받는 피해가 대폭 감소하며, 피격될 때마다 [침식 칩충] 또는 [불완전 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 802501003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.979167,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 15,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 300,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 802501001,
+          "skill_name": "충왕포",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501002,
+          "skill_name": "분열독",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가하며, 피격된 아군을 높은 확률로 얽힘 상태에 빠트린다. 동시에 [침식 칩충]을 1마리 소환한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 802501003,
+          "skill_name": "열분해 광선",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 802501004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501005,
+          "skill_name": "번식하는 충갑",
+          "skill_desc": "다음 행동까지 [증식] 상태에 진입한다. 그동안 입는 피해량이 대폭 감소하고 피격될 때마다 [침식 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501006,
+          "skill_name": "부서진 별의 알",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 802501007,
+          "skill_name": "재난을 낳는 충갑",
+          "skill_desc": "차지 후 다음 행동까지 [증식] 상태에 진입한다. 다음 행동 시 모든 아군에게 [부서진 별의 알]을 발동한다. 상태 지속 기간에 받는 피해가 대폭 감소하며, 피격될 때마다 [침식 칩충] 또는 [불완전 칩충]을 소환한다. [증식] 상태에서 약점이 격파되면 모든 적에게 자신의 강인성 최대치만큼 강인성 감소를 가하고 자신을 제외한 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 802501009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8025010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8025010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1.4
+    }
+  ]
+}

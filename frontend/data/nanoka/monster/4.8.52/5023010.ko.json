@@ -1,0 +1,362 @@
+{
+  "id": 5023010,
+  "name": "낙변화천인",
+  "desc": "「뒤틀린 극락•악원연화주」에 잠식된 인간.\\n끊임없이 환희심이 생겨나는 것 외에는 인간의 여섯 가지 감정에 동요하지 않으며, 여섯 가지 욕망에도 물들지 않는다",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 558,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5023010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 144,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5023010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502301001,
+          "skill_name": "광희에 찬 숨결",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502301002,
+          "skill_name": "즐거운 웃음소리",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 바람 속성 피해를 가하고, 공격 단수마다 일정 확률로 피격된 아군에게 [<u>극락</u>] 효과를 부여한다. 해당 스킬 발동 시, 필드에 다른 [낙변화천인]이 존재할 경우, 다른 [낙변화천인]도 해당 스킬을 함께 발동한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {
+            "502301001": {
+              "name": "극락",
+              "desc": "해당 효과 보유 시 낙변화천인의 [극락의 나선] 스킬 공격을 받으면 행동 게이지가 감소하고 전투 스킬 포인트가 감소한다. 일반 공격을 1회 발동하면 해당 효과가 해제되며, 높은 확률로 추가 전투 스킬 포인트를 획득한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502301003,
+          "skill_name": "웃음의 봉오리",
+          "skill_desc": "[망울진 꽃] 상태에 진입한다. 다음번 행동은 모든 아군에게 [극락의 나선]을 발동한다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502301004,
+          "skill_name": "극락의 나선",
+          "skill_desc": "모든 아군에게 피해를 가한다. 목표가 [<u>극락</u>] 효과를 보유하고 있을 경우, [<u>극락</u>] 효과를 해제하고, 목표의 행동 게이지를 감소시키며, 전투 스킬 포인트를 감소시킨다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "502301001": {
+              "name": "극락",
+              "desc": "해당 효과 보유 시 낙변화천인의 [극락의 나선] 스킬 공격을 받으면 행동 게이지가 감소하고 전투 스킬 포인트가 감소한다. 일반 공격을 1회 발동하면 해당 효과가 해제되며, 높은 확률로 추가 전투 스킬 포인트를 획득한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502301005,
+          "skill_name": "악원 분열",
+          "skill_desc": "치명적인 피해를 받으면 [낙변화천인•시(始)] 2기로 분열되며, 아군이 <u>웃음 포인트</u>를 일정량 획득한다. [낙변화천인•시(始)]가 치명적인 피해를 받으면 [낙변화천인•종(終)] 2기로 분열되며, 아군이 <u>웃음 포인트</u>를 일정량 획득한다. [낙변화천인•종(終)]은 더 이상 분열하지 않는다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 502301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502301001,
+          "skill_name": "광희에 찬 숨결",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502301002,
+          "skill_name": "즐거운 웃음소리",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 바람 속성 피해를 가하고, 공격 단수마다 일정 확률로 피격된 아군에게 [<u>극락</u>] 효과를 부여한다. 해당 스킬 발동 시, 필드에 다른 [낙변화천인]이 존재할 경우, 다른 [낙변화천인]도 해당 스킬을 함께 발동한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {
+            "502301001": {
+              "name": "극락",
+              "desc": "해당 효과 보유 시 낙변화천인의 [극락의 나선] 스킬 공격을 받으면 행동 게이지가 감소하고 전투 스킬 포인트가 감소한다. 일반 공격을 1회 발동하면 해당 효과가 해제되며, 높은 확률로 추가 전투 스킬 포인트를 획득한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502301003,
+          "skill_name": "웃음의 봉오리",
+          "skill_desc": "[망울진 꽃] 상태에 진입한다. 다음번 행동은 모든 아군에게 [극락의 나선]을 발동한다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502301004,
+          "skill_name": "극락의 나선",
+          "skill_desc": "모든 아군에게 피해를 가한다. 목표가 [<u>극락</u>] 효과를 보유하고 있을 경우, [<u>극락</u>] 효과를 해제하고, 목표의 행동 게이지를 감소시키며, 전투 스킬 포인트를 감소시킨다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "502301001": {
+              "name": "극락",
+              "desc": "해당 효과 보유 시 낙변화천인의 [극락의 나선] 스킬 공격을 받으면 행동 게이지가 감소하고 전투 스킬 포인트가 감소한다. 일반 공격을 1회 발동하면 해당 효과가 해제되며, 높은 확률로 추가 전투 스킬 포인트를 획득한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502301005,
+          "skill_name": "악원 분열",
+          "skill_desc": "치명적인 피해를 받으면 [낙변화천인•시(始)] 2기로 분열되며, 아군이 <u>웃음 포인트</u>를 일정량 획득한다. [낙변화천인•시(始)]가 치명적인 피해를 받으면 [낙변화천인•종(終)] 2기로 분열되며, 아군이 <u>웃음 포인트</u>를 일정량 획득한다. [낙변화천인•종(終)]은 더 이상 분열하지 않는다",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "웃음 포인트",
+              "desc": "웃음 포인트는 모든 파티원이 공유한다. 환락 피해를 가할 시, 집계된 웃음 포인트가 많을수록 환락 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5023010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

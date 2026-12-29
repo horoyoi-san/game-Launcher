@@ -1,0 +1,243 @@
+{
+  "id": 4014035,
+  "name": "저승의 인도자, 죽음의 용 잔해, 폴룩스(오염)",
+  "desc": "저승의 강에서 깊이 잠들어 있던 죽음의 용은 연성을 통해 다시 깨어나 앙상한 뼈와 부패한 살의 모습이 되었다.\\n한때 「죽음」의 티탄이었던 이 용은 저승의 강을 거슬러 오르고 무(無)의 세계를 떠나 현세에 좌초했다. 또한 저승의 강의 조석과 함께 대지로 올라와 앰포리어스의 만사만물에 운명의 끝을 낙인찍었다. 죽음을 기다리거나 이미 죽은 존재는 그의 귀환으로 인해 영혼 깊은 곳의 떨림을 느낄 것이다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1162.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4014030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4014035,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401403501,
+          "skill_name": "죽은 자의 만류",
+          "skill_desc": "단일 아군에게 양자 속성 피해를 가하고, 일정 HP 백분율보다 높은 목표에게 해당 피해는 양자 속성 <u>[쇠망 피해]</u>로 전환된다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403002": {
+              "name": "쇠망 피해",
+              "desc": "실드로 상쇄하거나 분담할 수 없는 고정 피해를 가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403502,
+          "skill_name": "영면에 빠진 자에 대한 안장",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가하고, 피해는 모든 아군 유닛이 <u>균등 분담</u>한다. 일정 HP 백분율보다 높은 목표에게 해당 피해는 양자 속성 <u>[쇠망 피해]</u>로 전환된다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            },
+            "401403002": {
+              "name": "쇠망 피해",
+              "desc": "실드로 상쇄하거나 분담할 수 없는 고정 피해를 가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403503,
+          "skill_name": "세상을 떠난 자에 대한 애도",
+          "skill_desc": "랜덤 아군 3명에게 양자 속성 <u>[쇠망 피해]</u>를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403002": {
+              "name": "쇠망 피해",
+              "desc": "실드로 상쇄하거나 분담할 수 없는 고정 피해를 가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403504,
+          "skill_name": "괴로움이 가져다준 늦은 부고",
+          "skill_desc": "[연민의 긴 팔]이 강화되고 행동 게이지가 증가한다, 지속 시간: 3턴",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401403505,
+          "skill_name": "고통의 향기 속에서의 죽음",
+          "skill_desc": "<u>[죽음의 향기]</u> 상태에 진입하고 모든 아군 캐릭터에게 대량의 양자 속성 <u>[쇠망 피해]</u>를 가하며, 해당 피해는 <u>[비치명적]</u>이고, 모든 아군 캐릭터를 <u>[깊은 잠에 잠겨]</u> 상태에 빠트린다. 2단계에서는 추가로 자신의 다음 행동 전까지 강인성이 감소하지 않으며, 아군이 가한 행동 게이지 감소 효과에 면역된다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403001": {
+              "name": "비치명적",
+              "desc": "목표가 피해를 받을 시, 목표의 HP가 부족하면 HP가 1pt까지 감소한다",
+              "param": []
+            },
+            "401403002": {
+              "name": "쇠망 피해",
+              "desc": "실드로 상쇄하거나 분담할 수 없는 고정 피해를 가한다",
+              "param": []
+            },
+            "401403003": {
+              "name": "죽음의 향기",
+              "desc": "턴이 종료될 때마다 자신의 속도가 증가한다. [폴룩스] 또는 [연민의 긴 팔]이 피격되면 [빈사의 꿈방울]을 소모하며 아군의 HP를 회복한다. [빈사의 꿈방울]이 소진되면 해당 상태가 해제된다",
+              "param": []
+            },
+            "401403004": {
+              "name": "깊은 잠에 잠겨",
+              "desc": "해당 목표가 적에게 피해를 가할 시 적이 받는 피해가 감소하며, 아군이 일정 HP까지 회복하면 해당 상태가 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403506,
+          "skill_name": "더 많은 죽음을 원하는 죽음",
+          "skill_desc": "모든 아군에게 양자 속성 <u>[쇠망 피해]</u>를 가한다. <u>[깊은 잠에 잠겨]</u> 상태의 목표에게는 추가로 양자 속성 <u>[쇠망 피해]</u>를 가하고 대상의 행동 게이지를 감소시키며, 높은 확률로 얽힘 상태에 빠트린다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "401403002": {
+              "name": "쇠망 피해",
+              "desc": "실드로 상쇄하거나 분담할 수 없는 고정 피해를 가한다",
+              "param": []
+            },
+            "401403004": {
+              "name": "깊은 잠에 잠겨",
+              "desc": "해당 목표가 적에게 피해를 가할 시 적이 받는 피해가 감소하며, 아군이 일정 HP까지 회복하면 해당 상태가 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403507,
+          "skill_name": "죽어가는 꿈, 먹물과도 같은 짙은 안개",
+          "skill_desc": "자신과 [연민의 긴 팔]이 기본 상태에서 받는 피해가 감소하며, 아군의 HP가 감소하면 [빈사의 꿈방울]을 누적한다. [빈사의 꿈방울]이 최대치에 도달하면 자신이 즉시 행동하고 <u>[죽음의 향기]</u> 상태에 진입하며, 자신과 연민의 긴 팔의 받는 피해 감소 상태가 해제된다. <u>[죽음의 향기]</u> 상태 해제 시 자신이 피해를 받고 아군의 HP를 회복한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "401403003": {
+              "name": "죽음의 향기",
+              "desc": "턴이 종료될 때마다 자신의 속도가 증가한다. [폴룩스] 또는 [연민의 긴 팔]이 피격되면 [빈사의 꿈방울]을 소모하며 아군의 HP를 회복한다. [빈사의 꿈방울]이 소진되면 해당 상태가 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403508,
+          "skill_name": "그대는 죽음을 위해 멈출 수 없다",
+          "skill_desc": "[폴룩스] 또는 [연민의 긴 팔]의 스킬이 아군에게 명중하면 아군에게 해제할 수 없는 특수 지속 피해 상태를 부여한다. 해당 상태의 목표는 현재 HP 백분율이 높을수록 받는 피해가 증가하며, 해당 피해는 <u>[비치명적]</u>이다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "401403001": {
+              "name": "비치명적",
+              "desc": "목표가 피해를 받을 시, 목표의 HP가 부족하면 HP가 1pt까지 감소한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401403509,
+          "skill_name": "죽음의 연민",
+          "skill_desc": "전투 중 검은 진흙이 나타나 보스를 강화한다. 강화 후 [저승의 인도자, 죽음의 용 잔해, 폴룩스(오염)]가 즉시 [죽음의 향기] 상태에 진입하고 [고통의 향기 속에서의 죽음]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4014035,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014035,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014035,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014035,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014035,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014035,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014035,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

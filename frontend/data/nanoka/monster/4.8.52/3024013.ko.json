@@ -1,0 +1,1267 @@
+{
+  "id": 3024013,
+  "name": "고결한 은빛 기사",
+  "desc": "「미의 기사단」의 고전적인 기사. 실종된 「미(美)」의 에이언즈 이드릴라를 경건한 마음으로 흠모하고 있다.\\n정직하고 당당하며, 우주를 유람하면서 이드릴라의 명성을 널리 알린다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5812.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 105,
+  "stance_base": 810,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "미의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "창의 소환",
+          "skill_desc": "[창끝] 조각상 4개를 소환한다. 필드 위에 이미 [창끝] 조각상이 4개 존재하면 [소탕의 창]을 발동한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "방패의 소환",
+          "skill_desc": "[방패] 조각상 4개를 소환한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "수훈 운집",
+          "skill_desc": "[수훈] 조각상 4개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "소탕의 창",
+          "skill_desc": "[창끝] 조각상의 힘을 발동해 모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "방패의 반환",
+          "skill_desc": "[방패] 조각상의 힘을 발동하여 [방패] 조각상이 맞은편의 아군 캐릭터를 도발하게 하며, 해당 목표에 따라 자신의 약점 속성을 조정하게 한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "수훈의 힘",
+          "skill_desc": "선택 불가 상태에 진입하고, 다음 행동 시 [거스를 수 없는 운명]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "영혼 회수",
+          "skill_desc": "모든 조각상의 [영혼 해방]을 회수하고, [영혼 해방]의 수량에 따라 자신을 강화한다. 지속 시간: 1턴",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "영혼 해방",
+          "skill_desc": "고결한 은빛 기사가 소환한 조각상에게 [영혼 해방]을 부여한다. [영혼 해방]이 부여된 유닛이 처치될 시 모든 아군에게 [영혼 강화]를 부여하며, 가하는 피해를 증가시킨다. 고결한 은빛 기사에게 회수되면 고결한 은빛 기사가 이번 라운드에 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "거스를 수 없는 운명",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가하고, [월계관] 1스택마다 물리 속성 피해를 1회 추가로 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "파죽지세",
+          "skill_desc": "고결한 은빛 기사가 받는 피해가 대폭 감소하지만, 약점이 격파되면 행동 게이지가 감소하고, 받는 피해가 추가로 증가한다. 동시에 모든 아군이 전투 스킬 포인트를 회복하고 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "공수 전환",
+          "skill_desc": "고결한 은빛 기사가 전투 중 자신의 <u>전투태세</u>를 전환하고 다양한 조각상을 소환해 전투한다. 아군이 [영혼 해방] 상태의 조각상을 처치하면 이번 전투에서 모든 아군이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "전투태세",
+              "desc": "고결한 은빛 기사는 전투에 따라 자신의 상태를 전환한다:\\n[기사의 분노]: [창끝] 조각상을 소환하여 자신이 받는 모든 피해를 감소시킨다. 필드에 4개 조각상이 있으면 강인성 보호 상태에 진입한다.\\n[황금의 반환]: [방패] 조각상을 소환하여 자신이 가하는 모든 피해를 증가시킨다.\\n[수려한 훈장]: [수훈] 조각상을 소환한다. 조각상이 존재할 시 자신은 선택되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "곤경 역전",
+          "skill_desc": "고결한 은빛 기사가 2단계에서 [영혼 해방] 발동 시, 모든 조각상을 목표로 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "별들의 호위",
+          "skill_desc": "고결한 은빛 기사 외에 적 유닛이 1기 더 존재할 때마다 모든 적이 받는 피해가 감소하고 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401301,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -390,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "미의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "창의 소환",
+          "skill_desc": "[창끝] 조각상 4개를 소환한다. 필드 위에 이미 [창끝] 조각상이 4개 존재하면 [소탕의 창]을 발동한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "방패의 소환",
+          "skill_desc": "[방패] 조각상 4개를 소환한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "수훈 운집",
+          "skill_desc": "[수훈] 조각상 4개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "소탕의 창",
+          "skill_desc": "[창끝] 조각상의 힘을 발동해 모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "방패의 반환",
+          "skill_desc": "[방패] 조각상의 힘을 발동하여 [방패] 조각상이 맞은편의 아군 캐릭터를 도발하게 하며, 해당 목표에 따라 자신의 약점 속성을 조정하게 한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "수훈의 힘",
+          "skill_desc": "선택 불가 상태에 진입하고, 다음 행동 시 [거스를 수 없는 운명]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "영혼 회수",
+          "skill_desc": "모든 조각상의 [영혼 해방]을 회수하고, [영혼 해방]의 수량에 따라 자신을 강화한다. 지속 시간: 1턴",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "영혼 해방",
+          "skill_desc": "고결한 은빛 기사가 소환한 조각상에게 [영혼 해방]을 부여한다. [영혼 해방]이 부여된 유닛이 처치될 시 모든 아군에게 [영혼 강화]를 부여하며, 가하는 피해를 증가시킨다. 고결한 은빛 기사에게 회수되면 고결한 은빛 기사가 이번 라운드에 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "거스를 수 없는 운명",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가하고, [월계관] 1스택마다 물리 속성 피해를 1회 추가로 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "파죽지세",
+          "skill_desc": "고결한 은빛 기사가 받는 피해가 대폭 감소하지만, 약점이 격파되면 행동 게이지가 감소하고, 받는 피해가 추가로 증가한다. 동시에 모든 아군이 전투 스킬 포인트를 회복하고 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "공수 전환",
+          "skill_desc": "고결한 은빛 기사가 전투 중 자신의 <u>전투태세</u>를 전환하고 다양한 조각상을 소환해 전투한다. 아군이 [영혼 해방] 상태의 조각상을 처치하면 이번 전투에서 모든 아군이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "전투태세",
+              "desc": "고결한 은빛 기사는 전투에 따라 자신의 상태를 전환한다:\\n[기사의 분노]: [창끝] 조각상을 소환하여 자신이 받는 모든 피해를 감소시킨다. 필드에 4개 조각상이 있으면 강인성 보호 상태에 진입한다.\\n[황금의 반환]: [방패] 조각상을 소환하여 자신이 가하는 모든 피해를 증가시킨다.\\n[수려한 훈장]: [수훈] 조각상을 소환한다. 조각상이 존재할 시 자신은 선택되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "곤경 역전",
+          "skill_desc": "고결한 은빛 기사가 2단계에서 [영혼 해방] 발동 시, 모든 조각상을 목표로 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "별들의 호위",
+          "skill_desc": "고결한 은빛 기사 외에 적 유닛이 1기 더 존재할 때마다 모든 적이 받는 피해가 감소하고 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401302,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -270,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "미의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "창의 소환",
+          "skill_desc": "[창끝] 조각상 4개를 소환한다. 필드 위에 이미 [창끝] 조각상이 4개 존재하면 [소탕의 창]을 발동한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "방패의 소환",
+          "skill_desc": "[방패] 조각상 4개를 소환한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "수훈 운집",
+          "skill_desc": "[수훈] 조각상 4개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "소탕의 창",
+          "skill_desc": "[창끝] 조각상의 힘을 발동해 모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "방패의 반환",
+          "skill_desc": "[방패] 조각상의 힘을 발동하여 [방패] 조각상이 맞은편의 아군 캐릭터를 도발하게 하며, 해당 목표에 따라 자신의 약점 속성을 조정하게 한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "수훈의 힘",
+          "skill_desc": "선택 불가 상태에 진입하고, 다음 행동 시 [거스를 수 없는 운명]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "영혼 회수",
+          "skill_desc": "모든 조각상의 [영혼 해방]을 회수하고, [영혼 해방]의 수량에 따라 자신을 강화한다. 지속 시간: 1턴",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "영혼 해방",
+          "skill_desc": "고결한 은빛 기사가 소환한 조각상에게 [영혼 해방]을 부여한다. [영혼 해방]이 부여된 유닛이 처치될 시 모든 아군에게 [영혼 강화]를 부여하며, 가하는 피해를 증가시킨다. 고결한 은빛 기사에게 회수되면 고결한 은빛 기사가 이번 라운드에 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "거스를 수 없는 운명",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가하고, [월계관] 1스택마다 물리 속성 피해를 1회 추가로 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "파죽지세",
+          "skill_desc": "고결한 은빛 기사가 받는 피해가 대폭 감소하지만, 약점이 격파되면 행동 게이지가 감소하고, 받는 피해가 추가로 증가한다. 동시에 모든 아군이 전투 스킬 포인트를 회복하고 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "공수 전환",
+          "skill_desc": "고결한 은빛 기사가 전투 중 자신의 <u>전투태세</u>를 전환하고 다양한 조각상을 소환해 전투한다. 아군이 [영혼 해방] 상태의 조각상을 처치하면 이번 전투에서 모든 아군이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "전투태세",
+              "desc": "고결한 은빛 기사는 전투에 따라 자신의 상태를 전환한다:\\n[기사의 분노]: [창끝] 조각상을 소환하여 자신이 받는 모든 피해를 감소시킨다. 필드에 4개 조각상이 있으면 강인성 보호 상태에 진입한다.\\n[황금의 반환]: [방패] 조각상을 소환하여 자신이 가하는 모든 피해를 증가시킨다.\\n[수려한 훈장]: [수훈] 조각상을 소환한다. 조각상이 존재할 시 자신은 선택되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "곤경 역전",
+          "skill_desc": "고결한 은빛 기사가 2단계에서 [영혼 해방] 발동 시, 모든 조각상을 목표로 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "별들의 호위",
+          "skill_desc": "고결한 은빛 기사 외에 적 유닛이 1기 더 존재할 때마다 모든 적이 받는 피해가 감소하고 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401303,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -150,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "미의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "창의 소환",
+          "skill_desc": "[창끝] 조각상 4개를 소환한다. 필드 위에 이미 [창끝] 조각상이 4개 존재하면 [소탕의 창]을 발동한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "방패의 소환",
+          "skill_desc": "[방패] 조각상 4개를 소환한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "수훈 운집",
+          "skill_desc": "[수훈] 조각상 4개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "소탕의 창",
+          "skill_desc": "[창끝] 조각상의 힘을 발동해 모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "방패의 반환",
+          "skill_desc": "[방패] 조각상의 힘을 발동하여 [방패] 조각상이 맞은편의 아군 캐릭터를 도발하게 하며, 해당 목표에 따라 자신의 약점 속성을 조정하게 한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "수훈의 힘",
+          "skill_desc": "선택 불가 상태에 진입하고, 다음 행동 시 [거스를 수 없는 운명]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "영혼 회수",
+          "skill_desc": "모든 조각상의 [영혼 해방]을 회수하고, [영혼 해방]의 수량에 따라 자신을 강화한다. 지속 시간: 1턴",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "영혼 해방",
+          "skill_desc": "고결한 은빛 기사가 소환한 조각상에게 [영혼 해방]을 부여한다. [영혼 해방]이 부여된 유닛이 처치될 시 모든 아군에게 [영혼 강화]를 부여하며, 가하는 피해를 증가시킨다. 고결한 은빛 기사에게 회수되면 고결한 은빛 기사가 이번 라운드에 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "거스를 수 없는 운명",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가하고, [월계관] 1스택마다 물리 속성 피해를 1회 추가로 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "파죽지세",
+          "skill_desc": "고결한 은빛 기사가 받는 피해가 대폭 감소하지만, 약점이 격파되면 행동 게이지가 감소하고, 받는 피해가 추가로 증가한다. 동시에 모든 아군이 전투 스킬 포인트를 회복하고 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "공수 전환",
+          "skill_desc": "고결한 은빛 기사가 전투 중 자신의 <u>전투태세</u>를 전환하고 다양한 조각상을 소환해 전투한다. 아군이 [영혼 해방] 상태의 조각상을 처치하면 이번 전투에서 모든 아군이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "전투태세",
+              "desc": "고결한 은빛 기사는 전투에 따라 자신의 상태를 전환한다:\\n[기사의 분노]: [창끝] 조각상을 소환하여 자신이 받는 모든 피해를 감소시킨다. 필드에 4개 조각상이 있으면 강인성 보호 상태에 진입한다.\\n[황금의 반환]: [방패] 조각상을 소환하여 자신이 가하는 모든 피해를 증가시킨다.\\n[수려한 훈장]: [수훈] 조각상을 소환한다. 조각상이 존재할 시 자신은 선택되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "곤경 역전",
+          "skill_desc": "고결한 은빛 기사가 2단계에서 [영혼 해방] 발동 시, 모든 조각상을 목표로 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "별들의 호위",
+          "skill_desc": "고결한 은빛 기사 외에 적 유닛이 1기 더 존재할 때마다 모든 적이 받는 피해가 감소하고 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401304,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 90,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "경건",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "더해가는 경건",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "미의 용기 찬가",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "창의 소환",
+          "skill_desc": "[창끝] 조각상 4개를 소환한다. 필드 위에 이미 [창끝] 조각상이 4개 존재하면 [소탕의 창]을 발동한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "방패의 소환",
+          "skill_desc": "[방패] 조각상 4개를 소환한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "수훈 운집",
+          "skill_desc": "[수훈] 조각상 4개를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "소탕의 창",
+          "skill_desc": "[창끝] 조각상의 힘을 발동해 모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "방패의 반환",
+          "skill_desc": "[방패] 조각상의 힘을 발동하여 [방패] 조각상이 맞은편의 아군 캐릭터를 도발하게 하며, 해당 목표에 따라 자신의 약점 속성을 조정하게 한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "수훈의 힘",
+          "skill_desc": "선택 불가 상태에 진입하고, 다음 행동 시 [거스를 수 없는 운명]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "영혼 회수",
+          "skill_desc": "모든 조각상의 [영혼 해방]을 회수하고, [영혼 해방]의 수량에 따라 자신을 강화한다. 지속 시간: 1턴",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "영혼 해방",
+          "skill_desc": "고결한 은빛 기사가 소환한 조각상에게 [영혼 해방]을 부여한다. [영혼 해방]이 부여된 유닛이 처치될 시 모든 아군에게 [영혼 강화]를 부여하며, 가하는 피해를 증가시킨다. 고결한 은빛 기사에게 회수되면 고결한 은빛 기사가 이번 라운드에 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "거스를 수 없는 운명",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가하고, [월계관] 1스택마다 물리 속성 피해를 1회 추가로 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "파죽지세",
+          "skill_desc": "고결한 은빛 기사가 받는 피해가 대폭 감소하지만, 약점이 격파되면 행동 게이지가 감소하고, 받는 피해가 추가로 증가한다. 동시에 모든 아군이 전투 스킬 포인트를 회복하고 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "공수 전환",
+          "skill_desc": "고결한 은빛 기사가 전투 중 자신의 <u>전투태세</u>를 전환하고 다양한 조각상을 소환해 전투한다. 아군이 [영혼 해방] 상태의 조각상을 처치하면 이번 전투에서 모든 아군이 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "전투태세",
+              "desc": "고결한 은빛 기사는 전투에 따라 자신의 상태를 전환한다:\\n[기사의 분노]: [창끝] 조각상을 소환하여 자신이 받는 모든 피해를 감소시킨다. 필드에 4개 조각상이 있으면 강인성 보호 상태에 진입한다.\\n[황금의 반환]: [방패] 조각상을 소환하여 자신이 가하는 모든 피해를 증가시킨다.\\n[수려한 훈장]: [수훈] 조각상을 소환한다. 조각상이 존재할 시 자신은 선택되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "곤경 역전",
+          "skill_desc": "고결한 은빛 기사가 2단계에서 [영혼 해방] 발동 시, 모든 조각상을 목표로 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "별들의 호위",
+          "skill_desc": "고결한 은빛 기사 외에 적 유닛이 1기 더 존재할 때마다 모든 적이 받는 피해가 감소하고 가하는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

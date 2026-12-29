@@ -1,0 +1,448 @@
+{
+  "id": 4032028,
+  "name": "Time Assassin",
+  "desc": "The Time Assassin weaves through time, ruthlessly harvesting everyone's precious action value.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 558,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4032020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 200,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4032028,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202801,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202802,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202803,
+          "skill_name": "Prayers For Me",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Black Cloak Demon King\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by the current attack and is in a \"Mutual Sacrifice\" state, then \"Black Cloak Demon King\" also attacks. It is absorbed after this, restoring HP that was converted to <u>\"Entangled By Agony\"</u> and gaining \"<u>Calamity Power</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000215": {
+              "name": "Entangled By Agony",
+              "desc": "After absorbing \"Demon King's Minions,\" restores the HP consumed to summon the current \"Demon King's Minions.\" After \"Demon King's Minions\" is defeated, this unit cannot restore the HP consumed used to summon the current \"Demon King's Minions\" again.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202804,
+          "skill_name": "Libations For Me",
+          "skill_desc": "Receives the killing blow when \"Enfettered\" is active. If \"Black Cloak Demon King\"'s <u>\"Calamity Power\"</u> stacks are not 0, this unit is immediately resummoned and enters \"Enfettered\" state, but will cause \"Black Cloak Demon King\" to lose 1 <u>\"Calamity Power\"</u> stack and a certain proportion of HP. When \"Black Cloak Demon King\" uses \"Cry Not for the Discarded,\" it is absorbed, and restores HP that was converted to <u>\"Entangled By Agony\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000215": {
+              "name": "Entangled By Agony",
+              "desc": "After absorbing \"Demon King's Minions,\" restores the HP consumed to summon the current \"Demon King's Minions.\" After \"Demon King's Minions\" is defeated, this unit cannot restore the HP consumed used to summon the current \"Demon King's Minions\" again.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202801,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -40,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202801,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202802,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202803,
+          "skill_name": "Prayers For Me",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Black Cloak Demon King\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by the current attack and is in a \"Mutual Sacrifice\" state, then \"Black Cloak Demon King\" also attacks. It is absorbed after this, restoring HP that was converted to <u>\"Entangled By Agony\"</u> and gaining \"<u>Calamity Power</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000215": {
+              "name": "Entangled By Agony",
+              "desc": "After absorbing \"Demon King's Minions,\" restores the HP consumed to summon the current \"Demon King's Minions.\" After \"Demon King's Minions\" is defeated, this unit cannot restore the HP consumed used to summon the current \"Demon King's Minions\" again.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202804,
+          "skill_name": "Libations For Me",
+          "skill_desc": "Receives the killing blow when \"Enfettered\" is active. If \"Black Cloak Demon King\"'s <u>\"Calamity Power\"</u> stacks are not 0, this unit is immediately resummoned and enters \"Enfettered\" state, but will cause \"Black Cloak Demon King\" to lose 1 <u>\"Calamity Power\"</u> stack and a certain proportion of HP. When \"Black Cloak Demon King\" uses \"Cry Not for the Discarded,\" it is absorbed, and restores HP that was converted to <u>\"Entangled By Agony\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000215": {
+              "name": "Entangled By Agony",
+              "desc": "After absorbing \"Demon King's Minions,\" restores the HP consumed to summon the current \"Demon King's Minions.\" After \"Demon King's Minions\" is defeated, this unit cannot restore the HP consumed used to summon the current \"Demon King's Minions\" again.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202802,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -40,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202801,
+          "skill_name": "Mutual Sacrifice: Demise's Storm",
+          "skill_desc": "Deals minor Physical DMG to one designated target and units adjacent to the target.",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202802,
+          "skill_name": "Mutual Sacrifice: Fading Fate",
+          "skill_desc": "Deals minor Physical DMG to all targets. A portion of the hit target's reduced HP is converted to \"<u>Corrosion</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202803,
+          "skill_name": "Prayers For Me",
+          "skill_desc": "Resists Crowd Control debuffs. When \"Black Cloak Demon King\" uses \"Demise's Storm\" or \"Fading Fate\" again, if this unit was summoned by the current attack and is in a \"Mutual Sacrifice\" state, then \"Black Cloak Demon King\" also attacks. It is absorbed after this, restoring HP that was converted to <u>\"Entangled By Agony\"</u> and gaining \"<u>Calamity Power</u>.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000215": {
+              "name": "Entangled By Agony",
+              "desc": "After absorbing \"Demon King's Minions,\" restores the HP consumed to summon the current \"Demon King's Minions.\" After \"Demon King's Minions\" is defeated, this unit cannot restore the HP consumed used to summon the current \"Demon King's Minions\" again.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202804,
+          "skill_name": "Libations For Me",
+          "skill_desc": "Receives the killing blow when \"Enfettered\" is active. If \"Black Cloak Demon King\"'s <u>\"Calamity Power\"</u> stacks are not 0, this unit is immediately resummoned and enters \"Enfettered\" state, but will cause \"Black Cloak Demon King\" to lose 1 <u>\"Calamity Power\"</u> stack and a certain proportion of HP. When \"Black Cloak Demon King\" uses \"Cry Not for the Discarded,\" it is absorbed, and restores HP that was converted to <u>\"Entangled By Agony\"</u>.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000215": {
+              "name": "Entangled By Agony",
+              "desc": "After absorbing \"Demon King's Minions,\" restores the HP consumed to summon the current \"Demon King's Minions.\" After \"Demon King's Minions\" is defeated, this unit cannot restore the HP consumed used to summon the current \"Demon King's Minions\" again.",
+              "param": []
+            },
+            "403401001": {
+              "name": "Calamity Power",
+              "desc": "When using certain abilities, consume all \"Calamity Power\" stacks to increase Hits Per Action.",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4032028,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032028,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032028,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032028,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032028,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032028,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032028,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    }
+  ]
+}

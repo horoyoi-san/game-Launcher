@@ -1,0 +1,205 @@
+{
+  "id": 2004013,
+  "name": "「星核ハンター」カフカ（幻像）",
+  "desc": "「星核ハンター」の一員。掴みどころのない笑みを浮かべる美しい殺し屋で、様々な武器の扱いとマインドコントロールに長けている。星穹列車をここまで誘導したのも、ある計画を実現するためである……ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6510,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2004010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 108,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 2004013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200401301,
+          "skill_name": "止まない夜の喧騒",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与え、確率で攻撃を受けた味方を感電状態にする。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401302,
+          "skill_name": "月明かりが撫でる連綿",
+          "skill_desc": "指定した味方単体および隣接する味方に雷属性ダメージを与える、メインターゲットが感電状態の場合、サブターゲットを感電状態にする。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401303,
+          "skill_name": "沈黙は厳かに嘲笑う",
+          "skill_desc": "味方全体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401304,
+          "skill_name": "言霊",
+          "skill_desc": "高確率で指定した味方単体を「支配」状態にし、行動順を早め、他の味方1名をランダムに攻撃させる。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401305,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401306,
+          "skill_name": "圧迫",
+          "skill_desc": "アクションバーに「派遣」を追加する。「派遣」が行動する時、スターピースカンパニー社員を<unbreak>#1[i]</unbreak>名召喚する。フィールド上に同時存在できる社員は最大<unbreak>#2[i]</unbreak>名まで。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401307,
+          "skill_name": "心理暗示",
+          "skill_desc": "複数の味方を「心理暗示」状態にし、アクションバーに「公開」を追加する。次に「公開」が行動する時、「心理暗示」にかかった味方は「支配」状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401308,
+          "skill_name": "戦慄",
+          "skill_desc": "攻撃を受けたターゲットが感電状態の場合、感電ダメージを1回与える、このダメージは感電状態によるものとみなす。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401309,
+          "skill_name": "残酷",
+          "skill_desc": "カフカ以外の敵、または「支配」状態の味方が感電状態の味方をメインターゲットとして攻撃を行う時、さらに雷属性攻撃を1回行う。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401310,
+          "skill_name": "弔意",
+          "skill_desc": "味方が感電状態を触発した時、カフカ自身の与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401311,
+          "skill_name": "圧迫",
+          "skill_desc": "アクションバーに「派遣」を追加する。「派遣」が行動する時、スターピースカンパニー社員を<unbreak>#1[i]</unbreak>名召喚する。フィールド上に同時存在できる社員は最大<unbreak>#2[i]</unbreak>名まで。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401312,
+          "skill_name": "剥奪",
+          "skill_desc": "カフカが行動する時、フィールド上のスターピースカンパニー社員にKPIがある場合、すべてのKPIを奪い、即座に「月明かりが撫でる連綿」を発動する。KPIはカフカのその回の攻撃ダメージを大アップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401313,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2004013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

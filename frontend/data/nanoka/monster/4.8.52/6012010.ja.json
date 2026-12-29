@@ -1,0 +1,281 @@
+{
+  "id": 6012010,
+  "name": "遺言製造者",
+  "desc": "篝火協会が生産した多目的ロボット。親しみやすい外見で、採掘や貨物運搬、秩序の維持など、さまざまな任務をこなせる。\\n終焉の侵蝕を受けて異変を起こし、終焉の手先となってしまった。弱き者を守るはずだった両手は、遺言を生み出す凶悪な刃へと変わり果てた。",
+  "monster_camp_id": 21,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6012010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 6012010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 601201001,
+          "skill_name": "多機能アーム",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 601201002,
+          "skill_name": "鼓舞のアナウンス",
+          "skill_desc": "「鼓舞」状態になる。「鼓舞」状態の間、敵全体に「やる気満々」状態を付与する。<color=#31b4b9><u>逆撃破ダメージ</u></color>を受ける、または弱点撃破状態になると「鼓舞」が解除され、敵全体の行動順を遅延させる。「やる気満々」状態のターゲットは、味方の攻撃を受けた後に行動順が早まる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000034": {
+              "name": "逆撃破ダメージ",
+              "desc": "撃破特効、この回の攻撃の削靭値、またはキャラクターのレベルが高いほど、与える逆撃破ダメージがアップする。\\n逆撃破ダメージは会心が発生するが、ダメージアップ系効果の影響は受けない。\\n逆撃破ダメージは弱点撃破ダメージとも遡時ダメージとも見なされる。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 601201001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 601201001,
+          "skill_name": "多機能アーム",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 601201002,
+          "skill_name": "鼓舞のアナウンス",
+          "skill_desc": "「鼓舞」状態になる。「鼓舞」状態の間、敵全体に「やる気満々」状態を付与する。<color=#31b4b9><u>逆撃破ダメージ</u></color>を受ける、または弱点撃破状態になると「鼓舞」が解除され、敵全体の行動順を遅延させる。「やる気満々」状態のターゲットは、味方の攻撃を受けた後に行動順が早まる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000034": {
+              "name": "逆撃破ダメージ",
+              "desc": "撃破特効、この回の攻撃の削靭値、またはキャラクターのレベルが高いほど、与える逆撃破ダメージがアップする。\\n逆撃破ダメージは会心が発生するが、ダメージアップ系効果の影響は受けない。\\n逆撃破ダメージは弱点撃破ダメージとも遡時ダメージとも見なされる。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6012010,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    }
+  ]
+}

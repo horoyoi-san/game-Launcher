@@ -1,0 +1,1117 @@
+{
+  "id": 8034012,
+  "name": "모든 것을 건 도박꾼",
+  "desc": "스타피스 컴퍼니 「전략투자부」의 고위 간부. 「<unbreak>10</unbreak>인의 스톤하트」 중 한 명이다. 초석을 통해 「보존」 사도의 권능을 나눠 받았으며, 자신의 몸을 주사위로 삼고 전장에 뛰어들어 극단적인 승리를 만들어 낸다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 8137.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8034010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 570,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 8034012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "거액의 베팅",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "분산 투자",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "수익 배당",
+          "skill_desc": "모든 아군에게 소량의 허수 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다. 2단계에서 추가로 아군의 [포인트]를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "갬블 타임",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 단일 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 게임에 진입한 아군에게 피격될 때마다 해당 목표에게 1~6 중 랜덤 포인트를 준다. 게임에 진입한 단일 아군의 턴 종료 시, 모략의 사금보다 포인트가 낮으면 게임에서 패배한 것으로 간주돼 피격되고, 모략의 사금보다 포인트가 높으면 게임에서 승리한 것으로 간주돼 필살기가 활성화된다. 또한 게임에 진입하지 않은 아군은 [조용한 관전] 상태에 빠지고, 해당 상태는 게임 종료 후 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "갬블 파티",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 준다. 모략의 사금의 다음 행동 시 모략의 사금보다 포인트가 낮은 아군은 도박에서 패배한 것으로 간주돼 피격되며, 모략의 사금보다 포인트가 높은 아군은 도박에서 승리한 것으로 간주돼 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "패자 퇴장",
+          "skill_desc": "게임에서 패배한 단일 아군에게 허수 속성 피해를 가하고, 높은 확률로 피격된 단일 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "승자 독식",
+          "skill_desc": "게임에서 패배한 아군에게 대량의 허수 속성 피해를 가하고, 높은 확률로 피격된 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "모략의 내기",
+          "skill_desc": "게임을 진행할 때마다 승리한 아군은 [운수대통] 효과를 획득하고, 가하는 피해가 증가한다. 게임에서 패배한 아군은 [시운불행] 효과를 획득하고, 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "패로 결정되는 베팅",
+          "skill_desc": "[「모 아니면 도」]를 2개 활성화하고 단일 아군을 고정하며, 다음번 행동 시 해당 아군에게 [마지막 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [마지막 승부]가 발동되는 것을 막고 랜덤 단일 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "올인 승부",
+          "skill_desc": "모든 [「모 아니면 도」]를 활성화하고 다음번 행동 시 [필패의 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [필패의 승부]가 발동되는 것을 막고 모든 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "마지막 승부",
+          "skill_desc": "고정된 단일 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "필패의 승부",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "포인트",
+          "skill_desc": "전투 중 모든 유닛이 일정량의 [포인트]를 획득하고, 단계 전환 시 초기화된다. 아군의 [포인트]가 적보다 적을 시 적이 받는 피해가 대폭 감소하고, 강인성 보호를 획득한다. 아군의 [포인트]가 적보다 많거나 같을 시 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "콜!",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」]를 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "블라인드 베팅",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」] 또는 [「모 아니면 도•더블 행운」]을 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803401201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "거액의 베팅",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "분산 투자",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "수익 배당",
+          "skill_desc": "모든 아군에게 소량의 허수 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다. 2단계에서 추가로 아군의 [포인트]를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "갬블 타임",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 단일 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 게임에 진입한 아군에게 피격될 때마다 해당 목표에게 1~6 중 랜덤 포인트를 준다. 게임에 진입한 단일 아군의 턴 종료 시, 모략의 사금보다 포인트가 낮으면 게임에서 패배한 것으로 간주돼 피격되고, 모략의 사금보다 포인트가 높으면 게임에서 승리한 것으로 간주돼 필살기가 활성화된다. 또한 게임에 진입하지 않은 아군은 [조용한 관전] 상태에 빠지고, 해당 상태는 게임 종료 후 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "갬블 파티",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 준다. 모략의 사금의 다음 행동 시 모략의 사금보다 포인트가 낮은 아군은 도박에서 패배한 것으로 간주돼 피격되며, 모략의 사금보다 포인트가 높은 아군은 도박에서 승리한 것으로 간주돼 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "패자 퇴장",
+          "skill_desc": "게임에서 패배한 단일 아군에게 허수 속성 피해를 가하고, 높은 확률로 피격된 단일 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "승자 독식",
+          "skill_desc": "게임에서 패배한 아군에게 대량의 허수 속성 피해를 가하고, 높은 확률로 피격된 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "모략의 내기",
+          "skill_desc": "게임을 진행할 때마다 승리한 아군은 [운수대통] 효과를 획득하고, 가하는 피해가 증가한다. 게임에서 패배한 아군은 [시운불행] 효과를 획득하고, 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "패로 결정되는 베팅",
+          "skill_desc": "[「모 아니면 도」]를 2개 활성화하고 단일 아군을 고정하며, 다음번 행동 시 해당 아군에게 [마지막 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [마지막 승부]가 발동되는 것을 막고 랜덤 단일 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "올인 승부",
+          "skill_desc": "모든 [「모 아니면 도」]를 활성화하고 다음번 행동 시 [필패의 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [필패의 승부]가 발동되는 것을 막고 모든 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "마지막 승부",
+          "skill_desc": "고정된 단일 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "필패의 승부",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "포인트",
+          "skill_desc": "전투 중 모든 유닛이 일정량의 [포인트]를 획득하고, 단계 전환 시 초기화된다. 아군의 [포인트]가 적보다 적을 시 적이 받는 피해가 대폭 감소하고, 강인성 보호를 획득한다. 아군의 [포인트]가 적보다 많거나 같을 시 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "콜!",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」]를 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "블라인드 베팅",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」] 또는 [「모 아니면 도•더블 행운」]을 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803401202,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "거액의 베팅",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "분산 투자",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "수익 배당",
+          "skill_desc": "모든 아군에게 소량의 허수 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다. 2단계에서 추가로 아군의 [포인트]를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "갬블 타임",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 단일 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 게임에 진입한 아군에게 피격될 때마다 해당 목표에게 1~6 중 랜덤 포인트를 준다. 게임에 진입한 단일 아군의 턴 종료 시, 모략의 사금보다 포인트가 낮으면 게임에서 패배한 것으로 간주돼 피격되고, 모략의 사금보다 포인트가 높으면 게임에서 승리한 것으로 간주돼 필살기가 활성화된다. 또한 게임에 진입하지 않은 아군은 [조용한 관전] 상태에 빠지고, 해당 상태는 게임 종료 후 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "갬블 파티",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 준다. 모략의 사금의 다음 행동 시 모략의 사금보다 포인트가 낮은 아군은 도박에서 패배한 것으로 간주돼 피격되며, 모략의 사금보다 포인트가 높은 아군은 도박에서 승리한 것으로 간주돼 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "패자 퇴장",
+          "skill_desc": "게임에서 패배한 단일 아군에게 허수 속성 피해를 가하고, 높은 확률로 피격된 단일 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "승자 독식",
+          "skill_desc": "게임에서 패배한 아군에게 대량의 허수 속성 피해를 가하고, 높은 확률로 피격된 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "모략의 내기",
+          "skill_desc": "게임을 진행할 때마다 승리한 아군은 [운수대통] 효과를 획득하고, 가하는 피해가 증가한다. 게임에서 패배한 아군은 [시운불행] 효과를 획득하고, 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "패로 결정되는 베팅",
+          "skill_desc": "[「모 아니면 도」]를 2개 활성화하고 단일 아군을 고정하며, 다음번 행동 시 해당 아군에게 [마지막 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [마지막 승부]가 발동되는 것을 막고 랜덤 단일 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "올인 승부",
+          "skill_desc": "모든 [「모 아니면 도」]를 활성화하고 다음번 행동 시 [필패의 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [필패의 승부]가 발동되는 것을 막고 모든 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "마지막 승부",
+          "skill_desc": "고정된 단일 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "필패의 승부",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "포인트",
+          "skill_desc": "전투 중 모든 유닛이 일정량의 [포인트]를 획득하고, 단계 전환 시 초기화된다. 아군의 [포인트]가 적보다 적을 시 적이 받는 피해가 대폭 감소하고, 강인성 보호를 획득한다. 아군의 [포인트]가 적보다 많거나 같을 시 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "콜!",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」]를 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "블라인드 베팅",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」] 또는 [「모 아니면 도•더블 행운」]을 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803401203,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "거액의 베팅",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "분산 투자",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "수익 배당",
+          "skill_desc": "모든 아군에게 소량의 허수 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다. 2단계에서 추가로 아군의 [포인트]를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "갬블 타임",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 단일 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 게임에 진입한 아군에게 피격될 때마다 해당 목표에게 1~6 중 랜덤 포인트를 준다. 게임에 진입한 단일 아군의 턴 종료 시, 모략의 사금보다 포인트가 낮으면 게임에서 패배한 것으로 간주돼 피격되고, 모략의 사금보다 포인트가 높으면 게임에서 승리한 것으로 간주돼 필살기가 활성화된다. 또한 게임에 진입하지 않은 아군은 [조용한 관전] 상태에 빠지고, 해당 상태는 게임 종료 후 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "갬블 파티",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 준다. 모략의 사금의 다음 행동 시 모략의 사금보다 포인트가 낮은 아군은 도박에서 패배한 것으로 간주돼 피격되며, 모략의 사금보다 포인트가 높은 아군은 도박에서 승리한 것으로 간주돼 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "패자 퇴장",
+          "skill_desc": "게임에서 패배한 단일 아군에게 허수 속성 피해를 가하고, 높은 확률로 피격된 단일 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "승자 독식",
+          "skill_desc": "게임에서 패배한 아군에게 대량의 허수 속성 피해를 가하고, 높은 확률로 피격된 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "모략의 내기",
+          "skill_desc": "게임을 진행할 때마다 승리한 아군은 [운수대통] 효과를 획득하고, 가하는 피해가 증가한다. 게임에서 패배한 아군은 [시운불행] 효과를 획득하고, 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "패로 결정되는 베팅",
+          "skill_desc": "[「모 아니면 도」]를 2개 활성화하고 단일 아군을 고정하며, 다음번 행동 시 해당 아군에게 [마지막 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [마지막 승부]가 발동되는 것을 막고 랜덤 단일 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "올인 승부",
+          "skill_desc": "모든 [「모 아니면 도」]를 활성화하고 다음번 행동 시 [필패의 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [필패의 승부]가 발동되는 것을 막고 모든 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "마지막 승부",
+          "skill_desc": "고정된 단일 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "필패의 승부",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "포인트",
+          "skill_desc": "전투 중 모든 유닛이 일정량의 [포인트]를 획득하고, 단계 전환 시 초기화된다. 아군의 [포인트]가 적보다 적을 시 적이 받는 피해가 대폭 감소하고, 강인성 보호를 획득한다. 아군의 [포인트]가 적보다 많거나 같을 시 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "콜!",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」]를 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "블라인드 베팅",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」] 또는 [「모 아니면 도•더블 행운」]을 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 803401204,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 803401201,
+          "skill_name": "거액의 베팅",
+          "skill_desc": "지정된 단일 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 803401202,
+          "skill_name": "분산 투자",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 803401203,
+          "skill_name": "수익 배당",
+          "skill_desc": "모든 아군에게 소량의 허수 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다. 2단계에서 추가로 아군의 [포인트]를 감소시킨다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401204,
+          "skill_name": "갬블 타임",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 단일 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 게임에 진입한 아군에게 피격될 때마다 해당 목표에게 1~6 중 랜덤 포인트를 준다. 게임에 진입한 단일 아군의 턴 종료 시, 모략의 사금보다 포인트가 낮으면 게임에서 패배한 것으로 간주돼 피격되고, 모략의 사금보다 포인트가 높으면 게임에서 승리한 것으로 간주돼 필살기가 활성화된다. 또한 게임에 진입하지 않은 아군은 [조용한 관전] 상태에 빠지고, 해당 상태는 게임 종료 후 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401205,
+          "skill_name": "갬블 파티",
+          "skill_desc": "[「모 아니면 도」]를 소환하고 모든 아군을 도박 게임에 참여시킨다. 모든 [「모 아니면 도」]는 피격될 때마다 공격한 아군에게 1~6 중 랜덤 포인트를 준다. 모략의 사금의 다음 행동 시 모략의 사금보다 포인트가 낮은 아군은 도박에서 패배한 것으로 간주돼 피격되며, 모략의 사금보다 포인트가 높은 아군은 도박에서 승리한 것으로 간주돼 필살기가 활성화된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401206,
+          "skill_name": "패자 퇴장",
+          "skill_desc": "게임에서 패배한 단일 아군에게 허수 속성 피해를 가하고, 높은 확률로 피격된 단일 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401207,
+          "skill_name": "승자 독식",
+          "skill_desc": "게임에서 패배한 아군에게 대량의 허수 속성 피해를 가하고, 높은 확률로 피격된 아군을 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401208,
+          "skill_name": "모략의 내기",
+          "skill_desc": "게임을 진행할 때마다 승리한 아군은 [운수대통] 효과를 획득하고, 가하는 피해가 증가한다. 게임에서 패배한 아군은 [시운불행] 효과를 획득하고, 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401209,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401210,
+          "skill_name": "패로 결정되는 베팅",
+          "skill_desc": "[「모 아니면 도」]를 2개 활성화하고 단일 아군을 고정하며, 다음번 행동 시 해당 아군에게 [마지막 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [마지막 승부]가 발동되는 것을 막고 랜덤 단일 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401211,
+          "skill_name": "올인 승부",
+          "skill_desc": "모든 [「모 아니면 도」]를 활성화하고 다음번 행동 시 [필패의 승부]를 발동한다. 활성화된 [「모 아니면 도」]를 모두 처치하면 [필패의 승부]가 발동되는 것을 막고 모든 아군의 필살기를 활성화할 수 있다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401212,
+          "skill_name": "마지막 승부",
+          "skill_desc": "고정된 단일 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401213,
+          "skill_name": "필패의 승부",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가하고 높은 확률로 속박 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 803401214,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401215,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401216,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401217,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401218,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401219,
+          "skill_name": "포인트",
+          "skill_desc": "전투 중 모든 유닛이 일정량의 [포인트]를 획득하고, 단계 전환 시 초기화된다. 아군의 [포인트]가 적보다 적을 시 적이 받는 피해가 대폭 감소하고, 강인성 보호를 획득한다. 아군의 [포인트]가 적보다 많거나 같을 시 적이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401220,
+          "skill_name": "콜!",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」]를 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401221,
+          "skill_name": "블라인드 베팅",
+          "skill_desc": "단계 시작 또는 소환물이 처치될 시 [「모 아니면 도」] 또는 [「모 아니면 도•더블 행운」]을 최대 <unbreak>#1[i]</unbreak>개 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 803401222,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8034012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8034012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1.1
+    }
+  ]
+}

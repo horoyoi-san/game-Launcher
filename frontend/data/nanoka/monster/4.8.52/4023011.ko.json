@@ -1,0 +1,381 @@
+{
+  "id": 4023011,
+  "name": "사자의 위세•불타는 태양의 날개 환수",
+  "desc": "머나먼 조물기에 아퀼라는 여명 기계를 만든 후, 케팔의 도움을 받아 각 티탄을 대표하는 환수를 창조했다. 오늘날 그 위대한 환수들의 영혼은 혼돈에 빠졌다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6510,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4023010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 100,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4023011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301101,
+          "skill_name": "어둠을 뚫고",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 402301102,
+          "skill_name": "여명의 계시",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 화염 속성 피해를 가하며, 동시에 높은 확률로 명중한 목표를 연소 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 402301103,
+          "skill_name": "밝혀진 미래",
+          "skill_desc": "모든 아군을 고정하고 [밝혀진 미래] 상태에 진입한다. 다음 행동에 [아퀼라를 향한 찬미]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 402301104,
+          "skill_name": "아퀼라를 향한 찬미",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가하고, 동시에 높은 확률로 명중한 목표를 연소 상태에 빠트린다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 402301105,
+          "skill_name": "하늘과 땅을 비추다",
+          "skill_desc": "<u>[후열 목표]</u>가 처치될 시 [사자의 위세]가 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000217": {
+              "name": "후열",
+              "desc": "[후열 목표]는 전장 후방에 위치하며, [단일 공격]과 [확산] 유형의 스킬에 선택되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 402301107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402301101,
+      "attack_modify_ratio": 1.25,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.142857,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402301101,
+          "skill_name": "어둠을 뚫고",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 402301102,
+          "skill_name": "여명의 계시",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 화염 속성 피해를 가하며, 동시에 높은 확률로 명중한 목표를 연소 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 402301103,
+          "skill_name": "밝혀진 미래",
+          "skill_desc": "모든 아군을 고정하고 [밝혀진 미래] 상태에 진입한다. 다음 행동에 [아퀼라를 향한 찬미]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 402301104,
+          "skill_name": "아퀼라를 향한 찬미",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가하고, 동시에 높은 확률로 명중한 목표를 연소 상태에 빠트린다",
+          "damage_type": "Fire",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 402301105,
+          "skill_name": "하늘과 땅을 비추다",
+          "skill_desc": "<u>[후열 목표]</u>가 처치될 시 [사자의 위세]가 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000217": {
+              "name": "후열",
+              "desc": "[후열 목표]는 전장 후방에 위치하며, [단일 공격]과 [확산] 유형의 스킬에 선택되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402301106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 402301107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4023011,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023011,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 0.5
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

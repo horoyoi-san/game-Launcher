@@ -1,0 +1,736 @@
+{
+  "id": 4033030,
+  "name": "검은 태양의 그리핀",
+  "desc": "검은 물결에 침식된 정오의 그리핀. 살육에 대한 갈망은 텅 빈 육체에 남은 유일한 의지가 되었다.\\n아퀼라의 축복을 잃었지만, 검은 물결에서 얻은 무한한 에너지는 그것을 더욱 무시무시한 존재로 만들었다",
+  "monster_camp_id": 14,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4033030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4033030,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "투사된 흑광",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가하고, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "영원한 밤에 대한 선고",
+          "skill_desc": "[검은 태양의 궁수]를 소환한다. [검은 태양의 궁수]가 처치되면 자신의 HP가 일부 감소한다. [검은 태양의 궁수]는 직접 행동하지 않으며, 자신이 공격을 발동하면 소환한 [검은 태양의 궁수]가 공격을 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "일식 예언",
+          "skill_desc": "[죽음의 바람의 도래] 상태에 진입하고, 다음 행동에 [열 죽음의 송가]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "열 죽음의 송가",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가한다. 목표의 <u>[침식]</u>된 부분의 HP가 높을수록 가하는 피해가 증가하며, 즉시 <u>[침식]</u>된 부분의 HP를 모두 잃는다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "투사된 흑광",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가하고, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "영원한 밤에 대한 선고",
+          "skill_desc": "[검은 태양의 궁수]를 소환한다. [검은 태양의 궁수]가 처치되면 자신의 HP가 일부 감소한다. [검은 태양의 궁수]는 직접 행동하지 않으며, 자신이 공격을 발동하면 소환한 [검은 태양의 궁수]가 공격을 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "일식 예언",
+          "skill_desc": "[죽음의 바람의 도래] 상태에 진입하고, 다음 행동에 [열 죽음의 송가]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "열 죽음의 송가",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가한다. 목표의 <u>[침식]</u>된 부분의 HP가 높을수록 가하는 피해가 증가하며, 즉시 <u>[침식]</u>된 부분의 HP를 모두 잃는다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "투사된 흑광",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가하고, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "영원한 밤에 대한 선고",
+          "skill_desc": "[검은 태양의 궁수]를 소환한다. [검은 태양의 궁수]가 처치되면 자신의 HP가 일부 감소한다. [검은 태양의 궁수]는 직접 행동하지 않으며, 자신이 공격을 발동하면 소환한 [검은 태양의 궁수]가 공격을 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "일식 예언",
+          "skill_desc": "[죽음의 바람의 도래] 상태에 진입하고, 다음 행동에 [열 죽음의 송가]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "열 죽음의 송가",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가한다. 목표의 <u>[침식]</u>된 부분의 HP가 높을수록 가하는 피해가 증가하며, 즉시 <u>[침식]</u>된 부분의 HP를 모두 잃는다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.266667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 56,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "투사된 흑광",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가하고, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "영원한 밤에 대한 선고",
+          "skill_desc": "[검은 태양의 궁수]를 소환한다. [검은 태양의 궁수]가 처치되면 자신의 HP가 일부 감소한다. [검은 태양의 궁수]는 직접 행동하지 않으며, 자신이 공격을 발동하면 소환한 [검은 태양의 궁수]가 공격을 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "일식 예언",
+          "skill_desc": "[죽음의 바람의 도래] 상태에 진입하고, 다음 행동에 [열 죽음의 송가]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "열 죽음의 송가",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가한다. 목표의 <u>[침식]</u>된 부분의 HP가 높을수록 가하는 피해가 증가하며, 즉시 <u>[침식]</u>된 부분의 HP를 모두 잃는다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "투사된 흑광",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가하고, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "영원한 밤에 대한 선고",
+          "skill_desc": "[검은 태양의 궁수]를 소환한다. [검은 태양의 궁수]가 처치되면 자신의 HP가 일부 감소한다. [검은 태양의 궁수]는 직접 행동하지 않으며, 자신이 공격을 발동하면 소환한 [검은 태양의 궁수]가 공격을 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "일식 예언",
+          "skill_desc": "[죽음의 바람의 도래] 상태에 진입하고, 다음 행동에 [열 죽음의 송가]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "열 죽음의 송가",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가한다. 목표의 <u>[침식]</u>된 부분의 HP가 높을수록 가하는 피해가 증가하며, 즉시 <u>[침식]</u>된 부분의 HP를 모두 잃는다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.466667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -19,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "투사된 흑광",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가하고, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "영원한 밤에 대한 선고",
+          "skill_desc": "[검은 태양의 궁수]를 소환한다. [검은 태양의 궁수]가 처치되면 자신의 HP가 일부 감소한다. [검은 태양의 궁수]는 직접 행동하지 않으며, 자신이 공격을 발동하면 소환한 [검은 태양의 궁수]가 공격을 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "일식 예언",
+          "skill_desc": "[죽음의 바람의 도래] 상태에 진입하고, 다음 행동에 [열 죽음의 송가]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "열 죽음의 송가",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가한다. 목표의 <u>[침식]</u>된 부분의 HP가 높을수록 가하는 피해가 증가하며, 즉시 <u>[침식]</u>된 부분의 HP를 모두 잃는다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -54,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "투사된 흑광",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가하고, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "영원한 밤에 대한 선고",
+          "skill_desc": "[검은 태양의 궁수]를 소환한다. [검은 태양의 궁수]가 처치되면 자신의 HP가 일부 감소한다. [검은 태양의 궁수]는 직접 행동하지 않으며, 자신이 공격을 발동하면 소환한 [검은 태양의 궁수]가 공격을 1회 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "일식 예언",
+          "skill_desc": "[죽음의 바람의 도래] 상태에 진입하고, 다음 행동에 [열 죽음의 송가]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "열 죽음의 송가",
+          "skill_desc": "모든 아군 유닛에게 바람 속성 피해를 가한다. 목표의 <u>[침식]</u>된 부분의 HP가 높을수록 가하는 피해가 증가하며, 즉시 <u>[침식]</u>된 부분의 HP를 모두 잃는다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4033030,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

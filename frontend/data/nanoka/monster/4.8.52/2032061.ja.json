@@ -1,0 +1,126 @@
+{
+  "id": 2032061,
+  "name": "塵を払う尾",
+  "desc": "心獣の尾。風雷を招き、塵世を払う。",
+  "monster_camp_id": null,
+  "attack_base": 15,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 372,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/BossIconTemporary.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 104,
+  "stance_base": 240,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2032061,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203206101,
+          "skill_name": "塵払い",
+          "skill_desc": "味方全体に少量の風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203206102,
+          "skill_name": "塵世掃蕩",
+          "skill_desc": "共鳴状態の時に発動する。味方全体に風属性ダメージを与え、高確率で攻撃を受けた味方を<u>虚弱</u>状態にする。",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350102": {
+              "name": "虚弱",
+              "desc": "与ダメージダウン。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203206103,
+          "skill_name": "守備",
+          "skill_desc": "「守備」状態に入る。弱点が撃破されていない時、受けるダメージがダウンする。弱点が撃破された時、行動順の遅延量がアップする。弱点撃破状態の時、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2032061,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032061,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032061,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032061,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032061,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032061,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2032061,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

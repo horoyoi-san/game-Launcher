@@ -1,0 +1,327 @@
+{
+  "id": 4053020,
+  "name": "태풍의 어머니",
+  "desc": "바다의 딸들은 「파멸」의 죄악에 영혼과 육신이 침식되어 공허하고 왜곡된 형해만이 남았다…. 이번 생에 그들은 「바다」의 날카로운 칼날을 좇아 공허 속에 사라지는 것이 아닌, 검은 태양을 덮치는 거대한 파도가 되었다.\\n종말의 비가 하늘에서 내려와 만물의 멸망을 알린다——\\n거대한 파도를 품은 돌풍이여, 자손들의 절망을 모두 맛보고, 마침내 광기를 가득 뱄구나——\\n수억의 죽은 태아들이 바다에 장사되니, 눈물마저 홍수처럼 솟구쳐 증오를 해변으로 내친다",
+  "monster_camp_id": 15,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4053020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 165,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4053020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405302001,
+          "skill_name": "심연의 어둠을 향한 경멸",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302002,
+          "skill_name": "강가에 내려앉은 울음소리",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302003,
+          "skill_name": "비바람과 번개의 잉태",
+          "skill_desc": "행동 서열에 [부화]를 추가하고, 자신에게 [<u>격류 부화</u>]를 부여한다. [부화] 행동 시 [홍수와 파도의 분만]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240530201": {
+              "name": "격류 부화",
+              "desc": "해당 상태에서 [태풍의 어머니]가 피격되면 받는 피해가 감소한다. 자신이 [정박하고 쉬어가시길]로 인해 미리 행동할 시 HP를 소모하고 [포영의 아이]를 소환하며, [부화]의 행동 게이지를 소폭 감소시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405302004,
+          "skill_name": "비는 탄생과 함께 추락하네",
+          "skill_desc": "모든 아군에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302005,
+          "skill_name": "홍수와 파도의 분만",
+          "skill_desc": "[포영의 아이]를 소환하고 대상에게 [태풍의 눈]을 부여한다. 이때 필드에 [포영의 아이]가 존재하면 [태풍의 어머니]는 모든 [포영의 아이]가 처치될 때까지 [비는 탄생과 함께 추락하네]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405302006,
+          "skill_name": "정박하고 쉬어가시길",
+          "skill_desc": "일정 횟수의 일반 공격, 전투 스킬, 필살기 또는 기억 정령 스킬 공격을 받은 후 행동 게이지가 증가하고, [<u>파멸 속의 광란</u>] 상태일 시 행동 게이지 증가 발동에 필요한 피격 횟수가 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "파멸 속의 광란",
+              "desc": "행동 게이지 증가 발동에 필요한 피격 횟수가 감소하며, 피해를 받거나 특정 스킬로 피해를 가할 시 일부 피해가 [검은 물결의 열기] 형식으로 일정 턴 동안 차감된다. [파멸 속의 광란] 카운트다운 턴 시작 시 모든 적 유닛의 [파멸 속의 광란] 상태가 해제된다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 405302001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405302001,
+          "skill_name": "심연의 어둠을 향한 경멸",
+          "skill_desc": "지정된 단일 아군에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302002,
+          "skill_name": "강가에 내려앉은 울음소리",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302003,
+          "skill_name": "비바람과 번개의 잉태",
+          "skill_desc": "행동 서열에 [부화]를 추가하고, 자신에게 [<u>격류 부화</u>]를 부여한다. [부화] 행동 시 [홍수와 파도의 분만]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240530201": {
+              "name": "격류 부화",
+              "desc": "해당 상태에서 [태풍의 어머니]가 피격되면 받는 피해가 감소한다. 자신이 [정박하고 쉬어가시길]로 인해 미리 행동할 시 HP를 소모하고 [포영의 아이]를 소환하며, [부화]의 행동 게이지를 소폭 감소시킨다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405302004,
+          "skill_name": "비는 탄생과 함께 추락하네",
+          "skill_desc": "모든 아군에게 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405302005,
+          "skill_name": "홍수와 파도의 분만",
+          "skill_desc": "[포영의 아이]를 소환하고 대상에게 [태풍의 눈]을 부여한다. 이때 필드에 [포영의 아이]가 존재하면 [태풍의 어머니]는 모든 [포영의 아이]가 처치될 때까지 [비는 탄생과 함께 추락하네]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405302006,
+          "skill_name": "정박하고 쉬어가시길",
+          "skill_desc": "일정 횟수의 일반 공격, 전투 스킬, 필살기 또는 기억 정령 스킬 공격을 받은 후 행동 게이지가 증가하고, [<u>파멸 속의 광란</u>] 상태일 시 행동 게이지 증가 발동에 필요한 피격 횟수가 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "파멸 속의 광란",
+              "desc": "행동 게이지 증가 발동에 필요한 피격 횟수가 감소하며, 피해를 받거나 특정 스킬로 피해를 가할 시 일부 피해가 [검은 물결의 열기] 형식으로 일정 턴 동안 차감된다. [파멸 속의 광란] 카운트다운 턴 시작 시 모든 적 유닛의 [파멸 속의 광란] 상태가 해제된다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4053020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4053020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "id": 8012147,
+  "name": "黎明の左手",
+  "desc": "終末が降臨する前の最後の黎明、明潔な朝日も怯え慄きひっそりと退場する。\\n黎明の左手は量子属性の単体攻撃を行う。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/BossIconTemporary.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 90,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 8012147,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "殞落の鍛造",
+          "skill_desc": "味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "星墜としの詰問",
+          "skill_desc": "味方単体に量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "曙光が黯淡する時",
+          "skill_desc": "味方単体に大量の量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "対消滅",
+          "skill_desc": "自身がスキルを発動し、味方単体を同時に「量子付与」状態と「虚数付与」状態にした場合、この2つの状態を解除し、その味方に少量の量子属性ダメージと虚数属性ダメージを与え、高確率で「<u>縛り</u>」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "縛り",
+              "desc": "行動順が遅延し、速度がダウンする。次のターンが回ってきた時に量子属性付加ダメージを受ける。\\n「縛り」状態の敵が攻撃を受けたたび、この付加ダメージがアップする、この効果は最大で5層累積できる。この状態は、同時に量子もつれ状態と禁錮状態と見なされる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "仮死",
+          "skill_desc": "HPが0になる攻撃を受けた後、「仮死」状態に入る。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "守備",
+          "skill_desc": "「守備」状態に入る。弱点撃破状態でない時の被ダメージがダウンする。弱点撃破された時の行動順遅延量がアップし、弱点撃破状態の時の被ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801214701,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "殞落の鍛造",
+          "skill_desc": "味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "星墜としの詰問",
+          "skill_desc": "味方単体に量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "曙光が黯淡する時",
+          "skill_desc": "味方単体に大量の量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "対消滅",
+          "skill_desc": "自身がスキルを発動し、味方単体を同時に「量子付与」状態と「虚数付与」状態にした場合、この2つの状態を解除し、その味方に少量の量子属性ダメージと虚数属性ダメージを与え、高確率で「<u>縛り</u>」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "縛り",
+              "desc": "行動順が遅延し、速度がダウンする。次のターンが回ってきた時に量子属性付加ダメージを受ける。\\n「縛り」状態の敵が攻撃を受けたたび、この付加ダメージがアップする、この効果は最大で5層累積できる。この状態は、同時に量子もつれ状態と禁錮状態と見なされる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "仮死",
+          "skill_desc": "HPが0になる攻撃を受けた後、「仮死」状態に入る。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "守備",
+          "skill_desc": "「守備」状態に入る。弱点撃破状態でない時の被ダメージがダウンする。弱点撃破された時の行動順遅延量がアップし、弱点撃破状態の時の被ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801214702,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "殞落の鍛造",
+          "skill_desc": "味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "星墜としの詰問",
+          "skill_desc": "味方単体に量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "曙光が黯淡する時",
+          "skill_desc": "味方単体に大量の量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "対消滅",
+          "skill_desc": "自身がスキルを発動し、味方単体を同時に「量子付与」状態と「虚数付与」状態にした場合、この2つの状態を解除し、その味方に少量の量子属性ダメージと虚数属性ダメージを与え、高確率で「<u>縛り</u>」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "縛り",
+              "desc": "行動順が遅延し、速度がダウンする。次のターンが回ってきた時に量子属性付加ダメージを受ける。\\n「縛り」状態の敵が攻撃を受けたたび、この付加ダメージがアップする、この効果は最大で5層累積できる。この状態は、同時に量子もつれ状態と禁錮状態と見なされる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "仮死",
+          "skill_desc": "HPが0になる攻撃を受けた後、「仮死」状態に入る。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "守備",
+          "skill_desc": "「守備」状態に入る。弱点撃破状態でない時の被ダメージがダウンする。弱点撃破された時の行動順遅延量がアップし、弱点撃破状態の時の被ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801214703,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "殞落の鍛造",
+          "skill_desc": "味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "星墜としの詰問",
+          "skill_desc": "味方単体に量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "曙光が黯淡する時",
+          "skill_desc": "味方単体に大量の量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "対消滅",
+          "skill_desc": "自身がスキルを発動し、味方単体を同時に「量子付与」状態と「虚数付与」状態にした場合、この2つの状態を解除し、その味方に少量の量子属性ダメージと虚数属性ダメージを与え、高確率で「<u>縛り</u>」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "縛り",
+              "desc": "行動順が遅延し、速度がダウンする。次のターンが回ってきた時に量子属性付加ダメージを受ける。\\n「縛り」状態の敵が攻撃を受けたたび、この付加ダメージがアップする、この効果は最大で5層累積できる。この状態は、同時に量子もつれ状態と禁錮状態と見なされる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "仮死",
+          "skill_desc": "HPが0になる攻撃を受けた後、「仮死」状態に入る。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "守備",
+          "skill_desc": "「守備」状態に入る。弱点撃破状態でない時の被ダメージがダウンする。弱点撃破された時の行動順遅延量がアップし、弱点撃破状態の時の被ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801214704,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "殞落の鍛造",
+          "skill_desc": "味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "星墜としの詰問",
+          "skill_desc": "味方単体に量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "曙光が黯淡する時",
+          "skill_desc": "味方単体に大量の量子属性ダメージを与え、「量子付与」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "対消滅",
+          "skill_desc": "自身がスキルを発動し、味方単体を同時に「量子付与」状態と「虚数付与」状態にした場合、この2つの状態を解除し、その味方に少量の量子属性ダメージと虚数属性ダメージを与え、高確率で「<u>縛り</u>」状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "縛り",
+              "desc": "行動順が遅延し、速度がダウンする。次のターンが回ってきた時に量子属性付加ダメージを受ける。\\n「縛り」状態の敵が攻撃を受けたたび、この付加ダメージがアップする、この効果は最大で5層累積できる。この状態は、同時に量子もつれ状態と禁錮状態と見なされる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "仮死",
+          "skill_desc": "HPが0になる攻撃を受けた後、「仮死」状態に入る。",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "守備",
+          "skill_desc": "「守備」状態に入る。弱点撃破状態でない時の被ダメージがダウンする。弱点撃破された時の行動順遅延量がアップし、弱点撃破状態の時の被ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8012147,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    }
+  ]
+}

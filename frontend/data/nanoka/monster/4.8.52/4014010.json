@@ -1,0 +1,970 @@
+{
+  "id": 4014010,
+  "name": "Savage God, Mad King, Incarnation of Strife",
+  "desc": "The Titan of Strife continues the mad war in their frenzy, becoming the unconquerable fear of the masses of Amphoreus.\\nThey once were famed through glory, earning respect from gods and from the people of the land. And yet, the city that revered them was sundered, and the poems that praised their name were destroyed. Only their evil reputation lingers in this lightless era and end times, tainting the Throne of Worlds' brilliance.",
+  "monster_camp_id": 12,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3487.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4014010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 132,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4014010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401401001,
+          "skill_name": "Lightning Spear of the Firmament",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401002,
+          "skill_name": "Worldsplitting Spine",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target and adjacent targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401003,
+          "skill_name": "Hewing of the River of Souls",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401004,
+          "skill_name": "Survivors Unto Dead Waters",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401005,
+          "skill_name": "Unceasing Flames of War",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401006,
+          "skill_name": "Pyre of High Graves",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401007,
+          "skill_name": "Sky-Piercing Lance",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401008,
+          "skill_name": "Ruination of Night and Light",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401009,
+          "skill_name": "Calamity Eternal",
+          "skill_desc": "Deals Imaginary DMG to all targets and apply <u>\"Glory\"</u>. At the same time, this unit obtains \"Titanic Corpus.\" When \"Titanic Corpus\" stacks are reduced to 0, this unit's action is delayed, takes massive Imaginary DMG, and regenerates Energy for all targets. Possessing \"Titanic Corpus\" will greatly increase the DMG dealt by the next attack, with a high chance of inflicting Imprisonment on all attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401010,
+          "skill_name": "All Realms Leveled, All Legions to Dust",
+          "skill_desc": "Deals massive Imaginary DMG to all targets. The DMG is <u>distributed evenly</u> among the targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401011,
+          "skill_name": "Polis Protector",
+          "skill_desc": "Possesses a number of \"War Armor\" stacks, which decreases DMG taken. Loses 1 stack of \"War Armor\" on this unit after being attacked. When at 0 stacks, \"War Armor\" will be destroyed, dealing massive Imaginary DMG to this unit and delaying their action. The target that destroyed \"War Armor\" will regenerate Energy. After \"War Armor\" is destroyed, this unit will also additionally take minor Imaginary DMG when attacked. \"War Armor\" will be restored to maximum stacks at the end of this unit's turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401401012,
+          "skill_name": "Valorous Death Before Glorious Return",
+          "skill_desc": "When using \"Calamity Eternal,\" apply <u>\"Glory\"</u> to all targets. Every stack of <u>\"Glory\"</u> increases DMG dealt and Energy Regeneration Rate. When the affected target uses Skill or Ultimate, <u>\"Glory\"</u> can be stacked. After the next action by \"Savage God, Mad King, Incarnation of Strife,\" dispel <u>\"Glory\"</u> from all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 401401001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401401001,
+          "skill_name": "Lightning Spear of the Firmament",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401002,
+          "skill_name": "Worldsplitting Spine",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target and adjacent targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401003,
+          "skill_name": "Hewing of the River of Souls",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401004,
+          "skill_name": "Survivors Unto Dead Waters",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401005,
+          "skill_name": "Unceasing Flames of War",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401006,
+          "skill_name": "Pyre of High Graves",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401007,
+          "skill_name": "Sky-Piercing Lance",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401008,
+          "skill_name": "Ruination of Night and Light",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401009,
+          "skill_name": "Calamity Eternal",
+          "skill_desc": "Deals Imaginary DMG to all targets and apply <u>\"Glory\"</u>. At the same time, this unit obtains \"Titanic Corpus.\" When \"Titanic Corpus\" stacks are reduced to 0, this unit's action is delayed, takes massive Imaginary DMG, and regenerates Energy for all targets. Possessing \"Titanic Corpus\" will greatly increase the DMG dealt by the next attack, with a high chance of inflicting Imprisonment on all attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401010,
+          "skill_name": "All Realms Leveled, All Legions to Dust",
+          "skill_desc": "Deals massive Imaginary DMG to all targets. The DMG is <u>distributed evenly</u> among the targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401011,
+          "skill_name": "Polis Protector",
+          "skill_desc": "Possesses a number of \"War Armor\" stacks, which decreases DMG taken. Loses 1 stack of \"War Armor\" on this unit after being attacked. When at 0 stacks, \"War Armor\" will be destroyed, dealing massive Imaginary DMG to this unit and delaying their action. The target that destroyed \"War Armor\" will regenerate Energy. After \"War Armor\" is destroyed, this unit will also additionally take minor Imaginary DMG when attacked. \"War Armor\" will be restored to maximum stacks at the end of this unit's turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401401012,
+          "skill_name": "Valorous Death Before Glorious Return",
+          "skill_desc": "When using \"Calamity Eternal,\" apply <u>\"Glory\"</u> to all targets. Every stack of <u>\"Glory\"</u> increases DMG dealt and Energy Regeneration Rate. When the affected target uses Skill or Ultimate, <u>\"Glory\"</u> can be stacked. After the next action by \"Savage God, Mad King, Incarnation of Strife,\" dispel <u>\"Glory\"</u> from all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 401401002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401401001,
+          "skill_name": "Lightning Spear of the Firmament",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401002,
+          "skill_name": "Worldsplitting Spine",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target and adjacent targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401003,
+          "skill_name": "Hewing of the River of Souls",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401004,
+          "skill_name": "Survivors Unto Dead Waters",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401005,
+          "skill_name": "Unceasing Flames of War",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401006,
+          "skill_name": "Pyre of High Graves",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401007,
+          "skill_name": "Sky-Piercing Lance",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401008,
+          "skill_name": "Ruination of Night and Light",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401009,
+          "skill_name": "Calamity Eternal",
+          "skill_desc": "Deals Imaginary DMG to all targets and apply <u>\"Glory\"</u>. At the same time, this unit obtains \"Titanic Corpus.\" When \"Titanic Corpus\" stacks are reduced to 0, this unit's action is delayed, takes massive Imaginary DMG, and regenerates Energy for all targets. Possessing \"Titanic Corpus\" will greatly increase the DMG dealt by the next attack, with a high chance of inflicting Imprisonment on all attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401010,
+          "skill_name": "All Realms Leveled, All Legions to Dust",
+          "skill_desc": "Deals massive Imaginary DMG to all targets. The DMG is <u>distributed evenly</u> among the targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401011,
+          "skill_name": "Polis Protector",
+          "skill_desc": "Possesses a number of \"War Armor\" stacks, which decreases DMG taken. Loses 1 stack of \"War Armor\" on this unit after being attacked. When at 0 stacks, \"War Armor\" will be destroyed, dealing massive Imaginary DMG to this unit and delaying their action. The target that destroyed \"War Armor\" will regenerate Energy. After \"War Armor\" is destroyed, this unit will also additionally take minor Imaginary DMG when attacked. \"War Armor\" will be restored to maximum stacks at the end of this unit's turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401401012,
+          "skill_name": "Valorous Death Before Glorious Return",
+          "skill_desc": "When using \"Calamity Eternal,\" apply <u>\"Glory\"</u> to all targets. Every stack of <u>\"Glory\"</u> increases DMG dealt and Energy Regeneration Rate. When the affected target uses Skill or Ultimate, <u>\"Glory\"</u> can be stacked. After the next action by \"Savage God, Mad King, Incarnation of Strife,\" dispel <u>\"Glory\"</u> from all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 401401003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 6.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401401001,
+          "skill_name": "Lightning Spear of the Firmament",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401002,
+          "skill_name": "Worldsplitting Spine",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target and adjacent targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401003,
+          "skill_name": "Hewing of the River of Souls",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401004,
+          "skill_name": "Survivors Unto Dead Waters",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401005,
+          "skill_name": "Unceasing Flames of War",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401006,
+          "skill_name": "Pyre of High Graves",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401007,
+          "skill_name": "Sky-Piercing Lance",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401008,
+          "skill_name": "Ruination of Night and Light",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401009,
+          "skill_name": "Calamity Eternal",
+          "skill_desc": "Deals Imaginary DMG to all targets and apply <u>\"Glory\"</u>. At the same time, this unit obtains \"Titanic Corpus.\" When \"Titanic Corpus\" stacks are reduced to 0, this unit's action is delayed, takes massive Imaginary DMG, and regenerates Energy for all targets. Possessing \"Titanic Corpus\" will greatly increase the DMG dealt by the next attack, with a high chance of inflicting Imprisonment on all attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401010,
+          "skill_name": "All Realms Leveled, All Legions to Dust",
+          "skill_desc": "Deals massive Imaginary DMG to all targets. The DMG is <u>distributed evenly</u> among the targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401011,
+          "skill_name": "Polis Protector",
+          "skill_desc": "Possesses a number of \"War Armor\" stacks, which decreases DMG taken. Loses 1 stack of \"War Armor\" on this unit after being attacked. When at 0 stacks, \"War Armor\" will be destroyed, dealing massive Imaginary DMG to this unit and delaying their action. The target that destroyed \"War Armor\" will regenerate Energy. After \"War Armor\" is destroyed, this unit will also additionally take minor Imaginary DMG when attacked. \"War Armor\" will be restored to maximum stacks at the end of this unit's turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401401012,
+          "skill_name": "Valorous Death Before Glorious Return",
+          "skill_desc": "When using \"Calamity Eternal,\" apply <u>\"Glory\"</u> to all targets. Every stack of <u>\"Glory\"</u> increases DMG dealt and Energy Regeneration Rate. When the affected target uses Skill or Ultimate, <u>\"Glory\"</u> can be stacked. After the next action by \"Savage God, Mad King, Incarnation of Strife,\" dispel <u>\"Glory\"</u> from all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 401401004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.266667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401401001,
+          "skill_name": "Lightning Spear of the Firmament",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401002,
+          "skill_name": "Worldsplitting Spine",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target and adjacent targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401003,
+          "skill_name": "Hewing of the River of Souls",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401004,
+          "skill_name": "Survivors Unto Dead Waters",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401005,
+          "skill_name": "Unceasing Flames of War",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401006,
+          "skill_name": "Pyre of High Graves",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401007,
+          "skill_name": "Sky-Piercing Lance",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401008,
+          "skill_name": "Ruination of Night and Light",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401009,
+          "skill_name": "Calamity Eternal",
+          "skill_desc": "Deals Imaginary DMG to all targets and apply <u>\"Glory\"</u>. At the same time, this unit obtains \"Titanic Corpus.\" When \"Titanic Corpus\" stacks are reduced to 0, this unit's action is delayed, takes massive Imaginary DMG, and regenerates Energy for all targets. Possessing \"Titanic Corpus\" will greatly increase the DMG dealt by the next attack, with a high chance of inflicting Imprisonment on all attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401010,
+          "skill_name": "All Realms Leveled, All Legions to Dust",
+          "skill_desc": "Deals massive Imaginary DMG to all targets. The DMG is <u>distributed evenly</u> among the targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401011,
+          "skill_name": "Polis Protector",
+          "skill_desc": "Possesses a number of \"War Armor\" stacks, which decreases DMG taken. Loses 1 stack of \"War Armor\" on this unit after being attacked. When at 0 stacks, \"War Armor\" will be destroyed, dealing massive Imaginary DMG to this unit and delaying their action. The target that destroyed \"War Armor\" will regenerate Energy. After \"War Armor\" is destroyed, this unit will also additionally take minor Imaginary DMG when attacked. \"War Armor\" will be restored to maximum stacks at the end of this unit's turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401401012,
+          "skill_name": "Valorous Death Before Glorious Return",
+          "skill_desc": "When using \"Calamity Eternal,\" apply <u>\"Glory\"</u> to all targets. Every stack of <u>\"Glory\"</u> increases DMG dealt and Energy Regeneration Rate. When the affected target uses Skill or Ultimate, <u>\"Glory\"</u> can be stacked. After the next action by \"Savage God, Mad King, Incarnation of Strife,\" dispel <u>\"Glory\"</u> from all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 401401006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401401001,
+          "skill_name": "Lightning Spear of the Firmament",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401002,
+          "skill_name": "Worldsplitting Spine",
+          "skill_desc": "Deals minor Imaginary DMG to one designated target and adjacent targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401003,
+          "skill_name": "Hewing of the River of Souls",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401004,
+          "skill_name": "Survivors Unto Dead Waters",
+          "skill_desc": "Deals Imaginary DMG to one designated target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 401401005,
+          "skill_name": "Unceasing Flames of War",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401006,
+          "skill_name": "Pyre of High Graves",
+          "skill_desc": "Deals Imaginary DMG to all targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401401007,
+          "skill_name": "Sky-Piercing Lance",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401008,
+          "skill_name": "Ruination of Night and Light",
+          "skill_desc": "Deals successive minor Imaginary DMG to random single targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 401401009,
+          "skill_name": "Calamity Eternal",
+          "skill_desc": "Deals Imaginary DMG to all targets and apply <u>\"Glory\"</u>. At the same time, this unit obtains \"Titanic Corpus.\" When \"Titanic Corpus\" stacks are reduced to 0, this unit's action is delayed, takes massive Imaginary DMG, and regenerates Energy for all targets. Possessing \"Titanic Corpus\" will greatly increase the DMG dealt by the next attack, with a high chance of inflicting Imprisonment on all attacked targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 5,
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401010,
+          "skill_name": "All Realms Leveled, All Legions to Dust",
+          "skill_desc": "Deals massive Imaginary DMG to all targets. The DMG is <u>distributed evenly</u> among the targets.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "Even Distribution",
+              "desc": "The DMG and debuff before this attack's finalization is received evenly by all targets that are hit.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401401011,
+          "skill_name": "Polis Protector",
+          "skill_desc": "Possesses a number of \"War Armor\" stacks, which decreases DMG taken. Loses 1 stack of \"War Armor\" on this unit after being attacked. When at 0 stacks, \"War Armor\" will be destroyed, dealing massive Imaginary DMG to this unit and delaying their action. The target that destroyed \"War Armor\" will regenerate Energy. After \"War Armor\" is destroyed, this unit will also additionally take minor Imaginary DMG when attacked. \"War Armor\" will be restored to maximum stacks at the end of this unit's turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401401012,
+          "skill_name": "Valorous Death Before Glorious Return",
+          "skill_desc": "When using \"Calamity Eternal,\" apply <u>\"Glory\"</u> to all targets. Every stack of <u>\"Glory\"</u> increases DMG dealt and Energy Regeneration Rate. When the affected target uses Skill or Ultimate, <u>\"Glory\"</u> can be stacked. After the next action by \"Savage God, Mad King, Incarnation of Strife,\" dispel <u>\"Glory\"</u> from all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240140101": {
+              "name": "Glory",
+              "desc": "Each stack of \"Glory\" increases DMG dealt and Energy Regeneration Rate. When using Skill or Ultimate, adds 1 stack of \"Glory.\" When attacking, dispel the number of \"Titanic Corpus\" stacks equal to the current \"Glory\" stacks.",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4014010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4014010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

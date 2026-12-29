@@ -1,0 +1,221 @@
+{
+  "id": 4015021,
+  "name": "조석의 눈, 히아킨티아",
+  "desc": "미소로 조석을 메운 반신이 검은 물결에 둘러싸인 모습. 불씨의 빛이 많이 흐려졌지만, 아직 온기가 남아있다——\\n의사는 과거 함께했던 옛 친구를 소멸시키려 한 적이 없다. 반대로 그녀는 옛 친구의 마음속 먹구름을 없애기로 결심했다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 12090,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4015020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 172,
+  "stance_base": 750,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4015021,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401502101,
+          "skill_name": "잿더미의 저편에서",
+          "skill_desc": "[시들어버린 벌집뼈]를 <u>복구</u>하고 지정된 단일 아군에게 대량의 고정 수치 허수 속성 피해를 가하며, 대상을 [<u>부패</u>] 상태에 빠트린다. [<u>부패</u>] 수치는 중첩 가능하다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "복구",
+              "desc": "지정된 적의 제어류 디버프 상태와 약점 격파 상태를 해제한다. 지정된 적이 선택 불가 상태일 경우, 다시 선택 가능 상태에 진입하게 한다",
+              "param": []
+            },
+            "240150202": {
+              "name": "부패",
+              "desc": "회복 가능한 HP 최대치가 감소한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502102,
+          "skill_name": "추락하는 멸사의 잔성",
+          "skill_desc": "[메마른 눈물뼈]를 <u>복구</u>하고 모든 아군에게 대량의 고정 수치 허수 속성 피해를 가하며, 목표가 피해를 <u>균등 분담</u>한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "복구",
+              "desc": "지정된 적의 제어류 디버프 상태와 약점 격파 상태를 해제한다. 지정된 적이 선택 불가 상태일 경우, 다시 선택 가능 상태에 진입하게 한다",
+              "param": []
+            },
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502103,
+          "skill_name": "공포를 펼치는 적막의 마안",
+          "skill_desc": "[암조의 도래] 상태에 진입하고 다음 행동에 [고요한 잿더미•신령 도살]을 발동하며, [시들어버린 벌집뼈]와 [메마른 눈물뼈]를 <u>복구</u>한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150105": {
+              "name": "복구",
+              "desc": "지정된 적의 제어류 디버프 상태와 약점 격파 상태를 해제한다. 지정된 적이 선택 불가 상태일 경우, 다시 선택 가능 상태에 진입하게 한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502104,
+          "skill_name": "고요한 잿더미•신령 도살",
+          "skill_desc": "모든 아군에게 대량의 고정 수치 허수 속성 피해를 가하고, [시들어버린 벌집뼈]와 [메마른 눈물뼈]를 <u>복구</u>한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240150105": {
+              "name": "복구",
+              "desc": "지정된 적의 제어류 디버프 상태와 약점 격파 상태를 해제한다. 지정된 적이 선택 불가 상태일 경우, 다시 선택 가능 상태에 진입하게 한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502105,
+          "skill_name": "유골",
+          "skill_desc": "이번 전투에서 [시들어버린 벌집뼈] 또는 [메마른 눈물뼈]에게 피해를 가할 시 [조석의 눈, 히아킨티아]도 같은 양의 HP를 잃는다. [시들어버린 벌집뼈] 또는 [메마른 눈물뼈]가 치명적인 공격을 받을 시 [조석의 눈, 히아킨티아]는 강인성 피해를 받고, [시들어버린 벌집뼈] 또는 [메마른 눈물뼈]는 HP를 회복하고 선택 불가 상태에 진입한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401502106,
+          "skill_name": "검은 물결",
+          "skill_desc": "행동 서열에 [검은 물결]을 추가한다. [검은 물결]이 행동할 때마다 모든 아군이 [<u>부패</u>]에 빠지며, [<u>부패</u>]는 중첩 가능하다. 아군 캐릭터가 치명적인 피해를 받을 시 [<u>검은 침식</u>] 상태에 빠진다. 모든 아군이 [<u>검은 침식</u>] 상태 또는 전투 불능 상태에 빠질 시 전투에 패배한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240150201": {
+              "name": "검은 침식",
+              "desc": "[검은 침식] 상태의 목표는 선택될 수 없으며, 행동할 수 없다",
+              "param": []
+            },
+            "240150202": {
+              "name": "부패",
+              "desc": "회복 가능한 HP 최대치가 감소한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502107,
+          "skill_name": "흑암의 조수",
+          "skill_desc": "이번 전투에서 [조석의 눈, 히아킨티아]가 가하는 모든 피해는 [검은 물결 동기화율]에 기반해 고정 수치 피해를 가한다. 아군이 공격하면 또다시 [검은 물결 동기화율]에 기반해 <u>확정 피해</u>를 가하며, 해당 피해는 <u>[비치명적]</u>이다. [조석의 눈, 히아킨티아]와 [검은 물결]이 행동 시 [검은 물결 동기화율]이 증가하고, [시들어버린 벌집뼈] 또는 [메마른 눈물뼈]가 처치될 시 [검은 물결 동기화율]이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000017": {
+              "name": "확정 피해",
+              "desc": "어떤 효과에도 영향을 받지 않는 무속성 피해, 이번 피해는 공격을 1회 가한 것으로 간주하지 않는다",
+              "param": []
+            },
+            "401403001": {
+              "name": "비치명적",
+              "desc": "목표가 피해를 받을 시, 목표의 HP가 부족하면 HP가 1pt까지 감소한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401502108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401502109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4015021,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4015021,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

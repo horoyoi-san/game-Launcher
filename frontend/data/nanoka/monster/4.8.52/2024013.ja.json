@@ -1,0 +1,232 @@
+{
+  "id": 2024013,
+  "name": "豊穣の玄鹿（幻像）",
+  "desc": "「建木」から生まれ、その根を守る霊瑞の獣。足跡は、潤いに満ち、梢が生い茂る。\\n自ら滅びた太古の時代の戦争のあと、「建木」は星核による修復で再度成長を始めた。当時、仙人たちが創った奇妙な獣たちが昔の夢から目覚めたように往来する。ここに現れたのはあなたの記憶をもとにシミュレートされた幻である。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 4882.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2024013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 202401301,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401302,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401305,
+          "skill_name": "呦鳴",
+          "skill_desc": "指定した味方単体に雷属性ダメージを与える。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401306,
+          "skill_name": "風綰り",
+          "skill_desc": "味方全体に風属性ダメージを与える。",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 202401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401308,
+          "skill_name": "斑竜触",
+          "skill_desc": "フィールド上に「嘉実」が2つ存在する時、このスキルを発動し、味方全体に雷属性ダメージを与える。フィールド上の「建木の枝先（幻像）」の数が多いほど、与ダメージがアップする。スキル発動後、フィールド上の全ての「嘉実の梢（幻像）」を消す。",
+          "damage_type": "Thunder",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 202401309,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401310,
+          "skill_name": "銜枝・芳華",
+          "skill_desc": "建木の枝先「黄葉の梢（幻像）」2体、「万花の梢（幻像）」1体、「厳風の梢（幻像）」1体を召喚する。豊穣の玄鹿が弱点撃破された時、フィールド上のすべての「建木の枝先」を消す。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401311,
+          "skill_name": "銜枝・遺恩",
+          "skill_desc": "建木の枝先「黄葉の梢（幻像）」2体、「嘉実の梢（幻像）」1体、「厳風の梢（幻像）」1体を召喚する。豊穣の玄鹿が弱点撃破された時、フィールド上のすべての「建木の枝先」を消す。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401312,
+          "skill_name": "万花",
+          "skill_desc": "建木の枝先「万花の抄本（幻像）」を1体召喚する。「万花の抄本（幻像）」は他の敵の靭性が削られなくなるようにすることができる。「万花の抄本（幻像）」が倒されると、すべての靭性が削られなくなる効果は解除される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401313,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401314,
+          "skill_name": "生気充満",
+          "skill_desc": "豊穣の玄鹿が敵からバフを獲得した時、豊穣の玄鹿とすべての建木の枝先の与ダメージが小アップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401315,
+          "skill_name": "長命を求め",
+          "skill_desc": "建木の枝先「黄葉の梢（幻像）」を召喚する時、「培植」状態を獲得し、「復元」によるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 202401316,
+          "skill_name": "包囲護衛",
+          "skill_desc": "フィールドに建木の枝先が4つある場合、豊穣の玄鹿の靭性は削られない。任意の建木の枝先を倒すとこの効果は解除される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2024013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2024013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

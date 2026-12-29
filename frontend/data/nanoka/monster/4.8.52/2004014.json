@@ -1,0 +1,857 @@
+{
+  "id": 2004014,
+  "name": "Soulhook Sovereign",
+  "desc": "One of the Stellaron Hunters. A beautiful assassin wearing an enigmatic smile, she excels in manipulation and various weaponry. It was by her design that the Astral Express was led here, all of which was simply part of a certain plan...",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 7207.5,
+  "initial_delay_ratio": 1.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2004010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 150,
+  "stance_base": 900,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 2004014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200401401,
+          "skill_name": "Midnight Tumult",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401402,
+          "skill_name": "Caressing Moonlight",
+          "skill_desc": "Deals Lightning DMG to a single target and units adjacent to the target. If the primary target is Shocked, inflicts Shock on the secondary targets as well.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401403,
+          "skill_name": "Silent and Sharp Mockery",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401404,
+          "skill_name": "Spirit Whisper",
+          "skill_desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately use their Basic ATK on a random ally of theirs.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401405,
+          "skill_name": "Seething Whisper of the Fallen",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target. And at the same time, deals Lightning DMG to any other Shocked targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401406,
+          "skill_name": "Psychological Suggestion",
+          "skill_desc": "Applies Psychological Suggestion to multiple targets, and adds Revelation onto the Action Order. The next time Revelation takes action, any targets with Psychological Suggestion will become Dominated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401407,
+          "skill_name": "Tremble",
+          "skill_desc": "If the target is currently Shocked, directly causes Shock DMG 1 time.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401408,
+          "skill_name": "Cruelty",
+          "skill_desc": "When friendly units or Dominated targets attack the Shocked primary target, unleash an extra Lightning attack.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401409,
+          "skill_name": "Puppet Understudy",
+          "skill_desc": "Applies <u>Madden</u> to summons.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "220040142": {
+              "name": "Madden",
+              "desc": "Enhanced by Boss Mirage, enters Special Attack mode, and is dispelled upon being Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401411,
+          "skill_name": "Soulcaller",
+          "skill_desc": "Summons 2 Elite Enemies to assist in battle. When a target deals DMG to summons, Soulhook Sovereign will lose an equal amount of HP. When summons are Weakness Broken, their action is further delayed. After any summon is defeated, its Weakness Type is transferred to the other summon still in the battle, and applies <u>Sanguine Gaze</u> to it.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220040144": {
+              "name": "Sanguine Gaze",
+              "desc": "Increases DMG received and SPD.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 200401401,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200401401,
+          "skill_name": "Midnight Tumult",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401402,
+          "skill_name": "Caressing Moonlight",
+          "skill_desc": "Deals Lightning DMG to a single target and units adjacent to the target. If the primary target is Shocked, inflicts Shock on the secondary targets as well.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401403,
+          "skill_name": "Silent and Sharp Mockery",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401404,
+          "skill_name": "Spirit Whisper",
+          "skill_desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately use their Basic ATK on a random ally of theirs.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401405,
+          "skill_name": "Seething Whisper of the Fallen",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target. And at the same time, deals Lightning DMG to any other Shocked targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401406,
+          "skill_name": "Psychological Suggestion",
+          "skill_desc": "Applies Psychological Suggestion to multiple targets, and adds Revelation onto the Action Order. The next time Revelation takes action, any targets with Psychological Suggestion will become Dominated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401407,
+          "skill_name": "Tremble",
+          "skill_desc": "If the target is currently Shocked, directly causes Shock DMG 1 time.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401408,
+          "skill_name": "Cruelty",
+          "skill_desc": "When friendly units or Dominated targets attack the Shocked primary target, unleash an extra Lightning attack.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401409,
+          "skill_name": "Puppet Understudy",
+          "skill_desc": "Applies <u>Madden</u> to summons.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "220040142": {
+              "name": "Madden",
+              "desc": "Enhanced by Boss Mirage, enters Special Attack mode, and is dispelled upon being Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401411,
+          "skill_name": "Soulcaller",
+          "skill_desc": "Summons 2 Elite Enemies to assist in battle. When a target deals DMG to summons, Soulhook Sovereign will lose an equal amount of HP. When summons are Weakness Broken, their action is further delayed. After any summon is defeated, its Weakness Type is transferred to the other summon still in the battle, and applies <u>Sanguine Gaze</u> to it.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220040144": {
+              "name": "Sanguine Gaze",
+              "desc": "Increases DMG received and SPD.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 200401402,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200401401,
+          "skill_name": "Midnight Tumult",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401402,
+          "skill_name": "Caressing Moonlight",
+          "skill_desc": "Deals Lightning DMG to a single target and units adjacent to the target. If the primary target is Shocked, inflicts Shock on the secondary targets as well.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401403,
+          "skill_name": "Silent and Sharp Mockery",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401404,
+          "skill_name": "Spirit Whisper",
+          "skill_desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately use their Basic ATK on a random ally of theirs.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401405,
+          "skill_name": "Seething Whisper of the Fallen",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target. And at the same time, deals Lightning DMG to any other Shocked targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401406,
+          "skill_name": "Psychological Suggestion",
+          "skill_desc": "Applies Psychological Suggestion to multiple targets, and adds Revelation onto the Action Order. The next time Revelation takes action, any targets with Psychological Suggestion will become Dominated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401407,
+          "skill_name": "Tremble",
+          "skill_desc": "If the target is currently Shocked, directly causes Shock DMG 1 time.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401408,
+          "skill_name": "Cruelty",
+          "skill_desc": "When friendly units or Dominated targets attack the Shocked primary target, unleash an extra Lightning attack.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401409,
+          "skill_name": "Puppet Understudy",
+          "skill_desc": "Applies <u>Madden</u> to summons.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "220040142": {
+              "name": "Madden",
+              "desc": "Enhanced by Boss Mirage, enters Special Attack mode, and is dispelled upon being Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401411,
+          "skill_name": "Soulcaller",
+          "skill_desc": "Summons 2 Elite Enemies to assist in battle. When a target deals DMG to summons, Soulhook Sovereign will lose an equal amount of HP. When summons are Weakness Broken, their action is further delayed. After any summon is defeated, its Weakness Type is transferred to the other summon still in the battle, and applies <u>Sanguine Gaze</u> to it.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220040144": {
+              "name": "Sanguine Gaze",
+              "desc": "Increases DMG received and SPD.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 200401403,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200401401,
+          "skill_name": "Midnight Tumult",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401402,
+          "skill_name": "Caressing Moonlight",
+          "skill_desc": "Deals Lightning DMG to a single target and units adjacent to the target. If the primary target is Shocked, inflicts Shock on the secondary targets as well.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401403,
+          "skill_name": "Silent and Sharp Mockery",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401404,
+          "skill_name": "Spirit Whisper",
+          "skill_desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately use their Basic ATK on a random ally of theirs.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401405,
+          "skill_name": "Seething Whisper of the Fallen",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target. And at the same time, deals Lightning DMG to any other Shocked targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401406,
+          "skill_name": "Psychological Suggestion",
+          "skill_desc": "Applies Psychological Suggestion to multiple targets, and adds Revelation onto the Action Order. The next time Revelation takes action, any targets with Psychological Suggestion will become Dominated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401407,
+          "skill_name": "Tremble",
+          "skill_desc": "If the target is currently Shocked, directly causes Shock DMG 1 time.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401408,
+          "skill_name": "Cruelty",
+          "skill_desc": "When friendly units or Dominated targets attack the Shocked primary target, unleash an extra Lightning attack.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401409,
+          "skill_name": "Puppet Understudy",
+          "skill_desc": "Applies <u>Madden</u> to summons.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "220040142": {
+              "name": "Madden",
+              "desc": "Enhanced by Boss Mirage, enters Special Attack mode, and is dispelled upon being Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401411,
+          "skill_name": "Soulcaller",
+          "skill_desc": "Summons 2 Elite Enemies to assist in battle. When a target deals DMG to summons, Soulhook Sovereign will lose an equal amount of HP. When summons are Weakness Broken, their action is further delayed. After any summon is defeated, its Weakness Type is transferred to the other summon still in the battle, and applies <u>Sanguine Gaze</u> to it.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220040144": {
+              "name": "Sanguine Gaze",
+              "desc": "Increases DMG received and SPD.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 200401404,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.096774,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200401401,
+          "skill_name": "Midnight Tumult",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401402,
+          "skill_name": "Caressing Moonlight",
+          "skill_desc": "Deals Lightning DMG to a single target and units adjacent to the target. If the primary target is Shocked, inflicts Shock on the secondary targets as well.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401403,
+          "skill_name": "Silent and Sharp Mockery",
+          "skill_desc": "Deals Lightning DMG to all targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401404,
+          "skill_name": "Spirit Whisper",
+          "skill_desc": "Has a high chance of Dominating a single target and Advancing their action forward to immediately use their Basic ATK on a random ally of theirs.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200401405,
+          "skill_name": "Seething Whisper of the Fallen",
+          "skill_desc": "Deals Lightning DMG to a single target, with a chance to Shock the target. And at the same time, deals Lightning DMG to any other Shocked targets.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401406,
+          "skill_name": "Psychological Suggestion",
+          "skill_desc": "Applies Psychological Suggestion to multiple targets, and adds Revelation onto the Action Order. The next time Revelation takes action, any targets with Psychological Suggestion will become Dominated.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401407,
+          "skill_name": "Tremble",
+          "skill_desc": "If the target is currently Shocked, directly causes Shock DMG 1 time.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401408,
+          "skill_name": "Cruelty",
+          "skill_desc": "When friendly units or Dominated targets attack the Shocked primary target, unleash an extra Lightning attack.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200401409,
+          "skill_name": "Puppet Understudy",
+          "skill_desc": "Applies <u>Madden</u> to summons.",
+          "damage_type": "Thunder",
+          "sp_hit_base": 10,
+          "extra": {
+            "220040142": {
+              "name": "Madden",
+              "desc": "Enhanced by Boss Mirage, enters Special Attack mode, and is dispelled upon being Weakness Broken.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401410,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401411,
+          "skill_name": "Soulcaller",
+          "skill_desc": "Summons 2 Elite Enemies to assist in battle. When a target deals DMG to summons, Soulhook Sovereign will lose an equal amount of HP. When summons are Weakness Broken, their action is further delayed. After any summon is defeated, its Weakness Type is transferred to the other summon still in the battle, and applies <u>Sanguine Gaze</u> to it.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220040144": {
+              "name": "Sanguine Gaze",
+              "desc": "Increases DMG received and SPD.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 200401412,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401413,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200401414,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2004014,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004014,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004014,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004014,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004014,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004014,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004014,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

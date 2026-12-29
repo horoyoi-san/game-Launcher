@@ -1,0 +1,1009 @@
+{
+  "id": 1023020,
+  "name": "혹한의 부랑자",
+  "desc": "열계를 배회하는 기계 유닛. 하지만 인간 기술의 산물이 아니며 열계의 뒤틀린 힘이 모방한 괴물이 분명하다.\\n혹한의 부랑자는 영원한 겨울의 재난을 불러오고 동시에 아군의 속도와 얼음 속성 저항을 감소시킨다",
+  "monster_camp_id": 3,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1116,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1023020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 100,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 1023020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "빙륜 철권",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "파생물 소환",
+          "skill_desc": "[영원한 겨울의 재난]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "빙결 폭풍",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "빙륜 분쇄",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302001,
+      "attack_modify_ratio": 1.666667,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.541667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "빙륜 철권",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "파생물 소환",
+          "skill_desc": "[영원한 겨울의 재난]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "빙결 폭풍",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "빙륜 분쇄",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.208333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "빙륜 철권",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "파생물 소환",
+          "skill_desc": "[영원한 겨울의 재난]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "빙결 폭풍",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "빙륜 분쇄",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302003,
+      "attack_modify_ratio": 0.714286,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -120,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "빙륜 철권",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "파생물 소환",
+          "skill_desc": "[영원한 겨울의 재난]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "빙결 폭풍",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "빙륜 분쇄",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302004,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -10,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "빙륜 철권",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "파생물 소환",
+          "skill_desc": "[영원한 겨울의 재난]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "빙결 폭풍",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "빙륜 분쇄",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "빙륜 철권",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "파생물 소환",
+          "skill_desc": "[영원한 겨울의 재난]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "빙결 폭풍",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "빙륜 분쇄",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302007,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "빙륜 철권",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "파생물 소환",
+          "skill_desc": "[영원한 겨울의 재난]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "빙결 폭풍",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "빙륜 분쇄",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302008,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "빙륜 철권",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "파생물 소환",
+          "skill_desc": "[영원한 겨울의 재난]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "빙결 폭풍",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "빙륜 분쇄",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 102302009,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 102302001,
+          "skill_name": "빙륜 철권",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 102302005,
+          "skill_name": "파생물 소환",
+          "skill_desc": "[영원한 겨울의 재난]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302006,
+          "skill_name": "빙결 폭풍",
+          "skill_desc": "모든 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 진입한다",
+          "damage_type": "Ice",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 102302007,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302008,
+          "skill_name": "파생물 흡입",
+          "skill_desc": "영원한 겨울의 재난 1개를 잠식하여 자신의 공격력을 증가시키고 동시에 지정된 단일 아군을 고정한다. 필드에 영원한 겨울의 재난이 없을 경우 자신의 방어력이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 102302009,
+          "skill_name": "빙륜 분쇄",
+          "skill_desc": "지정된 단일 아군에게 얼음 속성 피해를 가하며 피격된 아군은 높은 확률로 [혹한] 상태에 빠진다",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 102302010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1023020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112011
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 1023020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 112012
+        },
+        {
+          "item_id": 112013
+        },
+        {
+          "item_id": 182006
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    }
+  ]
+}

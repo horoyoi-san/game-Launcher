@@ -1,0 +1,466 @@
+{
+  "id": 5032010,
+  "name": "{RUBY_B#きょうじゅう}狂獣{RUBY_E#}の{RUBY_B#はいが}胚芽{RUBY_E#}",
+  "desc": "「堕神の血・アポリ」の歪んだ身体から生れ落ちた異形の幼体。主脳の中で暴走した古獣の力を受け継いでいる。\\nこの未成熟な奇形の胚芽は、原始的な飢餓と殺戮の本能のままに行動し、母体の異変と拡散の一部となって、周囲のあらゆる生き物を無差別に引き裂き、貪り食う。",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5032010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 132,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 5032010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503201001,
+          "skill_name": "芽を摘む",
+          "skill_desc": "指定した味方単体キャラに少量の量子属性ダメージを与え、<u>「衰腐」</u>状態を1層付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401003": {
+              "name": "衰腐",
+              "desc": "速度がダウンする。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503201002,
+          "skill_name": "予測制御操作",
+          "skill_desc": "指定した敵単体のHPを回復させ、与ダメージをアップさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503201001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503201001,
+          "skill_name": "芽を摘む",
+          "skill_desc": "指定した味方単体キャラに少量の量子属性ダメージを与え、<u>「衰腐」</u>状態を1層付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401003": {
+              "name": "衰腐",
+              "desc": "速度がダウンする。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503201002,
+          "skill_name": "予測制御操作",
+          "skill_desc": "指定した敵単体のHPを回復させ、与ダメージをアップさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503201002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 12,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 30,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503201001,
+          "skill_name": "芽を摘む",
+          "skill_desc": "指定した味方単体キャラに少量の量子属性ダメージを与え、<u>「衰腐」</u>状態を1層付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401003": {
+              "name": "衰腐",
+              "desc": "速度がダウンする。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503201002,
+          "skill_name": "予測制御操作",
+          "skill_desc": "指定した敵単体のHPを回復させ、与ダメージをアップさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503201003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503201001,
+          "skill_name": "芽を摘む",
+          "skill_desc": "指定した味方単体キャラに少量の量子属性ダメージを与え、<u>「衰腐」</u>状態を1層付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401003": {
+              "name": "衰腐",
+              "desc": "速度がダウンする。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503201002,
+          "skill_name": "予測制御操作",
+          "skill_desc": "指定した敵単体のHPを回復させ、与ダメージをアップさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503201004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503201001,
+          "skill_name": "芽を摘む",
+          "skill_desc": "指定した味方単体キャラに少量の量子属性ダメージを与え、<u>「衰腐」</u>状態を1層付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401003": {
+              "name": "衰腐",
+              "desc": "速度がダウンする。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503201002,
+          "skill_name": "予測制御操作",
+          "skill_desc": "指定した敵単体のHPを回復させ、与ダメージをアップさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503201005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503201001,
+          "skill_name": "芽を摘む",
+          "skill_desc": "指定した味方単体キャラに少量の量子属性ダメージを与え、<u>「衰腐」</u>状態を1層付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "503401003": {
+              "name": "衰腐",
+              "desc": "速度がダウンする。この効果は累積できる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503201002,
+          "skill_name": "予測制御操作",
+          "skill_desc": "指定した敵単体のHPを回復させ、与ダメージをアップさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5032010,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5032010,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5032010,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5032010,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5032010,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5032010,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5032010,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181006
+        }
+      ]
+    }
+  ]
+}

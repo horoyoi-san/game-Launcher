@@ -1,0 +1,222 @@
+{
+  "id": 5014031,
+  "name": "창시의 화가, 무라타 그래피아",
+  "desc": "옛 벤자이텐고쿠 화공의 시조이자 무라타 그래피아의 잔상.\\n한때 「탐식」의 힘으로 반물질 군단을 위해 환조 괴물을 창조했다. 끝내 은하열차의 추락을 목격한 후 하늘로 가고 싶다는 염원이 싹텄고, 무명객과 나란히 자신의 창조자에게 반기를 들게 된다.\\n결국 이 세계를 지키기 위해 그녀는 만물을 그림 속에 담았으며, 고독한 슬픔 속에서 아삿 프라마드의 손에 죽은 원령을 수없이 그려냈지만, 그 원념으로 인해 끝내 광기에 빠지고 만다",
+  "monster_camp_id": 17,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5580,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5014030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 1080,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5014031,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 501403101,
+          "skill_name": "잔화의 적채",
+          "skill_desc": "지정된 단일 아군에게 소량의 화염 속성 피해를 가한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 501403102,
+          "skill_name": "연옥무참도",
+          "skill_desc": "지정된 아군 캐릭터에게 화염 속성 피해를 가하고, 높은 확률로 [<u>몸을 불태우는 원념</u>] 상태를 부여한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {
+            "501403001": {
+              "name": "몸을 불태우는 원념",
+              "desc": "턴이 시작될 때마다 화염 속성 피해를 받는다. [몸을 불태우는 원념]이 부여된 목표는 행동 시 [연소 인내] 또는 [화염 진압]을 선택할 수 있다",
+              "param": []
+            },
+            "501403003": {
+              "name": "연소 인내",
+              "desc": "전투 스킬 포인트를 1pt 회복한다. 이번 턴을 건너뛰고, [인내] 효과를 획득하며, 받는 피해가 감소한다, 지속 시간: 1턴",
+              "param": []
+            },
+            "501403004": {
+              "name": "화염 진압",
+              "desc": "전투 스킬 포인트를 1pt 소모한다. 일정 확률로 즉시 [몸을 불태우는 원념] 상태를 해제하며, 실패 시 화염 속성 피해를 받는다. [화염 진압] 선택 후, 성공 여부와 관계없이 이번 턴은 종료되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501403103,
+          "skill_name": "연옥무참도•염묵",
+          "skill_desc": "아군 캐릭터 2명에게 화염 속성 피해를 가하고, 높은 확률로 [<u>몸을 불태우는 원념</u>] 상태를 부여한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {
+            "501403001": {
+              "name": "몸을 불태우는 원념",
+              "desc": "턴이 시작될 때마다 화염 속성 피해를 받는다. [몸을 불태우는 원념]이 부여된 목표는 행동 시 [연소 인내] 또는 [화염 진압]을 선택할 수 있다",
+              "param": []
+            },
+            "501403003": {
+              "name": "연소 인내",
+              "desc": "전투 스킬 포인트를 1pt 회복한다. 이번 턴을 건너뛰고, [인내] 효과를 획득하며, 받는 피해가 감소한다, 지속 시간: 1턴",
+              "param": []
+            },
+            "501403004": {
+              "name": "화염 진압",
+              "desc": "전투 스킬 포인트를 1pt 소모한다. 일정 확률로 즉시 [몸을 불태우는 원념] 상태를 해제하며, 실패 시 화염 속성 피해를 받는다. [화염 진압] 선택 후, 성공 여부와 관계없이 이번 턴은 종료되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501403105,
+          "skill_name": "공상이마도",
+          "skill_desc": "[포식의 신의 후예]를 소환하고, 모든 소환물에게 [<u>인외마경</u>]을 부여한 후, [<u>인외마경</u>] 스택 수가 2 이상인 소환물을 즉시 행동하게 한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "501403002": {
+              "name": "인외마경",
+              "desc": "스택당 HP 최대치와 가하는 피해가 증가한다. 처치될 시 소환자에게 화염 속성 피해를 가하고, 아군의 전투 스킬 포인트를 회복한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501403106,
+          "skill_name": "절경•하늘을 삼키는 무라타",
+          "skill_desc": "모든 아군에게 화염 속성 피해를 가하고, 높은 확률로 피격된 캐릭터에게 [<u>몸을 불태우는 원념</u>] 상태를 부여한다",
+          "damage_type": "Fire",
+          "sp_hit_base": 15,
+          "extra": {
+            "501403001": {
+              "name": "몸을 불태우는 원념",
+              "desc": "턴이 시작될 때마다 화염 속성 피해를 받는다. [몸을 불태우는 원념]이 부여된 목표는 행동 시 [연소 인내] 또는 [화염 진압]을 선택할 수 있다",
+              "param": []
+            },
+            "501403003": {
+              "name": "연소 인내",
+              "desc": "전투 스킬 포인트를 1pt 회복한다. 이번 턴을 건너뛰고, [인내] 효과를 획득하며, 받는 피해가 감소한다, 지속 시간: 1턴",
+              "param": []
+            },
+            "501403004": {
+              "name": "화염 진압",
+              "desc": "전투 스킬 포인트를 1pt 소모한다. 일정 확률로 즉시 [몸을 불태우는 원념] 상태를 해제하며, 실패 시 화염 속성 피해를 받는다. [화염 진압] 선택 후, 성공 여부와 관계없이 이번 턴은 종료되지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 501403107,
+          "skill_name": "꺼지지 않는 원념",
+          "skill_desc": "자신의 일부 스킬은 피격된 캐릭터에게 [<u>몸을 불태우는 원념</u>] 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "501403001": {
+              "name": "몸을 불태우는 원념",
+              "desc": "턴이 시작될 때마다 화염 속성 피해를 받는다. [몸을 불태우는 원념]이 부여된 목표는 행동 시 [연소 인내] 또는 [화염 진압]을 선택할 수 있다",
+              "param": []
+            },
+            "501403003": {
+              "name": "연소 인내",
+              "desc": "전투 스킬 포인트를 1pt 회복한다. 이번 턴을 건너뛰고, [인내] 효과를 획득하며, 받는 피해가 감소한다, 지속 시간: 1턴",
+              "param": []
+            },
+            "501403004": {
+              "name": "화염 진압",
+              "desc": "전투 스킬 포인트를 1pt 소모한다. 일정 확률로 즉시 [몸을 불태우는 원념] 상태를 해제하며, 실패 시 화염 속성 피해를 받는다. [화염 진압] 선택 후, 성공 여부와 관계없이 이번 턴은 종료되지 않는다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5014031,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014031,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014031,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014031,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014031,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014031,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5014031,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

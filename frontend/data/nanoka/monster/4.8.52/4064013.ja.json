@@ -1,0 +1,306 @@
+{
+  "id": 4064013,
+  "name": "黄金の血の記憶の精霊・忘却を定むもの",
+  "desc": "黄金の血の記憶の精霊の亡骸に残る狂気の欠片が、長夜月によって抽出され、より歪な姿に融合された怪物。\\n創造主の指示に従い、何が記憶され、何が忘却されるべきかを裁定する。徒労に終わった記憶を飲み込み、歳月の内に沈黙させるのだ。\\n「新しい命が芽吹いたら、その種は死んでいなければならない」",
+  "monster_camp_id": 18,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2511,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4064010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 150,
+  "stance_base": 360,
+  "stance_count": 4,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4064013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406401301,
+          "skill_name": "血罪の歯形",
+          "skill_desc": "指定した味方単体に大量の虚数属性ダメージを与える。ターゲットがバリアを所持している場合、自身の靭性を削る。この効果により靭性が1を下回ることはない。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406401302,
+          "skill_name": "執行準備",
+          "skill_desc": "「黄金の血の記憶の精霊・パーシアーノス」を召喚する。召喚物が倒されるたびに、自身の靭性を削る。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 406401303,
+          "skill_name": "血罪の睨み",
+          "skill_desc": "指定した味方キャラをロックオンし、自身の速度アップ。数ターン内、その味方に「血罪の歯形」と「血罪の鋸刑」を発動する。このスキルを発動した後、1回再行動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 406401304,
+          "skill_name": "血罪の鋸刑",
+          "skill_desc": "指定した味方単体に大量の虚数属性ダメージを与え、ターゲットの減少したHPの一部を「<u>侵蝕</u>」に変換する。ターゲットがバリアを所持している場合、自身の靭性を削る。この効果により靭性が1を下回ることはない。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401305,
+          "skill_name": "罪血の鉗刑",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与え、ターゲットの減少したHPの一部を「<u>侵蝕</u>」に変換する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401306,
+          "skill_name": "元凶を差し出せ",
+          "skill_desc": "チャージ状態に入る。次の行動時に「罪血の梟首」を発動する。味方キャラ1名を選び、「罪血の梟首」の最も高いダメージと「<u>血罪の腐蝕</u>」を受けさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401307,
+          "skill_name": "罪血の梟首",
+          "skill_desc": "「元凶を差し出せ」で選択されたキャラ以外の味方に虚数属性ダメージを与え、「元凶を差し出せ」で選択された味方に大量の虚数属性ダメージを与える。さらに、該当キャラのバリアで相殺できなかったダメージの数値に応じて、「<u>血罪の腐蝕</u>」を付与する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401308,
+          "skill_name": "迅速な断罪",
+          "skill_desc": "弱点撃破状態でない時の受けるダメージがダウンし、弱点撃破された時の行動順遅延量がアップし、自身に大量の虚数属性ダメージを与える。弱点撃破された後、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 406401301,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406401301,
+          "skill_name": "血罪の歯形",
+          "skill_desc": "指定した味方単体に大量の虚数属性ダメージを与える。ターゲットがバリアを所持している場合、自身の靭性を削る。この効果により靭性が1を下回ることはない。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406401302,
+          "skill_name": "執行準備",
+          "skill_desc": "「黄金の血の記憶の精霊・パーシアーノス」を召喚する。召喚物が倒されるたびに、自身の靭性を削る。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 406401303,
+          "skill_name": "血罪の睨み",
+          "skill_desc": "指定した味方キャラをロックオンし、自身の速度アップ。数ターン内、その味方に「血罪の歯形」と「血罪の鋸刑」を発動する。このスキルを発動した後、1回再行動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 406401304,
+          "skill_name": "血罪の鋸刑",
+          "skill_desc": "指定した味方単体に大量の虚数属性ダメージを与え、ターゲットの減少したHPの一部を「<u>侵蝕</u>」に変換する。ターゲットがバリアを所持している場合、自身の靭性を削る。この効果により靭性が1を下回ることはない。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401305,
+          "skill_name": "罪血の鉗刑",
+          "skill_desc": "味方全体に大量の虚数属性ダメージを与え、ターゲットの減少したHPの一部を「<u>侵蝕</u>」に変換する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401306,
+          "skill_name": "元凶を差し出せ",
+          "skill_desc": "チャージ状態に入る。次の行動時に「罪血の梟首」を発動する。味方キャラ1名を選び、「罪血の梟首」の最も高いダメージと「<u>血罪の腐蝕</u>」を受けさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401307,
+          "skill_name": "罪血の梟首",
+          "skill_desc": "「元凶を差し出せ」で選択されたキャラ以外の味方に虚数属性ダメージを与え、「元凶を差し出せ」で選択された味方に大量の虚数属性ダメージを与える。さらに、該当キャラのバリアで相殺できなかったダメージの数値に応じて、「<u>血罪の腐蝕</u>」を付与する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406401308,
+          "skill_name": "迅速な断罪",
+          "skill_desc": "弱点撃破状態でない時の受けるダメージがダウンし、弱点撃破された時の行動順遅延量がアップし、自身に大量の虚数属性ダメージを与える。弱点撃破された後、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4064013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4064013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

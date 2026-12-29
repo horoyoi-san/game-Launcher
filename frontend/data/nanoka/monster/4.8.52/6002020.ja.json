@@ -1,0 +1,200 @@
+{
+  "id": 6002020,
+  "name": "篝火戦士",
+  "desc": "「篝火協会」に所属し、正式に登録されているナナシビト。高性能なパワードスーツを身にまとい、「終焉」に立ち向かうことを使命としている。\\n危機への対応訓練をしっかり受けており、通常は開拓パーティのリーダーを務めている。",
+  "monster_camp_id": 20,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 232.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6002020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 120,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 6002020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 600202001,
+          "skill_name": "厳しい教え",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 600202002,
+          "skill_name": "ステレオ・フォルテ",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、味方のSPを減らす。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 600202003,
+          "skill_name": "携帯型防音バリア",
+          "skill_desc": "<u>「防音バリア」</u>状態を持ち続ける。<u>終焉の巡唱</u>が開始すると<u>「防音バリア」</u>が解除され、「被ダメージアップ」状態を獲得する。<u>終焉の巡唱</u>が終了すると<u>「防音バリア」</u>が回復する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "終焉の巡唱",
+              "desc": "終焉リーダーが終焉スキルを発動した時に起動する全体効果。期間中、アクションバーに「終焉のカウントダウン」が出現し、「終焉のカウントダウン」が行動する時に終焉の巡唱が終了する。",
+              "param": []
+            },
+            "600202001": {
+              "name": "防音バリア",
+              "desc": "受けるダメージがダウンする。この効果は<u>終焉の巡唱</u>の発動時に解除され、<u>終焉の巡唱</u>の終了時に回復する。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 600202001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.8,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 600202001,
+          "skill_name": "厳しい教え",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 600202002,
+          "skill_name": "ステレオ・フォルテ",
+          "skill_desc": "味方全体に虚数属性ダメージを与え、味方のSPを減らす。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 600202003,
+          "skill_name": "携帯型防音バリア",
+          "skill_desc": "<u>「防音バリア」</u>状態を持ち続ける。<u>終焉の巡唱</u>が開始すると<u>「防音バリア」</u>が解除され、「被ダメージアップ」状態を獲得する。<u>終焉の巡唱</u>が終了すると<u>「防音バリア」</u>が回復する。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "終焉の巡唱",
+              "desc": "終焉リーダーが終焉スキルを発動した時に起動する全体効果。期間中、アクションバーに「終焉のカウントダウン」が出現し、「終焉のカウントダウン」が行動する時に終焉の巡唱が終了する。",
+              "param": []
+            },
+            "600202001": {
+              "name": "防音バリア",
+              "desc": "受けるダメージがダウンする。この効果は<u>終焉の巡唱</u>の発動時に解除され、<u>終焉の巡唱</u>の終了時に回復する。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6002020,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6002020,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

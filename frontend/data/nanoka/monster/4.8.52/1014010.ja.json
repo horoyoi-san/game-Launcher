@@ -1,0 +1,2425 @@
+{
+  "id": 1014010,
+  "name": "スヴァローグ",
+  "desc": "旧世界の古い遺物、地髄開拓団の時代に残した自動コントロールユニット、知能を持たない大半のロボットと違って、スヴァローグは複雑な思考能力を持っている。\\n戦闘中、スヴァローグはマニピュレーターを呼び出して敵を制御し、重い一撃を与える。",
+  "monster_camp_id": 1,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1488,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1014010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 1014010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401001,
+      "attack_modify_ratio": 1.111111,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 5.46875,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 120,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401004,
+      "attack_modify_ratio": 1.111111,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401005,
+      "attack_modify_ratio": 1.428571,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 3.90625,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 180,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.375,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 90,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401007,
+      "attack_modify_ratio": 0.666667,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.75,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401008,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.71875,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401009,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.4375,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 120,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 180,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.0625,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.625,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.53125,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 140,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401015,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.40625,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401016,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2.0625,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 60,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401017,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.25,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 101401018,
+      "attack_modify_ratio": 2.222716,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.268844,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 101401001,
+          "skill_name": "追放の拳",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401002,
+          "skill_name": "バーニングビーム",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、攻撃を受けた味方の行動順を遅延させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 101401003,
+          "skill_name": "巨大なる掌",
+          "skill_desc": "指定した味方単体を「束縛」状態にする、「束縛」状態では行動できず、攻撃のターゲットにもされない。マニピュレーターユニットが弱点撃破されると、味方の束縛状態が解除される。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 101401004,
+          "skill_name": "効率的爆撃",
+          "skill_desc": "味方全体に大量の物理属性ダメージを与え、高確率で攻撃を受けた味方の防御力をダウンする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 2,
+          "extra": {}
+        },
+        {
+          "id": 101401005,
+          "skill_name": "制御起爆",
+          "skill_desc": "マニピュレーターユニットが爆発し、指定した味方単体に大量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 25,
+          "extra": {}
+        },
+        {
+          "id": 101401006,
+          "skill_name": "過負荷警告",
+          "skill_desc": "マニピュレーターユニットが「過負荷時間制限」状態になる。この状態に入ると次の行動で「制御起爆」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401007,
+          "skill_name": "有効配置",
+          "skill_desc": "「マニピュレーターユニット」を召喚する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401008,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401009,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401010,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 101401011,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1014010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1014010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

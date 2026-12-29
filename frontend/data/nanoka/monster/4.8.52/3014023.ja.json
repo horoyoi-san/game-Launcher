@@ -1,0 +1,193 @@
+{
+  "id": 3014023,
+  "name": "記憶域ミーム「死へ向かうのは何物」",
+  "desc": "特定の認識を持つ実体。記憶域にある潜在意識の欠片が積み重なってできたもの。\\n神秘的で危険な記憶域ミーム。夢の中では存在しないはずの「死亡」と見なされている。それは十二の刻を彷徨い、鋭い刃で悪夢を散布し、死の影で美しき夢を覆う。この記憶域ミームが至るところには、必ず災禍が降りかかる。",
+  "monster_camp_id": null,
+  "attack_base": 10,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 11160,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3014020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3014023,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 301402301,
+          "skill_name": "葬儀の接吻",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 301402302,
+          "skill_name": "死の黒雨",
+          "skill_desc": "味方全体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 301402303,
+          "skill_name": "哀しい弔辞",
+          "skill_desc": "自身の与ダメージをアップする、1ターン継続。この効果は弱点撃破された後に解除される。毎回本スキル発動後に1層の与ダメージアップ効果を獲得し、その後に召喚される「永眠の墓碑」のHPを1マス増やす。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402304,
+          "skill_name": "消える光明",
+          "skill_desc": "「日没」状態に入る。味方が通常攻撃、戦闘スキル、または必殺技を発動するたびに「日没」を1層獲得する。「日没」が3層に達した時、一つ前に行動した味方に対して「黄昏に色褪せて」を発動する。「黄昏に色褪せて」を1回発動した後、または弱点撃破された後に、この状態は解除される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402305,
+          "skill_name": "黄昏に色褪せて",
+          "skill_desc": "最後に通常攻撃、戦闘スキル、または必殺技を発動した味方に致命攻撃を行い、その味方を「夢死」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402306,
+          "skill_name": "良い夜へ",
+          "skill_desc": "「夜の到来」状態に入り、「弱点無効」を獲得し、味方全体のEPを回復する。「夜の到来」状態の間で最初に行動した味方1名をロックオンする。次の行動で「水が水に消え逝くように」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402307,
+          "skill_name": "水が水に消え逝くように",
+          "skill_desc": "ロックオンされたすべての味方に致命攻撃を行い、「夢死」状態にする。ロックオンされた味方がいない場合、ランダムな味方1名に致命攻撃を行い、「夢死」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402309,
+          "skill_name": "弔えぬ荒涼",
+          "skill_desc": "味方が「夢死」状態になった時、対応する「永眠の墓碑」を1体召喚する。味方全体が「夢死」状態になる、または戦闘不能状態になると、戦闘失敗になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402310,
+          "skill_name": "水が水に消え逝くように",
+          "skill_desc": "ロックオンされたすべての味方に致命攻撃を行い、「夢死」状態にする。ロックオンされた味方がいない場合、ランダムな味方2名に致命攻撃を行い、「夢死」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 301402311,
+          "skill_name": "良い夜へ",
+          "skill_desc": "「夜の到来」状態に入り、「弱点無効」を獲得し、味方全体のEPを回復する。「夜の到来」状態の間で最初に行動した味方2名をロックオンする。次の行動で「水が水に消え逝くように」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3014023,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014023,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014023,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014023,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014023,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014023,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3014023,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

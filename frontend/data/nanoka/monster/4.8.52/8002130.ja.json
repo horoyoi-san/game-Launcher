@@ -1,0 +1,184 @@
+{
+  "id": 8002130,
+  "name": "ポップ（ブルース）",
+  "desc": "友好的な終焉の生物で、ムメイカイのいたるところで見かけられる。\\n独特の音波言語で意思疎通を行う。ポップにはそれぞれ独自の音楽の好みがあり、この種は物悲しいブルースを好む。",
+  "monster_camp_id": 7,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 465,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8002130.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 8002130,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800213001,
+          "skill_name": "引っ掻き",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800213002,
+          "skill_name": "みぃは…怒った！",
+          "skill_desc": "「長音（ブルース）」のチャージに応じて、自身を除くすべての敵に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800213003,
+          "skill_name": "みぃの長音",
+          "skill_desc": "自身の被ダメージがダウンし、受ける靭性ダメージは「長音（ブルース）」に転換される。「長音（ブルース）」が上限に達するか、HPが0になる攻撃を受けると、即座に「みぃは…怒った！」を1回発動し、戦闘から離脱する。終焉の巡唱降臨時、「みぃは…怒った！」の与ダメージがアップし、ポップ自身が受ける靭性ダメージもアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 800213001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 800213001,
+          "skill_name": "引っ掻き",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 800213002,
+          "skill_name": "みぃは…怒った！",
+          "skill_desc": "「長音（ブルース）」のチャージに応じて、自身を除くすべての敵に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 800213003,
+          "skill_name": "みぃの長音",
+          "skill_desc": "自身の被ダメージがダウンし、受ける靭性ダメージは「長音（ブルース）」に転換される。「長音（ブルース）」が上限に達するか、HPが0になる攻撃を受けると、即座に「みぃは…怒った！」を1回発動し、戦闘から離脱する。終焉の巡唱降臨時、「みぃは…怒った！」の与ダメージがアップし、ポップ自身が受ける靭性ダメージもアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8002130,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002130,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002130,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002130,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002130,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002130,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 8002130,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

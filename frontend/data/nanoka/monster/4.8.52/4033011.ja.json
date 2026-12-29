@@ -1,0 +1,381 @@
+{
+  "id": 4033011,
+  "name": "心を蝕む影・荒れ狂う濁流の腐壊者",
+  "desc": "暗黒の潮と共に現われた歪んだ造物。空虚な肉体を支えるのは殺戮への渇望だけ。強大な力を手に入れた今、もはや誰にも止めることはできなくなった。",
+  "monster_camp_id": null,
+  "attack_base": 72,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 93,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4033010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 210,
+  "stance_base": 720,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4033011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403301101,
+          "skill_name": "砕ける岩流",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、ターゲットの残りHPが多いほどダメージが上がる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403301102,
+          "skill_name": "瞬蝕崩墜",
+          "skill_desc": "連続でランダムな味方単体に物理属性ダメージを与え、ターゲットの残りHPが多いほどダメージが上がる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403301103,
+          "skill_name": "心を蝕み骨を噛む",
+          "skill_desc": "味方と自分以外の敵に「耐負荷」状態を付与する。「耐負荷」状態のユニットは、残りHPを超えるダメージを受けた場合、超過分が<u>「負荷HP」</u>に転換され、戦闘不能状態にならない。また、アクションバーに「負荷清算」が出現する。「負荷清算」が行動する時、HPの清算が行われ、残りHPがマイナスのユニットはHPが0になるダメージを受ける。敵の召喚物の数が減少すると、「負荷清算」の行動速度がアップする。敵の召喚物がすべて倒されると「負荷清算」は消える。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "401403602": {
+              "name": "負荷HP",
+              "desc": "「負荷HP」とは、受けたダメージが残りHPを超えた分の累積値である。治癒を受けると「負荷HP」を優先的に回復する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403301105,
+          "skill_name": "濁流奔湧",
+          "skill_desc": "味方全体に、それぞれの最大HPに応じた確定ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 403301106,
+          "skill_name": "穢れを吸収",
+          "skill_desc": "HPがマイナスのターゲットの数に応じて、「心を蝕む影」の与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403301107,
+          "skill_name": "降りかかる暗黒の潮",
+          "skill_desc": "「暗黒の潮の造物」を召喚する。「暗黒の潮の造物」をすべて倒さない限り、敵全体の受けるダメージがダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403301108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 403301101,
+      "attack_modify_ratio": 1.470588,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403301102,
+          "skill_name": "瞬蝕崩墜",
+          "skill_desc": "連続でランダムな味方単体に物理属性ダメージを与え、ターゲットの残りHPが多いほどダメージが上がる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403301105,
+          "skill_name": "濁流奔湧",
+          "skill_desc": "味方全体に、それぞれの最大HPに応じた確定ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 403301101,
+          "skill_name": "砕ける岩流",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、ターゲットの残りHPが多いほどダメージが上がる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403301103,
+          "skill_name": "心を蝕み骨を噛む",
+          "skill_desc": "味方と自分以外の敵に「耐負荷」状態を付与する。「耐負荷」状態のユニットは、残りHPを超えるダメージを受けた場合、超過分が<u>「負荷HP」</u>に転換され、戦闘不能状態にならない。また、アクションバーに「負荷清算」が出現する。「負荷清算」が行動する時、HPの清算が行われ、残りHPがマイナスのユニットはHPが0になるダメージを受ける。敵の召喚物の数が減少すると、「負荷清算」の行動速度がアップする。敵の召喚物がすべて倒されると「負荷清算」は消える。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "401403602": {
+              "name": "負荷HP",
+              "desc": "「負荷HP」とは、受けたダメージが残りHPを超えた分の累積値である。治癒を受けると「負荷HP」を優先的に回復する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403301106,
+          "skill_name": "穢れを吸収",
+          "skill_desc": "HPがマイナスのターゲットの数に応じて、「心を蝕む影」の与ダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403301107,
+          "skill_name": "降りかかる暗黒の潮",
+          "skill_desc": "「暗黒の潮の造物」を召喚する。「暗黒の潮の造物」をすべて倒さない限り、敵全体の受けるダメージがダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403301108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4033011,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033011,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033011,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033011,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033011,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033011,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033011,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 0.5
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

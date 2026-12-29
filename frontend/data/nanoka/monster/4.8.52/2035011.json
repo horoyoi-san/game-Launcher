@@ -1,0 +1,197 @@
+{
+  "id": 2035011,
+  "name": "Shadow of \"Feixiao\"",
+  "desc": "Hoolay, who used the Crimson Moon to escape death, has manifested in the form of Feixiao, standing opposite her, as if in a mirror.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 4650,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2033020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 108,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2035011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203501101,
+          "skill_name": "Gunblade: Swordfang",
+          "skill_desc": "Deals Wind DMG to a single target.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203501102,
+          "skill_name": "Great Ax: Irontalon",
+          "skill_desc": "Deals Wind DMG to a single target, with a high chance to inflict <u>Weaken</u>.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "220350102": {
+              "name": "Weaken",
+              "desc": "Decreases DMG dealt.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501103,
+          "skill_name": "Heaven's Binds",
+          "skill_desc": "Enhances self to gain additional action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501104,
+          "skill_name": "Wreathed in Storm",
+          "skill_desc": "Resonates with all parts of the Ecliptic Inner Beast and dispels their Weakness Broken state. This unit cannot be attacked before its next action. In the next action, this unit will use Sweep the Heavens, Swallow the Earth on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501105,
+          "skill_name": "Sweep the Heavens, Swallow the Earth",
+          "skill_desc": "Deals massive Wind DMG to all targets and Enhances this unit based on the parts that have yet to be Weakness Broken. Every part that has yet to be Broken will increase the DMG dealt by this ability, and this ability will enhance the parts that are not Weakness Broken.",
+          "damage_type": "Wind",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 203501106,
+          "skill_name": "Passing Tempest",
+          "skill_desc": "Deals Wind DMG to all targets.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203501107,
+          "skill_name": "Beastbond Strike",
+          "skill_desc": "The additional action from Shadow of \"Feixiao\" will resonate with the Ecliptic Inner Beast's body parts. Resonance will restore a certain amount of Toughness for the Ecliptic Inner Beast's parts and increase the Toughness value reduced when attacked. The next action becomes Enhanced. Resonance with \"Nebula Devourer\" has a high chance of inflicting <u>Outrage</u> on all targets. Resonance with \"Planeshred Claws\" additionally greatly increases DMG. Resonance with \"Worldpurge Tail\" has a high chance of inflicting <u>Weaken</u> on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "220350101": {
+              "name": "Outrage",
+              "desc": "Cannot be controlled. Automatically attacks a random enemy target. If the target is about to have any debuff removed by an ability, then the \"Outrage\" state will be prioritized for removal.",
+              "param": []
+            },
+            "220350102": {
+              "name": "Weaken",
+              "desc": "Decreases DMG dealt.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 203501108,
+          "skill_name": "Safeguard",
+          "skill_desc": "Enters the Safeguard state. While not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be delayed. After Weakness is Broken, increases DMG received.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 203501109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2035011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2035011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.5
+    }
+  ]
+}

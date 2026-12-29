@@ -1,0 +1,268 @@
+{
+  "id": 4052020,
+  "name": "포영의 아이",
+  "desc": "바다의 딸들은 「파멸」의 죄악에 영혼과 육신이 침식되어 공허하고 왜곡된 형해만이 남았다…. 이번 생에 그들은 「바다」의 날카로운 칼날을 좇아 공허 속에 사라지는 것이 아닌, 검은 태양을 덮치는 거대한 파도가 되었다.\\n종말의 폭풍이 하늘에서 내려와 만물의 멸망을 알린다——\\n불행히도 조산된 포영이여, 태어나기도 전에 소멸이 정해져 헤아릴 수 없는 슬픔을 삼키고 토해내는구나——\\n탁한 양수가 흘러 하늘과 땅을 검게 물들이고, 갓 태어난 희망마저도 더럽혔다",
+  "monster_camp_id": 15,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 302.25,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4052020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 120,
+  "stance_base": 120,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 4052020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405202001,
+          "skill_name": "되씹는 부패한 꿈",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다. 이때 필드에 [신기루를 향한 돌격] 상태의 [포영의 아이]가 있으면 추가로 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405202002,
+          "skill_name": "신기루를 향한 돌격",
+          "skill_desc": "[신기루를 향한 돌격] 상태에 진입하고 단일 아군을 고정하며, 해당 상태가 해제되기 전까지 다른 [포영의 아이]는 고정된 목표를 우선 공격한다. 자신이 격파되거나 치명적인 공격을 받을 시 [신기루를 향한 돌격] 상태가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405202003,
+          "skill_name": "거품의 숙명이란 이런 것",
+          "skill_desc": "치명적인 공격을 받을 시 자신과 인접한 적에게 양자 속성 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405202004,
+          "skill_name": "정박하고 쉬어가시길",
+          "skill_desc": "일정 횟수의 일반 공격, 전투 스킬, 필살기 또는 기억 정령 스킬 공격을 받은 후 행동 게이지가 증가하고, [<u>파멸 속의 광란</u>] 상태일 시 행동 게이지 증가 발동에 필요한 피격 횟수가 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "파멸 속의 광란",
+              "desc": "행동 게이지 증가 발동에 필요한 피격 횟수가 감소하며, 피해를 받거나 특정 스킬로 피해를 가할 시 일부 피해가 [검은 물결의 열기] 형식으로 일정 턴 동안 차감된다. [파멸 속의 광란] 카운트다운 턴 시작 시 모든 적 유닛의 [파멸 속의 광란] 상태가 해제된다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 405202001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.769231,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405202001,
+          "skill_name": "되씹는 부패한 꿈",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다. 이때 필드에 [신기루를 향한 돌격] 상태의 [포영의 아이]가 있으면 추가로 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 405202002,
+          "skill_name": "신기루를 향한 돌격",
+          "skill_desc": "[신기루를 향한 돌격] 상태에 진입하고 단일 아군을 고정하며, 해당 상태가 해제되기 전까지 다른 [포영의 아이]는 고정된 목표를 우선 공격한다. 자신이 격파되거나 치명적인 공격을 받을 시 [신기루를 향한 돌격] 상태가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405202003,
+          "skill_name": "거품의 숙명이란 이런 것",
+          "skill_desc": "치명적인 공격을 받을 시 자신과 인접한 적에게 양자 속성 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405202004,
+          "skill_name": "정박하고 쉬어가시길",
+          "skill_desc": "일정 횟수의 일반 공격, 전투 스킬, 필살기 또는 기억 정령 스킬 공격을 받은 후 행동 게이지가 증가하고, [<u>파멸 속의 광란</u>] 상태일 시 행동 게이지 증가 발동에 필요한 피격 횟수가 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "파멸 속의 광란",
+              "desc": "행동 게이지 증가 발동에 필요한 피격 횟수가 감소하며, 피해를 받거나 특정 스킬로 피해를 가할 시 일부 피해가 [검은 물결의 열기] 형식으로 일정 턴 동안 차감된다. [파멸 속의 광란] 카운트다운 턴 시작 시 모든 적 유닛의 [파멸 속의 광란] 상태가 해제된다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4052020,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052020,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    }
+  ]
+}

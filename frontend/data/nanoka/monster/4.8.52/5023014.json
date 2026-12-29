@@ -1,0 +1,267 @@
+{
+  "id": 5023014,
+  "name": "Joy Ascendant: Prelude (Bug)",
+  "desc": "A false projection produced by compromised codes forged in reference to the Joy Ascendant. A human infected by the Paramount Bliss Inverted: Illwish Archlotus.\\nApart from endless surges of joy, they remain unmoved by the six emotions and untainted by the six desires.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 488.25,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5023010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5023014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 502301401,
+          "skill_name": "Rapturous Exhalation",
+          "skill_desc": "Deals Wind DMG to one designated target.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 502301402,
+          "skill_name": "Jubilation",
+          "skill_desc": "Consecutively deals Wind DMG to random single targets. Each hit has a chance to inflict \"<u>Paramount Bliss</u>\" on the attacked target. When this ability is used, if there are other \"Joy Ascendants\" on the field, they will also use this ability simultaneously.",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {
+            "502301001": {
+              "name": "Paramount Bliss",
+              "desc": "Action delayed and loses Skill Point(s) if attacked by Joy Ascendant's ability \"Euphoric Spiral\" while possessing this effect. This effect is removed after using Basic ATK once, and has a high chance to gain additional Skill Point(s).",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502301403,
+          "skill_name": "Blossoming Smile",
+          "skill_desc": "Enters the \"Budding\" state. Uses \"Euphoric Spiral\" on all targets during the next action.",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 502301404,
+          "skill_name": "Euphoric Spiral",
+          "skill_desc": "Deals DMG to all targets. If a target has the \"<u>Paramount Bliss</u>\" effect, removes \"<u>Paramount Bliss</u>,\" delays their action, and reduces Skill Point(s).",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "502301001": {
+              "name": "Paramount Bliss",
+              "desc": "Action delayed and loses Skill Point(s) if attacked by Joy Ascendant's ability \"Euphoric Spiral\" while possessing this effect. This effect is removed after using Basic ATK once, and has a high chance to gain additional Skill Point(s).",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 502301405,
+          "skill_name": "Illwish Fission",
+          "skill_desc": "Upon receiving fatal damage, splits into 2 \"Joy Ascendant: Prelude (Bug)\" and grants targets a certain amount of <u>Punchline</u>. When \"Joy Ascendant: Prelude (Bug)\" receives fatal damage, it splits into 2 \"Joy Ascendant: Finale (Bug)\" and grants targets a certain amount of <u>Punchline</u>. \"Joy Ascendant: Finale (Bug)\" will not split further.",
+          "damage_type": "Wind",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5023014,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023014,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023014,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023014,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116001
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023014,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023014,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5023014,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 116002
+        },
+        {
+          "item_id": 116003
+        },
+        {
+          "item_id": 182005
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

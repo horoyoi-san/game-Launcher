@@ -1,0 +1,577 @@
+{
+  "id": 4032025,
+  "name": "壊れた容器",
+  "desc": "終わりのない災厄に映る残像であり、破壊の意思を宿した災いの源。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 651,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4032020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": null,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4032025,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202501,
+          "skill_name": "共祭・死の黒雲",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202502,
+          "skill_name": "共祭・消えゆく運命",
+          "skill_desc": "味方全体に少量の物理属性ダメージを与える。命中された味方の減少したHPの一部が<u>「侵蝕」</u>に転換される。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202503,
+          "skill_name": "我が詠唱を聴け",
+          "skill_desc": "行動制限系デバフに抵抗する。「？？？」が再び「死の黒雲」または「消えゆく運命」を発動した時、自身がその攻撃によって召喚された場合、【？？？】と一緒に攻撃を行い、その後吸収される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202504,
+          "skill_name": "我が葬列に連なれ",
+          "skill_desc": "HPが0になる攻撃を受けた後、「？？？」が<u>「枷鎖崩壊」</u>状態の場合、ただちに再び召喚され、「？？？」は<u>「災厄の力」</u>1層失い、靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "枷鎖崩壊",
+              "desc": "「最期の嗚咽」と「必要な苦難」を交互に発動する。「最期の嗚咽」は「壊れた容器」を召喚してチャージ状態に入る。「必要な苦難」は強力な攻撃を発動する。「災厄の力」の層数は、強力な攻撃の段数を増やす。「壊れた容器」を倒すことで、靭性と「災厄の力」の層数を削ることができる。第二段階では、「沈黙の悲嘆」と「捨つることに涙せず」を発動し、「災厄の力」の層数がアップする。",
+              "param": []
+            },
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202505,
+          "skill_name": "堕撃",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202506,
+          "skill_name": "死火に帰す",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。その後、「？？？」に吸収され、<u>「災厄の力」</u>を1層獲得させる。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202501,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.571429,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -180,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202501,
+          "skill_name": "共祭・死の黒雲",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202502,
+          "skill_name": "共祭・消えゆく運命",
+          "skill_desc": "味方全体に少量の物理属性ダメージを与える。命中された味方の減少したHPの一部が<u>「侵蝕」</u>に転換される。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202503,
+          "skill_name": "我が詠唱を聴け",
+          "skill_desc": "行動制限系デバフに抵抗する。「？？？」が再び「死の黒雲」または「消えゆく運命」を発動した時、自身がその攻撃によって召喚された場合、【？？？】と一緒に攻撃を行い、その後吸収される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202504,
+          "skill_name": "我が葬列に連なれ",
+          "skill_desc": "HPが0になる攻撃を受けた後、「？？？」が<u>「枷鎖崩壊」</u>状態の場合、ただちに再び召喚され、「？？？」は<u>「災厄の力」</u>1層失い、靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "枷鎖崩壊",
+              "desc": "「最期の嗚咽」と「必要な苦難」を交互に発動する。「最期の嗚咽」は「壊れた容器」を召喚してチャージ状態に入る。「必要な苦難」は強力な攻撃を発動する。「災厄の力」の層数は、強力な攻撃の段数を増やす。「壊れた容器」を倒すことで、靭性と「災厄の力」の層数を削ることができる。第二段階では、「沈黙の悲嘆」と「捨つることに涙せず」を発動し、「災厄の力」の層数がアップする。",
+              "param": []
+            },
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202505,
+          "skill_name": "堕撃",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202506,
+          "skill_name": "死火に帰す",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。その後、「？？？」に吸収され、<u>「災厄の力」</u>を1層獲得させる。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202502,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.428571,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -180,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202501,
+          "skill_name": "共祭・死の黒雲",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202502,
+          "skill_name": "共祭・消えゆく運命",
+          "skill_desc": "味方全体に少量の物理属性ダメージを与える。命中された味方の減少したHPの一部が<u>「侵蝕」</u>に転換される。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202503,
+          "skill_name": "我が詠唱を聴け",
+          "skill_desc": "行動制限系デバフに抵抗する。「？？？」が再び「死の黒雲」または「消えゆく運命」を発動した時、自身がその攻撃によって召喚された場合、【？？？】と一緒に攻撃を行い、その後吸収される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202504,
+          "skill_name": "我が葬列に連なれ",
+          "skill_desc": "HPが0になる攻撃を受けた後、「？？？」が<u>「枷鎖崩壊」</u>状態の場合、ただちに再び召喚され、「？？？」は<u>「災厄の力」</u>1層失い、靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "枷鎖崩壊",
+              "desc": "「最期の嗚咽」と「必要な苦難」を交互に発動する。「最期の嗚咽」は「壊れた容器」を召喚してチャージ状態に入る。「必要な苦難」は強力な攻撃を発動する。「災厄の力」の層数は、強力な攻撃の段数を増やす。「壊れた容器」を倒すことで、靭性と「災厄の力」の層数を削ることができる。第二段階では、「沈黙の悲嘆」と「捨つることに涙せず」を発動し、「災厄の力」の層数がアップする。",
+              "param": []
+            },
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202505,
+          "skill_name": "堕撃",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202506,
+          "skill_name": "死火に帰す",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。その後、「？？？」に吸収され、<u>「災厄の力」</u>を1層獲得させる。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403202503,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.428571,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 135,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -180,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403202501,
+          "skill_name": "共祭・死の黒雲",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 403202502,
+          "skill_name": "共祭・消えゆく運命",
+          "skill_desc": "味方全体に少量の物理属性ダメージを与える。命中された味方の減少したHPの一部が<u>「侵蝕」</u>に転換される。",
+          "damage_type": "",
+          "sp_hit_base": 5,
+          "extra": {
+            "240320101": {
+              "name": "侵蝕",
+              "desc": "攻撃を行った後、侵蝕に削がれた分のHPを回復する。命中した敵が多いほど、回復量がアップする。ダメージを受けた時、減少したHPの一部が侵蝕に変換される。HPを消費すると失ったHPはすべて侵蝕に変換される。HP回復で侵蝕が解除されると、自身が「新生」効果を獲得する。「新生」：次の攻撃の与ダメージがアップする。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202503,
+          "skill_name": "我が詠唱を聴け",
+          "skill_desc": "行動制限系デバフに抵抗する。「？？？」が再び「死の黒雲」または「消えゆく運命」を発動した時、自身がその攻撃によって召喚された場合、【？？？】と一緒に攻撃を行い、その後吸収される。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403202504,
+          "skill_name": "我が葬列に連なれ",
+          "skill_desc": "HPが0になる攻撃を受けた後、「？？？」が<u>「枷鎖崩壊」</u>状態の場合、ただちに再び召喚され、「？？？」は<u>「災厄の力」</u>1層失い、靭性が削られる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240340131": {
+              "name": "枷鎖崩壊",
+              "desc": "「最期の嗚咽」と「必要な苦難」を交互に発動する。「最期の嗚咽」は「壊れた容器」を召喚してチャージ状態に入る。「必要な苦難」は強力な攻撃を発動する。「災厄の力」の層数は、強力な攻撃の段数を増やす。「壊れた容器」を倒すことで、靭性と「災厄の力」の層数を削ることができる。第二段階では、「沈黙の悲嘆」と「捨つることに涙せず」を発動し、「災厄の力」の層数がアップする。",
+              "param": []
+            },
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403202505,
+          "skill_name": "堕撃",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403202506,
+          "skill_name": "死火に帰す",
+          "skill_desc": "指定した味方単体に少量の物理属性ダメージを与える。その後、「？？？」に吸収され、<u>「災厄の力」</u>を1層獲得させる。",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "403401001": {
+              "name": "災厄の力",
+              "desc": "特定のスキルを発動する時、「災厄の力」の層数を全て消費して攻撃段数を増やす。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4032025,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032025,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032025,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032025,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032025,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032025,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032025,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    }
+  ]
+}

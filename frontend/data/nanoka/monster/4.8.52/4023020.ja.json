@@ -1,0 +1,823 @@
+{
+  "id": 4023020,
+  "name": "ムーンライトペガサス",
+  "desc": "遥か遠い昔、造物紀だった頃、エーグルは黎明のミハニを造り上げた後、ケファレの協力のもとタイタンたちを代表する奇獣を創造した。中でも奇獣・ムーンライトペガサスは、エーグルの宿敵・オロニクスの象徴だと言い伝えられている。",
+  "monster_camp_id": 13,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1023,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4023020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 100,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4023020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402302001,
+          "skill_name": "創造されし月光",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402302002,
+          "skill_name": "3倍の下弦の月",
+          "skill_desc": "味方パーティの右側から3ターゲットを薙ぎ払い、少量の量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302003,
+          "skill_name": "2倍の上弦の月",
+          "skill_desc": "味方2名をロックオンし、「2倍の上弦の月」状態に入る。次の行動で「6倍の満月」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302004,
+          "skill_name": "6倍の満月",
+          "skill_desc": "ロックオンターゲットに量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402302001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.454545,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402302001,
+          "skill_name": "創造されし月光",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402302002,
+          "skill_name": "3倍の下弦の月",
+          "skill_desc": "味方パーティの右側から3ターゲットを薙ぎ払い、少量の量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302003,
+          "skill_name": "2倍の上弦の月",
+          "skill_desc": "味方2名をロックオンし、「2倍の上弦の月」状態に入る。次の行動で「6倍の満月」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302004,
+          "skill_name": "6倍の満月",
+          "skill_desc": "ロックオンターゲットに量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402302002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 7.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402302001,
+          "skill_name": "創造されし月光",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402302002,
+          "skill_name": "3倍の下弦の月",
+          "skill_desc": "味方パーティの右側から3ターゲットを薙ぎ払い、少量の量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302003,
+          "skill_name": "2倍の上弦の月",
+          "skill_desc": "味方2名をロックオンし、「2倍の上弦の月」状態に入る。次の行動で「6倍の満月」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302004,
+          "skill_name": "6倍の満月",
+          "skill_desc": "ロックオンターゲットに量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402302003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.909091,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402302001,
+          "skill_name": "創造されし月光",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402302002,
+          "skill_name": "3倍の下弦の月",
+          "skill_desc": "味方パーティの右側から3ターゲットを薙ぎ払い、少量の量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302003,
+          "skill_name": "2倍の上弦の月",
+          "skill_desc": "味方2名をロックオンし、「2倍の上弦の月」状態に入る。次の行動で「6倍の満月」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302004,
+          "skill_name": "6倍の満月",
+          "skill_desc": "ロックオンターゲットに量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402302004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402302001,
+          "skill_name": "創造されし月光",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402302002,
+          "skill_name": "3倍の下弦の月",
+          "skill_desc": "味方パーティの右側から3ターゲットを薙ぎ払い、少量の量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302003,
+          "skill_name": "2倍の上弦の月",
+          "skill_desc": "味方2名をロックオンし、「2倍の上弦の月」状態に入る。次の行動で「6倍の満月」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302004,
+          "skill_name": "6倍の満月",
+          "skill_desc": "ロックオンターゲットに量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 402302005,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 7.272727,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 44,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 480,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 402302001,
+          "skill_name": "創造されし月光",
+          "skill_desc": "指定した味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 402302002,
+          "skill_name": "3倍の下弦の月",
+          "skill_desc": "味方パーティの右側から3ターゲットを薙ぎ払い、少量の量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302003,
+          "skill_name": "2倍の上弦の月",
+          "skill_desc": "味方2名をロックオンし、「2倍の上弦の月」状態に入る。次の行動で「6倍の満月」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302004,
+          "skill_name": "6倍の満月",
+          "skill_desc": "ロックオンターゲットに量子属性ダメージを与え、命中したターゲットに<u>「オロニクスの印」</u>を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 20,
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302005,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "402302001": {
+              "name": "オロニクスの印",
+              "desc": "必殺技を発動することで、この印を解除できる。\\nターゲットに「オロニクスの印」が2層付与されている時、すべての印が解除されると共に、量子属性ダメージを受け、高確率でもつれ状態に陥る。\\nターゲットに「エーグルの印」と「オロニクスの印」が同時に付与されている時、すべての印が解除されると共に、自身の最大HPの一定割合分の確定ダメージを受ける。またEPが減少し、高確率でもつれ状態に陥る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 402302006,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4023020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4023020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

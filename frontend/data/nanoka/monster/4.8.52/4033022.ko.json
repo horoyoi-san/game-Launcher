@@ -1,0 +1,277 @@
+{
+  "id": 4033022,
+  "name": "결속의 두 영웅•피를 나누는 흑투사",
+  "desc": "전설 속 도로스의 쌍둥이 도적. 뛰어난 무술 실력과 환상의 호흡을 자랑한다. 두 주먹으로는 네 개의 손을 대적하기 어려운 법, 그들은 수많은 영웅이 한을 품게 했다",
+  "monster_camp_id": null,
+  "attack_base": 15,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 465,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4033020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4033022,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403302201,
+          "skill_name": "적군 위협",
+          "skill_desc": "[흑투사]와 싸우는 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302202,
+          "skill_name": "절체절명의 사투",
+          "skill_desc": "모든 아군은 두 개의 전장에서 각각 전투를 진행하며, 서로 다른 전장에 있는 아군과 적은 다른 전장의 목표를 공격할 수 없다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403302203,
+          "skill_name": "암석을 뽑는 힘",
+          "skill_desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302205,
+          "skill_name": "혈맹의 병사",
+          "skill_desc": "[검은 물결 창조물]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403302206,
+          "skill_name": "정해진 말로",
+          "skill_desc": "공격으로 아군에게 피해를 가할 시 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환되며, <u>[침식]</u> 효과를 받은 아군의 피해가 대폭 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302207,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302208,
+          "skill_name": "불굴의 혈전",
+          "skill_desc": "각 단계마다 자신이 처치될 시 행동 게이지가 감소하고 [휴면] 상태에 진입한다. 다음 행동 시 [불굴의 혈전]을 발동하며, 일정 HP를 회복하고 다시 일어난다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4033022,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033022,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033022,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033022,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033022,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033022,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033022,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

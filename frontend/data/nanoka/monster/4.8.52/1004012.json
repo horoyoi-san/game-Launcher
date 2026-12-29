@@ -1,0 +1,257 @@
+{
+  "id": 1004012,
+  "name": "Cocolia (Complete)",
+  "desc": "A complete projection produced by compromised codes. The referent entity is the Guardian of Belobog, the indisputable ruler of the Towering Citadel of Belobog.\\nAs the Guardian, Cocolia (Complete) has inherited divine powers, giving her absolute command over the power of ice to freeze her enemies in battle.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 744,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1004010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 144,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 1004012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100401201,
+          "skill_name": "Chill of Bone-Piercing Coagulation",
+          "skill_desc": "Deals Ice DMG to a single target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401202,
+          "skill_name": "Omen of Everlasting Freeze",
+          "skill_desc": "Summons Ice Edges.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100401203,
+          "skill_name": "Punishment of Endless Winter",
+          "skill_desc": "Deals massive Ice DMG to all targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100401204,
+          "skill_name": "Hoarfrost of Eternal Isolation",
+          "skill_desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401205,
+          "skill_name": "Wrath of Winterland Saints",
+          "skill_desc": "Enters the Charging state. The next action casts \"Punishment of Endless Winter\" on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100401206,
+          "skill_name": "Reverberating Ice",
+          "skill_desc": "Deals Ice DMG to Frozen targets and units adjacent to the target. This also removes the primary target's Frozen state. If the adjacent units are frozen, then this ability is used again on the primary target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401207,
+          "skill_name": "Intensifying Cold",
+          "skill_desc": "The caster and all summoned objects gain increased DMG for each Frozen unit on their enemies' team.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100401201,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.875,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 390,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100401201,
+          "skill_name": "Chill of Bone-Piercing Coagulation",
+          "skill_desc": "Deals Ice DMG to a single target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401202,
+          "skill_name": "Omen of Everlasting Freeze",
+          "skill_desc": "Summons Ice Edges.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100401203,
+          "skill_name": "Punishment of Endless Winter",
+          "skill_desc": "Deals massive Ice DMG to all targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 100401204,
+          "skill_name": "Hoarfrost of Eternal Isolation",
+          "skill_desc": "Deals Ice DMG to a single target, with a high chance to Freeze the target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401205,
+          "skill_name": "Wrath of Winterland Saints",
+          "skill_desc": "Enters the Charging state. The next action casts \"Punishment of Endless Winter\" on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100401206,
+          "skill_name": "Reverberating Ice",
+          "skill_desc": "Deals Ice DMG to Frozen targets and units adjacent to the target. This also removes the primary target's Frozen state. If the adjacent units are frozen, then this ability is used again on the primary target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100401207,
+          "skill_name": "Intensifying Cold",
+          "skill_desc": "The caster and all summoned objects gain increased DMG for each Frozen unit on their enemies' team.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1004012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.66
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": 4044011,
+  "name": "一人目の天才、エンテレケイア、ザンダー",
+  "desc": "数千万の輪廻を静観してきた神礼の観衆、リュクルゴスと名乗るそれは、天才クラブ#1ザンダー・ワン・クワバラの意志を受け継いだ。彼は最初の「天才」の権能を以て神話すら超越する力を操り、長きに渡る実験を「壊滅」の運命へ導こうとしている。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 9300,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4044010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 160,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4044011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 404401101,
+          "skill_name": "天球偏移論",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 404401102,
+          "skill_name": "潜在能力発現仮説",
+          "skill_desc": "指定した敵単体に<u>「潜在能力発現」</u>状態を付与し、即座に行動させる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240440102": {
+              "name": "潜在能力発現",
+              "desc": "与ダメージがアップし、ターンが回ってきた時、HPを回復する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401103,
+          "skill_name": "知恵の二律背反",
+          "skill_desc": "指定した味方に少量の量子属性ダメージを与え、行動順を早め、行動制限状態を解除し、同時に<u>「二律背反」</u>状態を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "240440101": {
+              "name": "二律背反",
+              "desc": "必殺技が発動可能になり、発動した時に自身のHPを失う。このダメージはバリアを優先的に消費する。なお、このダメージは非致死性である。効果継続期間中に必殺技を発動しなかった場合、効果が解除された時にEPは元に戻る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401104,
+          "skill_name": "虚数幾何演繹法",
+          "skill_desc": "連続でランダムな味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 404401105,
+          "skill_name": "SET 論証方法=暗黒の潮",
+          "skill_desc": "「論証形態」に切り替える。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 404401106,
+          "skill_name": "DEL 侵入変数",
+          "skill_desc": "指定した味方単体および隣接する味方に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 404401107,
+          "skill_name": "DEFRAG 生命最適化",
+          "skill_desc": "自身が「論証形態」の時に、自身以外の敵全体が常に<u>「吹き荒れる風」</u>と<u>「『法』の戒め」</u>状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240220101": {
+              "name": "吹き荒れる風",
+              "desc": "「吹き荒れる風」效果を持つ相手がターン終了時に即座に行動する。「吹き荒れる風」効果によって発動したターンでは再びこの効果を発動できない。弱点撃破状態になると解除される。",
+              "param": []
+            },
+            "240440103": {
+              "name": "「法」の戒め",
+              "desc": "行動した後、HPを失う。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401108,
+          "skill_name": "創生&&壊滅",
+          "skill_desc": "2体の味方に少量の量子属性ダメージを与え、行動順を早め、行動制限状態を解除し、同時に<u>「二律背反」</u>状態を付与する。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "240440101": {
+              "name": "二律背反",
+              "desc": "必殺技が発動可能になり、発動した時に自身のHPを失う。このダメージはバリアを優先的に消費する。なお、このダメージは非致死性である。効果継続期間中に必殺技を発動しなかった場合、効果が解除された時にEPは元に戻る。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401109,
+          "skill_name": "FORMAT 故障空間",
+          "skill_desc": "連続でランダムな味方単体に少量の量子属性ダメージを与える。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 404401110,
+          "skill_name": "求解：第一因果",
+          "skill_desc": "味方全体に大量の量子属性ダメージを与え、ダメージはターゲットに<u>均等に分担</u>される。さらに、ダメージは強化の回数に応じてアップし、高確率で強化回数分の味方ターゲットをもつれ状態にする。同時に「進化形態」に切り替わる。",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "均等に分担",
+              "desc": "今回の攻撃決算前のダメージとデバフ効果は、攻撃を受けたすべてのターゲットが均等に分担する。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401111,
+          "skill_name": "ミソス公理",
+          "skill_desc": "現在「進化形態」段階にあり、アクションバー上に「神話生命進化システム」を生成する。「神話生命進化システム」が行動するたびに、フィールド上に「タイタンの眷属」を生成する。フィールド上の敵の出現数、または記憶の精霊を召喚した回数が累計で一定数に達すると、ザンダーは「SET 論証方法=暗黒の潮」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 404401112,
+          "skill_name": "ロゴスALG",
+          "skill_desc": "現在「論証形態」段階にあり、段階中、フィールド上に絶えず「暗黒の潮の造物」が生成される。同時にアクションバーに「CALL _壊滅論証法」が生成される、「CALL _壊滅論証法」が行動するたびに、ザンダーが次に発動する「求解：第一因果」が強化される。倒された敵の数、戦闘不能状態になった味方キャラの数、または記憶の精霊が消えた回数が累計で一定数に達すると、ザンダーは「求解：第一因果」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 404401113,
+          "skill_name": "変形式",
+          "skill_desc": "形態を切り替えるたびに、受けるダメージがアップする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4044011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

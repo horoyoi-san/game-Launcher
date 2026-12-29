@@ -1,0 +1,165 @@
+{
+  "id": 4035012,
+  "name": "Anti-Creator, Hatred Inundate",
+  "desc": "The core of the ancient \"Scepter,\" the materialized \"hatred\" of Amphoreus. It has recorded billions of souls' suffering, countless lambs' blood converging into an absolute darkness. The endless, infinite darkness flows out from a broken shell, driving forth the headless giant.\\nThis shell, forged from an endless stream of \"hatred,\" seems to contain a heart wrapped in chaotic flames deep within.",
+  "monster_camp_id": 14,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6975,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4035010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 240,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4035012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403501201,
+          "skill_name": "Cast Down Blood and Scar",
+          "skill_desc": "Deals Physical DMG to one designated target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501202,
+          "skill_name": "Weave Suffering and Death",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501205,
+          "skill_name": "The Crown of Divinity Shall Shatter",
+          "skill_desc": "Deals massive Quantum DMG to all targets and reduces all targets' Energy.",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501206,
+          "skill_name": "The Spirit's Prison Shall Burn",
+          "skill_desc": "Deals massive Imaginary DMG to the locked-on target.",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 403501207,
+          "skill_name": "Resist and Destroy",
+          "skill_desc": "Enters the \"Resist and Destroy\" state, fully restores HP for \"Mythos\" and \"Logos,\" cannot be attacked before the next action, and uses \"Immolate the Heavens, Abandon the World\" on all targets during the next action. The \"Resist and Destroy\" state can be dispelled when all \"Mythos\" and \"Logos\" enter \"Grave Wound\" state.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501208,
+          "skill_name": "Immolate the Heavens, Abandon the World",
+          "skill_desc": "Deals massive Physical DMG to all targets. If \"Logos\" is not in the \"Grave Wound\" state, reduces the Energy of all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 403501210,
+          "skill_name": "Thirty Million Cycles of Sin",
+          "skill_desc": "When \"Mythos\" and \"Logos\" take DMG, \"Anti-Creator\" will also take DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501213,
+          "skill_name": "Reversal",
+          "skill_desc": "After using \"Resist and Destroy,\" this unit gains \"Reversal,\" its Toughness cannot be reduced, and all DMG taken is greatly reduced. \"Mythos\" and \"Logos\" gain \"Non-Existence,\" DMG taken from non-memosprite units is greatly reduced, DMG taken from memosprite units is slightly reduced, and the efficiency of DMG dealt by memosprites in dispelling \"Non-Existence\" greatly increases. When the \"Non-Existence\" on \"Mythos\" and \"Logos\" is dispelled, this unit's \"Reversal\" is dispelled, this unit takes massive DMG, and DMG taken by this unit increases. If this unit's HP drops to a certain threshold before using \"Resist and Destroy,\" immediately uses \"Resist and Destroy.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501212,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4035012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

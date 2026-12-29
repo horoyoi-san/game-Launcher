@@ -1,0 +1,150 @@
+{
+  "id": 8032032,
+  "name": "「모 아니면 도」",
+  "desc": "「모략의 사금」으로 만들어진 게임 주사위. 게임 중 도박꾼들의 운명을 결정한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 186,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_8032030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": null,
+  "stance_count": 1,
+  "status_resistance_base": null,
+  "child": [
+    {
+      "id": 8032032,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 803203201,
+          "skill_name": "예측 불가한 운명",
+          "skill_desc": "HP 최저치: 1. 게임에 진입한 목표의 공격을 받을 시 목표에게 1~6 중 랜덤 포인트를 준다. HP가 1로 감소하면 [<u>도래한 시기</u>] 효과를 획득한다. [<u>도래한 시기</u>] 효과 보유 시 반드시 6 포인트가 생성되며, 게임 종료 시 [벌칙]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280340111": {
+              "name": "도래한 시기",
+              "desc": "게임에 진입한 목표에게 피격될 시 반드시 6pt가 생성되며, 게임 종료 시 [벌칙]을 발동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 803203202,
+          "skill_name": "벌칙",
+          "skill_desc": "자신을 폭발시키고 모략의 사금에게 허수 속성 피해를 가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8032032,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8032032,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8032032,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8032032,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8032032,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8032032,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8032032,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181010
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "id": 8013145,
+  "name": "Antimatter Engine",
+  "desc": "The ultimate embodiment of power. The form of the energy that accumulates behind it remains unknown.\\nThe Antimatter Engine will grant energy to other enemies and enhance their abilities.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/BossIconTemporary.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 90,
+  "stance_base": 420,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 8013145,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801314501,
+          "skill_name": "Void Fission",
+          "skill_desc": "Applies \"Amplification\" to Disaster's Right Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314502,
+          "skill_name": "Calamity Strike",
+          "skill_desc": "Applies \"Amplification\" to Dawn's Left Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314503,
+          "skill_name": "Engine Boost",
+          "skill_desc": "Applies \"Amplification\" to all friendly units except this unit, increasing their Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314504,
+          "skill_name": "Total Annihilation",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801314505,
+          "skill_name": "Cataclysm Precursor",
+          "skill_desc": "Enters the Charging state. The next action uses \"Impending Doom\" on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314506,
+          "skill_name": "Impending Doom",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets. After attacking, randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314507,
+          "skill_name": "Doomsday Curse",
+          "skill_desc": "Randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314508,
+          "skill_name": "Mass Infection",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314509,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801314510,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801314501,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801314501,
+          "skill_name": "Void Fission",
+          "skill_desc": "Applies \"Amplification\" to Disaster's Right Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314502,
+          "skill_name": "Calamity Strike",
+          "skill_desc": "Applies \"Amplification\" to Dawn's Left Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314503,
+          "skill_name": "Engine Boost",
+          "skill_desc": "Applies \"Amplification\" to all friendly units except this unit, increasing their Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314504,
+          "skill_name": "Total Annihilation",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801314505,
+          "skill_name": "Cataclysm Precursor",
+          "skill_desc": "Enters the Charging state. The next action uses \"Impending Doom\" on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314506,
+          "skill_name": "Impending Doom",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets. After attacking, randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314507,
+          "skill_name": "Doomsday Curse",
+          "skill_desc": "Randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314508,
+          "skill_name": "Mass Infection",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314509,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801314510,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801314502,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801314501,
+          "skill_name": "Void Fission",
+          "skill_desc": "Applies \"Amplification\" to Disaster's Right Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314502,
+          "skill_name": "Calamity Strike",
+          "skill_desc": "Applies \"Amplification\" to Dawn's Left Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314503,
+          "skill_name": "Engine Boost",
+          "skill_desc": "Applies \"Amplification\" to all friendly units except this unit, increasing their Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314504,
+          "skill_name": "Total Annihilation",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801314505,
+          "skill_name": "Cataclysm Precursor",
+          "skill_desc": "Enters the Charging state. The next action uses \"Impending Doom\" on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314506,
+          "skill_name": "Impending Doom",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets. After attacking, randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314507,
+          "skill_name": "Doomsday Curse",
+          "skill_desc": "Randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314508,
+          "skill_name": "Mass Infection",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314509,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801314510,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801314503,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801314501,
+          "skill_name": "Void Fission",
+          "skill_desc": "Applies \"Amplification\" to Disaster's Right Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314502,
+          "skill_name": "Calamity Strike",
+          "skill_desc": "Applies \"Amplification\" to Dawn's Left Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314503,
+          "skill_name": "Engine Boost",
+          "skill_desc": "Applies \"Amplification\" to all friendly units except this unit, increasing their Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314504,
+          "skill_name": "Total Annihilation",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801314505,
+          "skill_name": "Cataclysm Precursor",
+          "skill_desc": "Enters the Charging state. The next action uses \"Impending Doom\" on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314506,
+          "skill_name": "Impending Doom",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets. After attacking, randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314507,
+          "skill_name": "Doomsday Curse",
+          "skill_desc": "Randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314508,
+          "skill_name": "Mass Infection",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314509,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801314510,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801314504,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.6
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801314501,
+          "skill_name": "Void Fission",
+          "skill_desc": "Applies \"Amplification\" to Disaster's Right Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314502,
+          "skill_name": "Calamity Strike",
+          "skill_desc": "Applies \"Amplification\" to Dawn's Left Hand, increasing its Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314503,
+          "skill_name": "Engine Boost",
+          "skill_desc": "Applies \"Amplification\" to all friendly units except this unit, increasing their Enhancement Level by 1.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314504,
+          "skill_name": "Total Annihilation",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801314505,
+          "skill_name": "Cataclysm Precursor",
+          "skill_desc": "Enters the Charging state. The next action uses \"Impending Doom\" on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314506,
+          "skill_name": "Impending Doom",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets. After attacking, randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314507,
+          "skill_name": "Doomsday Curse",
+          "skill_desc": "Randomly inflicts Quantum Infusion or Imaginary Infusion on all targets.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 801314508,
+          "skill_name": "Mass Infection",
+          "skill_desc": "Deals Quantum DMG and Imaginary DMG to all targets.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801314509,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801314510,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8013145,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 182001
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8013145,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 182001
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8013145,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 182001
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8013145,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 182001
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8013145,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 182001
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8013145,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 182001
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8013145,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 182001
+        },
+        {
+          "item_id": 183002
+        }
+      ]
+    }
+  ]
+}

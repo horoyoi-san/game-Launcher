@@ -1,0 +1,373 @@
+{
+  "id": 4035010,
+  "name": "반조물주, 넘치는 증오",
+  "desc": "오래된 「셉터」의 코어이자, 앰포리어스의 형상화된 「증오」. 수억 개의 영혼의 고난이 전부 기록되어 있고, 수많은 어린 양의 피가 모여 칠흑 같은 어둠을 이뤘다. 무한한 어둠이 부서진 육체로부터 흘러나와 머리 없는 거인을 나아가게 한다.\\n이 육체는 끊임없이 흐르는 「증오」로 만들어졌고, 그 깊은 곳에는 혼돈의 화염에 휩싸인 마음이 있는 듯하다",
+  "monster_camp_id": 14,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 6975,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4035010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 160,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4035010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403501001,
+          "skill_name": "피와 상처를 쏟아내며",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501002,
+          "skill_name": "고통과 죽음을 엮어",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501003,
+          "skill_name": "폭정에 굴복하지 말라",
+          "skill_desc": "고정된 목표에게 양자 속성 피해를 가하고, 목표의 에너지를 감소시킨다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501004,
+          "skill_name": "동굴에 갇히지 말라",
+          "skill_desc": "고정된 목표에게 허수 속성 피해를 가하고, 목표를 [<u>행동 고정</u>] 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "403501001": {
+              "name": "행동 고정",
+              "desc": "목표의 행동 수치가 임의의 목표의 턴 종료에 의해 변하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501005,
+          "skill_name": "신의 왕관은 부서질 테니",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501006,
+          "skill_name": "영혼의 감옥은 반드시 소각되리",
+          "skill_desc": "고정된 목표에게 대량의 허수 속성 피해를 가하고, 목표를 [<u>행동 고정</u>] 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "403501001": {
+              "name": "행동 고정",
+              "desc": "목표의 행동 수치가 임의의 목표의 턴 종료에 의해 변하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501007,
+          "skill_name": "저항하고, 파멸하라",
+          "skill_desc": "[저항하고, 파멸하라] 상태에 진입한다. 동시에 [미소스]와 [로고스]의 모든 HP를 회복하고, 다음 행동 전까지 공격받지 않으며, 다음 행동 시 모든 아군에게 [신국을 불태우고, 세계를 버려라]를 발동한다. 모든 [미소스]와 [로고스]를 [깊은 상처] 상태에 빠트리면 [저항하고, 파멸하라] 상태가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501008,
+          "skill_name": "신국을 불태우고, 세계를 버려라",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가한다. [미소스]가 [깊은 상처] 상태에 빠지지 않았을 경우 랜덤으로 아군 캐릭터 1명을 [<u>행동 고정</u>] 상태에 빠트리고, [로고스]가 [깊은 상처] 상태에 빠지지 않았을 경우 모든 아군의 에너지를 감소시킨다",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {
+            "403501001": {
+              "name": "행동 고정",
+              "desc": "목표의 행동 수치가 임의의 목표의 턴 종료에 의해 변하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501009,
+          "skill_name": "앰포리어스의 「증오」",
+          "skill_desc": "[반조물주], [미소스], [로고스]의 공격 스킬은 [앰포리어스의 「증오」]를 증가시킨다. [증오]가 증가하면 [아이언툼]이 [「지식」의 몰락]을 발동하여 아군의 회복 가능한 HP 최대치와 회복 가능한 전투 스킬 포인트 최대치를 감소시키고, [증오]가 감소하면 해당 효과가 약화된다. [증오]가 최대치에 도달하면 즉시 [재가 된 만물, 함께 묻힌 새 생명]을 발동한다. 파티 내 현재 필드 위 아군 캐릭터 수가 적을수록 [앰포리어스의 「증오」]의 증가량이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501010,
+          "skill_name": "삼천만 번의 윤회, 죄업의 순환",
+          "skill_desc": "[미소스]와 [로고스]가 피해를 받으면 [반조물주]도 피해를 받는다. [반조물주], [미소스], [로고스]가 기본 상태에서 받는 피해가 감소하며, 각각의 [미소스]와 [로고스]가 [깊은 상처] 상태에 빠질 때마다 피해 감소 효과가 약화되고, 동시에 [깊은 상처] 상태에 진입하면 해당 효과가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501011,
+          "skill_name": "재가 된 만물, 함께 묻힌 새 생명",
+          "skill_desc": "[앰포리어스의 「증오」]가 최대치에 도달하면 전투에서 패배한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501012,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 403501001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 3.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 480,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403501001,
+          "skill_name": "피와 상처를 쏟아내며",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501002,
+          "skill_name": "고통과 죽음을 엮어",
+          "skill_desc": "모든 아군에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403501003,
+          "skill_name": "폭정에 굴복하지 말라",
+          "skill_desc": "고정된 목표에게 양자 속성 피해를 가하고, 목표의 에너지를 감소시킨다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501004,
+          "skill_name": "동굴에 갇히지 말라",
+          "skill_desc": "고정된 목표에게 허수 속성 피해를 가하고, 목표를 [<u>행동 고정</u>] 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "403501001": {
+              "name": "행동 고정",
+              "desc": "목표의 행동 수치가 임의의 목표의 턴 종료에 의해 변하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501005,
+          "skill_name": "신의 왕관은 부서질 테니",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가하고, 모든 아군의 에너지를 감소시킨다",
+          "damage_type": "Quantum",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501006,
+          "skill_name": "영혼의 감옥은 반드시 소각되리",
+          "skill_desc": "고정된 목표에게 대량의 허수 속성 피해를 가하고, 목표를 [<u>행동 고정</u>] 상태에 빠트린다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {
+            "403501001": {
+              "name": "행동 고정",
+              "desc": "목표의 행동 수치가 임의의 목표의 턴 종료에 의해 변하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501007,
+          "skill_name": "저항하고, 파멸하라",
+          "skill_desc": "[저항하고, 파멸하라] 상태에 진입한다. 동시에 [미소스]와 [로고스]의 모든 HP를 회복하고, 다음 행동 전까지 공격받지 않으며, 다음 행동 시 모든 아군에게 [신국을 불태우고, 세계를 버려라]를 발동한다. 모든 [미소스]와 [로고스]를 [깊은 상처] 상태에 빠트리면 [저항하고, 파멸하라] 상태가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501008,
+          "skill_name": "신국을 불태우고, 세계를 버려라",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가한다. [미소스]가 [깊은 상처] 상태에 빠지지 않았을 경우 랜덤으로 아군 캐릭터 1명을 [<u>행동 고정</u>] 상태에 빠트리고, [로고스]가 [깊은 상처] 상태에 빠지지 않았을 경우 모든 아군의 에너지를 감소시킨다",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {
+            "403501001": {
+              "name": "행동 고정",
+              "desc": "목표의 행동 수치가 임의의 목표의 턴 종료에 의해 변하지 않는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403501009,
+          "skill_name": "앰포리어스의 「증오」",
+          "skill_desc": "[반조물주], [미소스], [로고스]의 공격 스킬은 [앰포리어스의 「증오」]를 증가시킨다. [증오]가 증가하면 [아이언툼]이 [「지식」의 몰락]을 발동하여 아군의 회복 가능한 HP 최대치와 회복 가능한 전투 스킬 포인트 최대치를 감소시키고, [증오]가 감소하면 해당 효과가 약화된다. [증오]가 최대치에 도달하면 즉시 [재가 된 만물, 함께 묻힌 새 생명]을 발동한다. 파티 내 현재 필드 위 아군 캐릭터 수가 적을수록 [앰포리어스의 「증오」]의 증가량이 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501010,
+          "skill_name": "삼천만 번의 윤회, 죄업의 순환",
+          "skill_desc": "[미소스]와 [로고스]가 피해를 받으면 [반조물주]도 피해를 받는다. [반조물주], [미소스], [로고스]가 기본 상태에서 받는 피해가 감소하며, 각각의 [미소스]와 [로고스]가 [깊은 상처] 상태에 빠질 때마다 피해 감소 효과가 약화되고, 동시에 [깊은 상처] 상태에 진입하면 해당 효과가 해제된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501011,
+          "skill_name": "재가 된 만물, 함께 묻힌 새 생명",
+          "skill_desc": "[앰포리어스의 「증오」]가 최대치에 도달하면 전투에서 패배한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403501012,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4035010,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4035010,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1.25
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

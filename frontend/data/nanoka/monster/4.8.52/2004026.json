@@ -1,0 +1,184 @@
+{
+  "id": 2004026,
+  "name": "Cloud Knight Lieutenant: Yanqing (Corrupted)",
+  "desc": "General Jing Yuan's retainer. A gifted swordsman who hasn't even come of age.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 930,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2004020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 172,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 2004026,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Thunder",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 200402601,
+          "skill_name": "Rapturous Wind",
+          "skill_desc": "Deals Ice DMG to one designated target. Yanqing and all Flying Swords gain 1 stack of \"Chilling Light\" and slightly increase DMG dealt.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200402602,
+          "skill_name": "Swallow Return",
+          "skill_desc": "Summons 4 \"Flying Swords\" and gains the \"Sword Formation\" effect. \"Sword Formation\" increases Yanqing's SPD and applies \"Formation Core\" to the \"Flying Swords.\"",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200402603,
+          "skill_name": "Ironthorn",
+          "skill_desc": "Deals Ice DMG to one designated target, with a high chance to Freeze the target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200402604,
+          "skill_name": "Ballad of Formation Breaker",
+          "skill_desc": "Deals Ice DMG to one designated target and units adjacent to the target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200402605,
+          "skill_name": "Qi Advance",
+          "skill_desc": "Enters the Charging state. Cast \"Cascading Laceration\" on all targets in the next action.",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200402606,
+          "skill_name": "Cascading Laceration",
+          "skill_desc": "Deals massive Ice DMG to all targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 200402607,
+          "skill_name": "Qi Converge",
+          "skill_desc": "Locks on to one designated target. After 2 turns, use \"Aethereal Dreamflux\" on the target.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 200402608,
+          "skill_name": "Aethereal Dreamflux",
+          "skill_desc": "Continuously deals Ice DMG to one target. After using this ability, additionally deals DMG for a number of times equal to the number of \"Flying Swords\" on the field. After using this ability, remove all \"Flying Swords\" on the field.",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200402609,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 200402610,
+          "skill_name": "Cloud Knight Linebreaker",
+          "skill_desc": "Black Mud will appear in battle to enhance the Boss. After enhancement, \"Cloud Knight Lieutenant: Yanqing (Corrupted)\" will immediately use \"Swallow Return.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2004026,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004026,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004026,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004026,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004026,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004026,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 2004026,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

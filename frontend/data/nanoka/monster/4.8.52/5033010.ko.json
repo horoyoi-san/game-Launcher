@@ -1,0 +1,305 @@
+{
+  "id": 5033010,
+  "name": "연수 근원체",
+  "desc": "...",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5033010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 135,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 5033010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503301001,
+          "skill_name": "포식 행위 차단",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503301002,
+          "skill_name": "허기의 숨결",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 바람 속성 피해를 가하고, 높은 확률로 [<u>야수의 독</u>]에 빠트린다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "250330101": {
+              "name": "야수의 독",
+              "desc": "가하는 피해가 감소하고, 필살기를 발동할 수 없다. 자신이 환락 스킬을 발동하거나 [연수 근원체]의 약점이 격파될 시 해제되고 자신이 즉시 행동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503301004,
+          "skill_name": "원초의 성찬",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가하고, [<u>야수의 독</u>] 상태의 아군을 [<u>마비</u>]에 빠트린다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "250330101": {
+              "name": "야수의 독",
+              "desc": "가하는 피해가 감소하고, 필살기를 발동할 수 없다. 자신이 환락 스킬을 발동하거나 [연수 근원체]의 약점이 격파될 시 해제되고 자신이 즉시 행동한다",
+              "param": []
+            },
+            "250330102": {
+              "name": "마비",
+              "desc": "해당 상태에 빠지면 에너지가 감소하며, 일정 턴 동안 행동할 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503301003,
+          "skill_name": "의태형 발광 미끼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [원초의 성찬]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.555556,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503301001,
+          "skill_name": "포식 행위 차단",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503301002,
+          "skill_name": "허기의 숨결",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 바람 속성 피해를 가하고, 높은 확률로 [<u>야수의 독</u>]에 빠트린다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "250330101": {
+              "name": "야수의 독",
+              "desc": "가하는 피해가 감소하고, 필살기를 발동할 수 없다. 자신이 환락 스킬을 발동하거나 [연수 근원체]의 약점이 격파될 시 해제되고 자신이 즉시 행동한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503301004,
+          "skill_name": "원초의 성찬",
+          "skill_desc": "모든 아군에게 소량의 바람 속성 피해를 가하고, [<u>야수의 독</u>] 상태의 아군을 [<u>마비</u>]에 빠트린다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "250330101": {
+              "name": "야수의 독",
+              "desc": "가하는 피해가 감소하고, 필살기를 발동할 수 없다. 자신이 환락 스킬을 발동하거나 [연수 근원체]의 약점이 격파될 시 해제되고 자신이 즉시 행동한다",
+              "param": []
+            },
+            "250330102": {
+              "name": "마비",
+              "desc": "해당 상태에 빠지면 에너지가 감소하며, 일정 턴 동안 행동할 수 없다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503301003,
+          "skill_name": "의태형 발광 미끼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [원초의 성찬]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5033010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 5033010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 182004
+        },
+        {
+          "item_id": 183003
+        }
+      ]
+    }
+  ]
+}

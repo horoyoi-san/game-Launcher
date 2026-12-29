@@ -1,0 +1,281 @@
+{
+  "id": 6012010,
+  "name": "유언을 빚는 자",
+  "desc": "모닥불 협회에서 생산한 다목적 로봇. 친근한 인상을 풍기는 외형을 갖췄으며 채굴, 화물 운송, 질서 유지 등 여러 임무를 맡기에 부족함이 없다.\\n종말의 침식의 영향으로 변이되어, 종말의 하수인으로 전락했다. 약자를 보호해야 할 두 손은 유언을 만들어내는 도륙의 칼이 되었다",
+  "monster_camp_id": 21,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 0.5,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6012010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 100,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 6012010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 601201001,
+          "skill_name": "다기능 작업용 팔",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 601201002,
+          "skill_name": "격려 방송",
+          "skill_desc": "[격려] 상태에 진입한다. [격려] 상태 동안 모든 적에게 [의욕 충족] 상태를 부여하며, <color=#31b4b9><u>역격파 피해</u></color>를 받거나 약점 격파 상태에 빠지면 [격려]를 해제하고 모든 적의 행동 게이지를 감소시킨다. [의욕 충족] 상태의 목표는 아군의 공격을 받으면 행동 게이지가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000034": {
+              "name": "역격파 피해",
+              "desc": "격파 특수효과, 이번 공격의 강인성 감소 수치, 캐릭터 레벨이 높을수록 가하는 역격파 피해가 증가한다.\\n역격파 피해는 치명타를 발동할 수 있으며, 피해 증가류 효과의 영향을 받지 않는다.\\n역격파 피해 역시 격파 피해와 시간 역행 피해에 속한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 601201001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 601201001,
+          "skill_name": "다기능 작업용 팔",
+          "skill_desc": "지정된 단일 아군에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 601201002,
+          "skill_name": "격려 방송",
+          "skill_desc": "[격려] 상태에 진입한다. [격려] 상태 동안 모든 적에게 [의욕 충족] 상태를 부여하며, <color=#31b4b9><u>역격파 피해</u></color>를 받거나 약점 격파 상태에 빠지면 [격려]를 해제하고 모든 적의 행동 게이지를 감소시킨다. [의욕 충족] 상태의 목표는 아군의 공격을 받으면 행동 게이지가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000034": {
+              "name": "역격파 피해",
+              "desc": "격파 특수효과, 이번 공격의 강인성 감소 수치, 캐릭터 레벨이 높을수록 가하는 역격파 피해가 증가한다.\\n역격파 피해는 치명타를 발동할 수 있으며, 피해 증가류 효과의 영향을 받지 않는다.\\n역격파 피해 역시 격파 피해와 시간 역행 피해에 속한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6012010,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 6012010,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 117001
+        },
+        {
+          "item_id": 117002
+        },
+        {
+          "item_id": 117003
+        },
+        {
+          "item_id": 181001
+        }
+      ]
+    }
+  ]
+}

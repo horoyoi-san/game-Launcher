@@ -1,0 +1,547 @@
+{
+  "id": 3004021,
+  "name": "バナゆいモンキートリック",
+  "desc": "「源究の森」の茂みに理性を覆われてしまったスウィート・ドリーム劇団。「奇想ジャングル」で発生したミームウィルスを携帯し、夢の中でバナーネモンキーが表す精神と原始博士の教えをバナ暴に宣伝している。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 19530,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3004020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 50,
+  "stance_base": 390,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3004021,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402101,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「バナゆいモンキートリック」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402102,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」が追加される。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーに付与されている行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にし、さらに「博士に捧げる：バナ育成果発表会」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402103,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402104,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402110,
+          "skill_name": "小テスト",
+          "skill_desc": "「講義チャンネル」状態の敵が弱点撃破される、または切替カウントが一定数に達して「空きコマチャンネル」状態に切り替わる時、「バナゆいモンキートリック」の靭性値を削る。すべての敵が弱点撃破状態の場合、任意の敵を攻撃することで「バナゆいモンキートリック」の靭性値を少量削ることができる。「バナゆいモンキートリック」が弱点撃破される時、すべての敵が弱点撃破され、「バナゆいモンキートリック」は「守備崩壊」状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402101,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「バナゆいモンキートリック」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402102,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」が追加される。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーに付与されている行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にし、さらに「博士に捧げる：バナ育成果発表会」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402103,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402104,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402110,
+          "skill_name": "小テスト",
+          "skill_desc": "「講義チャンネル」状態の敵が弱点撃破される、または切替カウントが一定数に達して「空きコマチャンネル」状態に切り替わる時、「バナゆいモンキートリック」の靭性値を削る。すべての敵が弱点撃破状態の場合、任意の敵を攻撃することで「バナゆいモンキートリック」の靭性値を少量削ることができる。「バナゆいモンキートリック」が弱点撃破される時、すべての敵が弱点撃破され、「バナゆいモンキートリック」は「守備崩壊」状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402102,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402101,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「バナゆいモンキートリック」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402102,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」が追加される。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーに付与されている行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にし、さらに「博士に捧げる：バナ育成果発表会」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402103,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402104,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402110,
+          "skill_name": "小テスト",
+          "skill_desc": "「講義チャンネル」状態の敵が弱点撃破される、または切替カウントが一定数に達して「空きコマチャンネル」状態に切り替わる時、「バナゆいモンキートリック」の靭性値を削る。すべての敵が弱点撃破状態の場合、任意の敵を攻撃することで「バナゆいモンキートリック」の靭性値を少量削ることができる。「バナゆいモンキートリック」が弱点撃破される時、すべての敵が弱点撃破され、「バナゆいモンキートリック」は「守備崩壊」状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402103,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402101,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「バナゆいモンキートリック」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402102,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」が追加される。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーに付与されている行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にし、さらに「博士に捧げる：バナ育成果発表会」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402103,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402104,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402110,
+          "skill_name": "小テスト",
+          "skill_desc": "「講義チャンネル」状態の敵が弱点撃破される、または切替カウントが一定数に達して「空きコマチャンネル」状態に切り替わる時、「バナゆいモンキートリック」の靭性値を削る。すべての敵が弱点撃破状態の場合、任意の敵を攻撃することで「バナゆいモンキートリック」の靭性値を少量削ることができる。「バナゆいモンキートリック」が弱点撃破される時、すべての敵が弱点撃破され、「バナゆいモンキートリック」は「守備崩壊」状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300402104,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 10,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 180,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402101,
+          "skill_name": "モンキー集団主義",
+          "skill_desc": "今回の戦闘において、「バナゆいモンキートリック」はすべての「バナ研」メンバーとHPを共有する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402102,
+          "skill_name": "バナ育コマ割り",
+          "skill_desc": "アクションバーに「学期末パーティー」が追加される。「学期末パーティー」が行動する時、フィールド上にいるすべての「バナ研」メンバーに付与されている行動制限系デバフおよび弱点撃破状態を解除し、「バナ研」全体を「講義チャンネル」状態にし、さらに「博士に捧げる：バナ育成果発表会」を発動する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402103,
+          "skill_name": "博士に捧げる：バナ育成果発表会",
+          "skill_desc": "敵全体の攻撃力をアップし、味方全体のEPとSPを減らす。味方全体に量子属性ダメージと炎属性ダメージを与え、確率で味方全体に減速状態を付与する。さらに、高確率で味方全体を「燃焼」状態にする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402104,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402105,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402106,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402107,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402108,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402109,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402110,
+          "skill_name": "小テスト",
+          "skill_desc": "「講義チャンネル」状態の敵が弱点撃破される、または切替カウントが一定数に達して「空きコマチャンネル」状態に切り替わる時、「バナゆいモンキートリック」の靭性値を削る。すべての敵が弱点撃破状態の場合、任意の敵を攻撃することで「バナゆいモンキートリック」の靭性値を少量削ることができる。「バナゆいモンキートリック」が弱点撃破される時、すべての敵が弱点撃破され、「バナゆいモンキートリック」は「守備崩壊」状態になる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3004021,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004021,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004021,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004021,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004021,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004021,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004021,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

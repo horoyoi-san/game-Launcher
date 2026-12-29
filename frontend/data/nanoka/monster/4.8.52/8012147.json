@@ -1,0 +1,612 @@
+{
+  "id": 8012147,
+  "name": "Dawn's Left Hand",
+  "desc": "At the last dawn before the end, even the bright and clear morning sun will tremble and cower away.\\nDawn's Left Hand is adept at drawing upon Quantum power to launch attacks at single targets.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/BossIconTemporary.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 90,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 8012147,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "Fallen Forge Hammer",
+          "skill_desc": "Deals minor Quantum DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "Fallen Star's Visit",
+          "skill_desc": "Deals Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "When the Dawn Is Dark",
+          "skill_desc": "Deals massive Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "Safeguard",
+          "skill_desc": "Enters the Safeguard state. When not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be delayed. After Weakness is Broken, increases DMG received.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801214701,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "Fallen Forge Hammer",
+          "skill_desc": "Deals minor Quantum DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "Fallen Star's Visit",
+          "skill_desc": "Deals Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "When the Dawn Is Dark",
+          "skill_desc": "Deals massive Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "Safeguard",
+          "skill_desc": "Enters the Safeguard state. When not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be delayed. After Weakness is Broken, increases DMG received.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801214702,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "Fallen Forge Hammer",
+          "skill_desc": "Deals minor Quantum DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "Fallen Star's Visit",
+          "skill_desc": "Deals Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "When the Dawn Is Dark",
+          "skill_desc": "Deals massive Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "Safeguard",
+          "skill_desc": "Enters the Safeguard state. When not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be delayed. After Weakness is Broken, increases DMG received.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801214703,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "Fallen Forge Hammer",
+          "skill_desc": "Deals minor Quantum DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "Fallen Star's Visit",
+          "skill_desc": "Deals Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "When the Dawn Is Dark",
+          "skill_desc": "Deals massive Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "Safeguard",
+          "skill_desc": "Enters the Safeguard state. When not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be delayed. After Weakness is Broken, increases DMG received.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 801214704,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 801214701,
+          "skill_name": "Fallen Forge Hammer",
+          "skill_desc": "Deals minor Quantum DMG to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214702,
+          "skill_name": "Fallen Star's Visit",
+          "skill_desc": "Deals Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214703,
+          "skill_name": "When the Dawn Is Dark",
+          "skill_desc": "Deals massive Quantum DMG and inflicts Quantum Infusion to a single target.",
+          "damage_type": "",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 801214704,
+          "skill_name": "Ruinous Collision",
+          "skill_desc": "When this unit uses their ability and causes a target to be in Quantum Infusion and Imaginary Infusion at the same time, dispels both Quantum Infusion and Imaginary Infusion on the target, and deals minor Quantum DMG and Imaginary DMG with a high chance of inflicting <u>Snarelock</u> to the target.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {
+            "280150121": {
+              "name": "Snarelock",
+              "desc": "Action delayed and SPD reduced. Takes Quantum Additional DMG at the start of the next turn.\\nThis Additional DMG is increased whenever the target under the \"Snarelock\" status is attacked, up to 5 stacks. This status is considered to be both Quantum Entanglement and Imprisonment.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 801214705,
+          "skill_name": "Feigned Death",
+          "skill_desc": "After suffering a killing blow, enters Feigned Death.",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 801214706,
+          "skill_name": "Safeguard",
+          "skill_desc": "Enters the Safeguard state. When not Weakness Broken, reduces DMG received. Once Weakness is Broken, action will be delayed. After Weakness is Broken, increases DMG received.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 8012147,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    },
+    {
+      "monster_template_id": 8012147,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 111011
+        },
+        {
+          "item_id": 111012
+        },
+        {
+          "item_id": 111013
+        },
+        {
+          "item_id": 181003
+        }
+      ]
+    }
+  ]
+}

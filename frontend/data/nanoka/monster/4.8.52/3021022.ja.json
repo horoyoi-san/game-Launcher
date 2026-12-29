@@ -1,0 +1,122 @@
+{
+  "id": 3021022,
+  "name": "「叙勲」",
+  "desc": "「叙勲」の彫刻。伝説によると、かつて女神に口づけされた1本のバラが存在して、その美しさは永遠に朽ちない。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 372,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3021020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Minion",
+  "speed_base": 90,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3021022,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302102201,
+          "skill_name": "血色の女皇叙勲",
+          "skill_desc": "高潔で公正な銀騎士に「月桂冠」を1層付与し、次の「抗えない運命」のダメージを大アップさせる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302102202,
+          "skill_name": "滅亡の星花隕石",
+          "skill_desc": "致命攻撃を受けた時、味方が「魂の強化」を追加で1層獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3021022,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

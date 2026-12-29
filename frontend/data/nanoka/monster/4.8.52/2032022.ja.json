@@ -1,0 +1,178 @@
+{
+  "id": 2032022,
+  "name": "{RUBY_B#ろうへい}狼兵{RUBY_E#}・{RUBY_B#しょくげつ}蝕月{RUBY_E#}",
+  "desc": "蝕月猟群から来た歩離人の兵士。敵の血肉を貪欲に呑み込むことで知られている。",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 372,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2032020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 120,
+  "stance_base": 210,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 2032022,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Wind",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 203202201,
+          "skill_name": "噛砕く",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 203202202,
+          "skill_name": "狼呑",
+          "skill_desc": "敵が攻撃を行った後、<u>「月喰み」状態に入れる敵</u>に「<u>嗜血</u>」を1層付与する。「<u>嗜血</u>」が一定層数に達する時、「<u>月喰み</u>」状態に入る。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {
+            "70000317": {
+              "name": "月喰み",
+              "desc": "この状態ではボス幻影は「一騎打ち」を発動する。味方はキャラクターを1名選択し、ボス幻影と「一騎打ち」を行う必要がある。その間、選択されたキャラとその召喚物を除き、他の味方は一時離脱状態になる。ボス幻影が弱点撃破された時にこの状態が解除される。",
+              "param": []
+            },
+            "220340142": {
+              "name": "「月喰み」状態に入れる敵",
+              "desc": "「月喰み」状態に入れる敵：狼兵・玄爪、狼兵・蝕月、豪雷旋雲の狂狼の主",
+              "param": []
+            },
+            "220340143": {
+              "name": "嗜血",
+              "desc": "「月喰み」状態に入れるすべての敵は「嗜血」の層数を共有する。「月喰み」状態に入れる敵が戦闘に入る時、同等層数の「嗜血」をその敵に付与する。ターン終了時、フィールド上の「月喰み」状態に入れる敵がすべて倒されている場合、「嗜血」の層数をクリアする。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2032022,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032022,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032022,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032022,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032022,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032022,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2032022,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181013
+        }
+      ]
+    }
+  ]
+}

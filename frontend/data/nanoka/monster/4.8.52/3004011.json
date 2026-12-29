@@ -1,0 +1,231 @@
+{
+  "id": 3004011,
+  "name": "The Past, Present, and Eternal Show (Complete)",
+  "desc": "A complete projection produced by compromised codes. The referent entity is the actors of the Sweet Dreams Troupe who have accepted the grace of the Order and become puppets that declare the law. They dance under the supreme commandments, beginning a show that will welcome the coming of paradise.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 2511,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3004010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": null,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3004011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300401101,
+          "skill_name": "Hearing, Together As One",
+          "skill_desc": "In this battle, \"The Past, Present, and Eternal Show\" shares HP with all \"Puppets of the Order.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401102,
+          "skill_name": "Appeal, Singular Grace",
+          "skill_desc": "When entering battle, chooses a Puppet of the Order to become Impresario, granting them an extra action each turn and a small increase to their SPD. When that friendly unit's Weakness is Broken, causes their action to be delayed and re-selects another Puppet of the Order to become Impresario. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When any Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401103,
+          "skill_name": "Decree, Unified with Divine",
+          "skill_desc": "Causes all Puppets of the Order to become Impresario and enter the Safeguard state, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When a Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401104,
+          "skill_name": "Enact, Heed Thy Command",
+          "skill_desc": "Adds Commandment to the Action Order. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes \"Dance for Synchrony.\" Whenever a Puppet of the Order is Weakness Broken, Commandment will suffer a slight action delay.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401105,
+          "skill_name": "Verdict, Eternal Life",
+          "skill_desc": "Adds Commandment to the Action Order once.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401106,
+          "skill_name": "Dance for Synchrony",
+          "skill_desc": "There is a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> on all targets. There is a high chance of inflicting the <u>Alien Dream</u> state on all targets, dealing massive Physical DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23003051": {
+              "name": "Carousal of Wantonness",
+              "desc": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked.",
+              "param": []
+            },
+            "23003052": {
+              "name": "Carousal of Revelry",
+              "desc": "Takes Lightning DMG at the start of each turn for a certain number of turns. This effect can be stacked.",
+              "param": []
+            },
+            "23025011": {
+              "name": "Alien Dream",
+              "desc": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the \"Alien Dream\" state.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 300401101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.481481,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300401101,
+          "skill_name": "Hearing, Together As One",
+          "skill_desc": "In this battle, \"The Past, Present, and Eternal Show\" shares HP with all \"Puppets of the Order.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401102,
+          "skill_name": "Appeal, Singular Grace",
+          "skill_desc": "When entering battle, chooses a Puppet of the Order to become Impresario, granting them an extra action each turn and a small increase to their SPD. When that friendly unit's Weakness is Broken, causes their action to be delayed and re-selects another Puppet of the Order to become Impresario. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When any Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401103,
+          "skill_name": "Decree, Unified with Divine",
+          "skill_desc": "Causes all Puppets of the Order to become Impresario and enter the Safeguard state, granting them an extra action each turn and a small increase to their SPD. When the target's Weakness is Broken, causes their action to be delayed. If all Puppets of the Order are Weakness Broken at this time, this unit will receive DMG and delay all Puppets of the Order's actions while also increasing the DMG they receive. When a Puppet of the Order recovers from being Weakness Broken, they will be designated as the new Impresario.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401104,
+          "skill_name": "Enact, Heed Thy Command",
+          "skill_desc": "Adds Commandment to the Action Order. Every time Commandment acts, dispels all Crowd Control debuffs and Weakness Broken states afflicting the Puppets of the Order on the field and unleashes \"Dance for Synchrony.\" Whenever a Puppet of the Order is Weakness Broken, Commandment will suffer a slight action delay.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401105,
+          "skill_name": "Verdict, Eternal Life",
+          "skill_desc": "Adds Commandment to the Action Order once.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300401106,
+          "skill_name": "Dance for Synchrony",
+          "skill_desc": "There is a high chance of inflicting <u>Carousal of Wantonness</u> or <u>Carousal of Revelry</u> on all targets. There is a high chance of inflicting the <u>Alien Dream</u> state on all targets, dealing massive Physical DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "23003051": {
+              "name": "Carousal of Wantonness",
+              "desc": "Takes Wind DMG at the start of each turn for a certain number of turns. This effect can be stacked.",
+              "param": []
+            },
+            "23003052": {
+              "name": "Carousal of Revelry",
+              "desc": "Takes Lightning DMG at the start of each turn for a certain number of turns. This effect can be stacked.",
+              "param": []
+            },
+            "23025011": {
+              "name": "Alien Dream",
+              "desc": "Cannot take action within a certain number of turns and regenerates minor amounts of HP at the start of every turn. When this unit is attacked, greatly increase the DMG it takes. Getting attacked dispels the \"Alien Dream\" state.",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3004011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 3,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 3,
+      "phase_max_hp_ratio": 1.5
+    }
+  ]
+}

@@ -1,0 +1,1528 @@
+{
+  "id": 2013020,
+  "name": "{RUBY_B#きんじん}金人{RUBY_E#}・{RUBY_B#こうこん}勾魂{RUBY_E#}",
+  "desc": "『十王武経』を記録しており、十王司の命に従い、法を執行する金人。\\n血肉は五陰の苦に囚われやすいが、金鉄の心は揺るがずに十王の勅令を執行できる。\\nこの金人執行者は生命の秩序から逸脱した邪悪を力でねじ伏せ、幽府に連行して判決を下す。その権限は時に判官すらを凌駕する。",
+  "monster_camp_id": 2,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1116,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_2013020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 120,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 2013020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302002,
+      "attack_modify_ratio": 0.909091,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302003,
+      "attack_modify_ratio": 0.909091,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302004,
+      "attack_modify_ratio": 0.588235,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.75,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.458333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -120,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302007,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.541667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 120,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302008,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302009,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.5,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 1,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 60,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 140,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 6.875,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 120,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302014,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302015,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Thunder",
+        "Wind",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 201302016,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -40,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 201302001,
+          "skill_name": "裁判",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302002,
+          "skill_name": "鎮魂",
+          "skill_desc": "指定した味方単体に物理属性ダメージを与え、高確率で攻撃を受けた味方を「震とう」状態にする。「震とう」状態の味方は攻撃を受けた後に「強烈震とう」状態になり、「震とう」状態が解除される。「強烈震とう」状態の味方は行動できない。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302003,
+          "skill_name": "陰陽転",
+          "skill_desc": "味方全体に物理属性ダメージを与え、確率で攻撃を受けた味方を「震とう」状態にする。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 201302004,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 201302005,
+          "skill_name": "拘魂令",
+          "skill_desc": "フィールド上に「強烈震とう」状態の味方がいる時、その味方をロックオンし、次の行動で「天墜」を発動する。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 201302006,
+          "skill_name": "天墜",
+          "skill_desc": "指定した味方単体に大量の物理属性ダメージを与える。その味方が「強烈震とう」状態の場合、さらに物理属性ダメージを与え、「強烈震とう」状態を解除させる。",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 2013020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 113011
+        },
+        {
+          "item_id": 182002
+        },
+        {
+          "item_id": 183001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2013020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 113011
+        },
+        {
+          "item_id": 113012
+        },
+        {
+          "item_id": 182002
+        },
+        {
+          "item_id": 183001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2013020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 113011
+        },
+        {
+          "item_id": 113012
+        },
+        {
+          "item_id": 182002
+        },
+        {
+          "item_id": 183001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2013020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 113011
+        },
+        {
+          "item_id": 113012
+        },
+        {
+          "item_id": 182002
+        },
+        {
+          "item_id": 183001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2013020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 113012
+        },
+        {
+          "item_id": 113013
+        },
+        {
+          "item_id": 182002
+        },
+        {
+          "item_id": 183001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2013020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 113012
+        },
+        {
+          "item_id": 113013
+        },
+        {
+          "item_id": 182002
+        },
+        {
+          "item_id": 183001
+        }
+      ]
+    },
+    {
+      "monster_template_id": 2013020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 113012
+        },
+        {
+          "item_id": 113013
+        },
+        {
+          "item_id": 182002
+        },
+        {
+          "item_id": 183001
+        }
+      ]
+    }
+  ]
+}

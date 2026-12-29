@@ -1,0 +1,700 @@
+{
+  "id": 4033020,
+  "name": "검은 물결 투사",
+  "desc": "검은 물결에서 탄생한 뒤틀린 창조물. 살육에 대한 갈망은 텅 빈 육체에 남은 유일한 의지가 되었다.\\n생전의 결투의 혼이 검은 물결에 의해 뒤틀렸다. 어깨만 한 양손 대검을 쥐고 있다. 목적 없이 떠돌며 파괴할 수 있는 목표를 찾고, 세계의 분란을 위해 새로운 엔트로피를 바친다",
+  "monster_camp_id": 14,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4033020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 132,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4033020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403302001,
+          "skill_name": "적군 위협",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302002,
+          "skill_name": "목숨 건 사투",
+          "skill_desc": "자신과 지정된 아군 캐릭터 및 해당 캐릭터가 소환한 목표를 <u>[결투]</u> 상태에 진입시키고, 3턴 후 [영혼 파괴]를 발동한다. 버프 효과 수량이 가장 많은 목표를 우선 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240330201": {
+              "name": "결투",
+              "desc": "속도가 증가하고, 결투 상태 이외의 목표에게 피해를 받을 시 피해가 감소한다. 공격할 때마다 [사기]를 1스택 획득한다. 적 결투 목표가 아군 결투 목표에게 피해를 받을 시 피해량에 따라 결투 게이지가 감소한다. 결투 게이지가 0으로 감소하면 적이 패배한 것으로 간주하고 결투 상태가 해제된다. [사기]: 스택마다 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302003,
+          "skill_name": "암석을 뽑는 힘",
+          "skill_desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302004,
+          "skill_name": "영혼 파괴",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302005,
+          "skill_name": "정해진 말로",
+          "skill_desc": "공격으로 아군에게 피해를 가할 시, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403302001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.555556,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403302001,
+          "skill_name": "적군 위협",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302002,
+          "skill_name": "목숨 건 사투",
+          "skill_desc": "자신과 지정된 아군 캐릭터 및 해당 캐릭터가 소환한 목표를 <u>[결투]</u> 상태에 진입시키고, 3턴 후 [영혼 파괴]를 발동한다. 버프 효과 수량이 가장 많은 목표를 우선 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240330201": {
+              "name": "결투",
+              "desc": "속도가 증가하고, 결투 상태 이외의 목표에게 피해를 받을 시 피해가 감소한다. 공격할 때마다 [사기]를 1스택 획득한다. 적 결투 목표가 아군 결투 목표에게 피해를 받을 시 피해량에 따라 결투 게이지가 감소한다. 결투 게이지가 0으로 감소하면 적이 패배한 것으로 간주하고 결투 상태가 해제된다. [사기]: 스택마다 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302003,
+          "skill_name": "암석을 뽑는 힘",
+          "skill_desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302004,
+          "skill_name": "영혼 파괴",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302005,
+          "skill_name": "정해진 말로",
+          "skill_desc": "공격으로 아군에게 피해를 가할 시, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403302002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 4.583333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403302001,
+          "skill_name": "적군 위협",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302002,
+          "skill_name": "목숨 건 사투",
+          "skill_desc": "자신과 지정된 아군 캐릭터 및 해당 캐릭터가 소환한 목표를 <u>[결투]</u> 상태에 진입시키고, 3턴 후 [영혼 파괴]를 발동한다. 버프 효과 수량이 가장 많은 목표를 우선 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240330201": {
+              "name": "결투",
+              "desc": "속도가 증가하고, 결투 상태 이외의 목표에게 피해를 받을 시 피해가 감소한다. 공격할 때마다 [사기]를 1스택 획득한다. 적 결투 목표가 아군 결투 목표에게 피해를 받을 시 피해량에 따라 결투 게이지가 감소한다. 결투 게이지가 0으로 감소하면 적이 패배한 것으로 간주하고 결투 상태가 해제된다. [사기]: 스택마다 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302003,
+          "skill_name": "암석을 뽑는 힘",
+          "skill_desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302004,
+          "skill_name": "영혼 파괴",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302005,
+          "skill_name": "정해진 말로",
+          "skill_desc": "공격으로 아군에게 피해를 가할 시, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403302003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403302001,
+          "skill_name": "적군 위협",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302002,
+          "skill_name": "목숨 건 사투",
+          "skill_desc": "자신과 지정된 아군 캐릭터 및 해당 캐릭터가 소환한 목표를 <u>[결투]</u> 상태에 진입시키고, 3턴 후 [영혼 파괴]를 발동한다. 버프 효과 수량이 가장 많은 목표를 우선 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240330201": {
+              "name": "결투",
+              "desc": "속도가 증가하고, 결투 상태 이외의 목표에게 피해를 받을 시 피해가 감소한다. 공격할 때마다 [사기]를 1스택 획득한다. 적 결투 목표가 아군 결투 목표에게 피해를 받을 시 피해량에 따라 결투 게이지가 감소한다. 결투 게이지가 0으로 감소하면 적이 패배한 것으로 간주하고 결투 상태가 해제된다. [사기]: 스택마다 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302003,
+          "skill_name": "암석을 뽑는 힘",
+          "skill_desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302004,
+          "skill_name": "영혼 파괴",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302005,
+          "skill_name": "정해진 말로",
+          "skill_desc": "공격으로 아군에게 피해를 가할 시, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403302004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403302001,
+          "skill_name": "적군 위협",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302002,
+          "skill_name": "목숨 건 사투",
+          "skill_desc": "자신과 지정된 아군 캐릭터 및 해당 캐릭터가 소환한 목표를 <u>[결투]</u> 상태에 진입시키고, 3턴 후 [영혼 파괴]를 발동한다. 버프 효과 수량이 가장 많은 목표를 우선 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240330201": {
+              "name": "결투",
+              "desc": "속도가 증가하고, 결투 상태 이외의 목표에게 피해를 받을 시 피해가 감소한다. 공격할 때마다 [사기]를 1스택 획득한다. 적 결투 목표가 아군 결투 목표에게 피해를 받을 시 피해량에 따라 결투 게이지가 감소한다. 결투 게이지가 0으로 감소하면 적이 패배한 것으로 간주하고 결투 상태가 해제된다. [사기]: 스택마다 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302003,
+          "skill_name": "암석을 뽑는 힘",
+          "skill_desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302004,
+          "skill_name": "영혼 파괴",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302005,
+          "skill_name": "정해진 말로",
+          "skill_desc": "공격으로 아군에게 피해를 가할 시, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403302005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.555556,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403302001,
+          "skill_name": "적군 위협",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302002,
+          "skill_name": "목숨 건 사투",
+          "skill_desc": "자신과 지정된 아군 캐릭터 및 해당 캐릭터가 소환한 목표를 <u>[결투]</u> 상태에 진입시키고, 3턴 후 [영혼 파괴]를 발동한다. 버프 효과 수량이 가장 많은 목표를 우선 선택한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240330201": {
+              "name": "결투",
+              "desc": "속도가 증가하고, 결투 상태 이외의 목표에게 피해를 받을 시 피해가 감소한다. 공격할 때마다 [사기]를 1스택 획득한다. 적 결투 목표가 아군 결투 목표에게 피해를 받을 시 피해량에 따라 결투 게이지가 감소한다. 결투 게이지가 0으로 감소하면 적이 패배한 것으로 간주하고 결투 상태가 해제된다. [사기]: 스택마다 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403302003,
+          "skill_name": "암석을 뽑는 힘",
+          "skill_desc": "지정된 단일 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302004,
+          "skill_name": "영혼 파괴",
+          "skill_desc": "모든 아군에게 대량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403302005,
+          "skill_name": "정해진 말로",
+          "skill_desc": "공격으로 아군에게 피해를 가할 시, 명중한 목표의 감소한 일부 HP가 <u>[침식]</u>으로 전환된다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240320101": {
+              "name": "침식",
+              "desc": "공격 후 침식된 부분의 HP를 회복한다. 명중한 목표가 많을수록 회복량이 증가한다. 피해를 받을 시 일부 HP를 감소해 침식으로 전환한다. HP 소모 시 감소한 HP를 전부 침식으로 전환한다. HP를 회복하는 방식으로 침식을 해제하면 [재구성] 효과를 획득한다. [재구성]: 다음 공격으로 가하는 피해가 증가한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4033020,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033020,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033020,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033020,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033020,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033020,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033020,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

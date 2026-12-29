@@ -1,0 +1,628 @@
+{
+  "id": 4062020,
+  "name": "{RUBY_B#おうごん}黄金{RUBY_E#}の{RUBY_B#ち}血{RUBY_E#}の{RUBY_B#きおく}記憶{RUBY_E#}の{RUBY_B#せいれい}精霊{RUBY_E#}・キュオーン",
+  "desc": "ガーデン・オブ・リコレクションのミーム生命体が、「壊滅」の黄金の血と混ざり合って生まれた、いびつな怪物。イヌの姿をとりつつある。\\n執拗に迫ってくるその姿からは、人間性を失った後、「壊滅」に従う本能の一端が垣間見える。",
+  "monster_camp_id": 18,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 279,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4062020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 120,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 4062020,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "血罪の咬みつき",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "血罪の汚れ",
+          "skill_desc": "戦闘開始時に<u>「血罪の汚れ」</u>状態を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "血罪の共有",
+          "skill_desc": "HPが0になる攻撃を受けた時、隣接する敵に<u>「血罪の汚れ」</u>状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "血罪の咬みつき",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "血罪の汚れ",
+          "skill_desc": "戦闘開始時に<u>「血罪の汚れ」</u>状態を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "血罪の共有",
+          "skill_desc": "HPが0になる攻撃を受けた時、隣接する敵に<u>「血罪の汚れ」</u>状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 10,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 210,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "血罪の咬みつき",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "血罪の汚れ",
+          "skill_desc": "戦闘開始時に<u>「血罪の汚れ」</u>状態を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "血罪の共有",
+          "skill_desc": "HPが0になる攻撃を受けた時、隣接する敵に<u>「血罪の汚れ」</u>状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 10,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 210,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "血罪の咬みつき",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "血罪の汚れ",
+          "skill_desc": "戦闘開始時に<u>「血罪の汚れ」</u>状態を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "血罪の共有",
+          "skill_desc": "HPが0になる攻撃を受けた時、隣接する敵に<u>「血罪の汚れ」</u>状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 16.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 210,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "血罪の咬みつき",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "血罪の汚れ",
+          "skill_desc": "戦闘開始時に<u>「血罪の汚れ」</u>状態を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "血罪の共有",
+          "skill_desc": "HPが0になる攻撃を受けた時、隣接する敵に<u>「血罪の汚れ」</u>状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 406202005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 16.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 210,
+      "stance_weak_list": [
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 406202001,
+          "skill_name": "血罪の咬みつき",
+          "skill_desc": "指定した味方単体に虚数属性ダメージを与える。",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 406202002,
+          "skill_name": "血罪の汚れ",
+          "skill_desc": "戦闘開始時に<u>「血罪の汚れ」</u>状態を獲得する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 406202003,
+          "skill_name": "血罪の共有",
+          "skill_desc": "HPが0になる攻撃を受けた時、隣接する敵に<u>「血罪の汚れ」</u>状態を付与する。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240620201": {
+              "name": "血罪の汚れ",
+              "desc": "攻撃後、命中したターゲットのバリアで相殺できなかったダメージに応じて、<u>「血罪の腐蝕」</u>を付与する。",
+              "param": []
+            },
+            "240620202": {
+              "name": "血罪の腐蝕",
+              "desc": "ターンが回ってきた時、固定の虚数属性ダメージを受ける。",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4062020,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4062020,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    }
+  ]
+}

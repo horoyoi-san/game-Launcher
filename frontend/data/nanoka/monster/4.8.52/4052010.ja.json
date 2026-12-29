@@ -1,0 +1,714 @@
+{
+  "id": 4052010,
+  "name": "{RUBY_B#なみ}波{RUBY_E#}の{RUBY_B#じじょ}侍女{RUBY_E#}",
+  "desc": "海の娘たちは、「壊滅」の罪業によって肉体も魂も蝕まれた。虚ろに歪んだ肉体は、暗黒の日の訪れまで歌い踊る。\\n暗黒の潮の残滓が過去から現在へ流れ落ちていく——\\n忠実で美しい波の乙女たちは、主の杯より溢れし泥を浴び、清純なドレスの裾は狂気に沈んだ——\\nひと時の安らぎもなく生と死の波間を漂いながら、流れつく先を知ることはない。",
+  "monster_camp_id": 15,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 302.25,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4052010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 144,
+  "stance_base": 120,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4052010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405201001,
+          "skill_name": "翻る海のドレス",
+          "skill_desc": "味方全体に少量の氷属性ダメージを与える。「<u>壊滅の狂宴</u>」状態の時、攻撃を受けた味方に「<u>暗黒の潮の熱病</u>」を付与し、与ダメージの一部は持続ダメージとして一定ターン内に発生する。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            },
+            "405301002": {
+              "name": "暗黒の潮の熱病",
+              "desc": "「暗黒の潮の熱病」は、持続ダメージ系デバフの1種。この効果による持続ダメージは、ターゲットが受けたダメージの一部から由来する。重複して付与された時、持続ターン数が更新される。「暗黒の潮の熱病」状態中、ターゲットはターンが回ってくるたびに風化、燃焼、感電、裂創による持続ダメージを受ける。敵の「暗黒の潮の熱病」状態は、「壊滅の狂宴」状態が解除された時に即座に解除される。味方の「暗黒の潮の熱病」状態は、味方がHPを最大まで回復した時に即座に解除され、この状態による持続ダメージも受けなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201002,
+          "skill_name": "耐え難いステュクスの孤独",
+          "skill_desc": "HPが0になる攻撃を受けた時、敵全体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405201003,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405201001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405201001,
+          "skill_name": "翻る海のドレス",
+          "skill_desc": "味方全体に少量の氷属性ダメージを与える。「<u>壊滅の狂宴</u>」状態の時、攻撃を受けた味方に「<u>暗黒の潮の熱病</u>」を付与し、与ダメージの一部は持続ダメージとして一定ターン内に発生する。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            },
+            "405301002": {
+              "name": "暗黒の潮の熱病",
+              "desc": "「暗黒の潮の熱病」は、持続ダメージ系デバフの1種。この効果による持続ダメージは、ターゲットが受けたダメージの一部から由来する。重複して付与された時、持続ターン数が更新される。「暗黒の潮の熱病」状態中、ターゲットはターンが回ってくるたびに風化、燃焼、感電、裂創による持続ダメージを受ける。敵の「暗黒の潮の熱病」状態は、「壊滅の狂宴」状態が解除された時に即座に解除される。味方の「暗黒の潮の熱病」状態は、味方がHPを最大まで回復した時に即座に解除され、この状態による持続ダメージも受けなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201002,
+          "skill_name": "耐え難いステュクスの孤独",
+          "skill_desc": "HPが0になる攻撃を受けた時、敵全体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405201003,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405201002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.307692,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 21,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405201001,
+          "skill_name": "翻る海のドレス",
+          "skill_desc": "味方全体に少量の氷属性ダメージを与える。「<u>壊滅の狂宴</u>」状態の時、攻撃を受けた味方に「<u>暗黒の潮の熱病</u>」を付与し、与ダメージの一部は持続ダメージとして一定ターン内に発生する。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            },
+            "405301002": {
+              "name": "暗黒の潮の熱病",
+              "desc": "「暗黒の潮の熱病」は、持続ダメージ系デバフの1種。この効果による持続ダメージは、ターゲットが受けたダメージの一部から由来する。重複して付与された時、持続ターン数が更新される。「暗黒の潮の熱病」状態中、ターゲットはターンが回ってくるたびに風化、燃焼、感電、裂創による持続ダメージを受ける。敵の「暗黒の潮の熱病」状態は、「壊滅の狂宴」状態が解除された時に即座に解除される。味方の「暗黒の潮の熱病」状態は、味方がHPを最大まで回復した時に即座に解除され、この状態による持続ダメージも受けなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201002,
+          "skill_name": "耐え難いステュクスの孤独",
+          "skill_desc": "HPが0になる攻撃を受けた時、敵全体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405201003,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405201003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.769231,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405201001,
+          "skill_name": "翻る海のドレス",
+          "skill_desc": "味方全体に少量の氷属性ダメージを与える。「<u>壊滅の狂宴</u>」状態の時、攻撃を受けた味方に「<u>暗黒の潮の熱病</u>」を付与し、与ダメージの一部は持続ダメージとして一定ターン内に発生する。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            },
+            "405301002": {
+              "name": "暗黒の潮の熱病",
+              "desc": "「暗黒の潮の熱病」は、持続ダメージ系デバフの1種。この効果による持続ダメージは、ターゲットが受けたダメージの一部から由来する。重複して付与された時、持続ターン数が更新される。「暗黒の潮の熱病」状態中、ターゲットはターンが回ってくるたびに風化、燃焼、感電、裂創による持続ダメージを受ける。敵の「暗黒の潮の熱病」状態は、「壊滅の狂宴」状態が解除された時に即座に解除される。味方の「暗黒の潮の熱病」状態は、味方がHPを最大まで回復した時に即座に解除され、この状態による持続ダメージも受けなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201002,
+          "skill_name": "耐え難いステュクスの孤独",
+          "skill_desc": "HPが0になる攻撃を受けた時、敵全体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405201003,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405201004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405201001,
+          "skill_name": "翻る海のドレス",
+          "skill_desc": "味方全体に少量の氷属性ダメージを与える。「<u>壊滅の狂宴</u>」状態の時、攻撃を受けた味方に「<u>暗黒の潮の熱病</u>」を付与し、与ダメージの一部は持続ダメージとして一定ターン内に発生する。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            },
+            "405301002": {
+              "name": "暗黒の潮の熱病",
+              "desc": "「暗黒の潮の熱病」は、持続ダメージ系デバフの1種。この効果による持続ダメージは、ターゲットが受けたダメージの一部から由来する。重複して付与された時、持続ターン数が更新される。「暗黒の潮の熱病」状態中、ターゲットはターンが回ってくるたびに風化、燃焼、感電、裂創による持続ダメージを受ける。敵の「暗黒の潮の熱病」状態は、「壊滅の狂宴」状態が解除された時に即座に解除される。味方の「暗黒の潮の熱病」状態は、味方がHPを最大まで回復した時に即座に解除され、この状態による持続ダメージも受けなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201002,
+          "skill_name": "耐え難いステュクスの孤独",
+          "skill_desc": "HPが0になる攻撃を受けた時、敵全体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405201003,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405201005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -45,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405201001,
+          "skill_name": "翻る海のドレス",
+          "skill_desc": "味方全体に少量の氷属性ダメージを与える。「<u>壊滅の狂宴</u>」状態の時、攻撃を受けた味方に「<u>暗黒の潮の熱病</u>」を付与し、与ダメージの一部は持続ダメージとして一定ターン内に発生する。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            },
+            "405301002": {
+              "name": "暗黒の潮の熱病",
+              "desc": "「暗黒の潮の熱病」は、持続ダメージ系デバフの1種。この効果による持続ダメージは、ターゲットが受けたダメージの一部から由来する。重複して付与された時、持続ターン数が更新される。「暗黒の潮の熱病」状態中、ターゲットはターンが回ってくるたびに風化、燃焼、感電、裂創による持続ダメージを受ける。敵の「暗黒の潮の熱病」状態は、「壊滅の狂宴」状態が解除された時に即座に解除される。味方の「暗黒の潮の熱病」状態は、味方がHPを最大まで回復した時に即座に解除され、この状態による持続ダメージも受けなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201002,
+          "skill_name": "耐え難いステュクスの孤独",
+          "skill_desc": "HPが0になる攻撃を受けた時、敵全体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405201003,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 405201006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -64,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 405201001,
+          "skill_name": "翻る海のドレス",
+          "skill_desc": "味方全体に少量の氷属性ダメージを与える。「<u>壊滅の狂宴</u>」状態の時、攻撃を受けた味方に「<u>暗黒の潮の熱病</u>」を付与し、与ダメージの一部は持続ダメージとして一定ターン内に発生する。",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            },
+            "405301002": {
+              "name": "暗黒の潮の熱病",
+              "desc": "「暗黒の潮の熱病」は、持続ダメージ系デバフの1種。この効果による持続ダメージは、ターゲットが受けたダメージの一部から由来する。重複して付与された時、持続ターン数が更新される。「暗黒の潮の熱病」状態中、ターゲットはターンが回ってくるたびに風化、燃焼、感電、裂創による持続ダメージを受ける。敵の「暗黒の潮の熱病」状態は、「壊滅の狂宴」状態が解除された時に即座に解除される。味方の「暗黒の潮の熱病」状態は、味方がHPを最大まで回復した時に即座に解除され、この状態による持続ダメージも受けなくなる。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201002,
+          "skill_name": "耐え難いステュクスの孤独",
+          "skill_desc": "HPが0になる攻撃を受けた時、敵全体に氷属性ダメージを与える。",
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 405201003,
+          "skill_name": "帆を休めよ",
+          "skill_desc": "一定回数の通常攻撃、戦闘スキル、必殺技、または精霊スキルを受けた後行動順が早まる。「<u>壊滅の狂宴</u>」状態中、行動順が早まるまでに必要な被攻撃回数がダウンする。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "405301001": {
+              "name": "壊滅の狂宴",
+              "desc": "行動順が早まるまでに必要な被攻撃回数がダウンする。ダメージを受ける、または特定のスキルを発動してダメージを与えた時、そのダメージの一部は即座には発生せず、「暗黒の潮の熱病」の形で一定ターン内に発生する。「壊滅の狂宴」のカウントダウンのターンが回ってきた時、敵全体の「壊滅の狂宴」状態が解除される。",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 405201004,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4052010,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052010,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052010,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052010,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052010,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052010,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4052010,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 181018
+        }
+      ]
+    }
+  ]
+}

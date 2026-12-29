@@ -1,0 +1,437 @@
+{
+  "id": 3002050,
+  "name": "{RUBY_B#おう}王{RUBY_E#}のゴミ{RUBY_B#ばこ}箱{RUBY_E#}",
+  "desc": "虚構から誕生した奇怪なモノ。その物語は無名の史書に記されている：孤高で勇敢なゴミ箱はゴミキングが下した使命を背負い、世間を脅かすスクラップを掃討するため、強い戦士を探し求めている。",
+  "monster_camp_id": 7,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 4650,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3002050.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 144,
+  "stance_base": 360,
+  "stance_count": 1,
+  "status_resistance_base": 0.1,
+  "child": [
+    {
+      "id": 3002050,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300205001,
+          "skill_name": "ゴミ箱の鍛錬",
+          "skill_desc": "味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205002,
+          "skill_name": "ゴミ箱の練磨",
+          "skill_desc": "自身の攻撃力をアップする。この効果は累積でき、解除されない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205003,
+          "skill_name": "ゴミ箱の信条",
+          "skill_desc": "自身が弱点撃破されると、戦闘を離脱する。自身が味方の攻撃を受ける時、その回の攻撃に対応する属性を弱点として付与される。最大で弱点属性を2つ付与させられる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300205002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.045,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -270,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300205001,
+          "skill_name": "ゴミ箱の鍛錬",
+          "skill_desc": "味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205002,
+          "skill_name": "ゴミ箱の練磨",
+          "skill_desc": "自身の攻撃力をアップする。この効果は累積でき、解除されない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205003,
+          "skill_name": "ゴミ箱の信条",
+          "skill_desc": "自身が弱点撃破されると、戦闘を離脱する。自身が味方の攻撃を受ける時、その回の攻撃に対応する属性を弱点として付与される。最大で弱点属性を2つ付与させられる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300205003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.09,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -270,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300205001,
+          "skill_name": "ゴミ箱の鍛錬",
+          "skill_desc": "味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205002,
+          "skill_name": "ゴミ箱の練磨",
+          "skill_desc": "自身の攻撃力をアップする。この効果は累積でき、解除されない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205003,
+          "skill_name": "ゴミ箱の信条",
+          "skill_desc": "自身が弱点撃破されると、戦闘を離脱する。自身が味方の攻撃を受ける時、その回の攻撃に対応する属性を弱点として付与される。最大で弱点属性を2つ付与させられる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300205004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300205001,
+          "skill_name": "ゴミ箱の鍛錬",
+          "skill_desc": "味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205002,
+          "skill_name": "ゴミ箱の練磨",
+          "skill_desc": "自身の攻撃力をアップする。この効果は累積でき、解除されない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205003,
+          "skill_name": "ゴミ箱の信条",
+          "skill_desc": "自身が弱点撃破されると、戦闘を離脱する。自身が味方の攻撃を受ける時、その回の攻撃に対応する属性を弱点として付与される。最大で弱点属性を2つ付与させられる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300205005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -210,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300205001,
+          "skill_name": "ゴミ箱の鍛錬",
+          "skill_desc": "味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205002,
+          "skill_name": "ゴミ箱の練磨",
+          "skill_desc": "自身の攻撃力をアップする。この効果は累積でき、解除されない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205003,
+          "skill_name": "ゴミ箱の信条",
+          "skill_desc": "自身が弱点撃破されると、戦闘を離脱する。自身が味方の攻撃を受ける時、その回の攻撃に対応する属性を弱点として付与される。最大で弱点属性を2つ付与させられる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300205006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -180,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300205001,
+          "skill_name": "ゴミ箱の鍛錬",
+          "skill_desc": "味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205002,
+          "skill_name": "ゴミ箱の練磨",
+          "skill_desc": "自身の攻撃力をアップする。この効果は累積でき、解除されない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205003,
+          "skill_name": "ゴミ箱の信条",
+          "skill_desc": "自身が弱点撃破されると、戦闘を離脱する。自身が味方の攻撃を受ける時、その回の攻撃に対応する属性を弱点として付与される。最大で弱点属性を2つ付与させられる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 300205007,
+      "attack_modify_ratio": 0.5,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -44,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300205001,
+          "skill_name": "ゴミ箱の鍛錬",
+          "skill_desc": "味方単体に物理属性ダメージを与える。",
+          "damage_type": "Physical",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205002,
+          "skill_name": "ゴミ箱の練磨",
+          "skill_desc": "自身の攻撃力をアップする。この効果は累積でき、解除されない。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300205003,
+          "skill_name": "ゴミ箱の信条",
+          "skill_desc": "自身が弱点撃破されると、戦闘を離脱する。自身が味方の攻撃を受ける時、その回の攻撃に対応する属性を弱点として付与される。最大で弱点属性を2つ付与させられる。",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3002050,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 181016
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3002050,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 181016
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3002050,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 181016
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3002050,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 181016
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3002050,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 181016
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3002050,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 181016
+        }
+      ]
+    },
+    {
+      "monster_template_id": 3002050,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 114001
+        },
+        {
+          "item_id": 114002
+        },
+        {
+          "item_id": 114003
+        },
+        {
+          "item_id": 181016
+        }
+      ]
+    }
+  ]
+}

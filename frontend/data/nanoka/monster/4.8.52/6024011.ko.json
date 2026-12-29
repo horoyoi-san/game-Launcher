@@ -1,0 +1,198 @@
+{
+  "id": 6024011,
+  "name": "「신년 괴수」",
+  "desc": "명적 함진이 뒤쫓는 「신년 괴수」 중 하나. 용의 후예와 고대 괴수의 특징이 융합된 이 괴수는 마치 밤의 장막 속 거대한 박쥐 같다.\\n누군가에게 조종되어 이 공역으로 들어온 것으로 보이며, 육체는 이미 「종말」에 침식되었고, 몸짓 하나하나가 괴이한 선율을 연주한다. 그와의 전투는 한밤의 무도회를 방불케 한다",
+  "monster_camp_id": 7,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 232.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_6024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 100,
+  "stance_base": 300,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 6024011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 602401101,
+          "skill_name": "중앙 음전 개방",
+          "skill_desc": "단일 적 [박동의 거짓 심장]에게 [포르테] 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401107,
+          "skill_name": "고대 괴수의 여세",
+          "skill_desc": "[박동의 거짓 심장], [만가의 오른발], [야상곡의 왼발]이 모두 격멸되지 않을 시, [신년 괴수]는 선택될 수 없으며 피해를 받지 않는다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401102,
+          "skill_name": "우측 음전 개방",
+          "skill_desc": "단일 적 [만가의 오른발]에게 [포르테] 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401103,
+          "skill_name": "좌측 음전 개방",
+          "skill_desc": "단일 적 [야상곡의 왼발]에게 [포르테] 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401105,
+          "skill_name": "일제히 울리는 음관",
+          "skill_desc": "모든 적에게 [포르테] 상태를 부여한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401104,
+          "skill_name": "자정의 트레몰로",
+          "skill_desc": "모든 아군에게 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 602401106,
+          "skill_name": "뭇별이 사그라든 커튼콜",
+          "skill_desc": "모든 아군에게 대량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {}
+        },
+        {
+          "id": 602401109,
+          "skill_name": "짙어지는 밤빛",
+          "skill_desc": "[박동의 거짓 심장], [만가의 오른발], [야상곡의 왼발]이 행동 시 [도취]를 누적하며, [포르테] 상태의 부위는 행동 시 추가로 [도취]를 획득한다. [도취]가 일정 수량 누적되면 즉시 [뭇별이 사그라든 커튼콜]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401108,
+          "skill_name": "짙어지는 밤빛",
+          "skill_desc": "[박동의 거짓 심장], [만가의 오른발], [야상곡의 왼발]이 행동 시 [도취]를 누적하며, [포르테] 상태의 부위는 행동 시 추가로 [도취]를 획득한다. [도취]가 일정 수량 누적되면 즉시 [자정의 트레몰로]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 602401110,
+          "skill_name": "크레셴도 스케일",
+          "skill_desc": "각 부위가 [포르테] 상태에 진입하면 강인성이 감소하지 않고, 가하는 피해가 증가하며, 획득하는 [도취]가 증가한다. [포르테] 상태에서 HP가 1pt까지 감소하면 HP를 회복한다. <color=#8492fa><u>시간 역행 피해</u></color>로 [포르테] 상태를 해제하는 효율이 대폭 증가한다. [포르테] 상태가 해제되면 상응하는 부위가 대량의 피해를 받고 행동 게이지가 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000039": {
+              "name": "시간 역행 피해",
+              "desc": "종말의 영향을 받은 캐릭터가 가하는 피해. 역격파 피해는 시간 역행 피해에 속한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 602401111,
+          "skill_name": "박동의 공명",
+          "skill_desc": "<u>종말의 순회가</u> 동안 아군이 [포르테] 상태인 부위에 피해를 가하면 [고동]을 획득하고, 가하는 피해가 증가한다. 모든 아군 캐릭터가 [고동]을 획득하면 [박동의 공명]을 발동해 아군이 일정량의 종말 에너지를 고정으로 획득하고, 동시에 모든 아군이 가하는 피해가 증가하며 <color=#8492fa><u>시간 역행 피해</u></color> 보너스를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000037": {
+              "name": "종말의 순회가",
+              "desc": "종말의 지도자가 종말 스킬 발동 시 활성화되는 전체 효과로, 지속되는 동안 행동 서열에 [종언 카운트다운]이 나타나며, [종언 카운트다운] 행동 시 종말의 순회가가 종료된다",
+              "param": []
+            },
+            "10000039": {
+              "name": "시간 역행 피해",
+              "desc": "종말의 영향을 받은 캐릭터가 가하는 피해. 역격파 피해는 시간 역행 피해에 속한다",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 6024011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 6024011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

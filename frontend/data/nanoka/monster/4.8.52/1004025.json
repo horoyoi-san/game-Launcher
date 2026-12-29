@@ -1,0 +1,208 @@
+{
+  "id": 1004025,
+  "name": "Gepard (Illusion)",
+  "desc": "Leader of the Silvermane Guards.\\nGepard can command his soldiers to focus their attacks, and offer a barrier to immune any attack once. This entity is a phantom borne from your memories.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3952.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1004020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 540,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 1004025,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100402501,
+          "skill_name": "Fist of Conviction",
+          "skill_desc": "Deals minor Ice DMG to a single target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100402502,
+          "skill_name": "Smite of Frost",
+          "skill_desc": "Deals Ice DMG to a single target.",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100402503,
+          "skill_name": "Garrison Aura Field",
+          "skill_desc": "Grants a Barrier to another friendly unit. The Barrier nullifies all DMG received except for DoT until after the friendly unit is attacked.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100402504,
+          "skill_name": "Frigid Waterfall",
+          "skill_desc": "Deals Ice DMG to all targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100402505,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100402506,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100402507,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "Ice",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100402508,
+          "skill_name": "Siege Support",
+          "skill_desc": "Summons Silvermane Cannoneers and locks onto a single target. All friend units will attack this locked target.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100402509,
+          "skill_name": "Will of Steel",
+          "skill_desc": "Slightly increases Gepard's SPD and ATK at the start of Gepard's turn. This effect is stackable, but is dispelled when Gepard's Weakness is broken.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100402510,
+          "skill_name": "Thick and Thin",
+          "skill_desc": "When Bronya is downed, Gepard immediately takes action and becomes Enhanced, increasing his SPD. When in this state, Frigid Waterfall has a slight chance to Freeze the attacked target.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100402511,
+          "skill_name": "Balanced Warfare",
+          "skill_desc": "Gepard and Bronya take turns switching between the Main Attacker and Assist state. When in the Main Attacker state, their Toughness Protection is removed and they take normal actions. When in Assist state, their SPD is reduced, they gain \"Toughness Protection,\" and they can only use Siege Support.",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 100402512,
+          "skill_name": "Balanced Warfare",
+          "skill_desc": "Gepard and Bronya take turns switching between the Main Attacker and Assist state. When in the Main Attacker state, their Toughness Protection is removed and they take normal actions. When in Assist state, their SPD is reduced, they gain Toughness Protection, and they can only use \"Garrison Aura Field\" and \"Siege Support.\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100402513,
+          "skill_name": "Frigid Waterfall",
+          "skill_desc": "Deals Ice DMG to all targets.",
+          "damage_type": "Ice",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1004025,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004025,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004025,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004025,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004025,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004025,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004025,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

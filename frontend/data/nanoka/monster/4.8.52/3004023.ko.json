@@ -1,0 +1,120 @@
+{
+  "id": 3004023,
+  "name": "천의 얼굴 스코트",
+  "desc": "모든 촬영 리소스를 독점해 탑급 배우가 된 주인공 스코트. 의식과 영혼이 서번트에 의해 분산된 후, 천의 얼굴로 개척자에게 복수를 펼치기 시작했다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 3720,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3004023.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 80,
+  "stance_base": null,
+  "stance_count": null,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 3004023,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Ice",
+        "Thunder",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [],
+      "skill_list": [
+        {
+          "id": 300402301,
+          "skill_name": "늑대의 강인함",
+          "skill_desc": "이번 전투에서 「천의 얼굴 스코트」와 모든 「스코트」는 HP를 공유한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402302,
+          "skill_name": "늑대의 유혹",
+          "skill_desc": "행동 서열에 [외로운 늑대의 포효]를 추가한다. [외로운 늑대의 포효]가 행동할 때마다 필드 위 모든 「스코트」의 제어류 디버프 상태와 약점 격파 상태가 해제되고, 모든 「스코트」의 [조롱] 상태가 [광란] 상태로 변경되며, [외로운 늑대에게: 비열한 인생]을 발동한다. 「스코트」 1기의 약점이 격파될 때마다 [외로운 늑대의 포효]의 행동 게이지가 소폭 감소한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402303,
+          "skill_name": "외로운 늑대에게: 비열한 인생",
+          "skill_desc": "모든 적의 공격력이 증가하고, 모든 아군의 에너지와 전투 스킬 포인트가 감소하며, 모든 아군에게 양자 속성 피해와 화염 속성 피해를 가한다. 일정 확률로 모든 아군에게 감속 상태를 부여하며, 높은 확률로 모든 아군을 [연소] 상태에 빠트린다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 300402304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3004023,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004023,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004023,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004023,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004023,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004023,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3004023,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

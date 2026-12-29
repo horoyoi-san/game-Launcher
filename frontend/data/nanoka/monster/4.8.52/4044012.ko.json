@@ -1,0 +1,232 @@
+{
+  "id": 4044012,
+  "name": "첫 번째 지니어스, 엔텔레키, 잔다르",
+  "desc": "리쿠르고스라는 이름으로 수천만 번의 윤회를 지켜보는 신례 관중, 지니어스 클럽 #1 잔다르•원•쿠와바라의 의지를 계승한다. 최초의 「지니어스」의 권능으로 신화를 초월하는 힘을 관장하며, 오랜 실험을 「파멸」의 숙명으로 이끌려 한다",
+  "monster_camp_id": 7,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 11160,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4044010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 160,
+  "stance_base": 600,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 4044012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 404401201,
+          "skill_name": "천구 이탈론",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 404401202,
+          "skill_name": "잠재력 실현 가설",
+          "skill_desc": "지정된 단일 적이 <u>[잠재력 실현]</u> 효과를 획득하고 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240440102": {
+              "name": "잠재력 실현",
+              "desc": "가하는 피해가 증가하고, 턴 시작 시 HP를 회복한다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401203,
+          "skill_name": "지식의 이율배반",
+          "skill_desc": "지정된 아군에게 소량의 양자 속성 피해를 가하며, 목표의 행동 게이지를 증가시키고 제어 상태를 해제한다. 동시에 대상에게 <u>[이율배반]</u> 효과를 부여한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "240440101": {
+              "name": "이율배반",
+              "desc": "필살기가 활성화되고, 필살기 발동 시 HP를 잃는다. 해당 피해는 실드를 우선 소모하며 비치명적이다. 효과 지속 기간 동안 필살기를 발동하지 않을 경우 효과 해제 시 에너지가 원래대로 복구된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401204,
+          "skill_name": "허수 기하 연역법",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 404401205,
+          "skill_name": "SET 논증법=검은 물결",
+          "skill_desc": "[논증 형태]로 전환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 404401206,
+          "skill_name": "DEL 침입변수",
+          "skill_desc": "지정된 단일 아군 및 인접한 목표에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 404401207,
+          "skill_name": "DEFRAG 생명최적화",
+          "skill_desc": "자신이 [논증 형태]일 시, 자신을 제외한 모든 적은 영구적으로 <u>[풍행]</u>과 <u>[「율법」의 징벌]</u> 효과를 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "240220101": {
+              "name": "풍행",
+              "desc": "[풍행] 효과인 목표는 턴 종료 시 즉시 행동하며, [풍행] 효과로 발동한 턴은 다시 해당 효과를 발동할 수 없다. 약점 격파 상태에 빠지면 해제된다",
+              "param": []
+            },
+            "240440103": {
+              "name": "「율법」의 징벌",
+              "desc": "행동할 때마다 HP를 잃는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401208,
+          "skill_name": "창생&&파멸",
+          "skill_desc": "아군 2명에게 소량의 양자 속성 피해를 가하며, 목표의 행동 게이지를 증가시키고 제어 상태를 해제한다. 동시에 목표에게 <u>[이율배반]</u> 효과를 부여한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "240440101": {
+              "name": "이율배반",
+              "desc": "필살기가 활성화되고, 필살기 발동 시 HP를 잃는다. 해당 피해는 실드를 우선 소모하며 비치명적이다. 효과 지속 기간 동안 필살기를 발동하지 않을 경우 효과 해제 시 에너지가 원래대로 복구된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401209,
+          "skill_name": "FORMAT 에러공간",
+          "skill_desc": "연속으로 랜덤 단일 아군에게 소량의 양자 속성 피해를 가한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 404401210,
+          "skill_name": "해답 모색: 제1원인의 결과",
+          "skill_desc": "모든 아군에게 대량의 양자 속성 피해를 가하고, 목표가 피해를 <u>균등 분담</u>한다. 피해는 강화한 횟수에 따라 증가하며, 강화 횟수만큼 높은 확률로 아군을 얽힘 상태에 빠트린다. 동시에 [진화 형태]로 전환한다",
+          "damage_type": "Quantum",
+          "sp_hit_base": 15,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 404401211,
+          "skill_name": "미소스 공리",
+          "skill_desc": "현재 [진화 형태]이다. 필드에 적이 생성되거나, 아군 기억 정령이 소환된 횟수가 일정량 누적되면 잔다르가 [SET 논증법=검은 물결]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 404401212,
+          "skill_name": "로고스 ALG",
+          "skill_desc": "현재 [논증 형태]이다. 행동 서열에 [CALL _파멸논증법]이 생성되며, [CALL _파멸논증법]이 행동할 때마다 잔다르가 다음에 발동하는 [해답 모색: 제1원인의 결과]가 강화된다. 적이 처치되거나, 아군 캐릭터가 전투 불능 상태에 빠지거나, 기억 정령이 사라진 횟수가 일정량 누적되면 잔다르가 [해답 모색: 제1원인의 결과]를 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 404401213,
+          "skill_name": "형태 변환 공식",
+          "skill_desc": "형태를 전환할 때마다 자신이 받는 피해가 증가한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4044012,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 4044012,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": 3021022,
+  "name": "「수훈」",
+  "desc": "「수훈」의 조각상. 여신이 입맞춤했다고 전해지는 장미. 아름다움이 영원히 시들지 않는다고 한다",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 372,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3021020.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Minion",
+  "speed_base": 90,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3021022,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302102201,
+          "skill_name": "핏빛 여왕의 수훈",
+          "skill_desc": "고결한 은빛 기사에게 [월계관]을 1스택 부여하고, 다음 [거스를 수 없는 운명]의 피해를 대폭 증가시킨다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302102202,
+          "skill_name": "꽃과 별의 계단",
+          "skill_desc": "치명적인 공격을 받으면 아군이 [영혼 강화]를 1스택 추가로 획득한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3021022,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3021022,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

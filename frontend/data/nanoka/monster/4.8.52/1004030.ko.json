@@ -1,0 +1,953 @@
+{
+  "id": 1004030,
+  "name": "브로냐",
+  "desc": "벨로보그 수호자의 계승자. 실버메인 철위대의 통솔자.\\n브로냐는 다양한 전술로 적을 공격하며, 아군의 작전 능력을 대폭 증가시킨다",
+  "monster_camp_id": 1,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1116,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_1004030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 120,
+  "stance_base": 210,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 1004030,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.833333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -60,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.416667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 30,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.75,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 20,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 390,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 4.166667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 120,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 330,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403007,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403008,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 6.875,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 270,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403009,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 150,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 100403012,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -60,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 100403001,
+          "skill_name": "바람의 탄환",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 100403002,
+          "skill_name": "작전 재배치",
+          "skill_desc": "브로냐를 제외한 지정된 단일 적의 모든 디버프 효과를 해제하고 해당 목표는 즉시 행동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403003,
+          "skill_name": "증원 협력",
+          "skill_desc": "[실버메인 근위병] 혹은 [실버메인 사격병]을 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 100403004,
+          "skill_name": "억제 사격",
+          "skill_desc": "지정된 단일 아군에게 바람 속성 피해를 가하며 피격된 아군은 행동 게이지가 감소한다",
+          "damage_type": "Wind",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 1004030,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004030,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004030,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004030,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004030,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004030,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 1004030,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ]
+}

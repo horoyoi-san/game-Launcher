@@ -1,0 +1,1082 @@
+{
+  "id": 4013010,
+  "name": "천벌의 집정관",
+  "desc": "「분쟁」이 조각한 티탄 권속. 니카도르의 황금 피가 흐르고 있으며, 티탄의 영혼을 담을 수 있는 강력한 창조물이다. 대검으로 검은 물결의 침습을 막고, 또한 대검을 사용해 전쟁의 침습을 야기한다.\\n천벌의 집정관은 쇠약한 권속을 제물로 바쳐 티탄의 천벌을 내린다",
+  "monster_camp_id": 12,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1674,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4013010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 132,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4013010,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401301001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.361111,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401301002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.416667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401301003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.888889,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401301004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.333333,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401301005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -32,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401301006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 2,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401301007,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.555556,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401301008,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 401301009,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -30,
+      "stance_weak_list": [
+        "Ice",
+        "Thunder",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 401301001,
+          "skill_name": "장막에서 여명까지",
+          "skill_desc": "아군 파티 왼쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301002,
+          "skill_name": "여명에서 장막까지",
+          "skill_desc": "아군 파티 오른쪽에서부터 휩쓸기 공격을 가해 아군 3명을 연속으로 공격하고 소량의 허수 속성 피해를 가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 401301003,
+          "skill_name": "맹렬하게 분노하는 사자처럼",
+          "skill_desc": "차지 상태에 진입한다. 다음 턴에 [끝없는 피바다에 잠겨]를 사용한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301004,
+          "skill_name": "끝없는 피바다에 잠겨",
+          "skill_desc": "[천벌의 투사]를 흡수한다. 이후 모든 아군에게 대량의 허수 속성 피해를 가하고 [취약] 효과를 부여한다. 피해와 [취약] 효과는 목표가 <u>균등 분담</u>하며, 흡수한 천벌의 투사가 많을수록 가하는 피해가 증가한다",
+          "damage_type": "Imaginary",
+          "sp_hit_base": 20,
+          "extra": {
+            "401301001": {
+              "name": "균등 분담",
+              "desc": "이번 공격 결산 전의 피해와 디버프 효과를 모든 피격 목표가 균등하게 받는다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 401301005,
+          "skill_name": "머지않은 무덤에서의 소생",
+          "skill_desc": "[천벌의 투사]를 소환한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 401301006,
+          "skill_name": "도시 국가의 수호자",
+          "skill_desc": "일정 스택 수의 [전투 갑옷]을 보유하며, 자신이 받는 피해가 감소한다. 피격 후 자신의 [전투 갑옷]이 1스택 감소한다. 스택 소진 시 [전투 갑옷]이 파괴되고 자신에게 대량의 허수 속성 피해를 가하며, 자신의 행동 게이지를 감소시키고 [전투 갑옷]을 파괴한 아군 유닛의 에너지를 회복시킨다. [전투 갑옷]이 파괴된 후, 자신이 피격되면 추가로 소량의 허수 속성 피해를 받는다. [전투 갑옷]은 자신의 턴 종료 시 최대 스택 수까지 회복된다",
+          "damage_type": "",
+          "sp_hit_base": 15,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4013010,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4013010,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4013010,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4013010,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115001
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4013010,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4013010,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4013010,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115002
+        },
+        {
+          "item_id": 115003
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

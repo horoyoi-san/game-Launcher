@@ -1,0 +1,1267 @@
+{
+  "id": 3024013,
+  "name": "Silver Knight of Virtuous Gallantry",
+  "desc": "A paragon knight of the Knights of Beauty who is piously seeking his missing Aeon, Idrila the Beauty.\\nForthright and candid, he wanders the cosmos espousing the virtues of Idrila's good name.",
+  "monster_camp_id": null,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 5812.5,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_3024010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "LittleBoss",
+  "speed_base": 105,
+  "stance_base": 810,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 3024013,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "Piety",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "Imbue Devotion",
+          "skill_desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "Hymn of Gorgeous Courage",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "Lance's Summon",
+          "skill_desc": "Summons 4 statues of Speartips. If 4 statues of Speartip already exist on the field, use Sweeping Lance.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "Shield's Summon",
+          "skill_desc": "Summons 4 statues of The Shield.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "Honored Multitudes",
+          "skill_desc": "Summon 4 statues of The Honored.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "Sweeping Lance",
+          "skill_desc": "Releases the power in the Speartip statue and deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "Shield's Retribution",
+          "skill_desc": "Releases the power in \"The Shield\" statue. Commands \"The Shield\" statue to Taunt the target character directly facing the statue, and adjusts the statue's Weakness Type according to the targets facing it.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "Strength of Honor",
+          "skill_desc": "Enters an unselectable state. In the next turn, use Undeniable Fate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "Soul Regained",
+          "skill_desc": "Regains \"Soulfreed\" from all statues and Enhances this unit based on the number of \"Soulfreed,\" lasting for 1 turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "Soulfreed",
+          "skill_desc": "Silver Knight of Virtuous Gallantry will apply \"Soulfreed\" to the summoned statues. When the unit with \"Soulfreed\" is defeated, apply \"Soul Enhancement\" to all targets and increase DMG dealt. If Silver Knight of Virtuous Gallantry regains \"Soulfreed,\" it will instead increase the DMG dealt by Silver Knight of Virtuous Gallantry in this turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "Undeniable Fate",
+          "skill_desc": "Deals Physical DMG to all targets. Additionally, apply Physical DMG 1 time for every stack of Wreath.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "Unstoppable Momentum",
+          "skill_desc": "Damage received by Silver Knight of Virtuous Gallantry is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering all targets' Skill Points and activating all targets' Ultimates.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "Reversal of Fortune",
+          "skill_desc": "The Silver Knight of Virtuous Gallantry can switch their own <u>Combat Stance</u> in battle and summon different statues to fight. When characters defeat statues in the \"Soulfreed\" state, DMG dealt by the team in this battle will be increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "Combat Stance",
+              "desc": "The Silver Knight of Virtuous Gallantry will change their state throughout the battle:\\n\"Chivalric Wrath\": Summons \"Speartip\" statues and decreases all DMG taken by this unit. When 4 statues are on the field, this unit enters the Toughness Protection state.\\n\"Golden Harvest\": Summons \"Shield\" statues and increases all DMG dealt by this unit.\\n\"Medal of Elegance\": Summons \"The Honored\" statues. When statues exist on the field, this unit cannot be selected as a target.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "Turn Back the Tide",
+          "skill_desc": "When the Silver Knight of Virtuous Gallantry uses \"Soulfreed\" in their second phase, they will target all the statues.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "Stellar Aegis",
+          "skill_desc": "For every unit on the enemy's side of the field aside from the Silver Knight of Virtuous Gallantry, all enemies receive less DMG and deal more DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401301,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -390,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "Piety",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "Imbue Devotion",
+          "skill_desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "Hymn of Gorgeous Courage",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "Lance's Summon",
+          "skill_desc": "Summons 4 statues of Speartips. If 4 statues of Speartip already exist on the field, use Sweeping Lance.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "Shield's Summon",
+          "skill_desc": "Summons 4 statues of The Shield.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "Honored Multitudes",
+          "skill_desc": "Summon 4 statues of The Honored.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "Sweeping Lance",
+          "skill_desc": "Releases the power in the Speartip statue and deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "Shield's Retribution",
+          "skill_desc": "Releases the power in \"The Shield\" statue. Commands \"The Shield\" statue to Taunt the target character directly facing the statue, and adjusts the statue's Weakness Type according to the targets facing it.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "Strength of Honor",
+          "skill_desc": "Enters an unselectable state. In the next turn, use Undeniable Fate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "Soul Regained",
+          "skill_desc": "Regains \"Soulfreed\" from all statues and Enhances this unit based on the number of \"Soulfreed,\" lasting for 1 turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "Soulfreed",
+          "skill_desc": "Silver Knight of Virtuous Gallantry will apply \"Soulfreed\" to the summoned statues. When the unit with \"Soulfreed\" is defeated, apply \"Soul Enhancement\" to all targets and increase DMG dealt. If Silver Knight of Virtuous Gallantry regains \"Soulfreed,\" it will instead increase the DMG dealt by Silver Knight of Virtuous Gallantry in this turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "Undeniable Fate",
+          "skill_desc": "Deals Physical DMG to all targets. Additionally, apply Physical DMG 1 time for every stack of Wreath.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "Unstoppable Momentum",
+          "skill_desc": "Damage received by Silver Knight of Virtuous Gallantry is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering all targets' Skill Points and activating all targets' Ultimates.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "Reversal of Fortune",
+          "skill_desc": "The Silver Knight of Virtuous Gallantry can switch their own <u>Combat Stance</u> in battle and summon different statues to fight. When characters defeat statues in the \"Soulfreed\" state, DMG dealt by the team in this battle will be increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "Combat Stance",
+              "desc": "The Silver Knight of Virtuous Gallantry will change their state throughout the battle:\\n\"Chivalric Wrath\": Summons \"Speartip\" statues and decreases all DMG taken by this unit. When 4 statues are on the field, this unit enters the Toughness Protection state.\\n\"Golden Harvest\": Summons \"Shield\" statues and increases all DMG dealt by this unit.\\n\"Medal of Elegance\": Summons \"The Honored\" statues. When statues exist on the field, this unit cannot be selected as a target.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "Turn Back the Tide",
+          "skill_desc": "When the Silver Knight of Virtuous Gallantry uses \"Soulfreed\" in their second phase, they will target all the statues.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "Stellar Aegis",
+          "skill_desc": "For every unit on the enemy's side of the field aside from the Silver Knight of Virtuous Gallantry, all enemies receive less DMG and deal more DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401302,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -270,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "Piety",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "Imbue Devotion",
+          "skill_desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "Hymn of Gorgeous Courage",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "Lance's Summon",
+          "skill_desc": "Summons 4 statues of Speartips. If 4 statues of Speartip already exist on the field, use Sweeping Lance.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "Shield's Summon",
+          "skill_desc": "Summons 4 statues of The Shield.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "Honored Multitudes",
+          "skill_desc": "Summon 4 statues of The Honored.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "Sweeping Lance",
+          "skill_desc": "Releases the power in the Speartip statue and deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "Shield's Retribution",
+          "skill_desc": "Releases the power in \"The Shield\" statue. Commands \"The Shield\" statue to Taunt the target character directly facing the statue, and adjusts the statue's Weakness Type according to the targets facing it.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "Strength of Honor",
+          "skill_desc": "Enters an unselectable state. In the next turn, use Undeniable Fate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "Soul Regained",
+          "skill_desc": "Regains \"Soulfreed\" from all statues and Enhances this unit based on the number of \"Soulfreed,\" lasting for 1 turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "Soulfreed",
+          "skill_desc": "Silver Knight of Virtuous Gallantry will apply \"Soulfreed\" to the summoned statues. When the unit with \"Soulfreed\" is defeated, apply \"Soul Enhancement\" to all targets and increase DMG dealt. If Silver Knight of Virtuous Gallantry regains \"Soulfreed,\" it will instead increase the DMG dealt by Silver Knight of Virtuous Gallantry in this turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "Undeniable Fate",
+          "skill_desc": "Deals Physical DMG to all targets. Additionally, apply Physical DMG 1 time for every stack of Wreath.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "Unstoppable Momentum",
+          "skill_desc": "Damage received by Silver Knight of Virtuous Gallantry is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering all targets' Skill Points and activating all targets' Ultimates.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "Reversal of Fortune",
+          "skill_desc": "The Silver Knight of Virtuous Gallantry can switch their own <u>Combat Stance</u> in battle and summon different statues to fight. When characters defeat statues in the \"Soulfreed\" state, DMG dealt by the team in this battle will be increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "Combat Stance",
+              "desc": "The Silver Knight of Virtuous Gallantry will change their state throughout the battle:\\n\"Chivalric Wrath\": Summons \"Speartip\" statues and decreases all DMG taken by this unit. When 4 statues are on the field, this unit enters the Toughness Protection state.\\n\"Golden Harvest\": Summons \"Shield\" statues and increases all DMG dealt by this unit.\\n\"Medal of Elegance\": Summons \"The Honored\" statues. When statues exist on the field, this unit cannot be selected as a target.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "Turn Back the Tide",
+          "skill_desc": "When the Silver Knight of Virtuous Gallantry uses \"Soulfreed\" in their second phase, they will target all the statues.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "Stellar Aegis",
+          "skill_desc": "For every unit on the enemy's side of the field aside from the Silver Knight of Virtuous Gallantry, all enemies receive less DMG and deal more DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401303,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": -150,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "Piety",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "Imbue Devotion",
+          "skill_desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "Hymn of Gorgeous Courage",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "Lance's Summon",
+          "skill_desc": "Summons 4 statues of Speartips. If 4 statues of Speartip already exist on the field, use Sweeping Lance.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "Shield's Summon",
+          "skill_desc": "Summons 4 statues of The Shield.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "Honored Multitudes",
+          "skill_desc": "Summon 4 statues of The Honored.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "Sweeping Lance",
+          "skill_desc": "Releases the power in the Speartip statue and deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "Shield's Retribution",
+          "skill_desc": "Releases the power in \"The Shield\" statue. Commands \"The Shield\" statue to Taunt the target character directly facing the statue, and adjusts the statue's Weakness Type according to the targets facing it.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "Strength of Honor",
+          "skill_desc": "Enters an unselectable state. In the next turn, use Undeniable Fate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "Soul Regained",
+          "skill_desc": "Regains \"Soulfreed\" from all statues and Enhances this unit based on the number of \"Soulfreed,\" lasting for 1 turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "Soulfreed",
+          "skill_desc": "Silver Knight of Virtuous Gallantry will apply \"Soulfreed\" to the summoned statues. When the unit with \"Soulfreed\" is defeated, apply \"Soul Enhancement\" to all targets and increase DMG dealt. If Silver Knight of Virtuous Gallantry regains \"Soulfreed,\" it will instead increase the DMG dealt by Silver Knight of Virtuous Gallantry in this turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "Undeniable Fate",
+          "skill_desc": "Deals Physical DMG to all targets. Additionally, apply Physical DMG 1 time for every stack of Wreath.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "Unstoppable Momentum",
+          "skill_desc": "Damage received by Silver Knight of Virtuous Gallantry is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering all targets' Skill Points and activating all targets' Ultimates.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "Reversal of Fortune",
+          "skill_desc": "The Silver Knight of Virtuous Gallantry can switch their own <u>Combat Stance</u> in battle and summon different statues to fight. When characters defeat statues in the \"Soulfreed\" state, DMG dealt by the team in this battle will be increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "Combat Stance",
+              "desc": "The Silver Knight of Virtuous Gallantry will change their state throughout the battle:\\n\"Chivalric Wrath\": Summons \"Speartip\" statues and decreases all DMG taken by this unit. When 4 statues are on the field, this unit enters the Toughness Protection state.\\n\"Golden Harvest\": Summons \"Shield\" statues and increases all DMG dealt by this unit.\\n\"Medal of Elegance\": Summons \"The Honored\" statues. When statues exist on the field, this unit cannot be selected as a target.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "Turn Back the Tide",
+          "skill_desc": "When the Silver Knight of Virtuous Gallantry uses \"Soulfreed\" in their second phase, they will target all the statues.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "Stellar Aegis",
+          "skill_desc": "For every unit on the enemy's side of the field aside from the Silver Knight of Virtuous Gallantry, all enemies receive less DMG and deal more DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 302401304,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": 90,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Ice",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Thunder",
+          "value": 0.6
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.4
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.4
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 302401301,
+          "skill_name": "Piety",
+          "skill_desc": "Deals Physical DMG to a single target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401302,
+          "skill_name": "Imbue Devotion",
+          "skill_desc": "Deals Physical DMG to a single target and units adjacent to the target.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401303,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401304,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401305,
+          "skill_name": "Hymn of Gorgeous Courage",
+          "skill_desc": "Deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401306,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401307,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401308,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401310,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401311,
+          "skill_name": "Lance's Summon",
+          "skill_desc": "Summons 4 statues of Speartips. If 4 statues of Speartip already exist on the field, use Sweeping Lance.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401312,
+          "skill_name": "Shield's Summon",
+          "skill_desc": "Summons 4 statues of The Shield.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401313,
+          "skill_name": "Honored Multitudes",
+          "skill_desc": "Summon 4 statues of The Honored.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401314,
+          "skill_name": "Sweeping Lance",
+          "skill_desc": "Releases the power in the Speartip statue and deals Physical DMG to all targets.",
+          "damage_type": "Physical",
+          "sp_hit_base": 40,
+          "extra": {}
+        },
+        {
+          "id": 302401315,
+          "skill_name": "Shield's Retribution",
+          "skill_desc": "Releases the power in \"The Shield\" statue. Commands \"The Shield\" statue to Taunt the target character directly facing the statue, and adjusts the statue's Weakness Type according to the targets facing it.",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 302401316,
+          "skill_name": "Strength of Honor",
+          "skill_desc": "Enters an unselectable state. In the next turn, use Undeniable Fate.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401317,
+          "skill_name": "Soul Regained",
+          "skill_desc": "Regains \"Soulfreed\" from all statues and Enhances this unit based on the number of \"Soulfreed,\" lasting for 1 turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401318,
+          "skill_name": "Soulfreed",
+          "skill_desc": "Silver Knight of Virtuous Gallantry will apply \"Soulfreed\" to the summoned statues. When the unit with \"Soulfreed\" is defeated, apply \"Soul Enhancement\" to all targets and increase DMG dealt. If Silver Knight of Virtuous Gallantry regains \"Soulfreed,\" it will instead increase the DMG dealt by Silver Knight of Virtuous Gallantry in this turn.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401319,
+          "skill_name": "Undeniable Fate",
+          "skill_desc": "Deals Physical DMG to all targets. Additionally, apply Physical DMG 1 time for every stack of Wreath.",
+          "damage_type": "Physical",
+          "sp_hit_base": 15,
+          "extra": {}
+        },
+        {
+          "id": 302401320,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401321,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401322,
+          "skill_name": "Unstoppable Momentum",
+          "skill_desc": "Damage received by Silver Knight of Virtuous Gallantry is greatly reduced. However, after being Weakness Broken, its action is additionally delayed and it receives more DMG, as well as recovering all targets' Skill Points and activating all targets' Ultimates.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401323,
+          "skill_name": "Reversal of Fortune",
+          "skill_desc": "The Silver Knight of Virtuous Gallantry can switch their own <u>Combat Stance</u> in battle and summon different statues to fight. When characters defeat statues in the \"Soulfreed\" state, DMG dealt by the team in this battle will be increased.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "70000303": {
+              "name": "Combat Stance",
+              "desc": "The Silver Knight of Virtuous Gallantry will change their state throughout the battle:\\n\"Chivalric Wrath\": Summons \"Speartip\" statues and decreases all DMG taken by this unit. When 4 statues are on the field, this unit enters the Toughness Protection state.\\n\"Golden Harvest\": Summons \"Shield\" statues and increases all DMG dealt by this unit.\\n\"Medal of Elegance\": Summons \"The Honored\" statues. When statues exist on the field, this unit cannot be selected as a target.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 302401324,
+          "skill_name": "Turn Back the Tide",
+          "skill_desc": "When the Silver Knight of Virtuous Gallantry uses \"Soulfreed\" in their second phase, they will target all the statues.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401325,
+          "skill_name": "Stellar Aegis",
+          "skill_desc": "For every unit on the enemy's side of the field aside from the Silver Knight of Virtuous Gallantry, all enemies receive less DMG and deal more DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 302401326,
+          "skill_name": null,
+          "skill_desc": null,
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 3024013,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 3024013,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}

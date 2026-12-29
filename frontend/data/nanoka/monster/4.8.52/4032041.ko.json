@@ -1,0 +1,238 @@
+{
+  "id": 4032041,
+  "name": "검은 물결 참모",
+  "desc": "검은 물결에서 탄생한 뒤틀린 창조물. 살육에 대한 갈망이 공허한 껍데기 속에 남은 유일한 의지가 되었다.\\n원래는 세상을 구원하기 위한 지식이었지만 문명의 적이 되었다. 잠복과 모략에 능한 이들은 탐욕스러운 독수리처럼 검은 물결을 위해 끊임없이 새로운 희생을 바치기를 갈망한다",
+  "monster_camp_id": null,
+  "attack_base": 66.666667,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 0.465,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4032040.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "MinionLv2",
+  "speed_base": 180,
+  "stance_base": 90,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4032041,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Fire",
+        "Thunder",
+        "Wind"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Physical",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403204101,
+          "skill_name": "잠복",
+          "skill_desc": "자신이 <u>[잠복]</u> 상태에 진입한다",
+          "damage_type": "",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320401": {
+              "name": "잠복",
+              "desc": "목표 지정 유형 스킬의 주목표가 될 수 없다. 약점이 격파되거나 필드 위 자신을 제외한 모든 적 유닛이 [잠복] 상태면 자신의 [잠복] 상태가 해제된다. 필드에 다른 적 유닛이 없을 시 자신의 [잠복] 상태가 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403204102,
+          "skill_name": "파멸된 이성",
+          "skill_desc": "지정된 단일 아군에게 소량의 물리 속성 피해를 가한다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 403204103,
+          "skill_name": "들끓는 음모",
+          "skill_desc": "지정된 단일 아군에게 물리 속성 피해를 가하고 <u>[잠복]</u> 상태를 해제한다. <u>[잠복]</u> 상태에서만 발동할 수 있다",
+          "damage_type": "Physical",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320401": {
+              "name": "잠복",
+              "desc": "목표 지정 유형 스킬의 주목표가 될 수 없다. 약점이 격파되거나 필드 위 자신을 제외한 모든 적 유닛이 [잠복] 상태면 자신의 [잠복] 상태가 해제된다. 필드에 다른 적 유닛이 없을 시 자신의 [잠복] 상태가 해제된다",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403204104,
+          "skill_name": "피와 살에 스며드는 흑색",
+          "skill_desc": "목표의 HP가 0보다 낮을 시 자신의 제어류 디버프 상태와 약점 격파 상태를 해제하고 [약점 무효] 효과를 획득하며, 동시에 [잠복]을 발동한다",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4032041,
+      "avatar_exp_reward": 36,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032041,
+      "world_level": 1,
+      "avatar_exp_reward": 48,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032041,
+      "world_level": 2,
+      "avatar_exp_reward": 60,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032041,
+      "world_level": 3,
+      "avatar_exp_reward": 72,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032041,
+      "world_level": 4,
+      "avatar_exp_reward": 84,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032041,
+      "world_level": 5,
+      "avatar_exp_reward": 96,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4032041,
+      "world_level": 6,
+      "avatar_exp_reward": 108,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 181017
+        }
+      ]
+    }
+  ]
+}

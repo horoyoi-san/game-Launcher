@@ -1,0 +1,736 @@
+{
+  "id": 4033030,
+  "name": "Dark Sun Gryphon",
+  "desc": "Noontide Gryphon corroded by the black tide, driven solely by an insatiable thirst for bloodshed.\\nEven after losing Aquila's blessings, the inexhaustible energy within the black tide has turned it into something even more horrifying.",
+  "monster_camp_id": 14,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 1395,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_4033030.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "Elite",
+  "speed_base": 144,
+  "stance_base": 480,
+  "stance_count": 1,
+  "status_resistance_base": 0.2,
+  "child": [
+    {
+      "id": 4033030,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "Blacklight Emission",
+          "skill_desc": "Deals Wind DMG to all targets. Converts a portion of the hit target's reduced HP to \"<u>Corrosion</u>.\"",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "Icon of Evernight",
+          "skill_desc": "Summons an \"Archer of the Dark Sun.\" When \"Archer of the Dark Sun\" is defeated, this unit will lose a portion of HP. \"Archers of the Dark Sun\" will not actively take action. After this unit attacks, all summoned \"Archers of the Dark Sun\" will perform one attack.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "Prophecy of the Eclipse",
+          "skill_desc": "Enters the \"The Dead Winds Cometh\" state. Uses \"Carol of Heat Death\" in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "Carol of Heat Death",
+          "skill_desc": "Deals Wind DMG to all targets. The higher a target's <u>\"Corrosion\"</u> HP is, the higher the DMG dealt. All HP under the effect of <u>\"Corrosion\"</u> will also immediately be lost.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303001,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.666667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "Blacklight Emission",
+          "skill_desc": "Deals Wind DMG to all targets. Converts a portion of the hit target's reduced HP to \"<u>Corrosion</u>.\"",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "Icon of Evernight",
+          "skill_desc": "Summons an \"Archer of the Dark Sun.\" When \"Archer of the Dark Sun\" is defeated, this unit will lose a portion of HP. \"Archers of the Dark Sun\" will not actively take action. After this unit attacks, all summoned \"Archers of the Dark Sun\" will perform one attack.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "Prophecy of the Eclipse",
+          "skill_desc": "Enters the \"The Dead Winds Cometh\" state. Uses \"Carol of Heat Death\" in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "Carol of Heat Death",
+          "skill_desc": "Deals Wind DMG to all targets. The higher a target's <u>\"Corrosion\"</u> HP is, the higher the DMG dealt. All HP under the effect of <u>\"Corrosion\"</u> will also immediately be lost.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303002,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Thunder"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "Blacklight Emission",
+          "skill_desc": "Deals Wind DMG to all targets. Converts a portion of the hit target's reduced HP to \"<u>Corrosion</u>.\"",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "Icon of Evernight",
+          "skill_desc": "Summons an \"Archer of the Dark Sun.\" When \"Archer of the Dark Sun\" is defeated, this unit will lose a portion of HP. \"Archers of the Dark Sun\" will not actively take action. After this unit attacks, all summoned \"Archers of the Dark Sun\" will perform one attack.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "Prophecy of the Eclipse",
+          "skill_desc": "Enters the \"The Dead Winds Cometh\" state. Uses \"Carol of Heat Death\" in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "Carol of Heat Death",
+          "skill_desc": "Deals Wind DMG to all targets. The higher a target's <u>\"Corrosion\"</u> HP is, the higher the DMG dealt. All HP under the effect of <u>\"Corrosion\"</u> will also immediately be lost.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303003,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.266667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": 56,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "Blacklight Emission",
+          "skill_desc": "Deals Wind DMG to all targets. Converts a portion of the hit target's reduced HP to \"<u>Corrosion</u>.\"",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "Icon of Evernight",
+          "skill_desc": "Summons an \"Archer of the Dark Sun.\" When \"Archer of the Dark Sun\" is defeated, this unit will lose a portion of HP. \"Archers of the Dark Sun\" will not actively take action. After this unit attacks, all summoned \"Archers of the Dark Sun\" will perform one attack.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "Prophecy of the Eclipse",
+          "skill_desc": "Enters the \"The Dead Winds Cometh\" state. Uses \"Carol of Heat Death\" in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "Carol of Heat Death",
+          "skill_desc": "Deals Wind DMG to all targets. The higher a target's <u>\"Corrosion\"</u> HP is, the higher the DMG dealt. All HP under the effect of <u>\"Corrosion\"</u> will also immediately be lost.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303004,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Wind",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Quantum",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "Blacklight Emission",
+          "skill_desc": "Deals Wind DMG to all targets. Converts a portion of the hit target's reduced HP to \"<u>Corrosion</u>.\"",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "Icon of Evernight",
+          "skill_desc": "Summons an \"Archer of the Dark Sun.\" When \"Archer of the Dark Sun\" is defeated, this unit will lose a portion of HP. \"Archers of the Dark Sun\" will not actively take action. After this unit attacks, all summoned \"Archers of the Dark Sun\" will perform one attack.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "Prophecy of the Eclipse",
+          "skill_desc": "Enters the \"The Dead Winds Cometh\" state. Uses \"Carol of Heat Death\" in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "Carol of Heat Death",
+          "skill_desc": "Deals Wind DMG to all targets. The higher a target's <u>\"Corrosion\"</u> HP is, the higher the DMG dealt. All HP under the effect of <u>\"Corrosion\"</u> will also immediately be lost.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303005,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.466667,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -19,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "Blacklight Emission",
+          "skill_desc": "Deals Wind DMG to all targets. Converts a portion of the hit target's reduced HP to \"<u>Corrosion</u>.\"",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "Icon of Evernight",
+          "skill_desc": "Summons an \"Archer of the Dark Sun.\" When \"Archer of the Dark Sun\" is defeated, this unit will lose a portion of HP. \"Archers of the Dark Sun\" will not actively take action. After this unit attacks, all summoned \"Archers of the Dark Sun\" will perform one attack.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "Prophecy of the Eclipse",
+          "skill_desc": "Enters the \"The Dead Winds Cometh\" state. Uses \"Carol of Heat Death\" in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "Carol of Heat Death",
+          "skill_desc": "Deals Wind DMG to all targets. The higher a target's <u>\"Corrosion\"</u> HP is, the higher the DMG dealt. All HP under the effect of <u>\"Corrosion\"</u> will also immediately be lost.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 403303006,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": -54,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Fire",
+        "Quantum"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Imaginary",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 403303001,
+          "skill_name": "Blacklight Emission",
+          "skill_desc": "Deals Wind DMG to all targets. Converts a portion of the hit target's reduced HP to \"<u>Corrosion</u>.\"",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 403303002,
+          "skill_name": "Icon of Evernight",
+          "skill_desc": "Summons an \"Archer of the Dark Sun.\" When \"Archer of the Dark Sun\" is defeated, this unit will lose a portion of HP. \"Archers of the Dark Sun\" will not actively take action. After this unit attacks, all summoned \"Archers of the Dark Sun\" will perform one attack.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303003,
+          "skill_name": "Prophecy of the Eclipse",
+          "skill_desc": "Enters the \"The Dead Winds Cometh\" state. Uses \"Carol of Heat Death\" in the next action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 403303004,
+          "skill_name": "Carol of Heat Death",
+          "skill_desc": "Deals Wind DMG to all targets. The higher a target's <u>\"Corrosion\"</u> HP is, the higher the DMG dealt. All HP under the effect of <u>\"Corrosion\"</u> will also immediately be lost.",
+          "damage_type": "Wind",
+          "sp_hit_base": 10,
+          "extra": {
+            "240320101": {
+              "name": "Corrosion",
+              "desc": "After attacking, restore a portion of Corroded HP. The more targets are hit, the more HP is restored. When taking DMG, a portion of the HP reduced is converted to Corrosion. When HP is consumed, the reduced HP will all be converted to Corrosion. When Corrosion is dispelled via restorative means, this unit obtains \"Renewal.\" \"Renewal\" increases the DMG dealt by the next attack.",
+              "param": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 4033030,
+      "avatar_exp_reward": 150,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 1,
+      "avatar_exp_reward": 200,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 2,
+      "avatar_exp_reward": 250,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 3,
+      "avatar_exp_reward": 300,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115011
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 4,
+      "avatar_exp_reward": 350,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 5,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    },
+    {
+      "monster_template_id": 4033030,
+      "world_level": 6,
+      "avatar_exp_reward": 400,
+      "display_item_list": [
+        {
+          "item_id": 2
+        },
+        {
+          "item_id": 115012
+        },
+        {
+          "item_id": 115013
+        },
+        {
+          "item_id": 182011
+        },
+        {
+          "item_id": 183007
+        }
+      ]
+    }
+  ]
+}

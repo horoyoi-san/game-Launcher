@@ -1,0 +1,367 @@
+{
+  "id": 5035011,
+  "name": "Divine Skull of Indulgence",
+  "desc": "Once the brain where Aha brewed schemes, once the mouth that laughed aloud and lacerated the universe, once the face that wore infinite visages, it was swallowed whole in a bloody battle with the king of the leviathans. Who could have guessed who feasted on whom? Ah, the unexpected is precisely the most fascinating part of this universe, and Aha was here.",
+  "monster_camp_id": 19,
+  "attack_base": 18,
+  "critical_damage_base": 0.2,
+  "defence_base": 210,
+  "hp_base": 16740,
+  "initial_delay_ratio": 1,
+  "image_path": "SpriteOutput/MonsterFigure/Monster_5035010.png",
+  "minimum_fatigue_ratio": 0.2,
+  "rank": "BigBoss",
+  "speed_base": 160,
+  "stance_base": 960,
+  "stance_count": 1,
+  "status_resistance_base": 0.3,
+  "child": [
+    {
+      "id": 5035011,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 1,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503501101,
+          "skill_name": "Puppet Show of Destiny",
+          "skill_desc": "Deals minor Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503501102,
+          "skill_name": "Sacrament-Chewing Ceremony",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503501103,
+          "skill_name": "A Show of Hand!",
+          "skill_desc": "Summons \"Giant Hand of Destiny (Clenched)\" and hides a designated target character inside it, causing them to be unable to act and be designated as target. Upon the next action, uses \"Sleight of Deathly Hand\" on this target. Defeating the hand that captured the target rescues them, grants targets Punchline, and increases All-Type RES PEN for all targets, but defeating the wrong hand causes all targets to take Quantum DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501104,
+          "skill_name": "Sleight of Deathly Hand",
+          "skill_desc": "Detonates all \"Giant Hand of Destiny (Clenched),\" dealing massive Quantum DMG to the characters within.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503501105,
+          "skill_name": "A Surprising Gift For All",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503501106,
+          "skill_name": "That High-Stakes Roulette Called Destiny",
+          "skill_desc": "Continuously <u>shoots</u> at a designated target character, dealing Quantum DMG to the target with each shot. However, there is a chance to <u>cause a burst barrel</u> and deal Quantum DMG to this unit.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "503502004": {
+              "name": "Shoot",
+              "desc": "Deals DMG to the target. The more shots fired, the higher the DMG multiplier.",
+              "param": []
+            },
+            "503502005": {
+              "name": "Burst Barrel",
+              "desc": "When an enemy causes a burst barrel, deals DMG to the enemy. The more shots fired, the higher the chance of a burst barrel, and the higher the DMG multiplier of the burst barrel. When an ally causes a burst barrel, causes HP loss to the ally. The more shots fired, the higher the chance of a burst barrel, and the greater the HP loss multiplier from the burst barrel. This DMG prioritizes consuming Shield.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501107,
+          "skill_name": "Your Turn!",
+          "skill_desc": "Allows a target to <u>shoot</u> this unit. The target can choose to <u>shoot</u> or pass. Shooting deals Quantum DMG to this unit. However, shooting has a chance to <u>cause a burst barrel</u>, causing ally targets to suffer HP loss and depleting Energy. <u>Punchline</u> reduces the chance of burst barrel being caused.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "503502004": {
+              "name": "Shoot",
+              "desc": "Deals DMG to the target. The more shots fired, the higher the DMG multiplier.",
+              "param": []
+            },
+            "503502005": {
+              "name": "Burst Barrel",
+              "desc": "When an enemy causes a burst barrel, deals DMG to the enemy. The more shots fired, the higher the chance of a burst barrel, and the higher the DMG multiplier of the burst barrel. When an ally causes a burst barrel, causes HP loss to the ally. The more shots fired, the higher the chance of a burst barrel, and the greater the HP loss multiplier from the burst barrel. This DMG prioritizes consuming Shield.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501108,
+          "skill_name": "God's Appetizer",
+          "skill_desc": "Adds \"Instant of Indulgence\" to the Action Order. Every time \"Instant of Indulgence\" takes action, dispels <u>Crowd Control debuffs</u> and the Weakness Broken state from all enemies and deals massive Quantum Elation DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501109,
+          "skill_name": "Assistant Magician's Reminder",
+          "skill_desc": "While a target character is captured, after Aha takes action, targets can choose one \"Giant Hand of Destiny (Clenched)\" to defeat. Even if the wrong one is chosen, Aha will detonate it, dealing Quantum DMG to the remaining \"Giant Hands of Destiny (Clenched).\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501110,
+          "skill_name": "Ravenous Primal Desire",
+          "skill_desc": "Upon taking killing blow for the first time, modifies Max HP to a certain percentage of its original value and restores HP in full. Afterward, converts a certain percentage of DMG taken into \"Inglutition\" (overflow DMG is not calculated). If this unit's Maximum Restorable HP is higher than a certain percentage, this unit will not be defeated and will restore HP in full upon taking the killing blow. Each time this effect is triggered, advances \"Instant of Indulgence's\" action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": 503501101,
+      "attack_modify_ratio": 1,
+      "defence_modify_ratio": 1,
+      "elite_group": 1,
+      "hp_modify_ratio": 0.444444,
+      "speed_modify_ratio": 1,
+      "speed_modify_value": null,
+      "stance_modify_ratio": 1,
+      "stance_modify_value": null,
+      "stance_weak_list": [
+        "Physical",
+        "Quantum",
+        "Imaginary"
+      ],
+      "hard_level_group": 1,
+      "damage_type_resistance": [
+        {
+          "damage_type": "Fire",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Ice",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Thunder",
+          "value": 0.2
+        },
+        {
+          "damage_type": "Wind",
+          "value": 0.2
+        }
+      ],
+      "skill_list": [
+        {
+          "id": 503501101,
+          "skill_name": "Puppet Show of Destiny",
+          "skill_desc": "Deals minor Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503501102,
+          "skill_name": "Sacrament-Chewing Ceremony",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {}
+        },
+        {
+          "id": 503501103,
+          "skill_name": "A Show of Hand!",
+          "skill_desc": "Summons \"Giant Hand of Destiny (Clenched)\" and hides a designated target character inside it, causing them to be unable to act and be designated as target. Upon the next action, uses \"Sleight of Deathly Hand\" on this target. Defeating the hand that captured the target rescues them, grants targets Punchline, and increases All-Type RES PEN for all targets, but defeating the wrong hand causes all targets to take Quantum DMG.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501104,
+          "skill_name": "Sleight of Deathly Hand",
+          "skill_desc": "Detonates all \"Giant Hand of Destiny (Clenched),\" dealing massive Quantum DMG to the characters within.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503501105,
+          "skill_name": "A Surprising Gift For All",
+          "skill_desc": "Deals Quantum DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {}
+        },
+        {
+          "id": 503501106,
+          "skill_name": "That High-Stakes Roulette Called Destiny",
+          "skill_desc": "Continuously <u>shoots</u> at a designated target character, dealing Quantum DMG to the target with each shot. However, there is a chance to <u>cause a burst barrel</u> and deal Quantum DMG to this unit.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 5,
+          "extra": {
+            "503502004": {
+              "name": "Shoot",
+              "desc": "Deals DMG to the target. The more shots fired, the higher the DMG multiplier.",
+              "param": []
+            },
+            "503502005": {
+              "name": "Burst Barrel",
+              "desc": "When an enemy causes a burst barrel, deals DMG to the enemy. The more shots fired, the higher the chance of a burst barrel, and the higher the DMG multiplier of the burst barrel. When an ally causes a burst barrel, causes HP loss to the ally. The more shots fired, the higher the chance of a burst barrel, and the greater the HP loss multiplier from the burst barrel. This DMG prioritizes consuming Shield.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501107,
+          "skill_name": "Your Turn!",
+          "skill_desc": "Allows a target to <u>shoot</u> this unit. The target can choose to <u>shoot</u> or pass. Shooting deals Quantum DMG to this unit. However, shooting has a chance to <u>cause a burst barrel</u>, causing ally targets to suffer HP loss and depleting Energy. <u>Punchline</u> reduces the chance of burst barrel being caused.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {
+            "10000027": {
+              "name": "Punchline",
+              "desc": "Punchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.",
+              "param": []
+            },
+            "503502004": {
+              "name": "Shoot",
+              "desc": "Deals DMG to the target. The more shots fired, the higher the DMG multiplier.",
+              "param": []
+            },
+            "503502005": {
+              "name": "Burst Barrel",
+              "desc": "When an enemy causes a burst barrel, deals DMG to the enemy. The more shots fired, the higher the chance of a burst barrel, and the higher the DMG multiplier of the burst barrel. When an ally causes a burst barrel, causes HP loss to the ally. The more shots fired, the higher the chance of a burst barrel, and the greater the HP loss multiplier from the burst barrel. This DMG prioritizes consuming Shield.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501108,
+          "skill_name": "God's Appetizer",
+          "skill_desc": "Adds \"Instant of Indulgence\" to the Action Order. Every time \"Instant of Indulgence\" takes action, dispels <u>Crowd Control debuffs</u> and the Weakness Broken state from all enemies and deals massive Quantum Elation DMG to all targets.",
+          "damage_type": "Quantum",
+          "sp_hit_base": 10,
+          "extra": {
+            "10000011": {
+              "name": "Crowd Control debuff",
+              "desc": "Freeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.",
+              "param": []
+            }
+          }
+        },
+        {
+          "id": 503501109,
+          "skill_name": "Assistant Magician's Reminder",
+          "skill_desc": "While a target character is captured, after Aha takes action, targets can choose one \"Giant Hand of Destiny (Clenched)\" to defeat. Even if the wrong one is chosen, Aha will detonate it, dealing Quantum DMG to the remaining \"Giant Hands of Destiny (Clenched).\"",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        },
+        {
+          "id": 503501110,
+          "skill_name": "Ravenous Primal Desire",
+          "skill_desc": "Upon taking killing blow for the first time, modifies Max HP to a certain percentage of its original value and restores HP in full. Afterward, converts a certain percentage of DMG taken into \"Inglutition\" (overflow DMG is not calculated). If this unit's Maximum Restorable HP is higher than a certain percentage, this unit will not be defeated and will restore HP in full upon taking the killing blow. Each time this effect is triggered, advances \"Instant of Indulgence's\" action.",
+          "damage_type": "",
+          "sp_hit_base": "",
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "drop": [
+    {
+      "monster_template_id": 5035011,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035011,
+      "world_level": 1,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035011,
+      "world_level": 2,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035011,
+      "world_level": 3,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035011,
+      "world_level": 4,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035011,
+      "world_level": 5,
+      "display_item_list": []
+    },
+    {
+      "monster_template_id": 5035011,
+      "world_level": 6,
+      "display_item_list": []
+    }
+  ],
+  "max_monster_phase": 2,
+  "phase_list": [
+    {
+      "phase_num": 1,
+      "phase_max_hp_ratio": 1
+    },
+    {
+      "phase_num": 2,
+      "phase_max_hp_ratio": 1
+    }
+  ]
+}
