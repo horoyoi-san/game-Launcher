@@ -1,4 +1,5 @@
 import type { ASGroupDetail, AvatarDetail, AvatarHeavyDetail, ChangelogItemType, LightConeDetail, Metadata, MetadataCore, MOCGroupDetail, MonsterDetail, PeakGroupDetail, PFGroupDetail, RelicSetDetail } from "@hsr/types";
+import type { NanokaCollection, NanokaCollectionName } from "../../types/nanokaCollection";
 
 async function getData<T>(name: string, label: string, priority?: RequestPriority): Promise<T> {
     try {
@@ -26,3 +27,5 @@ export const getPFEventListApi = () => getData<Record<string, PFGroupDetail>>("p
 export const getMOCEventListApi = () => getData<Record<string, MOCGroupDetail>>("moc", "MOC", "low");
 export const getPeakEventListApi = () => getData<Record<string, PeakGroupDetail>>("peak", "peak", "low");
 export const getChangelog = () => getData<ChangelogItemType[]>("changelog", "changelog", "low");
+export const getNanokaCollection = <T = unknown>(name: NanokaCollectionName) =>
+    getData<NanokaCollection<T>>(`nanoka_collection_${name}`, `Nanoka ${name}`, "low");

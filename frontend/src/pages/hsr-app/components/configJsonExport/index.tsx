@@ -128,6 +128,7 @@ export default function ConfigJsonExport({ open, onClose }: ConfigJsonExportProp
             asConfig: latest.as_config,
             ceConfig: latest.ce_config,
             peakConfig: latest.peak_config,
+            odysseyConfig: latest.odyssey_config,
         })
 
         setWarnings(nextWarnings)

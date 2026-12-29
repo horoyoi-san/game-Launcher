@@ -1,0 +1,1726 @@
+[
+  {
+    "id": 5601,
+    "name": "Echo of Darkness (I)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      1003010
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127011,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 1003010,
+            "monster2": 1002040
+          },
+          {
+            "monster0": 1003010,
+            "monster1": 402302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127012,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002030,
+            "monster1": 2013020,
+            "monster2": 1002030
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 3003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5602,
+    "name": "Echo of Darkness (II)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      4053010
+    ],
+    "npc_monster_id_list2": [
+      1013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127021,
+        "stage_type": "Challenge",
+        "stage_name": 6737091100483890000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022010,
+            "monster1": 4053010,
+            "monster2": 1022010
+          },
+          {
+            "monster0": 4053010,
+            "monster1": 4063010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127022,
+        "stage_type": "Challenge",
+        "stage_name": 16229653902150898000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012010,
+            "monster1": 1013020,
+            "monster2": 1012010
+          },
+          {
+            "monster0": 1013020,
+            "monster1": 1023010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5603,
+    "name": "Echo of Darkness (III)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Fire"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      4053020
+    ],
+    "npc_monster_id_list2": [
+      5023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127031,
+        "stage_type": "Challenge",
+        "stage_name": 6678071601873633000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022010,
+            "monster1": 4053020,
+            "monster2": 2022010
+          },
+          {
+            "monster0": 4053020,
+            "monster1": 4063010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127032,
+        "stage_type": "Challenge",
+        "stage_name": 3953081297978276400,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002020,
+            "monster1": 5023010,
+            "monster2": 3002020
+          },
+          {
+            "monster0": 5023010,
+            "monster1": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5604,
+    "name": "Echo of Darkness (IV)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Imaginary"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      2033010
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127041,
+        "stage_type": "Challenge",
+        "stage_name": 16830651616508960000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 2033010,
+            "monster2": 1002040
+          },
+          {
+            "monster0": 2033010,
+            "monster1": 3003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127042,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012010,
+            "monster1": 2013020,
+            "monster2": 1012010
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 2033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5605,
+    "name": "Echo of Darkness (V)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Ice"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      4033010
+    ],
+    "npc_monster_id_list2": [
+      1003010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127051,
+        "stage_type": "Challenge",
+        "stage_name": 14552693742518040000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 4033010,
+            "monster2": 1002040
+          },
+          {
+            "monster0": 4033010,
+            "monster1": 4033020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127052,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002050,
+            "monster1": 1003010,
+            "monster2": 1002050
+          },
+          {
+            "monster0": 1003010,
+            "monster1": 2023030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5606,
+    "name": "Echo of Darkness (VI)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      3013010
+    ],
+    "npc_monster_id_list2": [
+      3003050
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127061,
+        "stage_type": "Challenge",
+        "stage_name": 8310250911400761000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 3013010,
+            "monster2": 1002040
+          },
+          {
+            "monster0": 3013010,
+            "monster1": 4013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127062,
+        "stage_type": "Challenge",
+        "stage_name": 11610931649679233000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002030,
+            "monster1": 3003050,
+            "monster2": 1002030
+          },
+          {
+            "monster0": 3003050,
+            "monster1": 402301001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5607,
+    "name": "Echo of Darkness (VII)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      3003040
+    ],
+    "npc_monster_id_list2": [
+      4053020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127071,
+        "stage_type": "Challenge",
+        "stage_name": 12112745649497655000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022010,
+            "monster1": 3003040,
+            "monster2": 1022010
+          },
+          {
+            "monster0": 3003040,
+            "monster1": 5013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127072,
+        "stage_type": "Challenge",
+        "stage_name": 6678071601873633000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012010,
+            "monster1": 4053020,
+            "monster2": 1012010
+          },
+          {
+            "monster0": 4053020,
+            "monster1": 8033020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5608,
+    "name": "Echo of Darkness (VIII)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Fire"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      5023020
+    ],
+    "npc_monster_id_list2": [
+      3003030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127081,
+        "stage_type": "Challenge",
+        "stage_name": 5330384923626977000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022010,
+            "monster1": 5023020,
+            "monster2": 2022010
+          },
+          {
+            "monster0": 5023020,
+            "monster1": 8003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127082,
+        "stage_type": "Challenge",
+        "stage_name": 18110657579897696000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002020,
+            "monster1": 3003030,
+            "monster2": 3002020
+          },
+          {
+            "monster0": 3003030,
+            "monster1": 800304016
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5609,
+    "name": "Echo of Darkness (IX)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Imaginary"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      2023020
+    ],
+    "npc_monster_id_list2": [
+      3013010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127091,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 2023020,
+            "monster2": 1002040
+          },
+          {
+            "monster0": 2023020,
+            "monster1": 5013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127092,
+        "stage_type": "Challenge",
+        "stage_name": 8310250911400761000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012010,
+            "monster1": 3013010,
+            "monster2": 1012010
+          },
+          {
+            "monster0": 3013010,
+            "monster1": 5023010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5610,
+    "name": "Echo of Darkness (X)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Imaginary"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      3014020
+    ],
+    "npc_monster_id_list2": [
+      3024020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127101,
+        "stage_type": "Challenge",
+        "stage_name": 4641986684160114000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5013010,
+            "monster1": 800304016
+          },
+          {
+            "monster0": 3014020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127102,
+        "stage_type": "Challenge",
+        "stage_name": 16451895588771373000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1013020,
+            "monster1": 1023010
+          },
+          {
+            "monster0": 3024020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5611,
+    "name": "Echo of Darkness (XI)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Quantum"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      4044010
+    ],
+    "npc_monster_id_list2": [
+      4034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127111,
+        "stage_type": "Challenge",
+        "stage_name": 7318916243052571000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 266,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033010,
+            "monster1": 4033020
+          },
+          {
+            "monster0": 4044010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127112,
+        "stage_type": "Challenge",
+        "stage_name": 394586006630307500,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 266,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1003010,
+            "monster1": 4013010
+          },
+          {
+            "monster0": 4034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": [],
+        "invasion": {
+          "level": 2,
+          "desc": "The contaminated monsters have obtained the power of \"Voracity.\" Upon taking killing blow, they will not be defeated, but will instead immediately restore a certain percentage of their HP.\\nDealing DMG to them can continuously suppress their Max HP. Once suppressed to a certain percentage, the enemy can be completely defeated.",
+          "maze_buff_id": 3034002,
+          "maze_buff_param": [
+            0.4,
+            0.2,
+            1,
+            1,
+            0.35
+          ],
+          "monster_param": [
+            0.4,
+            0.4,
+            1,
+            1,
+            0.72
+          ],
+          "monster_list": [
+            {
+              "monster_id": 1003010,
+              "param_list": []
+            },
+            {
+              "monster_id": 4034010,
+              "param_list": []
+            }
+          ]
+        }
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5612,
+    "name": "Echo of Darkness (XII)",
+    "group_name": "Echo of Darkness",
+    "desc": "Basic ATK DMG dealt by all ally targets increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally character uses Basic ATK, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Hit(s) Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      1,
+      15,
+      0.12,
+      0.02,
+      0.012
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder"
+    ],
+    "maze_group_id1": 4,
+    "maze_group_id2": 5,
+    "npc_monster_id_list1": [
+      3024030
+    ],
+    "npc_monster_id_list2": [
+      4014020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30127121,
+        "stage_type": "Challenge",
+        "stage_name": 18134484362013514000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 166,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5013010,
+            "monster1": 4033030
+          },
+          {
+            "monster0": 3024030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30127122,
+        "stage_type": "Challenge",
+        "stage_name": 4393863772468710400,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 167,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4013010,
+            "monster1": 5023020
+          },
+          {
+            "monster0": 4014020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-09-27 04:00:00",
+    "end_time": "2026-12-18 04:00:00"
+  },
+  {
+    "id": 5613,
+    "pre_id": 5612,
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 15
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 30
+      },
+      {
+        "name": "No more than <unbreak>#1[i]</unbreak> downed character(s)"
+      }
+    ],
+    "challenge_special": {
+      "name": "Gain 3 stars and win with <unbreak>#1[i]</unbreak> or more Cycles remaining",
+      "param": 33
+    },
+    "countdown": 45,
+    "damage_type": [
+      "Fire",
+      "Imaginary"
+    ],
+    "npc_monster_id_list": [
+      5014020
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30127123,
+        "stage_type": "Challenge",
+        "stage_name": 3416332227273864000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 175,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": ""
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30150"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5023010,
+            "monster1": 3003050
+          },
+          {
+            "monster0": 5014020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": [],
+        "invasion": {
+          "level": 3,
+          "desc": "The contaminated monsters have obtained the power of \"Voracity.\" Upon taking killing blow, they will not be defeated, but will instead immediately restore a certain percentage of their HP.\\nDealing DMG to them can continuously suppress their Max HP. Once suppressed to a certain percentage, the enemy can be completely defeated.",
+          "maze_buff_id": 3034003,
+          "maze_buff_param": [
+            0.65,
+            0.3,
+            0.5,
+            1,
+            0.5
+          ],
+          "monster_param": [
+            0.6,
+            0.8,
+            1,
+            3,
+            1.44
+          ],
+          "monster_list": [
+            {
+              "monster_id": 5014020,
+              "param_list": []
+            },
+            {
+              "monster_id": 5012120,
+              "param_list": [
+                1,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

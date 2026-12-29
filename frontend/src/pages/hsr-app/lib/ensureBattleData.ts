@@ -1,6 +1,9 @@
 import useDetailDataStore from "@hsr/stores/detailDataStore"
-import { getASEventListApi, getMOCEventListApi, getPeakEventListApi, getPFEventListApi } from "@hsr/lib/api"
+import { getASEventListApi, getMOCEventListApi, getNanokaCollection, getPeakEventListApi, getPFEventListApi } from "@hsr/lib/api"
 import { getQueryClient } from "@hsr/lib/queryClient"
+import useUserDataStore from "@hsr/stores/userDataStore"
+import { deriveOdysseyConfig } from "@hsr/helper/odysseyConfig"
+import type { OdysseyDetail } from "@hsr/types"
 
 // Export and sync await this so a config saved before the event data arrived is reconciled first.
 // It shares the cache of the useFetch* hooks.
@@ -22,5 +25,16 @@ export async function ensureBattleData(mode: string): Promise<void> {
     case "PEAK":
       store.setMapPeak(await client.fetchQuery({ queryKey: ["PeakGroupData"], queryFn: getPeakEventListApi, staleTime: STALE_MS }))
       break
+    case "ODYSSEY": {
+      const collection = await client.fetchQuery({ queryKey: ["nanoka-collection", "odyssey"],
+        queryFn: () => getNanokaCollection<OdysseyDetail>("odyssey"), staleTime: STALE_MS })
+      const user = useUserDataStore.getState()
+      const detail = collection.details[String(user.odyssey_config.event_id)]?.en
+      if (!detail) throw new Error("No Odyssey event selected")
+      const next = deriveOdysseyConfig(user.odyssey_config, detail)
+      if (!next.stage_id) throw new Error("No Odyssey stage selected")
+      if (next !== user.odyssey_config) user.setOdysseyConfig(next)
+      break
+    }
   }
 }

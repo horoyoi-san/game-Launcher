@@ -1,0 +1,484 @@
+{
+  "id": 3,
+  "name": "Dissonance",
+  "pre_level": [
+    {
+      "id": 301,
+      "name": "Knight (I)",
+      "damage_type": [
+        "Ice",
+        "Thunder"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30503011,
+          "stage_type": "Challenge",
+          "stage_name": 6678071601873633000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30503011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4053020,
+              "monster1": 2023030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033003,
+          "name": "Inversion",
+          "desc": "Each time after the enemy target is attacked, the attacker will lose HP equal to <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of their own Max HP. This effect is Non-fatal.",
+          "param": [
+            0.02
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305030111": {
+          "infinite_wave_id": 305030111,
+          "monster_group_id_list": [
+            4053020,
+            2023030,
+            4053020,
+            2023030
+          ],
+          "max_monster_count": 4,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 349
+        }
+      }
+    },
+    {
+      "id": 302,
+      "name": "Knight (II)",
+      "damage_type": [
+        "Fire",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30503012,
+          "stage_type": "Challenge",
+          "stage_name": 17584672809448223000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30503012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4023010,
+              "monster1": 4023020
+            },
+            {
+              "monster0": 802401107
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033002,
+          "name": "Tempering",
+          "desc": "For every 1% HP the enemy target loses, reduces CRIT DMG dealt to them by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+          "param": [
+            0.03
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305030121": {
+          "infinite_wave_id": 305030121,
+          "monster_group_id_list": [
+            4023010,
+            4023020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 350
+        },
+        "305030122": {
+          "infinite_wave_id": 305030122,
+          "monster_group_id_list": [
+            802401107
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 350
+        }
+      }
+    },
+    {
+      "id": 303,
+      "name": "Knight (III)",
+      "damage_type": [
+        "Physical",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30503013,
+          "stage_type": "Challenge",
+          "stage_name": 2590962765852260400,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30503013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 1013020,
+              "monster1": 3003020,
+              "monster2": 1013020
+            },
+            {
+              "monster0": 4064010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033023,
+          "name": "Taunting",
+          "desc": "Enemy target takes immediate action after being attacked <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s). This tally resets at the start of the enemy target's turn.",
+          "param": [
+            6
+          ]
+        },
+        {
+          "id": 3033025,
+          "name": "Interference",
+          "desc": "After the enemy target uses an attack, randomly causes <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> or <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> action delay to the attacked target.",
+          "param": [
+            0.05,
+            0.1
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305030131": {
+          "infinite_wave_id": 305030131,
+          "monster_group_id_list": [
+            1013020,
+            3003020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 351
+        },
+        "305030132": {
+          "infinite_wave_id": 305030132,
+          "monster_group_id_list": [
+            4064010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 351
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 304,
+    "name": "King in Check",
+    "damage_type": [
+      "Fire"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30503021,
+        "stage_type": "Challenge",
+        "stage_name": 8883840217250798000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30503021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3025016
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033028,
+        "name": "Resilient Armor+",
+        "desc": "Enemy target initially has <color=#f29e38ff><unbreak>#1[i]</unbreak></color> stacks of \"Resilient Armor+,\" and each stack reduces DMG taken by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>. Enemy targets lose 1 stack of \"Resilient Armor+\" each time their Toughness is reduced to 0. Stacks of this effect will reset at each of the enemy target's phase.",
+        "param": [
+          3,
+          0.15
+        ]
+      },
+      {
+        "id": 3033038,
+        "name": "Depowered",
+        "desc": "When entering combat, reduces ally target's Energy by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and decreases their Energy Regeneration Rate by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> outside of their turn for <color=#f29e38ff><unbreak>#3[i]</unbreak></color> turn(s).",
+        "param": [
+          0.5,
+          0.5,
+          2
+        ]
+      },
+      {
+        "id": 3033035,
+        "name": "Unending Refinement",
+        "desc": "After the enemy target takes DMG, reduces DMG taken by this unit by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and CRIT DMG taken by <color=#f29e38ff><unbreak>#3[i]%</unbreak></color>, stacking up to <color=#f29e38ff><unbreak>#2[i]</unbreak></color> time(s). These stacks are cleared when the enemy target's turn begins or when they enter the Weakness Break state. While the enemy target is in the Weakness Break state, stacks cannot be accumulated.",
+        "param": [
+          0.02,
+          10,
+          0.04
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305030211": {
+        "infinite_wave_id": 305030211,
+        "monster_group_id_list": [
+          3025016
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 354
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "King in Check: Plight",
+    "buff_list": [
+      {
+        "id": 3033032,
+        "name": "No Break No Rise",
+        "desc": "Increases all ally targets' Break Effect by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. Each time an enemy target's Toughness is reduced to 0, increases Break DMG taken by that target by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, stacking up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> times.",
+        "param": [
+          0.6,
+          0.15,
+          4
+        ]
+      },
+      {
+        "id": 3033033,
+        "name": "Impassioned Spirits",
+        "desc": "Increases all ally targets' ATK by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. When using \"Horizon's Echo From Afar,\" additionally increases all ally targets' ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, this effect is stackable.",
+        "param": [
+          0.4,
+          0.2
+        ]
+      },
+      {
+        "id": 3033034,
+        "name": "Seize the Moment",
+        "desc": "Increases all ally targets' DMG by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After an ally target uses an attack, applies Weakness corresponding to this unit's Type to the attacked enemy target. This effect is removed when the enemy target recovers from Weakness Break state.",
+        "param": [
+          0.4
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30503022,
+        "stage_type": "Challenge",
+        "stage_name": 8883840217250798000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30503022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3025016
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033029,
+        "name": "Resilient Armor++",
+        "desc": "Enemy target initially has <color=#f29e38ff><unbreak>#1[i]</unbreak></color> stacks of \"Resilient Armor++,\" and each stack reduces DMG taken by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>. Enemy targets lose 1 stack of \"Resilient Armor++\" each time their Toughness is reduced to 0. Stacks of this effect will reset at each of the enemy target's phase.",
+        "param": [
+          4,
+          0.15
+        ]
+      },
+      {
+        "id": 3033040,
+        "name": "Depowered++",
+        "desc": "When entering combat, reduces ally target's Energy by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and decreases their Energy Regeneration Rate by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> outside of their turn for <color=#f29e38ff><unbreak>#3[i]</unbreak></color> turn(s).",
+        "param": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "id": 3033036,
+        "name": "Unending Refinement+",
+        "desc": "After the enemy target takes DMG, reduces DMG taken by this unit by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and CRIT DMG taken by <color=#f29e38ff><unbreak>#3[i]%</unbreak></color>, stacking up to <color=#f29e38ff><unbreak>#2[i]</unbreak></color> time(s). These stacks are cleared when the enemy target's turn begins or when they enter the Weakness Break state. While the enemy target is in the Weakness Break state, stacks cannot be accumulated.",
+        "param": [
+          0.03,
+          10,
+          0.06
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305030221": {
+        "infinite_wave_id": 305030221,
+        "monster_group_id_list": [
+          3025016
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 352
+      }
+    }
+  }
+}

@@ -112,6 +112,14 @@ export type CEConfigStore = {
     monsters: MonsterStore[][];
 }
 
+export type OdysseyConfigStore = CEConfigStore & {
+    event_id: number;
+    difficulty_id: number;
+    level_id: number;
+    fortune_ids: number[];
+    benediction_ids: number[];
+}
+
 export interface Mics {
     avatars: Record<string, AvatarStore>,
     battle_type: string;
@@ -120,4 +128,5 @@ export interface Mics {
     as_config: ASConfigStore;
     ce_config: CEConfigStore;
     peak_config: PEAKConfigStore
+    odyssey_config: OdysseyConfigStore;
 }

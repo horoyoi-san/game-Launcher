@@ -4,6 +4,7 @@ import path from "node:path";
 import process from "node:process";
 import { downloadNanokaAsset } from "./nanokaAssets.mjs";
 import { readHsrBrotliJson } from "./readHsrData.mjs";
+import { enrichNanokaIndex, mergeNanokaNames } from "./nanokaNames.mjs";
 
 const DATA_DIR = path.resolve("data");
 const API_ROOT = "https://static.nanoka.cc";
@@ -45,8 +46,8 @@ async function fetchPool(items, limit, task) {
 }
 
 const localized = (source, previous = {}) => {
-  if (typeof source === "string") return { ...previous, en: source };
-  return { ...previous, ...(source && typeof source === "object" ? source : {}) };
+  if (typeof source === "string") return mergeNanokaNames(previous, { en: source });
+  return mergeNanokaNames(previous, source);
 };
 const nanokaLocalized = (source, previous = {}) => ({
   ...previous,
@@ -468,7 +469,10 @@ if (!version) throw new Error(`Nanoka manifest has no HSR ${requestedVersion} ve
 console.log(`Loading Nanoka HSR ${requestedVersion} data (${version})…`);
 
 const indexUrl = `${API_ROOT}/hsr/${version}/character.json`;
-const nanokaIndex = await fetchJson(indexUrl);
+const sourceIndex = await fetchJson(indexUrl);
+const nanokaIndex = requestedVersion === "latest"
+  ? await enrichNanokaIndex(sourceIndex, "character.json", manifest, fetchJson)
+  : sourceIndex;
 const currentIndex = await readBrotliJson(path.join(DATA_DIR, "avatar_index.json.br"));
 const newCharacterIds = [...new Set((Array.isArray(manifest?.hsr?.new?.character) ? manifest.hsr.new.character : [])
   .map(String)

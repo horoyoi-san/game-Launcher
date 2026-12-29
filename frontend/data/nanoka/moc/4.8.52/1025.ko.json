@@ -1,0 +1,1538 @@
+[
+  {
+    "id": 4401,
+    "name": "노름꾼의 곤경•1",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Wind"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      3003020
+    ],
+    "npc_monster_id_list2": [
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115011,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115012,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2023010
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4402,
+    "name": "노름꾼의 곤경•2",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Fire"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      3003010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115021,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013010
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 8003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115022,
+        "stage_type": "Challenge",
+        "stage_name": 9344842774432864000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012020,
+            "monster1": 3003010,
+            "monster2": 3012020
+          },
+          {
+            "monster0": 3003050,
+            "monster1": 3003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4403,
+    "name": "노름꾼의 곤경•3",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115031,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115032,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4404,
+    "name": "노름꾼의 곤경•4",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4033030
+    ],
+    "npc_monster_id_list2": [
+      3003041
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115041,
+        "stage_type": "Challenge",
+        "stage_name": 1605669051038619400,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033030
+          },
+          {
+            "monster0": 4033030,
+            "monster1": 4033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115042,
+        "stage_type": "Challenge",
+        "stage_name": 4192397861333581000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012020,
+            "monster1": 3003050,
+            "monster2": 3012020
+          },
+          {
+            "monster0": 3004010,
+            "monster1": 3003051,
+            "monster2": 3003041,
+            "monster3": 3003031
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4405,
+    "name": "노름꾼의 곤경•5",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1004020
+    ],
+    "npc_monster_id_list2": [
+      3003014
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115051,
+        "stage_type": "Challenge",
+        "stage_name": 3927571639738102000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3003040,
+            "monster2": 3002030
+          },
+          {
+            "monster0": 100402010,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115052,
+        "stage_type": "Challenge",
+        "stage_name": 12223446868998010000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8033010
+          },
+          {
+            "monster0": 3004020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4406,
+    "name": "노름꾼의 곤경•6",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Wind"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      3003020
+    ],
+    "npc_monster_id_list2": [
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115061,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115062,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2023010
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4407,
+    "name": "노름꾼의 곤경•7",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Fire"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      3003010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115071,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013010
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 8003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115072,
+        "stage_type": "Challenge",
+        "stage_name": 9344842774432864000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012020,
+            "monster1": 3003010,
+            "monster2": 3012020
+          },
+          {
+            "monster0": 3003050,
+            "monster1": 3003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4408,
+    "name": "노름꾼의 곤경•8",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115081,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115082,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4409,
+    "name": "노름꾼의 곤경•9",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4033030
+    ],
+    "npc_monster_id_list2": [
+      3003041
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115091,
+        "stage_type": "Challenge",
+        "stage_name": 1605669051038619400,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4032040,
+            "monster1": 4033030,
+            "monster2": 4032030
+          },
+          {
+            "monster0": 4033030,
+            "monster1": 4033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115092,
+        "stage_type": "Challenge",
+        "stage_name": 4192397861333581000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012020,
+            "monster1": 3003050,
+            "monster2": 3003030,
+            "monster3": 3012020
+          },
+          {
+            "monster0": 3004010,
+            "monster1": 3003051,
+            "monster2": 3003041,
+            "monster3": 3003031
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4410,
+    "name": "노름꾼의 곤경•<unbreak>10</unbreak>",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1004020
+    ],
+    "npc_monster_id_list2": [
+      3003014
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115101,
+        "stage_type": "Challenge",
+        "stage_name": 3927571639738102000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3003040,
+            "monster2": 2013020,
+            "monster3": 3002030
+          },
+          {
+            "monster0": 100402010,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115102,
+        "stage_type": "Challenge",
+        "stage_name": 12223446868998010000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 803301014,
+            "monster1": 1013020
+          },
+          {
+            "monster0": 3004020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4411,
+    "name": "노름꾼의 곤경•<unbreak>11</unbreak>",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder",
+      "Quantum"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      2004010
+    ],
+    "npc_monster_id_list2": [
+      4034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115111,
+        "stage_type": "Challenge",
+        "stage_name": 17021160864080100000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 285,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033010,
+            "monster1": 4033020
+          },
+          {
+            "monster0": 4033020,
+            "monster1": 200401007
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115112,
+        "stage_type": "Challenge",
+        "stage_name": 394586006630307500,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 285,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003020,
+            "monster1": 4013010,
+            "monster2": 4012050
+          },
+          {
+            "monster0": 4034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  },
+  {
+    "id": 4412,
+    "name": "노름꾼의 곤경•<unbreak>12</unbreak>",
+    "group_name": "노름꾼의 곤경",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 정예급 이상의 적 1기가 [기억의 표식]을 획득하며, 해당 효과는 다음 라운드 시작까지 지속된다. [기억의 표식]은 특수 <color=#f29e38ff>연소</color> 효과로, 보유자는 턴이 시작될 때마다 화염 속성 지속 피해를 받는다. 아군이 전투 스킬을 발동하여 [기억의 표식]을 보유한 목표를 공격하면 해당 목표 및 인접한 목표에게 공격자 공격력의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 추가 피해를 가한다",
+    "param": [
+      2.2,
+      1.8
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1014010
+    ],
+    "npc_monster_id_list2": [
+      8034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30115121,
+        "stage_type": "Challenge",
+        "stage_name": 7306112122138119000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 288,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2033010,
+            "monster1": 2013010
+          },
+          {
+            "monster0": 101401016,
+            "monster1": 2033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30115122,
+        "stage_type": "Challenge",
+        "stage_name": 3756729761605363700,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 289,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30138"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033010,
+            "monster1": 4033020
+          },
+          {
+            "monster0": 803401004
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-05-19 04:00:00",
+    "end_time": "2025-08-11 04:00:00"
+  }
+]

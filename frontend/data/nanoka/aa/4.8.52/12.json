@@ -1,0 +1,505 @@
+{
+  "id": 12,
+  "name": "Glee and Gloom",
+  "pre_level": [
+    {
+      "id": 1201,
+      "name": "Knight (I)",
+      "damage_type": [
+        "Thunder",
+        "Quantum"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30512011,
+          "stage_type": "Challenge",
+          "stage_name": 16451895588771373000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30512011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 2013010,
+              "monster1": 3013010
+            },
+            {
+              "monster0": 3013010,
+              "monster1": 3024020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033058,
+          "name": "Hemovore",
+          "desc": "At the start of ally targets' turns, they lose <color=#f29e38ff><unbreak>#1[i]</unbreak></color> HP. This effect can be fatal.",
+          "param": [
+            500
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305120111": {
+          "infinite_wave_id": 305120111,
+          "monster_group_id_list": [
+            2013010,
+            3013010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 370
+        },
+        "305120112": {
+          "infinite_wave_id": 305120112,
+          "monster_group_id_list": [
+            3013010,
+            3024020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 378
+        }
+      }
+    },
+    {
+      "id": 1202,
+      "name": "Knight (II)",
+      "damage_type": [
+        "Ice"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30512012,
+          "stage_type": "Challenge",
+          "stage_name": 7086853316639385000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "3"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30512012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 2023030,
+              "monster1": 8003020
+            },
+            {
+              "monster0": 8003020,
+              "monster1": 4013010
+            },
+            {
+              "monster0": 2023020,
+              "monster1": 2023030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033090,
+          "name": "Oblivion",
+          "desc": "Ally memosprites' CRIT DMG decreases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+          "param": [
+            1.5
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305120121": {
+          "infinite_wave_id": 305120121,
+          "monster_group_id_list": [
+            2023030,
+            8003020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 376
+        },
+        "305120122": {
+          "infinite_wave_id": 305120122,
+          "monster_group_id_list": [
+            8003020,
+            4013010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 376
+        },
+        "305120123": {
+          "infinite_wave_id": 305120123,
+          "monster_group_id_list": [
+            2023020,
+            2023030
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 376
+        }
+      }
+    },
+    {
+      "id": 1203,
+      "name": "Knight (III)",
+      "damage_type": [
+        "Physical",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30512013,
+          "stage_type": "Challenge",
+          "stage_name": 13970359017855680000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30512013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 2013020,
+              "monster1": 402301001
+            },
+            {
+              "monster0": 5024010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033093,
+          "name": "Tainted Remains",
+          "desc": "At the start of the battle, all ally characters lose HP equal to <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of their own Max HP.",
+          "param": [
+            0.5
+          ]
+        },
+        {
+          "id": 3033056,
+          "name": "Stability",
+          "desc": "Decreases the DMG dealt by all ally targets by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>, and decreases their DMG taken by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>.",
+          "param": [
+            0.1,
+            0.1
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305120131": {
+          "infinite_wave_id": 305120131,
+          "monster_group_id_list": [
+            2013020,
+            402301001
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 377
+        },
+        "305120132": {
+          "infinite_wave_id": 305120132,
+          "monster_group_id_list": [
+            5024010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 377
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 1204,
+    "name": "King in Check",
+    "damage_type": [
+      "Physical",
+      "Quantum",
+      "Imaginary"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30512021,
+        "stage_type": "Challenge",
+        "stage_name": 869427521006053800,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30512021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 503501202
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033093,
+        "name": "Tainted Remains",
+        "desc": "At the start of the battle, all ally characters lose HP equal to <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of their own Max HP.",
+        "param": [
+          0.5
+        ]
+      },
+      {
+        "id": 3033051,
+        "name": "Equilibrium",
+        "desc": "At the start of battle, <color=#f29e38ff><unbreak>#1[i]</unbreak></color> ally character(s) with the highest SPD have their SPD reduced by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and <color=#f29e38ff><unbreak>#3[i]</unbreak></color> ally character(s) with the lowest SPD have their SPD increased by <color=#f29e38ff><unbreak>#4[i]%</unbreak></color>.",
+        "param": [
+          1,
+          0.2,
+          1,
+          0.15
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305120211": {
+        "infinite_wave_id": 305120211,
+        "monster_group_id_list": [
+          503501202
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 369
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "King in Check: Plight",
+    "buff_list": [
+      {
+        "id": 3033096,
+        "name": "Cleanup Time",
+        "desc": "Increases the All-Type RES PEN for Basic ATK DMG dealt by ally characters by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>, and the conversion efficiency of Basic ATK DMG into \"Inglutition\" is equal to that of Elation DMG.",
+        "param": [
+          0.6
+        ]
+      },
+      {
+        "id": 3033060,
+        "name": "Chesty Chortle",
+        "desc": "Increases all allies' Elation by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. At the start of Aha Instant, allies additionally gain <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Punchline point(s).",
+        "param": [
+          0.5,
+          10
+        ]
+      },
+      {
+        "id": 3033066,
+        "name": "Navigator's Oath",
+        "desc": "Increases the All-Type RES PEN for the Skill DMG and Ultimate DMG dealt by the character in position 1 in the lineup by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+        "param": [
+          0.5
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30512022,
+        "stage_type": "Challenge",
+        "stage_name": 869427521006053800,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30512022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 503501202
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033094,
+        "name": "Tainted Remains+",
+        "desc": "At the start of the battle, all ally characters lose HP equal to <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of their own Max HP.",
+        "param": [
+          0.7
+        ]
+      },
+      {
+        "id": 3033052,
+        "name": "Equilibrium+",
+        "desc": "At the start of battle, <color=#f29e38ff><unbreak>#1[i]</unbreak></color> ally character(s) with the highest SPD have their SPD reduced by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and <color=#f29e38ff><unbreak>#3[i]</unbreak></color> ally character(s) with the lowest SPD have their SPD increased by <color=#f29e38ff><unbreak>#4[i]%</unbreak></color>.",
+        "param": [
+          2,
+          0.2,
+          1,
+          0.15
+        ]
+      },
+      {
+        "id": 3033072,
+        "name": "Scales+",
+        "desc": "Enemy targets initially have <color=#f29e38ff><unbreak>#1[i]</unbreak></color> stacks of this effect. Each stack reduces enemy targets' DMG taken by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>. Enemy targets lose 1 stack each time they are attacked. Stacks of this effect will reset during boss enemy phase transitions.",
+        "param": [
+          20,
+          0.03
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305120221": {
+        "infinite_wave_id": 305120221,
+        "monster_group_id_list": [
+          503501202
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 169
+      }
+    }
+  }
+}

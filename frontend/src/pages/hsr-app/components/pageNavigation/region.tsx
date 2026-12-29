@@ -15,7 +15,7 @@ export default function PageNavigationRegion() {
 
   return (
     <>
-      <aside className="relative z-20 hidden h-full w-[clamp(16rem,22vw,26.25rem)] shrink-0 overflow-hidden bg-transparent lg:flex">
+      <aside className="hsr-page-nav-sidebar relative z-20 hidden h-full shrink-0 overflow-y-auto bg-transparent lg:flex">
         <PageNavigation />
       </aside>
       <button

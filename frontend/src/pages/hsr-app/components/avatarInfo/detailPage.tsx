@@ -4,7 +4,7 @@ import Image from "next/image"
 import { useEffect, useMemo, useState } from "react"
 import { useRouter } from "next/navigation"
 import { useTranslations } from "next-intl"
-import { Image as ImageIcon, Maximize2, Plus, Sparkles, Star, User, X, Zap } from "lucide-react"
+import { Image as ImageIcon, Maximize2, Plus, Sparkles, User, X, Zap } from "lucide-react"
 import ParseText from "../parseText"
 import AbilityGrid from "./abilityGrid"
 import useCurrentDataStore from "@hsr/stores/currentDataStore"
@@ -185,9 +185,9 @@ export default function DetailPage() {
 
     return (
         <div className="w-full">
-            <div className="detail-page-layout grid min-h-[560px] w-full grid-cols-1 gap-8 lg:h-[calc(100dvh-8rem)] lg:min-h-[420px]">
+            <div className="detail-page-layout grid w-full">
                 <section
-                    className="group relative flex min-h-[440px] items-center justify-center overflow-x-clip overflow-y-visible lg:h-full lg:min-h-0 lg:overflow-x-visible"
+                    className="hsr-detail-art group relative flex min-h-0 min-w-0 items-center justify-center overflow-hidden"
                     aria-label={getNameChar(locale, transI18n, avatarSelected)}
                 >
                     <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(63,91,157,0.2),transparent_68%)]" />
@@ -198,7 +198,7 @@ export default function DetailPage() {
                             fill
                             unoptimized
                             sizes="(min-width: 1280px) 70vw, 100vw"
-                            className="pointer-events-none translate-y-10 scale-[1.05] object-contain opacity-10"
+                            className="pointer-events-none object-contain opacity-10"
                         />
                     )}
                     {avatarSelected.Image.AvatarCutinImgPath ? (
@@ -209,7 +209,7 @@ export default function DetailPage() {
                             unoptimized
                             priority
                             sizes="(min-width: 1280px) 70vw, 100vw"
-                            className="pointer-events-none -translate-y-4 scale-[0.82] object-contain drop-shadow-[0_24px_40px_rgba(0,0,0,0.45)]"
+                            className="pointer-events-none object-contain drop-shadow-[0_24px_40px_rgba(0,0,0,0.45)]"
                         />
                     ) : (
                         <Image
@@ -219,7 +219,7 @@ export default function DetailPage() {
                             unoptimized
                             priority
                             sizes="(min-width: 1280px) 70vw, 100vw"
-                            className="pointer-events-none -translate-y-4 scale-[0.82] object-contain drop-shadow-[0_24px_40px_rgba(0,0,0,0.45)]"
+                            className="pointer-events-none object-contain drop-shadow-[0_24px_40px_rgba(0,0,0,0.45)]"
                         />
                     )}
                     <button
@@ -233,13 +233,12 @@ export default function DetailPage() {
                     </button>
                 </section>
 
-                <aside className="flex min-w-0 flex-col gap-4 lg:-mt-2 lg:h-full lg:min-h-0">
+                <aside className="hsr-detail-sidebar flex min-h-0 min-w-0 flex-col">
                     <section className="hsr-character-details-panel flex min-h-0 flex-1 flex-col overflow-y-auto bg-transparent p-1">
                         <div className="mb-1 pb-1">
                             <div className="flex items-start justify-between gap-2">
                                 <div className="min-w-0 flex-1">
                     <h2 className="flex items-center gap-2 truncate text-2xl font-bold leading-tight text-base-content">
-                        <Star aria-hidden="true" className="h-5 w-5 shrink-0 text-base-content/65" />
                                         <ParseText locale={locale} text={getNameChar(locale, transI18n, avatarSelected)} />
                                     </h2>
                                     <div className="hsr-character-path mt-1 flex items-center gap-2 rounded-sm px-2 py-0.5 text-xl">
@@ -260,7 +259,7 @@ export default function DetailPage() {
                                     <span
                                         className="mt-0.5 flex items-center gap-2.5"
                                         role="img"
-                                        aria-label="Character promotion level: 6 steps"
+                                        aria-label={`Character promotion level: ${calcPromotion(userAvatar.level)} of 6`}
                                     >
                                         {Array.from({ length: 6 }, (_, index) => (
                                             <Image
@@ -273,6 +272,7 @@ export default function DetailPage() {
                                                 className="h-5 w-3.5 object-fill"
                                                 style={{
                                                     filter: "brightness(0) saturate(100%) invert(86%) sepia(30%) saturate(520%) hue-rotate(2deg) brightness(103%) contrast(92%)",
+                                                    opacity: index < calcPromotion(userAvatar.level) ? 1 : 0.25,
                                                 }}
                                             />
                                         ))}
@@ -549,8 +549,8 @@ export default function DetailPage() {
             )}
 
             {isArtModalOpen && (
-                <dialog className="modal modal-open z-9995 animate-in fade-in duration-200 p-2 sm:p-4" open aria-labelledby="character-art-title">
-                    <div className="modal-box hsr-menu-panel flex h-[92dvh] max-h-[92dvh] w-[96vw] max-w-[1440px] flex-col overflow-hidden p-0 text-[#202630]">
+                <dialog className="modal modal-open hsr-art-dialog z-9995" open aria-labelledby="character-art-title">
+                    <div className="modal-box hsr-menu-panel hsr-art-dialog-panel flex flex-col overflow-hidden p-0 text-[#202630]">
                         <div className="flex shrink-0 items-center justify-between border-b border-[#343b47] px-4 py-3 sm:px-6">
                             <div className="flex min-w-0 items-center gap-3">
                                 <span className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl border border-black/20 bg-white/60">

@@ -65,7 +65,7 @@ func (s *HoyoService) mutate(playerUID uint32, operation string, edit func(*zonN
 	if backup == "" {
 		return true, "No save changes were needed."
 	}
-	return true, fmt.Sprintf("%s. Cecilia stayed running; the edited UID save has a backup at %s", operation, backup)
+	return true, fmt.Sprintf("%s. zinni stayed running; the edited UID save has a backup at %s", operation, backup)
 }
 
 func catalogName(items []CatalogItem, id uint32) (CatalogItem, error) {

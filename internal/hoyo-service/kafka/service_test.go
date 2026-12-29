@@ -36,7 +36,7 @@ func TestCatalogItemByName(t *testing.T) {
 	}
 }
 
-func TestCatalogDiskItemByNameRemovesCeciliaSlotSuffix(t *testing.T) {
+func TestCatalogDiskItemByNameRemoveszinniSlotSuffix(t *testing.T) {
 	items := []CatalogItem{{ID: 31800, Name: "Thunder Metal"}}
 	for _, name := range []string{"Thunder Metal [6]", "Thunder Metal [1]"} {
 		item, found := catalogDiskItemByName(items, name)
@@ -45,7 +45,7 @@ func TestCatalogDiskItemByNameRemovesCeciliaSlotSuffix(t *testing.T) {
 		}
 	}
 	if _, found := catalogDiskItemByName(items, "Thunder Metal [7]"); found {
-		t.Fatal("invalid Cecilia equipment slot suffix should not be stripped")
+		t.Fatal("invalid zinni equipment slot suffix should not be stripped")
 	}
 }
 

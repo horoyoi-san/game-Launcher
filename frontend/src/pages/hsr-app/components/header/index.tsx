@@ -316,12 +316,12 @@ export default function Header() {
             toast.error(transI18n("failedToLoadData", { type: "battle" }))
             return
         }
-        const { avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config } = useUserDataStore.getState()
-        downloadJson("freesr-data", converterToFreeSRJson(avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config))
+        const { avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config, odyssey_config } = useUserDataStore.getState()
+        downloadJson("freesr-data", converterToFreeSRJson(avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config, odyssey_config))
     }
     const handleExportDatabase = () => {
-        const { avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config } = useUserDataStore.getState()
-        downloadJson("database-data", { avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config })
+        const { avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config, odyssey_config } = useUserDataStore.getState()
+        downloadJson("database-data", { avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config, odyssey_config })
     }
 
     return (

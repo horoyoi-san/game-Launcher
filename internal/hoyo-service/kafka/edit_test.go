@@ -47,7 +47,7 @@ func TestEquipmentNodeAcceptsPENSubstat(t *testing.T) {
 		t.Fatalf("equipmentNode() rejected PEN substat: %v", err)
 	}
 	if got := nodeString(disk.field("id").field("name")); got != "Branch & Blade Song [1]" {
-		t.Fatalf("equipment name = %q, want Cecilia's canonical slot name", got)
+		t.Fatalf("equipment name = %q, want zinni's canonical slot name", got)
 	}
 	property := disk.field("sub_properties").field("4")
 	if got := nodeString(property.field("key")); got != "PEN" {
@@ -55,7 +55,7 @@ func TestEquipmentNodeAcceptsPENSubstat(t *testing.T) {
 	}
 }
 
-func TestKafkaEquipmentNameUsesCeciliaTextMap(t *testing.T) {
+func TestKafkaEquipmentNameUseszinniTextMap(t *testing.T) {
 	name, err := kafkaEquipmentNameFromTextMap("Wuthering Salon", 5, []byte("Item_Equipment_33945_name\x00Wuthering Salon [5]\x00"))
 	if err != nil || name != "Wuthering Salon [5]" {
 		t.Fatalf("Kafka equipment name = %q, want Wuthering Salon [5]", name)

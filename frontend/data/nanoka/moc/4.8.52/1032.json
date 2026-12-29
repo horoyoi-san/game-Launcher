@@ -1,0 +1,1596 @@
+[
+  {
+    "id": 5101,
+    "name": "Duty Action (I)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Wind"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      3003020
+    ],
+    "npc_monster_id_list2": [
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122011,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122012,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2023010
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5102,
+    "name": "Duty Action (II)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      4013010
+    ],
+    "npc_monster_id_list2": [
+      3003020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122021,
+        "stage_type": "Challenge",
+        "stage_name": 14859544075813415000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4012030,
+            "monster1": 4013010,
+            "monster2": 4012030
+          },
+          {
+            "monster0": 4013010,
+            "monster1": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122022,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4012050,
+            "monster1": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5103,
+    "name": "Duty Action (III)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      8003040
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122031,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013010,
+            "monster2": 1012030
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122032,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 8003040,
+            "monster2": 8002010,
+            "monster3": 1012010
+          },
+          {
+            "monster0": 8002010,
+            "monster1": 8003040,
+            "monster2": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5104,
+    "name": "Duty Action (IV)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122041,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122042,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002030,
+            "monster1": 2013020,
+            "monster2": 2012010,
+            "monster3": 2002030
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5105,
+    "name": "Duty Action (V)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Wind"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      2004020
+    ],
+    "npc_monster_id_list2": [
+      2004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122051,
+        "stage_type": "Challenge",
+        "stage_name": 13535529983749532000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012040,
+            "monster1": 5013030,
+            "monster2": 8003010,
+            "monster3": 5012040
+          },
+          {
+            "monster0": 200402009
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122052,
+        "stage_type": "Challenge",
+        "stage_name": 17021160864080100000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012020,
+            "monster1": 4033020,
+            "monster2": 5012020
+          },
+          {
+            "monster0": 5012020,
+            "monster1": 4033020,
+            "monster2": 200401007,
+            "monster3": 5012020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5106,
+    "name": "Duty Action (VI)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Wind"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      3003020
+    ],
+    "npc_monster_id_list2": [
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122061,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122062,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2023010
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5107,
+    "name": "Duty Action (VII)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      4013010
+    ],
+    "npc_monster_id_list2": [
+      3003020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122071,
+        "stage_type": "Challenge",
+        "stage_name": 14859544075813415000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4012030,
+            "monster1": 4013010,
+            "monster2": 4012030
+          },
+          {
+            "monster0": 4013010,
+            "monster1": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122072,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4012050,
+            "monster1": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5108,
+    "name": "Duty Action (VIII)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      8003040
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122081,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013010,
+            "monster2": 1012030
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122082,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 8003040,
+            "monster2": 8002010,
+            "monster3": 1012010
+          },
+          {
+            "monster0": 8002010,
+            "monster1": 8003040,
+            "monster2": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5109,
+    "name": "Duty Action (IX)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      4013010
+    ],
+    "npc_monster_id_list2": [
+      1013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122091,
+        "stage_type": "Challenge",
+        "stage_name": 14859544075813415000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 401203005,
+            "monster1": 4013010,
+            "monster2": 401203005
+          },
+          {
+            "monster0": 8003020,
+            "monster1": 4013010,
+            "monster2": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122092,
+        "stage_type": "Challenge",
+        "stage_name": 16229653902150898000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 100202022,
+            "monster1": 1013020,
+            "monster2": 100202022
+          },
+          {
+            "monster0": 1013020,
+            "monster1": 1013020,
+            "monster2": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5110,
+    "name": "Duty Action (X)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Wind"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      1004010
+    ],
+    "npc_monster_id_list2": [
+      4044010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122101,
+        "stage_type": "Challenge",
+        "stage_name": 14813692740671814000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033030,
+            "monster1": 402302001
+          },
+          {
+            "monster0": 100401010,
+            "monster1": 402302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122102,
+        "stage_type": "Challenge",
+        "stage_name": 7318916243052571000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033010,
+            "monster1": 4033020
+          },
+          {
+            "monster0": 4044010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5111,
+    "name": "Duty Action (XI)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      4034010
+    ],
+    "npc_monster_id_list2": [
+      4064010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122111,
+        "stage_type": "Challenge",
+        "stage_name": 394586006630307500,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 266,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4013010,
+            "monster1": 2023030
+          },
+          {
+            "monster0": 4034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122112,
+        "stage_type": "Challenge",
+        "stage_name": 2590962765852260400,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 266,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3003020,
+            "monster1": 2013020
+          },
+          {
+            "monster0": 4064010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  },
+  {
+    "id": 5112,
+    "name": "Duty Action (XII)",
+    "group_name": "Duty Action",
+    "desc": "Increases CRIT DMG dealt by ally targets when they use their Ultimate by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After using an Ultimate, adds <color=#f29e38ff><unbreak>#2[i]</unbreak></color> hit(s) to \"Memory Turbulence,\" stacking up to <color=#f29e38ff><unbreak>#6[i]</unbreak></color> hit(s).\\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target.",
+    "param": [
+      0.5,
+      2,
+      0.12,
+      0.02,
+      0.012,
+      20
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      3024030
+    ],
+    "npc_monster_id_list2": [
+      5014020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30122121,
+        "stage_type": "Challenge",
+        "stage_name": 18134484362013514000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 293,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4053010,
+            "monster1": 4033020
+          },
+          {
+            "monster0": 3024030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30122122,
+        "stage_type": "Challenge",
+        "stage_name": 3416332227273864000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 293,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30145"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 402302001,
+            "monster1": 5023010
+          },
+          {
+            "monster0": 5014020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-03-16 04:00:00",
+    "end_time": "2026-06-01 04:00:00"
+  }
+]

@@ -38,7 +38,7 @@ export default function PageNavigation() {
   return (
       <div className="flex h-full w-full flex-col gap-4 px-3 py-4 md:px-1 md:py-6">
       {avatarSelected && (
-        <div className="flex min-h-18 items-center gap-4.5 px-6">
+        <div className="flex min-h-18 items-center gap-4.5 px-50">
           {baseType?.[avatarSelected.BaseType]?.Icon && (
             <Image
               src={`${process.env.CDN_URL}/${baseType[avatarSelected.BaseType].Icon}`}
@@ -51,7 +51,7 @@ export default function PageNavigation() {
           )}
           <div className="min-w-0">
             <p className="text-lg font-semibold tracking-wide text-primary md:text-xl">
-              {transI18n(currentPath === "lightcone-picker" ? "lightconePicker" : currentPath === "lightcone" ? "lightcone" : currentPath === "monster-setting" ? "monsterSetting" : "characterInformation")}
+              {transI18n(currentPath === "lightcone-picker" ? "lightconePicker" : detailMenu.find((item) => item.path === currentPath)?.label ?? "characterInformation")}
             </p>
             <p className="truncate text-base font-medium text-base-content/85 md:text-lg">
               {transI18n(avatarSelected.BaseType.toLowerCase())} / {getNameChar(locale, transI18n, avatarSelected)}
@@ -61,7 +61,7 @@ export default function PageNavigation() {
       )}
       <nav
         aria-label="Page navigation"
-        className="ml-2 mt-2 flex w-[calc(100%-1rem)] flex-col gap-3 md:ml-16 md:w-[calc(100%-4rem)] xl:ml-24 xl:w-[calc(100%-6rem)]"
+        className="hsr-page-nav-links mt-2 flex w-10 flex-col gap-2.5 overflow-y-auto px-5 md:mt-4 md:px-20"
       >
         {detailMenu.map((item) => {
           const isLightconePage = item.path === "lightcone" && currentPath === "lightcone-picker";

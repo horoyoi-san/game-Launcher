@@ -1,4 +1,5 @@
-import { ASConfigStore, AvatarStore, CEConfigStore, MOCConfigStore, PEAKConfigStore, PFConfigStore } from '@hsr/types';
+import { ASConfigStore, AvatarStore, CEConfigStore, MOCConfigStore, OdysseyConfigStore, PEAKConfigStore, PFConfigStore } from '@hsr/types';
+import { emptyOdysseyConfig } from '@hsr/helper/odysseyConfig';
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware';
 import { micsSchema } from '@hsr/zod';
@@ -13,6 +14,7 @@ interface UserDataState {
     as_config: ASConfigStore;
     peak_config: PEAKConfigStore;
     ce_config: CEConfigStore;
+    odyssey_config: OdysseyConfigStore;
     setAvatars: (newAvatars: { [key: string]: AvatarStore }) => void;
     setAvatar: (newAvatar: AvatarStore) => void;
     setBattleType: (newBattleType: string) => void;
@@ -21,6 +23,7 @@ interface UserDataState {
     setAsConfig: (newAsConfig: ASConfigStore) => void;
     setPeakConfig: (newPeakConfig: PEAKConfigStore) => void;
     setCeConfig: (newCeConfig: CEConfigStore) => void;
+    setOdysseyConfig: (config: OdysseyConfigStore) => void;
 }
 
 type UserDataPersistedState = Pick<
@@ -32,12 +35,14 @@ type UserDataPersistedState = Pick<
     | "as_config"
     | "peak_config"
     | "ce_config"
+    | "odyssey_config"
 >;
 
 const useUserDataStore = create<UserDataState>()(
     persist<UserDataState, [], [], UserDataPersistedState>(
         (set) => ({
             avatars: {},
+            odyssey_config: { ...emptyOdysseyConfig },
             battle_type: "",
             moc_config: {
                 event_id: 0,
@@ -94,6 +99,7 @@ const useUserDataStore = create<UserDataState>()(
             setAsConfig: (newAsConfig: ASConfigStore) => set({ as_config: newAsConfig }),
             setPeakConfig: (newPeakConfig: PEAKConfigStore) => set({ peak_config: newPeakConfig }),
             setCeConfig: (newCeConfig: CEConfigStore) => set({ ce_config: newCeConfig }),
+            setOdysseyConfig: (odyssey_config: OdysseyConfigStore) => set({ odyssey_config }),
         }),
         {
             name: 'user-data-storage',
@@ -106,6 +112,7 @@ const useUserDataStore = create<UserDataState>()(
                 as_config: state.as_config,
                 peak_config: state.peak_config,
                 ce_config: state.ce_config,
+                odyssey_config: state.odyssey_config,
             }),
         }
     )

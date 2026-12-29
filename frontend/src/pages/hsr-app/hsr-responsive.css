@@ -1,0 +1,386 @@
+/* Size the detail view to the space left after the launcher rail and avatar strip. */
+.hsr-app .hsr-page-nav-sidebar {
+    width: clamp(128px, 50vw, 720px);
+    min-width: 25%;
+    overflow-x: hidden;
+}
+.hsr-app .hsr-page-nav-sidebar > div {
+    min-width: 100%;
+    width: 100%;
+}
+.hsr-app .hsr-page-nav-sidebar > div > div:first-child {
+    min-width: 0;
+    padding-inline: clamp(6px, .8vw, 14px);
+    gap: 50px;
+}
+.hsr-app .hsr-page-nav-links {
+    margin: 8px 0 0;
+    width: 100%;
+    gap: clamp(4px, 1vh, 12px);
+}
+.hsr-app .hsr-page-nav-links button {
+    min-width: 0;
+    padding: clamp(4px, .7vh, 9px) clamp(6px, .8vw, 14px);
+    gap: clamp(6px, .8vw, 14px);
+    font-size: clamp(13px, 1.15vw, 19px);
+}
+.hsr-app .hsr-page-nav-links button > span:first-child {
+    width: clamp(30px, 5.8vh, 48px);
+    height: clamp(30px, 5.8vh, 48px);
+}
+.hsr-app .hsr-page-nav-links button > span:first-child img {
+    width: 75%;
+    height: 75%;
+}
+.hsr-app .hsr-page-nav-links button > span:last-child {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.25;
+}
+.hsr-app .hsr-page-nav-sidebar > div > div:first-child p {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    overflow-wrap: anywhere;
+}
+.hsr-app [data-page-scroll]:has(.detail-page-scroll-lock) {
+    overflow: hidden;
+    justify-content: flex-start;
+    padding-bottom: 2px;
+}
+.hsr-app [data-page-scroll]:has(.detail-page-scroll-lock) > div {
+    display: flex;
+    flex: 1;
+    height: 100%;
+    min-height: 0;
+    min-width: 0;
+}
+.hsr-app .detail-page-scroll-lock {
+    display: flex;
+    height: 100%;
+    min-height: 0;
+    min-width: 0;
+}
+.hsr-app .detail-page-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 35%);
+    grid-template-rows: minmax(0, 1fr);
+    height: 100%;
+    min-height: 0;
+    gap: clamp(10px, 1.4vw, 28px);
+}
+.hsr-app .hsr-detail-art,
+.hsr-app .hsr-detail-sidebar {
+    min-height: 0;
+    min-width: 0;
+}
+.hsr-app .hsr-detail-sidebar {
+    gap: clamp(6px, 1.2vh, 18px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+.hsr-app .hsr-detail-sidebar > section:first-child {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.hsr-app .hsr-ability-grid {
+    min-width: 0;
+    min-height: clamp(190px, 30vh, 310px);
+    gap: clamp(4px, .6vw, 12px);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.hsr-app .hsr-ability-grid button > span:first-child {
+    width: clamp(32px, 4vw, 64px);
+    height: clamp(32px, 4vw, 64px);
+}
+.hsr-app .hsr-ability-grid button {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    font-size: clamp(11px, 1vw, 16px);
+}
+.hsr-app [data-page-scroll]:has(.detail-page-scroll-lock) > footer {
+    position: static;
+    flex: none;
+    align-self: flex-end;
+    font-size: 10px;
+}
+@media (max-height: 800px) {
+    .hsr-app .hsr-detail-sidebar > section:first-child {
+        padding: 2px;
+    }
+    .hsr-app .hsr-detail-sidebar > section:nth-child(2) {
+        height: clamp(52px, 10vh, 80px);
+    }
+    .hsr-app .hsr-detail-sidebar .hsr-character-stat-row {
+        min-height: 22px;
+        font-size: clamp(13px, 2.2vh, 17px);
+    }
+    .hsr-app .hsr-detail-sidebar h2 {
+        font-size: clamp(18px, 3vh, 24px);
+    }
+}
+@media (max-width: 900px) {
+    .hsr-app .detail-page-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(190px, 42%);
+    }
+}
+@media (max-width: 560px) {
+    .hsr-app [data-page-scroll]:has(.detail-page-scroll-lock) {
+        overflow-y: auto;
+    }
+    .hsr-app .detail-page-layout {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(130px, 32dvh) auto;
+        height: auto;
+    }
+    .hsr-app .detail-page-scroll-lock {
+        height: auto;
+    }
+}
+
+
+/* Keep the avatar selector clear of the window edge. */
+.hsr-app .detail-avatar-strip {
+    padding-top: clamp(6px, 1.2vh, 14px);
+    flex-shrink: 0;
+    min-width: 0;
+}
+.hsr-app .avatar-strip-scroll {
+    padding-left: 12px;
+    padding-right: 12px;
+}
+.hsr-app [data-page-scroll]:has(.hsr-trace-layout, .hsr-lightcone-detail) {
+    overflow: hidden;
+    justify-content: flex-start;
+    padding-bottom: 2px;
+}
+.hsr-app [data-page-scroll]:has(.hsr-trace-layout, .hsr-lightcone-detail) > div {
+    display: flex;
+    flex: 1;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+}
+.hsr-trace-layout {
+    display: flex;
+    height: 100%;
+    min-height: 0;
+    align-items: stretch;
+}
+.hsr-trace-body {
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+    gap: 4px;
+    padding: 8px;
+}
+.hsr-trace-body > div:first-child {
+    flex: 1;
+    min-height: 0;
+    container-type: size;
+    align-items: center;
+}
+.hsr-trace-stage {
+    width: min(100cqw, calc(100cqh - 12px), 800px);
+    flex: none;
+}
+.hsr-trace-actions {
+    flex: none;
+}
+.hsr-trace-inspector {
+    position: relative;
+    inset: auto;
+    width: clamp(220px, 30%, 400px);
+    flex: none;
+    min-height: 0;
+}
+.hsr-lightcone-detail {
+    height: 100%;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 35%);
+    grid-template-rows: minmax(0, 1fr);
+    align-items: stretch;
+}
+.hsr-lightcone-detail > section {
+    min-height: 0;
+    min-width: 0;
+    overflow: hidden;
+}
+.hsr-lightcone-detail .lightcone-card-stage {
+    height: min(80%, 620px);
+    width: auto;
+    min-height: 0;
+    aspect-ratio: 2 / 3;
+    max-width: 85%;
+}
+.hsr-lightcone-detail > aside {
+    position: relative;
+    inset: auto;
+    width: auto;
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+    padding-bottom: 48px;
+}
+.hsr-app [data-page-scroll]:has(.hsr-trace-layout, .hsr-lightcone-detail) > footer {
+    position: static;
+    flex: none;
+    align-self: flex-end;
+}
+.hsr-app .hsr-art-dialog {
+    position: fixed;
+    inset: 0 0 0 var(--launcher-rail-width);
+    width: auto;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: clamp(12px, 2vw, 28px);
+    display: grid;
+    place-items: center;
+}
+.hsr-app .hsr-art-dialog > .hsr-art-dialog-panel {
+    width: min(100%, 1440px) !important;
+    max-width: 100% !important;
+    height: min(100%, 900px);
+    max-height: 100%;
+    min-height: 0;
+    margin: 0;
+}
+@media (max-height: 800px) {
+    .hsr-trace-body { padding: 4px; }
+    .hsr-app .hsr-art-dialog { padding: 12px; }
+}
+
+
+/* Compact navigation on smaller launcher windows. */
+.hsr-app .hsr-page-nav-sidebar {
+    width: clamp(132px, 10.5vw, 210px);
+}
+.hsr-app .hsr-page-nav-links button {
+    padding-inline: 4px;
+    gap: 5px;
+    font-size: clamp(11px, .9vw, 16px);
+}
+.hsr-app .hsr-page-nav-links button > span:first-child {
+    width: clamp(26px, 3vw, 40px);
+    height: clamp(26px, 3vw, 40px);
+}
+.hsr-app .hsr-page-nav-links button > span:first-child img {
+    width: 72%;
+    height: 72%;
+}
+.hsr-app .hsr-page-nav-sidebar > div > div:first-child {
+    gap: 6px;
+    padding-inline: 4px;
+}
+.hsr-app .hsr-page-nav-sidebar > div > div:first-child img {
+    width: clamp(26px, 3vw, 40px);
+    height: clamp(26px, 3vw, 40px);
+}
+.hsr-app .hsr-page-nav-sidebar > div > div:first-child p {
+    font-size: clamp(11px, 1vw, 17px);
+}
+.hsr-create-lightcone-panel {
+    width: min(900px, 100%);
+    max-width: 100%;
+    height: min(88dvh, 900px);
+    max-height: calc(100dvh - 32px);
+}
+.hsr-create-lightcone-panel > div:first-child {
+    min-height: 48px;
+    padding-inline: 20px;
+}
+.hsr-create-lightcone-panel > div:nth-child(2) {
+    padding: 12px 20px;
+}
+.hsr-create-lightcone-panel > div:nth-child(2) label {
+    font-size: 13px;
+}
+.hsr-create-lightcone-panel > div:nth-child(2) > div {
+    height: 36px;
+}
+.hsr-create-lightcone-panel input {
+    font-size: 14px;
+}
+.hsr-create-lightcone-panel > div:nth-child(3) {
+    padding: 16px 20px;
+}
+.hsr-lightcone-path-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.hsr-lightcone-path-grid button {
+    min-height: 38px;
+}
+.hsr-lightcone-create-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(120px, 100%), 1fr));
+}
+.hsr-lightcone-create-grid button > span:not(.absolute) {
+    font-size: 12px;
+    min-height: 32px;
+}
+.hsr-create-lightcone-panel footer button {
+    min-height: 34px;
+    font-size: 13px;
+}
+@media (max-width: 560px) {
+    .hsr-lightcone-path-grid { grid-template-columns: 1fr; }
+}
+
+
+/* The Eidolon stage and its details share the available content area. */
+.hsr-app [data-page-scroll]:has(.hsr-eidolon-layout) {
+    overflow: hidden;
+    justify-content: flex-start;
+    padding: 0 6px 2px 0;
+}
+.hsr-app [data-page-scroll]:has(.hsr-eidolon-layout) > div {
+    display: flex;
+    flex: 1;
+    height: 100%;
+    min-height: 0;
+    min-width: 0;
+}
+.hsr-app [data-page-scroll]:has(.hsr-eidolon-layout) > footer {
+    position: static;
+    flex: none;
+    align-self: flex-end;
+}
+.hsr-eidolon-layout {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    gap: clamp(8px, 1vw, 18px);
+    justify-items: start;
+}
+.hsr-eidolon-layout.hsr-eidolon-selected {
+    grid-template-columns: minmax(0, 1fr) clamp(210px, 28%, 380px);
+}
+.hsr-eidolon-stage {
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+}
+.hsr-eidolon-details {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.hsr-eidolon-details > button:last-child {
+    flex-shrink: 0;
+}
+@media (max-width: 700px) {
+    .hsr-eidolon-layout.hsr-eidolon-selected {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 1fr) minmax(100px, 32%);
+    }
+    .hsr-eidolon-details { border-left: 0; }
+}
+

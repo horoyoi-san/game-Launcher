@@ -7,6 +7,7 @@ import {
     ConfigJsonAvatar,
     ConfigJsonWarning,
     MOCConfigStore,
+    OdysseyConfigStore,
     PEAKConfigStore,
     PFConfigStore,
 } from "@hsr/types"
@@ -42,6 +43,7 @@ export type BuildConfigJsonParams = {
     asConfig: ASConfigStore
     ceConfig: CEConfigStore
     peakConfig: PEAKConfigStore
+    odysseyConfig?: OdysseyConfigStore
 }
 
 export type BuildConfigJsonResult = {
@@ -73,6 +75,7 @@ export function buildConfigJson(params: BuildConfigJsonParams): BuildConfigJsonR
         params.asConfig,
         params.ceConfig,
         params.peakConfig,
+        params.odysseyConfig,
     )
 
     const avatarConfig: ConfigJsonAvatar[] = []
@@ -173,7 +176,7 @@ export function buildConfigJson(params: BuildConfigJsonParams): BuildConfigJsonR
     const monsterLevel = levels.length > 0 ? Math.max(...levels) : FALLBACK_MONSTER_LEVEL
 
     const cycleCount =
-        battleType === "MOC" ? battle.cycle_count : battleType === "PF" ? 4 : 30
+        battleType === "MOC" || battleType === "ODYSSEY" ? battle.cycle_count : battleType === "PF" ? 4 : 30
 
     return {
         config: {

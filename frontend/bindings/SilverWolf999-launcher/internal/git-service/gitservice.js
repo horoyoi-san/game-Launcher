@@ -7,10 +7,11 @@
 import { Call as $Call, CancellablePromise as $CancellablePromise, Create as $Create } from "@wailsio/runtime";
 
 /**
+ * @param {string} release
  * @returns {$CancellablePromise<[boolean, string]>}
  */
-export function BuildKafkaServer() {
-    return $Call.ByID(2709335721);
+export function BuildKafkaServer(release) {
+    return $Call.ByID(2709335721, release);
 }
 
 /**

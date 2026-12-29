@@ -1,0 +1,1593 @@
+[
+  {
+    "id": 4301,
+    "name": "Lupine Moon-Devourer (I)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114011,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114012,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002030,
+            "monster1": 2013020,
+            "monster2": 2002030
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4302,
+    "name": "Lupine Moon-Devourer (II)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      8003040
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114021,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012010,
+            "monster1": 1013010,
+            "monster2": 1012010
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114022,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 8003040,
+            "monster2": 3002010
+          },
+          {
+            "monster0": 8003040,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4303,
+    "name": "Lupine Moon-Devourer (III)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      2013010
+    ],
+    "npc_monster_id_list2": [
+      3003020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114031,
+        "stage_type": "Challenge",
+        "stage_name": 6099984704558275000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2011010,
+            "monster1": 2013010,
+            "monster2": 2011020
+          },
+          {
+            "monster0": 2013010,
+            "monster1": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114032,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4304,
+    "name": "Lupine Moon-Devourer (IV)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4023010
+    ],
+    "npc_monster_id_list2": [
+      1004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114041,
+        "stage_type": "Challenge",
+        "stage_name": 8036735044007088000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4023010
+          },
+          {
+            "monster0": 4023010,
+            "monster1": 4033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114042,
+        "stage_type": "Challenge",
+        "stage_name": 14813692740671814000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1023020,
+            "monster1": 3003030
+          },
+          {
+            "monster0": 100401010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4305,
+    "name": "Lupine Moon-Devourer (V)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Ice"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4033020
+    ],
+    "npc_monster_id_list2": [
+      3024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114051,
+        "stage_type": "Challenge",
+        "stage_name": 4122473837421904400,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4032030,
+            "monster1": 4033020,
+            "monster2": 4032010
+          },
+          {
+            "monster0": 4033020,
+            "monster1": 8003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114052,
+        "stage_type": "Challenge",
+        "stage_name": 14805961183082142000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003020,
+            "monster1": 1003010
+          },
+          {
+            "monster0": 3024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4306,
+    "name": "Lupine Moon-Devourer (VI)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114061,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114062,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002030,
+            "monster1": 2013020,
+            "monster2": 2002030
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4307,
+    "name": "Lupine Moon-Devourer (VII)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      8003040
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114071,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012010,
+            "monster1": 1013010,
+            "monster2": 1012010
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114072,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 8003040,
+            "monster2": 3002010
+          },
+          {
+            "monster0": 8003040,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4308,
+    "name": "Lupine Moon-Devourer (VIII)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      2013010
+    ],
+    "npc_monster_id_list2": [
+      3003020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114081,
+        "stage_type": "Challenge",
+        "stage_name": 6099984704558275000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2011010,
+            "monster1": 2013010,
+            "monster2": 2011020
+          },
+          {
+            "monster0": 2013010,
+            "monster1": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114082,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4309,
+    "name": "Lupine Moon-Devourer (IX)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4023010
+    ],
+    "npc_monster_id_list2": [
+      1004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114091,
+        "stage_type": "Challenge",
+        "stage_name": 8036735044007088000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4023010
+          },
+          {
+            "monster0": 4023010,
+            "monster1": 4033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114092,
+        "stage_type": "Challenge",
+        "stage_name": 14813692740671814000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1023020,
+            "monster1": 3003030
+          },
+          {
+            "monster0": 100401010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4310,
+    "name": "Lupine Moon-Devourer (X)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Ice"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4033020
+    ],
+    "npc_monster_id_list2": [
+      3024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114101,
+        "stage_type": "Challenge",
+        "stage_name": 4122473837421904400,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4032030,
+            "monster1": 4033020,
+            "monster2": 4032010
+          },
+          {
+            "monster0": 4033020,
+            "monster1": 8003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114102,
+        "stage_type": "Challenge",
+        "stage_name": 14805961183082142000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003020,
+            "monster1": 1003010
+          },
+          {
+            "monster0": 3024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4311,
+    "name": "Lupine Moon-Devourer (XI)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Quantum",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4014030
+    ],
+    "npc_monster_id_list2": [
+      3024020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114111,
+        "stage_type": "Challenge",
+        "stage_name": 9761341926756168000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 285,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4014030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114112,
+        "stage_type": "Challenge",
+        "stage_name": 16451895588771373000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 285,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2023030,
+            "monster1": 1013010
+          },
+          {
+            "monster0": 3024020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4312,
+    "name": "Lupine Moon-Devourer (XII)",
+    "group_name": "Lupine Moon-Devourer",
+    "desc": "After the ally character in position 1 uses their Ultimate, both they and their memosprite will gain \"Memory Imprint,\" lasting for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> turn(s). Increases DMG dealt by targets with \"Memory Imprint\" by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and adds <color=#f29e38ff><unbreak>#3[i]</unbreak></color> Hits Per Action to \"Memory Turbulence,\" up to <color=#f29e38ff><unbreak>#4[i]</unbreak></color> Hit(s).\\nAt the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to random enemy target with each Hit Per Action.",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Physical"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      8024011
+    ],
+    "npc_monster_id_list2": [
+      2034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114121,
+        "stage_type": "Challenge",
+        "stage_name": 12687103214276588000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 286,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 402302001,
+            "monster1": 4013010
+          },
+          {
+            "monster0": 802401107,
+            "monster1": 402302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114122,
+        "stage_type": "Challenge",
+        "stage_name": 4307424808395091500,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 287,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033010,
+            "monster1": 4033030,
+            "monster2": 4032030
+          },
+          {
+            "monster0": 2034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  }
+]

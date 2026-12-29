@@ -229,7 +229,7 @@ export default function AvatarBar({ onClose, layout = "grid", compact = false }:
 
             {layout === "strip" ? (
                 <div
-                    className="avatar-strip-scroll flex min-w-0 items-center gap-4 overflow-x-auto py-2 pl-12"
+                    className="avatar-strip-scroll flex min-w-0 items-center gap-4 overflow-x-auto py-1 pl-20"
                     onWheel={(event) => {
                         if (Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
                         event.preventDefault();

@@ -1,0 +1,514 @@
+{
+  "id": 7,
+  "name": "The Humming Laughter",
+  "pre_level": [
+    {
+      "id": 701,
+      "name": "Knight (I)",
+      "damage_type": [
+        "Fire",
+        "Thunder"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30507011,
+          "stage_type": "Challenge",
+          "stage_name": 5330384923626977000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30507011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5012090,
+              "monster1": 5023020,
+              "monster2": 5012040,
+              "monster3": 5012090
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033038,
+          "name": "Depowered",
+          "desc": "When entering combat, reduces ally target's Energy by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and decreases their Energy Regeneration Rate by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> outside of their turn for <color=#f29e38ff><unbreak>#3[i]</unbreak></color> turn(s).",
+          "param": [
+            0.5,
+            0.5,
+            2
+          ]
+        },
+        {
+          "id": 3033063,
+          "name": "Flow Break",
+          "desc": "Each time after an enemy target is attacked by allies, DMG taken by them decreases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and CRIT DMG taken decreases by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, stacking up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s). This effect changes to decreasing by <color=#f29e38ff><unbreak>#4[i]</unbreak></color> stack(s) after the enemy target receives a Follow-Up ATK or when Aha Instant ends.",
+          "param": [
+            0.02,
+            0.04,
+            10,
+            5
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305070111": {
+          "infinite_wave_id": 305070111,
+          "monster_group_id_list": [
+            5012090,
+            5023020,
+            5012040,
+            5012090,
+            5012040
+          ],
+          "max_monster_count": 20,
+          "max_teammate_count": 4,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 356
+        }
+      }
+    },
+    {
+      "id": 702,
+      "name": "Knight (II)",
+      "damage_type": [
+        "Fire",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30507012,
+          "stage_type": "Challenge",
+          "stage_name": 3416332227273864000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30507012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5012010,
+              "monster1": 5013030,
+              "monster2": 5013040,
+              "monster3": 5012010
+            },
+            {
+              "monster0": 5014020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033057,
+          "name": "Stability+",
+          "desc": "Decreases the DMG dealt by all ally targets by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>, and decreases their DMG taken by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>.",
+          "param": [
+            0.2,
+            0.1
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305070121": {
+          "infinite_wave_id": 305070121,
+          "monster_group_id_list": [
+            5012010,
+            5013030,
+            5013040,
+            5012010
+          ],
+          "max_monster_count": 4,
+          "max_teammate_count": 4,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 367
+        },
+        "305070122": {
+          "infinite_wave_id": 305070122,
+          "monster_group_id_list": [
+            5014020
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 367
+        }
+      }
+    },
+    {
+      "id": 703,
+      "name": "Knight (III)",
+      "damage_type": [
+        "Ice",
+        "Quantum"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30507013,
+          "stage_type": "Challenge",
+          "stage_name": 4393863772468710400,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30507013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5013050,
+              "monster1": 4013010
+            },
+            {
+              "monster0": 4014020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033058,
+          "name": "Hemovore",
+          "desc": "At the start of ally targets' turns, they lose <color=#f29e38ff><unbreak>#1[i]</unbreak></color> HP. This effect can be fatal.",
+          "param": [
+            500
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305070131": {
+          "infinite_wave_id": 305070131,
+          "monster_group_id_list": [
+            5013050,
+            4013010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 370
+        },
+        "305070132": {
+          "infinite_wave_id": 305070132,
+          "monster_group_id_list": [
+            4014020
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 370
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 704,
+    "name": "King in Check",
+    "damage_type": [
+      "Physical",
+      "Ice",
+      "Imaginary"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30507021,
+        "stage_type": "Challenge",
+        "stage_name": 2875355798515978000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30507021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5013040,
+            "monster1": 4053020,
+            "monster2": 5012010
+          },
+          {
+            "monster0": 802501003
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033058,
+        "name": "Hemovore",
+        "desc": "At the start of ally targets' turns, they lose <color=#f29e38ff><unbreak>#1[i]</unbreak></color> HP. This effect can be fatal.",
+        "param": [
+          500
+        ]
+      },
+      {
+        "id": 3033063,
+        "name": "Flow Break",
+        "desc": "Each time after an enemy target is attacked by allies, DMG taken by them decreases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and CRIT DMG taken decreases by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, stacking up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s). This effect changes to decreasing by <color=#f29e38ff><unbreak>#4[i]</unbreak></color> stack(s) after the enemy target receives a Follow-Up ATK or when Aha Instant ends.",
+        "param": [
+          0.02,
+          0.04,
+          10,
+          5
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305070211": {
+        "infinite_wave_id": 305070211,
+        "monster_group_id_list": [
+          5013040,
+          4053020,
+          5012100
+        ],
+        "max_monster_count": 3,
+        "max_teammate_count": 3,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 368
+      },
+      "305070212": {
+        "infinite_wave_id": 305070212,
+        "monster_group_id_list": [
+          802501003
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 368
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "King in Check: Plight",
+    "buff_list": [
+      {
+        "id": 3033060,
+        "name": "Chesty Chortle",
+        "desc": "Increases all allies' Elation by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. At the start of Aha Instant, allies additionally gain <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Punchline point(s).",
+        "param": [
+          0.5,
+          10
+        ]
+      },
+      {
+        "id": 3033061,
+        "name": "Electrical Firestorm",
+        "desc": "Adds Fire Weakness and Lightning Weakness to \"Starcrusher Swarm King: Skaracabaz (Synthetic)\" and its summons, and decreases the Fire RES and Lightning RES of the above targets by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+        "param": [
+          0.6
+        ]
+      },
+      {
+        "id": 3033062,
+        "name": "Shatter the Adamant",
+        "desc": "Increases DMG dealt by all ally targets by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. After each time an ally target defeats an enemy target, additionally increases the DMG dealt by this unit by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>. This effect is stackable.",
+        "param": [
+          0.3,
+          0.03
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30507022,
+        "stage_type": "Challenge",
+        "stage_name": 2875355798515978000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30507022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5013040,
+            "monster1": 4053020,
+            "monster2": 5012010
+          },
+          {
+            "monster0": 802501003
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033059,
+        "name": "Hemovore+",
+        "desc": "At the start of ally targets' turns, they lose <color=#f29e38ff><unbreak>#1[i]</unbreak></color> HP. This effect can be fatal.",
+        "param": [
+          1000
+        ]
+      },
+      {
+        "id": 3033064,
+        "name": "Flow Break+",
+        "desc": "Each time after an enemy target is attacked by allies, DMG taken by them decreases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and CRIT DMG taken decreases by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, stacking up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s). This effect changes to decreasing by <color=#f29e38ff><unbreak>#4[i]</unbreak></color> stack(s) after the enemy target receives a Follow-Up ATK or when Aha Instant ends.",
+        "param": [
+          0.03,
+          0.06,
+          10,
+          5
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305070221": {
+        "infinite_wave_id": 305070221,
+        "monster_group_id_list": [
+          5013040,
+          4053020,
+          5012100
+        ],
+        "max_monster_count": 3,
+        "max_teammate_count": 3,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 369
+      },
+      "305070222": {
+        "infinite_wave_id": 305070222,
+        "monster_group_id_list": [
+          802501003
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 369
+      }
+    }
+  }
+}

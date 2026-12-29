@@ -124,7 +124,7 @@ export default function AbilityGrid({ skills, skillLevels, locale, ultimateCost,
 
     return (
         <>
-            <div className="relative mx-auto grid min-h-[310px] w-full max-w-[23rem] grid-cols-3 grid-rows-3 items-center justify-items-center gap-x-3 gap-y-3">
+            <div className="hsr-ability-grid relative mx-auto grid w-full max-w-[23rem] grid-cols-3 grid-rows-3 items-center justify-items-center">
                 {pathIcon && (
                     <Image
                         src={`${process.env.CDN_URL}/${pathIcon}`}

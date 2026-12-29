@@ -25,8 +25,8 @@ func withPlayerSave(playerUID uint32, update func(*zonNode) (bool, error)) (stri
 	if err != nil {
 		return "", fmt.Errorf("resolve Kafka folder: %w", err)
 	}
-	executable := filepath.Join(serverDir, "zig-out", "bin", "cecilia.exe")
-	savePath := filepath.Join(serverDir, "cecilia-storage", "players", strconv.FormatUint(uint64(playerUID), 10)+".bin")
+	executable := filepath.Join(serverDir, "zig-out", "bin", "zinni.exe")
+	savePath := filepath.Join(serverDir, "zinni-storage", "players", strconv.FormatUint(uint64(playerUID), 10)+".bin")
 	if info, err := os.Stat(executable); err != nil || !info.Mode().IsRegular() {
 		return "", fmt.Errorf("Kafka save tools are missing; build the Kafka server first (%s)", executable)
 	}
@@ -132,8 +132,8 @@ func loadPlayerZON(playerUID uint32) (*zonNode, error) {
 	if err != nil {
 		return nil, fmt.Errorf("resolve Kafka folder: %w", err)
 	}
-	executable := filepath.Join(serverDir, "zig-out", "bin", "cecilia.exe")
-	savePath := filepath.Join(serverDir, "cecilia-storage", "players", strconv.FormatUint(uint64(playerUID), 10)+".bin")
+	executable := filepath.Join(serverDir, "zig-out", "bin", "zinni.exe")
+	savePath := filepath.Join(serverDir, "zinni-storage", "players", strconv.FormatUint(uint64(playerUID), 10)+".bin")
 	if info, err := os.Stat(executable); err != nil || !info.Mode().IsRegular() {
 		return nil, fmt.Errorf("Kafka save tools are missing; build the Kafka server first (%s)", executable)
 	}
@@ -146,7 +146,7 @@ func loadPlayerZON(playerUID uint32) (*zonNode, error) {
 	}
 	defer os.RemoveAll(workDir)
 	zonPath := filepath.Join(workDir, "player.zon")
-	if err := runCeciliaTool(executable, serverDir, "print-player", savePath, "--output="+zonPath); err != nil {
+	if err := runzinniTool(executable, serverDir, "print-player", savePath, "--output="+zonPath); err != nil {
 		return nil, fmt.Errorf("decode Kafka UID %d save: %w", playerUID, err)
 	}
 	zonData, err := os.ReadFile(zonPath)
@@ -175,11 +175,11 @@ func packPlayerZONInDir(executable, serverDir string, root *zonNode, workDir str
 	if err := os.WriteFile(zonPath, []byte(root.encode()+"\n"), 0600); err != nil {
 		return nil, fmt.Errorf("write edited ZON file: %w", err)
 	}
-	if err := runCeciliaTool(executable, serverDir, "pack-player", zonPath, "--output="+packedPath); err != nil {
+	if err := runzinniTool(executable, serverDir, "pack-player", zonPath, "--output="+packedPath); err != nil {
 		return nil, err
 	}
 	if _, err := os.Stat(packedPath); err != nil {
-		return nil, fmt.Errorf("Cecilia did not produce the edited UID save: %w", err)
+		return nil, fmt.Errorf("zinni did not produce the edited UID save: %w", err)
 	}
 	packed, err := os.ReadFile(packedPath)
 	if err != nil {
@@ -188,7 +188,7 @@ func packPlayerZONInDir(executable, serverDir string, root *zonNode, workDir str
 	return packed, nil
 }
 
-func runCeciliaTool(executable, serverDir string, arguments ...string) error {
+func runzinniTool(executable, serverDir string, arguments ...string) error {
 	ctx, cancel := context.WithTimeout(context.Background(), 2*time.Minute)
 	defer cancel()
 	args := append([]string(nil), arguments...)
@@ -197,10 +197,10 @@ func runCeciliaTool(executable, serverDir string, arguments ...string) error {
 	hiddenexec.HideWindow(command)
 	output, err := command.CombinedOutput()
 	if ctx.Err() != nil {
-		return fmt.Errorf("Cecilia tool timed out: %s", strings.TrimSpace(string(output)))
+		return fmt.Errorf("zinni tool timed out: %s", strings.TrimSpace(string(output)))
 	}
 	if err != nil {
-		return fmt.Errorf("Cecilia tool failed: %w\n%s", err, strings.TrimSpace(string(output)))
+		return fmt.Errorf("zinni tool failed: %w\n%s", err, strings.TrimSpace(string(output)))
 	}
 	return nil
 }
@@ -216,12 +216,12 @@ func ensureKafkaNoConnectedClients() error {
 	if err != nil {
 		return fmt.Errorf("resolve Kafka folder: %w", err)
 	}
-	executable := filepath.Join(serverDir, "zig-out", "bin", "cecilia.exe")
+	executable := filepath.Join(serverDir, "zig-out", "bin", "zinni.exe")
 	quotedPath := strings.ReplaceAll(executable, "'", "''")
 	script := `
 $ErrorActionPreference='Stop'
 $target='` + quotedPath + `'
-$processes=@(Get-CimInstance Win32_Process -Filter "Name='cecilia.exe'" | Where-Object { $_.ExecutablePath -ieq $target })
+$processes=@(Get-CimInstance Win32_Process -Filter "Name='zinni.exe'" | Where-Object { $_.ExecutablePath -ieq $target })
 if ($processes.Count -eq 0) { 'UNKNOWN'; exit 0 }
 $serverProcessId=[uint32]$processes[0].ProcessId
 $clients=@(Get-NetTCPConnection -LocalPort 20501 -State Established -ErrorAction SilentlyContinue | Where-Object { $_.OwningProcess -eq $serverProcessId })
@@ -237,10 +237,10 @@ if ($clients.Count -gt 0) { "CONNECTED:$($clients.Count)" } else { 'READY' }
 	case "READY":
 		return nil
 	case "UNKNOWN":
-		return errors.New("Kafka port 20501 is active, but the running Cecilia process could not be identified; UID save was not changed and the server was left running")
+		return errors.New("Kafka port 20501 is active, but the running zinni process could not be identified; UID save was not changed and the server was left running")
 	default:
 		if strings.HasPrefix(strings.TrimSpace(string(output)), "CONNECTED:") {
-			return errors.New("a game client is connected to Kafka. Disconnect the game client, then retry; Cecilia will stay running and the UID save was not changed")
+			return errors.New("a game client is connected to Kafka. Disconnect the game client, then retry; zinni will stay running and the UID save was not changed")
 		}
 		return errors.New("could not verify Kafka connections; UID save was not changed and the server was left running")
 	}

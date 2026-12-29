@@ -165,13 +165,13 @@ export default function SkillsInfo() {
     }
 
     return (
-        <div className={`w-full space-y-4 transition-[padding] duration-300 ${isDetailOpen ? "xl:pr-[31rem]" : ""}`}>
-            <div className="flex flex-col items-center gap-4">
+        <div className={`hsr-trace-layout w-full ${isDetailOpen ? "hsr-trace-detail-open" : ""}`}>
+            <div className="hsr-trace-body flex flex-col items-center gap-4">
                 <div className="flex w-full justify-center">
                     {traceButtons && avatarSelected && (
-                        <div className="relative mt-10 aspect-square w-[min(50rem,calc(100dvh_-_10rem))] max-w-full select-none">
+                        <div className="hsr-trace-stage relative aspect-square max-w-full select-none">
                             <div
-                                className={`absolute left-1/2 top-1/2 select-none -translate-x-1/2 -translate-y-1/2 2xl:scale-[135%] ${!isDetailOpen ? "xl:left-[calc(50%_-_1rem)] xl:top-[calc(50%_-_3rem)]" : ""}`}
+                                className={`absolute left-1/2 top-1/2 select-none -translate-x-1/2 -translate-y-1/2`}
                                 style={{
                                     width: "100%",
                                     aspectRatio: traceImageAspectRatio,
@@ -305,7 +305,7 @@ export default function SkillsInfo() {
                     )}
                 </div>
 
-                <div className="-mt-15 relative z-30 flex w-full max-w-[20rem] justify-end gap-2">
+                <div className="hsr-trace-actions relative z-30 flex w-full justify-center gap-2">
                     <button
                         type="button"
                         className="btn btn-sm btn-primary rounded-xl font-bold shadow-xs active-press"
@@ -317,7 +317,7 @@ export default function SkillsInfo() {
             </div>
 
             {isDetailOpen && skillIDSelected && avatarSkillTree && avatarData && (
-                <div className="fixed right-4 top-16 bottom-4 z-[80] flex w-[min(28rem,calc(100vw-var(--launcher-rail-width)-3rem))] flex-col overflow-hidden bg-transparent px-3 pt-1 pb-2 xl:right-10">
+                <div className="hsr-trace-inspector fixed right-4 top-16 bottom-4 z-[80] flex flex-col overflow-hidden bg-transparent px-3 pt-1 pb-2">
                     <div className="mb-2 flex shrink-0 justify-end">
                         <button
                             type="button"

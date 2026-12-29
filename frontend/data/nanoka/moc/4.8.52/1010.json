@@ -1,0 +1,1564 @@
+[
+  {
+    "id": 2901,
+    "name": "Light of Reignition (I)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      8013010
+    ],
+    "npc_monster_id_list2": [
+      1013010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020011,
+        "stage_type": "Challenge",
+        "stage_name": 7287667153632342000,
+        "hard_level_group": 3,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8012010,
+            "monster1": 8013010,
+            "monster2": 8012020,
+            "monster3": 8012020
+          },
+          {
+            "monster0": 8013010,
+            "monster1": 2023010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020012,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013010,
+            "monster2": 1012030
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 2023030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2902,
+    "name": "Light of Reignition (II)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Wind"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2023020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020021,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020,
+            "monster2": 8002010
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020022,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 3,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 8003010,
+            "monster2": 1022020,
+            "monster3": 1022010
+          },
+          {
+            "monster0": 2022040,
+            "monster1": 2023020,
+            "monster2": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2903,
+    "name": "Light of Reignition (III)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Wind"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      8003050
+    ],
+    "npc_monster_id_list2": [
+      2004020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020031,
+        "stage_type": "Challenge",
+        "stage_name": 4944919553093870000,
+        "hard_level_group": 3,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002030,
+            "monster1": 2013020,
+            "monster2": 2012010,
+            "monster3": 2002030
+          },
+          {
+            "monster0": 8003050,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020032,
+        "stage_type": "Challenge",
+        "stage_name": 13535529983749532000,
+        "hard_level_group": 3,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003040,
+            "monster1": 8003040
+          },
+          {
+            "monster0": 2004020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2904,
+    "name": "Light of Reignition (IV)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      2023010
+    ],
+    "npc_monster_id_list2": [
+      8033010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020041,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022110,
+            "monster1": 2023010,
+            "monster2": 2022110
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020042,
+        "stage_type": "Challenge",
+        "stage_name": 13208664396652255000,
+        "hard_level_group": 3,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8033010,
+            "monster1": 8032010
+          },
+          {
+            "monster0": 8033010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2905,
+    "name": "Light of Reignition (V)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      2023030
+    ],
+    "npc_monster_id_list2": [
+      8024011
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020051,
+        "stage_type": "Challenge",
+        "stage_name": 7086853316639385000,
+        "hard_level_group": 3,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022060,
+            "monster1": 2023030,
+            "monster2": 2022060,
+            "monster3": 2022020
+          },
+          {
+            "monster0": 2023030,
+            "monster1": 2013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020052,
+        "stage_type": "Challenge",
+        "stage_name": 12687103214276588000,
+        "hard_level_group": 3,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1023010,
+            "monster1": 1023010
+          },
+          {
+            "monster0": 8024011
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2906,
+    "name": "Light of Reignition (VI)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      8013010
+    ],
+    "npc_monster_id_list2": [
+      1013010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020061,
+        "stage_type": "Challenge",
+        "stage_name": 7287667153632342000,
+        "hard_level_group": 3,
+        "level": 80,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8012010,
+            "monster1": 8013010,
+            "monster2": 8012020,
+            "monster3": 8012020
+          },
+          {
+            "monster0": 8013010,
+            "monster1": 2023010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020062,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 80,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013010,
+            "monster2": 1012030
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 2023030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2907,
+    "name": "Light of Reignition (VII)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Wind"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2023020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020071,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 83,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020,
+            "monster2": 8002010
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020072,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 3,
+        "level": 83,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 8003010,
+            "monster2": 1022020,
+            "monster3": 1022010
+          },
+          {
+            "monster0": 2022040,
+            "monster1": 2023020,
+            "monster2": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2908,
+    "name": "Light of Reignition (VIII)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Wind"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      8003050
+    ],
+    "npc_monster_id_list2": [
+      2004020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020081,
+        "stage_type": "Challenge",
+        "stage_name": 4944919553093870000,
+        "hard_level_group": 3,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002030,
+            "monster1": 2013020,
+            "monster2": 2012010,
+            "monster3": 2002030
+          },
+          {
+            "monster0": 8003050,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020082,
+        "stage_type": "Challenge",
+        "stage_name": 13535529983749532000,
+        "hard_level_group": 3,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003040,
+            "monster1": 8003040
+          },
+          {
+            "monster0": 2004020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2909,
+    "name": "Light of Reignition (IX)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      2023010
+    ],
+    "npc_monster_id_list2": [
+      8033010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020091,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 88,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022110,
+            "monster1": 2023010,
+            "monster2": 2022110
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020092,
+        "stage_type": "Challenge",
+        "stage_name": 13208664396652255000,
+        "hard_level_group": 3,
+        "level": 88,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8033010,
+            "monster1": 8032010
+          },
+          {
+            "monster0": 8033010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2910,
+    "name": "Light of Reignition (X)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      2023030
+    ],
+    "npc_monster_id_list2": [
+      8024011
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020101,
+        "stage_type": "Challenge",
+        "stage_name": 7086853316639385000,
+        "hard_level_group": 3,
+        "level": 90,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022060,
+            "monster1": 2023030,
+            "monster2": 2022060,
+            "monster3": 2022020
+          },
+          {
+            "monster0": 2023030,
+            "monster1": 2013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020102,
+        "stage_type": "Challenge",
+        "stage_name": 12687103214276588000,
+        "hard_level_group": 3,
+        "level": 90,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1023010,
+            "monster1": 1023010
+          },
+          {
+            "monster0": 8024011
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2911,
+    "name": "Light of Reignition (XI)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Wind"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      1004030
+    ],
+    "npc_monster_id_list2": [
+      1014010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020111,
+        "stage_type": "Challenge",
+        "stage_name": 10421477324829753000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 221,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 1004030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020112,
+        "stage_type": "Challenge",
+        "stage_name": 7306112122138119000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 221,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003010,
+            "monster1": 2013010
+          },
+          {
+            "monster0": 1014010,
+            "monster1": 2013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  },
+  {
+    "id": 2912,
+    "name": "Light of Reignition (XII)",
+    "group_name": "",
+    "desc": "At the start of every wave or Cycle, randomly applies a debuff for <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s), selected from the following: Reduce ATK by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce DEF by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, reduce Effect RES by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, or increase the received Follow-Up ATK DMG by <color=#f29e38ff><unbreak>#5[i]%</unbreak></color>. Each debuff can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s) and lasts for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s). At the same time, enables 1 ally following either the Path of The Hunt or Path of Destruction to immediately take action.",
+    "param": [
+      10,
+      0.08,
+      3,
+      3,
+      0.2
+    ],
+    "challenge": [
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 10
+      },
+      {
+        "name": "Win with at least <unbreak>#1[i]</unbreak> Cycle(s) left",
+        "param": 20
+      },
+      {
+        "name": "Have no downed characters"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Imaginary"
+    ],
+    "maze_group_id1": 2,
+    "maze_group_id2": 3,
+    "npc_monster_id_list1": [
+      2024010
+    ],
+    "npc_monster_id_list2": [
+      2004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30020121,
+        "stage_type": "Challenge",
+        "stage_name": 15606630685968003000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 222,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2023030,
+            "monster1": 2023020
+          },
+          {
+            "monster0": 2024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30020122,
+        "stage_type": "Challenge",
+        "stage_name": 17021160864080100000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 222,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30123"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003050,
+            "monster1": 2013020
+          },
+          {
+            "monster0": 200401004,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2023-10-30 04:00:01",
+    "end_time": "2023-12-24 04:00:00"
+  }
+]

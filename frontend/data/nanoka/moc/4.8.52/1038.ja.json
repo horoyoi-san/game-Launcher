@@ -1,0 +1,1771 @@
+[
+  {
+    "id": 5701,
+    "name": "往生蓮華・1",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Quantum"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      1003010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128011,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 100202022,
+            "monster1": 1013010,
+            "monster2": 100202022
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128012,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022020,
+            "monster1": 1003010,
+            "monster2": 2022020
+          },
+          {
+            "monster0": 1003010,
+            "monster1": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5702,
+    "name": "往生蓮華・2",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128021,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 1023020,
+            "monster2": 3002040
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 2013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128022,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012010,
+            "monster1": 2013020,
+            "monster2": 3012010
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5703,
+    "name": "往生蓮華・3",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      4053010
+    ],
+    "npc_monster_id_list2": [
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128031,
+        "stage_type": "Challenge",
+        "stage_name": 6737091100483890000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022020,
+            "monster1": 4053010,
+            "monster2": 2022020
+          },
+          {
+            "monster0": 4053010,
+            "monster1": 3003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128032,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 100202022,
+            "monster1": 2023010,
+            "monster2": 100202022
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5704,
+    "name": "往生蓮華・4",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Quantum",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      8003010
+    ],
+    "npc_monster_id_list2": [
+      5013070
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128041,
+        "stage_type": "Challenge",
+        "stage_name": 18403122387849568000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012010,
+            "monster1": 8003010,
+            "monster2": 3012010
+          },
+          {
+            "monster0": 8003010,
+            "monster1": 5013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128042,
+        "stage_type": "Challenge",
+        "stage_name": 17883782000899918000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 5013070,
+            "monster2": 3002040
+          },
+          {
+            "monster0": 5013070,
+            "monster1": 5013050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5705,
+    "name": "往生蓮華・5",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      3003010
+    ],
+    "npc_monster_id_list2": [
+      4023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128051,
+        "stage_type": "Challenge",
+        "stage_name": 9344842774432864000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 3003010,
+            "monster2": 3002040
+          },
+          {
+            "monster0": 3003010,
+            "monster1": 800304016
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128052,
+        "stage_type": "Challenge",
+        "stage_name": 8036735044007088000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022020,
+            "monster1": 402301001,
+            "monster2": 2022020
+          },
+          {
+            "monster0": 402301001,
+            "monster1": 5013040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5706,
+    "name": "往生蓮華・6",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Thunder"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      4053020
+    ],
+    "npc_monster_id_list2": [
+      3013010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128061,
+        "stage_type": "Challenge",
+        "stage_name": 6678071601873633000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 100202022,
+            "monster1": 4053020,
+            "monster2": 100202022
+          },
+          {
+            "monster0": 4053020,
+            "monster1": 4013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128062,
+        "stage_type": "Challenge",
+        "stage_name": 8310250911400761000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 3013010,
+            "monster2": 3002040
+          },
+          {
+            "monster0": 3013010,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5707,
+    "name": "往生蓮華・7",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Wind"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      4063010
+    ],
+    "npc_monster_id_list2": [
+      4033010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128071,
+        "stage_type": "Challenge",
+        "stage_name": 10875975535548862000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 100202022,
+            "monster1": 4063010,
+            "monster2": 100202022
+          },
+          {
+            "monster0": 4063010,
+            "monster1": 803301014
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128072,
+        "stage_type": "Challenge",
+        "stage_name": 14552693742518040000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012010,
+            "monster1": 4033010,
+            "monster2": 3012010
+          },
+          {
+            "monster0": 4033010,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5708,
+    "name": "往生蓮華・8",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      4033030
+    ],
+    "npc_monster_id_list2": [
+      3003030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128081,
+        "stage_type": "Challenge",
+        "stage_name": 1605669051038619400,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022020,
+            "monster1": 4033030,
+            "monster2": 2022020
+          },
+          {
+            "monster0": 4033030,
+            "monster1": 5013060
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128082,
+        "stage_type": "Challenge",
+        "stage_name": 18110657579897696000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 100202022,
+            "monster1": 3003030,
+            "monster2": 100202022
+          },
+          {
+            "monster0": 3003030,
+            "monster1": 8003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5709,
+    "name": "往生蓮華・9",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      4033020
+    ],
+    "npc_monster_id_list2": [
+      1023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128091,
+        "stage_type": "Challenge",
+        "stage_name": 4122473837421904400,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 4033020,
+            "monster2": 3002040
+          },
+          {
+            "monster0": 4033020,
+            "monster1": 2033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128092,
+        "stage_type": "Challenge",
+        "stage_name": 3319612321481484300,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 100202022,
+            "monster1": 1023010,
+            "monster2": 100202022
+          },
+          {
+            "monster0": 1023010,
+            "monster1": 2023030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5710,
+    "name": "往生蓮華・<unbreak>10</unbreak>",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Quantum",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      5014010
+    ],
+    "npc_monster_id_list2": [
+      4014030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128101,
+        "stage_type": "Challenge",
+        "stage_name": 18056700297458991000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 402302001,
+            "monster1": 1023020
+          },
+          {
+            "monster0": 5014010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128102,
+        "stage_type": "Challenge",
+        "stage_name": 9761341926756168000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 402301001,
+            "monster1": 5013070
+          },
+          {
+            "monster0": 4014030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5711,
+    "name": "往生蓮華・<unbreak>11</unbreak>",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Ice"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      5014020
+    ],
+    "npc_monster_id_list2": [
+      4064010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128111,
+        "stage_type": "Challenge",
+        "stage_name": 3416332227273864000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 266,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3003030,
+            "monster1": 4053010
+          },
+          {
+            "monster0": 5014020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128112,
+        "stage_type": "Challenge",
+        "stage_name": 2590962765852260400,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 266,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4063010,
+            "monster1": 1003010
+          },
+          {
+            "monster0": 4064010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5712,
+    "name": "往生蓮華・<unbreak>12</unbreak>",
+    "group_name": "往生蓮華",
+    "desc": "敵が弱点撃破される時、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段。弱点撃破されたのが精鋭エネミー以上の敵の場合、さらに「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、「記憶の乱流」の各段攻撃はそれぞれランダムな敵に固定ダメージを1回与える。",
+    "param": [
+      1,
+      1,
+      15,
+      0.15,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 5,
+    "maze_group_id2": 6,
+    "npc_monster_id_list1": [
+      3003041
+    ],
+    "npc_monster_id_list2": [
+      5024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30128121,
+        "stage_type": "Challenge",
+        "stage_name": 4192397861333581000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 168,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4053010,
+            "monster1": 4033030
+          },
+          {
+            "monster0": 3004012
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30128122,
+        "stage_type": "Challenge",
+        "stage_name": 13970359017855680000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 166,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5013040,
+            "monster1": 5013050
+          },
+          {
+            "monster0": 5024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": [],
+        "invasion": {
+          "level": 3,
+          "desc": "汚染された化け物は「貪慾」の力を得て、HPが0になる攻撃を受けても消滅せず、すぐに一定割合のHPを回復する。\\nダメージを与えると最大HPをどんどん減らすことができ、一定の割合まで減らすと、敵を完全に消滅させることができる。",
+          "maze_buff_id": 3034003,
+          "maze_buff_param": [
+            0.65,
+            0.3,
+            0.5,
+            1,
+            0.5
+          ],
+          "monster_param": [
+            0.6,
+            0.8,
+            1,
+            3,
+            1.44
+          ],
+          "monster_list": [
+            {
+              "monster_id": 5013050,
+              "param_list": []
+            },
+            {
+              "monster_id": 5024010,
+              "param_list": []
+            }
+          ]
+        }
+      }
+    ],
+    "begin_time": "2026-11-09 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5713,
+    "pre_id": 5712,
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 15
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 30
+      },
+      {
+        "name": "戦闘不能になったキャラが<unbreak>#1[i]</unbreak>人を超えない"
+      }
+    ],
+    "challenge_special": {
+      "name": "★3を獲得し、残りラウンドが<unbreak>#1[i]</unbreak>ラウンド以上で勝利する",
+      "param": 33
+    },
+    "countdown": 45,
+    "damage_type": [
+      "Ice",
+      "Thunder"
+    ],
+    "npc_monster_id_list": [
+      4034010
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30128123,
+        "stage_type": "Challenge",
+        "stage_name": 394586006630307500,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 184,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30151"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4053020,
+            "monster1": 2023030
+          },
+          {
+            "monster0": 4034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ]
+  }
+]

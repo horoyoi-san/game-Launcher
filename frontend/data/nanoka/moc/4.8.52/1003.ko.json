@@ -1,0 +1,1649 @@
+[
+  {
+    "id": 2201,
+    "name": "마각과 공겁•1",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 18
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Wind",
+      "Imaginary"
+    ],
+    "maze_group_id1": 10,
+    "maze_group_id2": 11,
+    "npc_monster_id_list1": [
+      1023020,
+      8003040
+    ],
+    "npc_monster_id_list2": [
+      8013010,
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012161,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 1,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022010,
+            "monster1": 1023020,
+            "monster2": 8001020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012162,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 1,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 8003040,
+            "monster2": 8002010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012163,
+        "stage_type": "Challenge",
+        "stage_name": 7287667153632342000,
+        "hard_level_group": 1,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8011020,
+            "monster1": 8012030,
+            "monster2": 8013010,
+            "monster3": 8011020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012164,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 1,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2023010,
+            "monster1": 2022060
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  },
+  {
+    "id": 2202,
+    "name": "마각과 공겁•2",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 18
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Wind",
+      "Quantum"
+    ],
+    "maze_group_id1": 10,
+    "maze_group_id2": 11,
+    "npc_monster_id_list1": [
+      8003050,
+      2023020
+    ],
+    "npc_monster_id_list2": [
+      2013010,
+      8003030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012171,
+        "stage_type": "Challenge",
+        "stage_name": 4944919553093870000,
+        "hard_level_group": 1,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8001050,
+            "monster1": 8003050,
+            "monster2": 8001050,
+            "monster3": 8001050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012172,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 1,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022050,
+            "monster1": 2023020,
+            "monster2": 2022050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012173,
+        "stage_type": "Challenge",
+        "stage_name": 6099984704558275000,
+        "hard_level_group": 1,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022010,
+            "monster1": 2013010,
+            "monster2": 2022010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012174,
+        "stage_type": "Challenge",
+        "stage_name": 3834759294727865000,
+        "hard_level_group": 1,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 8003030,
+            "monster2": 1012030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  },
+  {
+    "id": 2203,
+    "name": "마각과 공겁•3",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 18
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Ice",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Imaginary"
+    ],
+    "maze_group_id1": 10,
+    "maze_group_id2": 11,
+    "npc_monster_id_list1": [
+      1003010,
+      8003020
+    ],
+    "npc_monster_id_list2": [
+      1023010,
+      1004020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012181,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 1,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002040,
+            "monster1": 1003010,
+            "monster2": 1002040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012182,
+        "stage_type": "Challenge",
+        "stage_name": 11380886388086495000,
+        "hard_level_group": 1,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 8003020,
+            "monster2": 8002010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012183,
+        "stage_type": "Challenge",
+        "stage_name": 3319612321481484300,
+        "hard_level_group": 1,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 1023010,
+            "monster2": 1022020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012184,
+        "stage_type": "Challenge",
+        "stage_name": 3927571639738102000,
+        "hard_level_group": 1,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002030,
+            "monster1": 1004020,
+            "monster2": 1002040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  },
+  {
+    "id": 2204,
+    "name": "마각과 공겁•4",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 18
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 10,
+    "maze_group_id2": 11,
+    "npc_monster_id_list1": [
+      8003010,
+      2023020
+    ],
+    "npc_monster_id_list2": [
+      8003050,
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012191,
+        "stage_type": "Challenge",
+        "stage_name": 18403122387849568000,
+        "hard_level_group": 1,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 8003010,
+            "monster2": 8002010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012192,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 1,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022040,
+            "monster1": 2023020,
+            "monster2": 2022050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012193,
+        "stage_type": "Challenge",
+        "stage_name": 4944919553093870000,
+        "hard_level_group": 1,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 8003050,
+            "monster2": 1022020,
+            "monster3": 1022020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012194,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 1,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022020,
+            "monster1": 2023010,
+            "monster2": 2022020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  },
+  {
+    "id": 2205,
+    "name": "마각과 공겁•5",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 18
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Imaginary"
+    ],
+    "maze_group_id1": 10,
+    "maze_group_id2": 11,
+    "npc_monster_id_list1": [
+      1023020,
+      2023030
+    ],
+    "npc_monster_id_list2": [
+      8003050,
+      8013010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012201,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 1,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022010,
+            "monster1": 1023020,
+            "monster2": 1022010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012202,
+        "stage_type": "Challenge",
+        "stage_name": 7086853316639385000,
+        "hard_level_group": 1,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022060,
+            "monster1": 2023030,
+            "monster2": 2022060
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012203,
+        "stage_type": "Challenge",
+        "stage_name": 4944919553093870000,
+        "hard_level_group": 1,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8001040,
+            "monster1": 8003050,
+            "monster2": 8001010,
+            "monster3": 8001010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      },
+      {
+        "stage_id": 30012204,
+        "stage_type": "Challenge",
+        "stage_name": 7287667153632342000,
+        "hard_level_group": 1,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8012010,
+            "monster1": 8013010,
+            "monster2": 8012020,
+            "monster3": 8012020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  },
+  {
+    "id": 2206,
+    "name": "마각과 공겁•6",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 8
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 16
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      8003020
+    ],
+    "npc_monster_id_list2": [
+      1004020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012211,
+        "stage_type": "Challenge",
+        "stage_name": 11380886388086495000,
+        "hard_level_group": 1,
+        "level": 80,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 8003020,
+            "monster2": 1022020,
+            "monster3": 1022010
+          },
+          {
+            "monster0": 8003030,
+            "monster1": 8003020,
+            "monster2": 8002010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012212,
+        "stage_type": "Challenge",
+        "stage_name": 3927571639738102000,
+        "hard_level_group": 1,
+        "level": 80,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002030,
+            "monster1": 1013020,
+            "monster2": 1012030,
+            "monster3": 1012010
+          },
+          {
+            "monster0": 1013020,
+            "monster1": 1004020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  },
+  {
+    "id": 2207,
+    "name": "마각과 공겁•7",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 8
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 16
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      8003040
+    ],
+    "npc_monster_id_list2": [
+      8003050
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012221,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 1,
+        "level": 83,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 8003040,
+            "monster2": 1022020
+          },
+          {
+            "monster0": 8003040,
+            "monster1": 1023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012222,
+        "stage_type": "Challenge",
+        "stage_name": 4944919553093870000,
+        "hard_level_group": 1,
+        "level": 83,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 8003050,
+            "monster2": 1022010,
+            "monster3": 1022020
+          },
+          {
+            "monster0": 1023010,
+            "monster1": 8003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  },
+  {
+    "id": 2208,
+    "name": "마각과 공겁•8",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 8
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 16
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Ice"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      2013010
+    ],
+    "npc_monster_id_list2": [
+      2023020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012231,
+        "stage_type": "Challenge",
+        "stage_name": 6099984704558275000,
+        "hard_level_group": 1,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2011020,
+            "monster1": 2013010,
+            "monster2": 2011020
+          },
+          {
+            "monster0": 8003010,
+            "monster1": 2013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012232,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 1,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022050,
+            "monster1": 2023020,
+            "monster2": 2022040
+          },
+          {
+            "monster0": 2023020,
+            "monster1": 8003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  },
+  {
+    "id": 2209,
+    "name": "마각과 공겁•9",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 6
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 14
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Wind",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012241,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 1,
+        "level": 88,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020,
+            "monster2": 8002010
+          },
+          {
+            "monster0": 8003040,
+            "monster1": 1023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012242,
+        "stage_type": "Challenge",
+        "stage_name": 17021160864080100000,
+        "hard_level_group": 1,
+        "level": 88,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2023010,
+            "monster1": 2022020
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 2004010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  },
+  {
+    "id": 2210,
+    "name": "마각과 공겁•<unbreak>10</unbreak>",
+    "group_name": "",
+    "desc": "웨이브 혹은 라운드가 시작될 때마다 저금통 1기를 필드 위에 소환한다. 해당 저금통이 받는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하며, 저금통을 처치하면 모든 적이 취약 상태에 빠지고 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴. 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택",
+    "param": [
+      2,
+      0.3,
+      2,
+      2
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 6
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 14
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Wind",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      2023030
+    ],
+    "npc_monster_id_list2": [
+      2004020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30012251,
+        "stage_type": "Challenge",
+        "stage_name": 7086853316639385000,
+        "hard_level_group": 1,
+        "level": 90,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2012010,
+            "monster1": 2023030,
+            "monster2": 2022060,
+            "monster3": 2012010
+          },
+          {
+            "monster0": 2023030,
+            "monster1": 1003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30012252,
+        "stage_type": "Challenge",
+        "stage_name": 13535529983749532000,
+        "hard_level_group": 1,
+        "level": 90,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30115"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8011010,
+            "monster1": 8013010,
+            "monster2": 8013010,
+            "monster3": 8011020
+          },
+          {
+            "monster0": 200402002
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2000-10-02 04:00:00",
+    "end_time": "2000-10-16 04:00:00"
+  }
+]

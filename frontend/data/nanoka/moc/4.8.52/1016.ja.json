@@ -1,0 +1,1587 @@
+[
+  {
+    "id": 3501,
+    "name": "曲は終わり夢は散る・1",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      8003050
+    ],
+    "npc_monster_id_list2": [
+      3003030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106011,
+        "stage_type": "Challenge",
+        "stage_name": 4944919553093870000,
+        "hard_level_group": 3,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002020,
+            "monster1": 8003050,
+            "monster2": 1002020,
+            "monster3": 1012030
+          },
+          {
+            "monster0": 1012030,
+            "monster1": 8003050,
+            "monster2": 1013020,
+            "monster3": 1012030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106012,
+        "stage_type": "Challenge",
+        "stage_name": 18110657579897696000,
+        "hard_level_group": 3,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3003030,
+            "monster2": 3002040
+          },
+          {
+            "monster0": 3003040,
+            "monster1": 3003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3502,
+    "name": "曲は終わり夢は散る・2",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Wind"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      1003010
+    ],
+    "npc_monster_id_list2": [
+      2023020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106021,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 3,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002030,
+            "monster1": 1003010,
+            "monster2": 1002030
+          },
+          {
+            "monster0": 1003010,
+            "monster1": 3003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106022,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 3,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022040,
+            "monster1": 2023020,
+            "monster2": 2022040,
+            "monster3": 2022050
+          },
+          {
+            "monster0": 8003010,
+            "monster1": 2023020,
+            "monster2": 2022040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3503,
+    "name": "曲は終わり夢は散る・3",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Thunder"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      3013010
+    ],
+    "npc_monster_id_list2": [
+      8034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106031,
+        "stage_type": "Challenge",
+        "stage_name": 8310250911400761000,
+        "hard_level_group": 3,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012010,
+            "monster1": 3013010,
+            "monster2": 3012010,
+            "monster3": 3012010
+          },
+          {
+            "monster0": 3012010,
+            "monster1": 3013010,
+            "monster2": 1023010,
+            "monster3": 3012010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106032,
+        "stage_type": "Challenge",
+        "stage_name": 3756729761605363700,
+        "hard_level_group": 3,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2012010,
+            "monster1": 2013020,
+            "monster2": 2012010,
+            "monster3": 2002030
+          },
+          {
+            "monster0": 8034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3504,
+    "name": "曲は終わり夢は散る・4",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Fire"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      2023010
+    ],
+    "npc_monster_id_list2": [
+      8033010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106041,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022060,
+            "monster1": 2023010,
+            "monster2": 2022060
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106042,
+        "stage_type": "Challenge",
+        "stage_name": 13208664396652255000,
+        "hard_level_group": 3,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8032010,
+            "monster1": 8033010
+          },
+          {
+            "monster0": 8003040,
+            "monster1": 8033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3505,
+    "name": "曲は終わり夢は散る・5",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Quantum"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      3003010
+    ],
+    "npc_monster_id_list2": [
+      2024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106051,
+        "stage_type": "Challenge",
+        "stage_name": 9344842774432864000,
+        "hard_level_group": 3,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002030,
+            "monster1": 3003010,
+            "monster2": 3002040,
+            "monster3": 3002030
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 3003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106052,
+        "stage_type": "Challenge",
+        "stage_name": 15606630685968003000,
+        "hard_level_group": 3,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003020,
+            "monster1": 1003010
+          },
+          {
+            "monster0": 2024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3506,
+    "name": "曲は終わり夢は散る・6",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      8003050
+    ],
+    "npc_monster_id_list2": [
+      3003030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106061,
+        "stage_type": "Challenge",
+        "stage_name": 4944919553093870000,
+        "hard_level_group": 3,
+        "level": 80,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002020,
+            "monster1": 8003050,
+            "monster2": 1002020,
+            "monster3": 1012030
+          },
+          {
+            "monster0": 1012030,
+            "monster1": 8003050,
+            "monster2": 1013020,
+            "monster3": 1012030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106062,
+        "stage_type": "Challenge",
+        "stage_name": 18110657579897696000,
+        "hard_level_group": 3,
+        "level": 80,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3003030,
+            "monster2": 3002040
+          },
+          {
+            "monster0": 3003040,
+            "monster1": 3003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3507,
+    "name": "曲は終わり夢は散る・7",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Wind"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      1003010
+    ],
+    "npc_monster_id_list2": [
+      2023020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106071,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 3,
+        "level": 82,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002030,
+            "monster1": 1003010,
+            "monster2": 1002030
+          },
+          {
+            "monster0": 1003010,
+            "monster1": 3003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106072,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 3,
+        "level": 82,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022040,
+            "monster1": 2023020,
+            "monster2": 2022040,
+            "monster3": 2022050
+          },
+          {
+            "monster0": 8003010,
+            "monster1": 2023020,
+            "monster2": 2022040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3508,
+    "name": "曲は終わり夢は散る・8",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Thunder"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      3013010
+    ],
+    "npc_monster_id_list2": [
+      8034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106081,
+        "stage_type": "Challenge",
+        "stage_name": 8310250911400761000,
+        "hard_level_group": 3,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012010,
+            "monster1": 3013010,
+            "monster2": 3012010,
+            "monster3": 3012010
+          },
+          {
+            "monster0": 3012010,
+            "monster1": 3013010,
+            "monster2": 1023010,
+            "monster3": 3012010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106082,
+        "stage_type": "Challenge",
+        "stage_name": 3756729761605363700,
+        "hard_level_group": 3,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2012010,
+            "monster1": 2013020,
+            "monster2": 2012010,
+            "monster3": 2002030
+          },
+          {
+            "monster0": 8034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3509,
+    "name": "曲は終わり夢は散る・9",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Fire"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      2023010
+    ],
+    "npc_monster_id_list2": [
+      8033010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106091,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 88,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022060,
+            "monster1": 2023010,
+            "monster2": 2022060
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106092,
+        "stage_type": "Challenge",
+        "stage_name": 13208664396652255000,
+        "hard_level_group": 3,
+        "level": 88,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8032010,
+            "monster1": 8033010
+          },
+          {
+            "monster0": 8003040,
+            "monster1": 8033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3510,
+    "name": "曲は終わり夢は散る・<unbreak>10</unbreak>",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Quantum"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      3003010
+    ],
+    "npc_monster_id_list2": [
+      2024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106101,
+        "stage_type": "Challenge",
+        "stage_name": 9344842774432864000,
+        "hard_level_group": 3,
+        "level": 90,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002030,
+            "monster1": 3003010,
+            "monster2": 3002040,
+            "monster3": 3002030
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 3003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106102,
+        "stage_type": "Challenge",
+        "stage_name": 15606630685968003000,
+        "hard_level_group": 3,
+        "level": 90,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003020,
+            "monster1": 1003010
+          },
+          {
+            "monster0": 2024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3511,
+    "name": "曲は終わり夢は散る・<unbreak>11</unbreak>",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      1004010
+    ],
+    "npc_monster_id_list2": [
+      2004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106111,
+        "stage_type": "Challenge",
+        "stage_name": 14813692740671814000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 223,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1023020,
+            "monster1": 8003010
+          },
+          {
+            "monster0": 100401010,
+            "monster1": 1023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106112,
+        "stage_type": "Challenge",
+        "stage_name": 17021160864080100000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 223,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002010,
+            "monster1": 2013020,
+            "monster2": 8013010
+          },
+          {
+            "monster0": 2002010,
+            "monster1": 200401007,
+            "monster2": 2013020,
+            "monster3": 2002010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  },
+  {
+    "id": 3512,
+    "name": "曲は終わり夢は散る・<unbreak>12</unbreak>",
+    "group_name": "曲は終わり夢は散る",
+    "desc": "味方が追加攻撃または戦闘スキルを発動して攻撃を行った後、「記憶の乱流」の攻撃段数+<color=#f29e38ff><unbreak>#3[i]</unbreak></color>段、最大で<color=#f29e38ff><unbreak>#1[i]</unbreak></color>段累積できる。\\n各ラウンド開始時、1段の攻撃につき、ランダムな敵に、その敵の最大HPに応じたダメージを1回与える。",
+    "param": [
+      10,
+      0.06,
+      1,
+      1,
+      0.35
+    ],
+    "challenge": [
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 10
+      },
+      {
+        "name": "勝利時、残りラウンドが<unbreak>#1[i]</unbreak>以上",
+        "param": 20
+      },
+      {
+        "name": "戦闘不能になったキャラがいない"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Physical"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      3003041
+    ],
+    "npc_monster_id_list2": [
+      3024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30106121,
+        "stage_type": "Challenge",
+        "stage_name": 6213149876937982000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 224,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012020,
+            "monster1": 3003040,
+            "monster2": 3003030,
+            "monster3": 3012020
+          },
+          {
+            "monster0": 3004010,
+            "monster1": 3003051,
+            "monster2": 3003041,
+            "monster3": 3003031
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30106122,
+        "stage_type": "Challenge",
+        "stage_name": 14805961183082142000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 224,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30129"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003030,
+            "monster1": 3003050
+          },
+          {
+            "monster0": 3024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-05-06 04:00:00",
+    "end_time": "2024-07-29 04:00:00"
+  }
+]

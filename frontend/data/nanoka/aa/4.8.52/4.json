@@ -1,0 +1,519 @@
+{
+  "id": 4,
+  "name": null,
+  "pre_level": [
+    {
+      "id": 401,
+      "name": "Knight (I)",
+      "damage_type": [
+        "Fire",
+        "Wind"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30504011,
+          "stage_type": "Challenge",
+          "stage_name": 18134484362013514000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30504011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 3003010,
+              "monster1": 4053010
+            },
+            {
+              "monster0": 3024030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033002,
+          "name": "Tempering",
+          "desc": "For every 1% HP the enemy target loses, reduces CRIT DMG dealt to them by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+          "param": [
+            0.03
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305040111": {
+          "infinite_wave_id": 305040111,
+          "monster_group_id_list": [
+            3003010,
+            4053010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 355
+        },
+        "305040112": {
+          "infinite_wave_id": 305040112,
+          "monster_group_id_list": [
+            3024030
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 355
+        }
+      }
+    },
+    {
+      "id": 402,
+      "name": "Knight (II)",
+      "damage_type": [
+        "Ice",
+        "Quantum"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30504012,
+          "stage_type": "Challenge",
+          "stage_name": 394586006630307500,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30504012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4033010,
+              "monster1": 4033030
+            },
+            {
+              "monster0": 4034010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033003,
+          "name": "Inversion",
+          "desc": "Each time after the enemy target is attacked, the attacker will lose HP equal to <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of their own Max HP. This effect is Non-fatal.",
+          "param": [
+            0.02
+          ]
+        },
+        {
+          "id": 3033038,
+          "name": "Depowered",
+          "desc": "When entering combat, reduces ally target's Energy by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and decreases their Energy Regeneration Rate by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> outside of their turn for <color=#f29e38ff><unbreak>#3[i]</unbreak></color> turn(s).",
+          "param": [
+            0.5,
+            0.5,
+            2
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305040121": {
+          "infinite_wave_id": 305040121,
+          "monster_group_id_list": [
+            4033010,
+            4033030
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 356
+        },
+        "305040122": {
+          "infinite_wave_id": 305040122,
+          "monster_group_id_list": [
+            4034010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 356
+        }
+      }
+    },
+    {
+      "id": 403,
+      "name": "Knight (III)",
+      "damage_type": [
+        "Quantum",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30504013,
+          "stage_type": "Challenge",
+          "stage_name": 16451895588771373000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30504013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5013030,
+              "monster1": 8003020
+            },
+            {
+              "monster0": 3024020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033047,
+          "name": "Honing the Blade",
+          "desc": "Ally targets initially obtain <color=#f29e38ff><unbreak>#1[i]</unbreak></color> stack(s) of this effect, with each stack decreasing their own CRIT DMG by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>. This effect cannot be dispelled. Each time any ally target consumes a Skill Point, 1 stack is removed from all ally targets.",
+          "param": [
+            10,
+            0.15
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305040131": {
+          "infinite_wave_id": 305040131,
+          "monster_group_id_list": [
+            5013030,
+            8003020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 357
+        },
+        "305040132": {
+          "infinite_wave_id": 305040132,
+          "monster_group_id_list": [
+            3024020
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 357
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 404,
+    "name": "King in Check",
+    "damage_type": [
+      "Fire"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30504021,
+        "stage_type": "Challenge",
+        "stage_name": 18056700297458991000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30504021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012030,
+            "monster1": 5013010,
+            "monster2": 2023020,
+            "monster3": 5012030
+          },
+          {
+            "monster0": 5014010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033025,
+        "name": "Interference",
+        "desc": "After the enemy target uses an attack, randomly causes <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> or <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> action delay to the attacked target.",
+        "param": [
+          0.05,
+          0.1
+        ]
+      },
+      {
+        "id": 3033042,
+        "name": "Confinement+",
+        "desc": "Ally targets initially obtain <color=#f29e38ff><unbreak>#1[i]</unbreak></color> stack(s) of this effect, with each stack decreasing their own DMG by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>. This effect cannot be dispelled, and 1 stack is removed after each Ultimate used.",
+        "param": [
+          2,
+          0.2
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305040211": {
+        "infinite_wave_id": 305040211,
+        "monster_group_id_list": [
+          5012030,
+          5013010,
+          2023020,
+          5012030
+        ],
+        "max_monster_count": 4,
+        "max_teammate_count": 4,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 358
+      },
+      "305040212": {
+        "infinite_wave_id": 305040212,
+        "monster_group_id_list": [
+          5014010
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 358
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "King in Check: Plight",
+    "buff_list": [
+      {
+        "id": 3033043,
+        "name": "Elation Instant",
+        "desc": "This stage has a special Elation Skill. When entering Aha Instant, deals <color=#f29e38ff><unbreak>#1[i]</unbreak></color> instance(s) of Imaginary Elation DMG to a random enemy target. When Aha Instant ends, all allies gain <color=#f29e38ff><unbreak>#3[i]%</unbreak></color> All-Type RES PEN, lasting for <color=#f29e38ff><unbreak>#4[i]</unbreak></color> turn(s).",
+        "param": [
+          15,
+          4.5,
+          0.1,
+          2
+        ]
+      },
+      {
+        "id": 3033044,
+        "name": "Tears Behind Smiles",
+        "desc": "Enemy targets on the sub-field receive <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> more final DMG but cannot take CRIT Hits.",
+        "param": [
+          0.3
+        ]
+      },
+      {
+        "id": 3033045,
+        "name": "Thrilling Delight",
+        "desc": "Increases all ally targets' DMG dealt by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and increases the SPD of prime-field ally targets by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>.",
+        "param": [
+          0.4,
+          0.4
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30504022,
+        "stage_type": "Challenge",
+        "stage_name": 18056700297458991000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30504022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012030,
+            "monster1": 5013010,
+            "monster2": 2023020,
+            "monster3": 5012030
+          },
+          {
+            "monster0": 501401003
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033026,
+        "name": "Interference+",
+        "desc": "After the enemy target uses an attack, randomly causes <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> or <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> action delay to the attacked target.",
+        "param": [
+          0.05,
+          0.2
+        ]
+      },
+      {
+        "id": 3033046,
+        "name": "Confinement++",
+        "desc": "Ally targets initially obtain <color=#f29e38ff><unbreak>#1[i]</unbreak></color> stack(s) of this effect, with each stack decreasing their own DMG by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>. This effect cannot be dispelled, and 1 stack is removed after each Ultimate used.",
+        "param": [
+          2,
+          0.3
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305040221": {
+        "infinite_wave_id": 305040221,
+        "monster_group_id_list": [
+          5012030,
+          5013010,
+          2023020,
+          5012030
+        ],
+        "max_monster_count": 4,
+        "max_teammate_count": 4,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 359
+      },
+      "305040222": {
+        "infinite_wave_id": 305040222,
+        "monster_group_id_list": [
+          501401003
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 359
+      }
+    }
+  }
+}

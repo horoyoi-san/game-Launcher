@@ -7,6 +7,7 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
+	"regexp"
 	"strings"
 )
 
@@ -41,7 +42,7 @@ func (g *GitService) DownloadKafkaServerProgress() (bool, string) {
 	return true, ""
 }
 
-func (g *GitService) BuildKafkaServer() (bool, string) {
+func (g *GitService) BuildKafkaServer(release string) (bool, string) {
 	zigExecutable, err := filepath.Abs(constant.KafkaZigExecutable)
 	if err != nil {
 		return false, fmt.Errorf("resolve Zig 0.17.1 path: %w", err).Error()
@@ -67,15 +68,22 @@ func (g *GitService) BuildKafkaServer() (bool, string) {
 	if err != nil || strings.TrimSpace(string(version)) != "0.17.1" {
 		return false, fmt.Sprintf("Zig 0.17.1 was not found at %s", zigExecutable)
 	}
-	build := exec.Command(zigExecutable, "build")
+	release = strings.TrimSpace(release)
+	if !regexp.MustCompile(`^[A-Za-z0-9][A-Za-z0-9._-]*$`).MatchString(release) {
+		return false, "invalid release tag"
+	}
+	build := exec.Command(zigExecutable, "build",
+		"-Dassets-url="+fmt.Sprintf("https://git.xeondev.com/CovenantOfDayat/assets/releases/download/%s/dist.tar.zst", release),
+		"-Dproto-gen-url="+fmt.Sprintf("https://git.xeondev.com/CovenantOfDayat/generated/releases/download/%s/gen.tar.zst", release),
+	)
 	hiddenexec.HideWindow(build)
 	build.Dir = constant.KafkaStorageDir
 	output, err := build.CombinedOutput()
 	if err != nil {
 		return false, fmt.Sprintf("build Kafka with Zig 0.17.1: %v\n%s", err, strings.TrimSpace(string(output)))
 	}
-	if !regularFileExists(filepath.Join(constant.KafkaStorageDir, "zig-out", "bin", "cecilia.exe")) {
-		return false, fmt.Sprintf("Kafka build completed without producing %s", filepath.Join(constant.KafkaStorageDir, "zig-out", "bin", "cecilia.exe"))
+	if !regularFileExists(filepath.Join(constant.KafkaStorageDir, "zig-out", "bin", "zinni.exe")) {
+		return false, fmt.Sprintf("Kafka build completed without producing %s", filepath.Join(constant.KafkaStorageDir, "zig-out", "bin", "zinni.exe"))
 	}
 	return true, ""
 }
@@ -87,17 +95,17 @@ func ensureKafkaSource() error {
 	}
 	repositoryDir := constant.KafkaStorageDir
 	if regularFileExists(filepath.Join(repositoryDir, "build.zig")) {
-		gitFetch := gitCommand(gitPath, "-C", repositoryDir, "fetch", "--progress", "origin", constant.KafkaBranch)
+		gitFetch := gitCommand(gitPath, "-C", repositoryDir, "fetch", "--progress", "origin", "HEAD")
 		if output, err := runGitWithProgress(gitFetch, "Updating Kafka source"); err != nil {
-			return fmt.Errorf("fetch Kafka branch %s: %w\n%s", constant.KafkaBranch, err, strings.TrimSpace(string(output)))
+			return fmt.Errorf("fetch Kafka default branch: %w\n%s", err, strings.TrimSpace(string(output)))
 		}
 		gitReset := gitCommand(gitPath, "-C", repositoryDir, "reset", "--hard", "FETCH_HEAD")
 		if output, err := gitReset.CombinedOutput(); err != nil {
-			return fmt.Errorf("replace Kafka source with branch %s: %w\n%s", constant.KafkaBranch, err, strings.TrimSpace(string(output)))
+			return fmt.Errorf("replace Kafka source with default branch: %w\n%s", err, strings.TrimSpace(string(output)))
 		}
 		gitClean := gitCommand(gitPath, "-C", repositoryDir, "clean", "-fdx")
 		if output, err := gitClean.CombinedOutput(); err != nil {
-			return fmt.Errorf("remove files not in Kafka branch %s: %w\n%s", constant.KafkaBranch, err, strings.TrimSpace(string(output)))
+			return fmt.Errorf("remove files not in Kafka default branch: %w\n%s", err, strings.TrimSpace(string(output)))
 		}
 		return nil
 	}
@@ -112,7 +120,7 @@ func ensureKafkaSource() error {
 	}
 	defer os.RemoveAll(stagingRoot)
 	stagingRepository := filepath.Join(stagingRoot, "kafka")
-	clone := gitCommand(gitPath, "clone", "--progress", "--branch", constant.KafkaBranch, "--single-branch", constant.KafkaRepositoryURL, stagingRepository)
+	clone := gitCommand(gitPath, "clone", "--progress", "--single-branch", constant.KafkaRepositoryURL, stagingRepository)
 	output, err := runGitWithProgress(clone, "Downloading Kafka source")
 	if err != nil {
 		return fmt.Errorf("clone Kafka source: %w\n%s", err, strings.TrimSpace(string(output)))

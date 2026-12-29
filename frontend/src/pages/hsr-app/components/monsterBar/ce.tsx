@@ -42,6 +42,8 @@ export default function CeBar() {
     const [showSearchStage, setShowSearchStage] = useState(false)
     const [stageSearchTerm, setStageSearchTerm] = useState("")
     const [stagePage, setStagePage] = useState(1)
+    const [enemySearch, setEnemySearch] = useState("")
+    const [targetWave, setTargetWave] = useState(0)
     const { extraData, setExtraData } = useGlobalStore(
         useShallow((state) => ({
             extraData: state.extraData,
@@ -76,6 +78,24 @@ export default function CeBar() {
         () => monsterPage * pageSizeMonsters < filteredMonsters.length,
         [monsterPage, filteredMonsters]
     )
+
+    const enemyMatches = useMemo(() => {
+        const term = enemySearch.trim().toLowerCase()
+        if (!term) return []
+        return Object.values(mapMonster).filter(monster =>
+            String(monster.ID).includes(term) ||
+            Object.values(monster.Name ?? {}).some(name => typeof name === "string" && name.toLowerCase().includes(term))
+        ).slice(0, 12)
+    }, [enemySearch, mapMonster])
+
+    const addEnemy = (id: number) => {
+        const next = structuredClone(ce_config)
+        if (!next.monsters.length) next.monsters.push([])
+        const wave = Math.min(targetWave, next.monsters.length - 1)
+        next.monsters[wave].push({ monster_id: id, level: 95, amount: 1 })
+        setCeConfig(next)
+        setEnemySearch("")
+    }
 
     const stageList = useMemo(() => Object.values(stage).map((item) => ({
         id: item.ID.toString(),
@@ -162,7 +182,16 @@ export default function CeBar() {
                                     </button>
                                 ))
                             ) : (
-                                <div className="text-sm text-center py-4">{transI18n("noStageFound")}</div>
+                                <div className="space-y-2 py-4 text-center text-sm">
+                                    <p>{transI18n("noStageFound")}</p>
+                                    {stageSearchTerm.trim() && <button type="button" className="btn btn-sm btn-outline"
+                                        onClick={(e) => {
+                                            e.stopPropagation()
+                                            setEnemySearch(stageSearchTerm)
+                                            setStageSearchTerm("")
+                                            setShowSearchStage(false)
+                                        }}>{transI18n("searchMonster")}</button>}
+                                </div>
                             )}
                         </div>
                         {paginatedStages.length > 0 && (
@@ -193,6 +222,32 @@ export default function CeBar() {
                     </div>
                 )}
             </div>
+
+            <section className="hsr-monster-surface space-y-3 rounded-2xl border border-base-content/15 p-4">
+                <div className="flex flex-wrap items-center gap-2">
+                    <label className="input input-bordered flex min-w-0 flex-1 items-center gap-2">
+                        <Search className="h-4 w-4 shrink-0" />
+                        <input className="min-w-0 grow" type="search" placeholder={transI18n("searchMonster")}
+                            value={enemySearch} onChange={e => setEnemySearch(e.target.value)} />
+                    </label>
+                    <select className="select select-bordered" aria-label={transI18n("wave")}
+                        value={Math.min(targetWave, Math.max(0, ce_config.monsters.length - 1))}
+                        onChange={e => setTargetWave(Number(e.target.value))}>
+                        {(ce_config.monsters.length ? ce_config.monsters : [[]]).map((_, index) =>
+                            <option key={index} value={index}>{transI18n("wave")} {index + 1}</option>)}
+                    </select>
+                </div>
+                {enemySearch.trim() && (enemyMatches.length ? <div className="grid gap-2 sm:grid-cols-2">
+                    {enemyMatches.map(monster => <button key={monster.ID} type="button"
+                        className="flex items-center gap-2 rounded-lg border border-base-content/15 p-2 text-left hover:bg-warning/10"
+                        onClick={() => addEnemy(monster.ID)}>
+                        {monster.Image?.IconPath && <Image unoptimized src={`${process.env.CDN_URL}/${monster.Image.IconPath}`}
+                            alt="" width={40} height={40} className="h-10 w-10 rounded object-contain" />}
+                        <span className="min-w-0 flex-1 text-sm">{getLocaleName(locale, monster.Name)} ({monster.ID})</span>
+                        <Plus className="h-4 w-4 shrink-0" aria-label={transI18n("add")} />
+                    </button>)}
+                </div> : <p className="text-sm text-base-content/70">{transI18n("noMonstersFound")}</p>)}
+            </section>
 
             <div className="relative w-full space-y-4">
                 {ce_config.monsters.map((wave, waveIndex) => (

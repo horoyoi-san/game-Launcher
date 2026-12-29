@@ -10,6 +10,7 @@ import useCurrentDataStore from "@hsr/stores/currentDataStore";
 import ExtraEffectList from '../extraInfo';
 import { useShallow } from "zustand/react/shallow";
 import { LockKeyhole } from "lucide-react";
+import EidolonFrame from "./EidolonFrame";
 
 type SelectedEidolon = { type: "rank" | "ex"; id: number; avatarId: number } | null;
 
@@ -132,11 +133,12 @@ export default function EidolonsInfo() {
     };
 
     return (
-        <div className="w-full">
-            <div className="grid grid-cols-1 gap-4">
+        <div className="h-full min-h-0 w-full">
+            <EidolonFrame>
+            <div className={`hsr-eidolon-layout ${hasSelectedEidolon ? "hsr-eidolon-selected" : ""} grid gap-4`}>
                 <section
                     aria-label={transI18n("eidolons")}
-                    className="relative h-[min(74dvh,820px)] min-h-[360px] sm:min-h-[480px] xl:min-h-[500px]"
+                    className="hsr-eidolon-stage relative min-h-0 min-w-0"
                 >
                     <div className="pointer-events-none absolute inset-0 z-10 overflow-hidden">
                         {Object.values(charRank || {}).map((rank) => {
@@ -257,7 +259,7 @@ export default function EidolonsInfo() {
                 </section>
 
                 {hasSelectedEidolon && (
-                    <aside className="flex h-[min(74dvh,720px)] min-h-[min(500px,60dvh)] flex-col border-l border-base-300/50 bg-black/20 px-3 py-2 sm:px-4 xl:fixed xl:right-10 xl:top-28 xl:z-[60] xl:w-[min(400px,calc(100vw-var(--launcher-rail-width)-2rem))]">
+                    <aside className="hsr-eidolon-details flex min-h-0 min-w-0 flex-col border-l border-base-300/50 bg-black/20 px-3 py-2 sm:px-4">
                         <div className="flex justify-end">
                             <button
                                 type="button"
@@ -279,14 +281,14 @@ export default function EidolonsInfo() {
                         {selectedRank && avatarSelected && (
                             <>
                                 <div className="mt-1 flex h-[72px] shrink-0 items-center justify-center border border-base-300/70 bg-black/35">
-                                    <Image
+                                    {selectedRank.Icon && <Image
                                         className="h-14 w-14 object-contain"
                                         src={getHsrImageUrl(selectedRank.Icon)}
                                         alt=""
                                         unoptimized
                                         width={80}
                                         height={80}
-                                    />
+                                    />}
                                 </div>
                                 <div className="mt-4 flex items-start gap-2">
                                     <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/60 text-xs font-bold">
@@ -312,14 +314,14 @@ export default function EidolonsInfo() {
                         {selectedExRank && (
                             <>
                                 <div className="mt-1 flex h-[72px] shrink-0 items-center justify-center border border-base-300/70 bg-black/35">
-                                    <Image
+                                    {selectedExRank.Icon && <Image
                                         className="h-14 w-14 object-contain"
                                         src={getHsrImageUrl(selectedExRank.Icon)}
                                         alt=""
                                         unoptimized
                                         width={80}
                                         height={80}
-                                    />
+                                    />}
                                 </div>
                                 <div className="mt-4 flex items-start gap-2">
                                     <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white/60 text-[9px] font-bold">
@@ -364,6 +366,7 @@ export default function EidolonsInfo() {
                     </aside>
                 )}
             </div>
+            </EidolonFrame>
         </div>
     );
 }

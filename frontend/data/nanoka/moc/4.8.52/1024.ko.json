@@ -1,0 +1,1593 @@
+[
+  {
+    "id": 4301,
+    "name": "늑대를 삼킨 붉은 달•1",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114011,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114012,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002030,
+            "monster1": 2013020,
+            "monster2": 2002030
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4302,
+    "name": "늑대를 삼킨 붉은 달•2",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      8003040
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114021,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012010,
+            "monster1": 1013010,
+            "monster2": 1012010
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114022,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 8003040,
+            "monster2": 3002010
+          },
+          {
+            "monster0": 8003040,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4303,
+    "name": "늑대를 삼킨 붉은 달•3",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      2013010
+    ],
+    "npc_monster_id_list2": [
+      3003020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114031,
+        "stage_type": "Challenge",
+        "stage_name": 6099984704558275000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2011010,
+            "monster1": 2013010,
+            "monster2": 2011020
+          },
+          {
+            "monster0": 2013010,
+            "monster1": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114032,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4304,
+    "name": "늑대를 삼킨 붉은 달•4",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4023010
+    ],
+    "npc_monster_id_list2": [
+      1004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114041,
+        "stage_type": "Challenge",
+        "stage_name": 8036735044007088000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4023010
+          },
+          {
+            "monster0": 4023010,
+            "monster1": 4033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114042,
+        "stage_type": "Challenge",
+        "stage_name": 14813692740671814000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1023020,
+            "monster1": 3003030
+          },
+          {
+            "monster0": 100401010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4305,
+    "name": "늑대를 삼킨 붉은 달•5",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Ice"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4033020
+    ],
+    "npc_monster_id_list2": [
+      3024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114051,
+        "stage_type": "Challenge",
+        "stage_name": 4122473837421904400,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4032030,
+            "monster1": 4033020,
+            "monster2": 4032010
+          },
+          {
+            "monster0": 4033020,
+            "monster1": 8003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114052,
+        "stage_type": "Challenge",
+        "stage_name": 14805961183082142000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003020,
+            "monster1": 1003010
+          },
+          {
+            "monster0": 3024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4306,
+    "name": "늑대를 삼킨 붉은 달•6",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114061,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114062,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2002030,
+            "monster1": 2013020,
+            "monster2": 2002030
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4307,
+    "name": "늑대를 삼킨 붉은 달•7",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      8003040
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114071,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012010,
+            "monster1": 1013010,
+            "monster2": 1012010
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114072,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 8003040,
+            "monster2": 3002010
+          },
+          {
+            "monster0": 8003040,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4308,
+    "name": "늑대를 삼킨 붉은 달•8",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      2013010
+    ],
+    "npc_monster_id_list2": [
+      3003020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114081,
+        "stage_type": "Challenge",
+        "stage_name": 6099984704558275000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2011010,
+            "monster1": 2013010,
+            "monster2": 2011020
+          },
+          {
+            "monster0": 2013010,
+            "monster1": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114082,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 3003020
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4309,
+    "name": "늑대를 삼킨 붉은 달•9",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4023010
+    ],
+    "npc_monster_id_list2": [
+      1004010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114091,
+        "stage_type": "Challenge",
+        "stage_name": 8036735044007088000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4023010
+          },
+          {
+            "monster0": 4023010,
+            "monster1": 4033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114092,
+        "stage_type": "Challenge",
+        "stage_name": 14813692740671814000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1023020,
+            "monster1": 3003030
+          },
+          {
+            "monster0": 100401010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4310,
+    "name": "늑대를 삼킨 붉은 달•<unbreak>10</unbreak>",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Ice"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4033020
+    ],
+    "npc_monster_id_list2": [
+      3024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114101,
+        "stage_type": "Challenge",
+        "stage_name": 4122473837421904400,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4032030,
+            "monster1": 4033020,
+            "monster2": 4032010
+          },
+          {
+            "monster0": 4033020,
+            "monster1": 8003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114102,
+        "stage_type": "Challenge",
+        "stage_name": 14805961183082142000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003020,
+            "monster1": 1003010
+          },
+          {
+            "monster0": 3024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4311,
+    "name": "늑대를 삼킨 붉은 달•<unbreak>11</unbreak>",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Quantum",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Thunder"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      4014030
+    ],
+    "npc_monster_id_list2": [
+      3024020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114111,
+        "stage_type": "Challenge",
+        "stage_name": 9761341926756168000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 285,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4014030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114112,
+        "stage_type": "Challenge",
+        "stage_name": 16451895588771373000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 285,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2023030,
+            "monster1": 1013010
+          },
+          {
+            "monster0": 3024020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  },
+  {
+    "id": 4312,
+    "name": "늑대를 삼킨 붉은 달•<unbreak>12</unbreak>",
+    "group_name": "늑대를 삼킨 붉은 달",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터가 필살기를 발동하면 자신과 기억 정령이 [기억의 표식]을 획득한다, 지속 시간: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>턴. [기억의 표식]을 보유한 목표가 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가하고, 공격 후 [기억의 와류]의 공격 단수가 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>단 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#4[i]</unbreak></color>단\\n라운드가 시작될 때마다 [기억의 와류] 공격 단수당 랜덤 적에게 확정 피해를 1회 가한다",
+    "param": [
+      1,
+      0.4,
+      2,
+      10,
+      0.12,
+      0.02,
+      0.01
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Physical"
+    ],
+    "maze_group_id1": 9,
+    "maze_group_id2": 10,
+    "npc_monster_id_list1": [
+      8024011
+    ],
+    "npc_monster_id_list2": [
+      2034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30114121,
+        "stage_type": "Challenge",
+        "stage_name": 12687103214276588000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 286,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 402302001,
+            "monster1": 4013010
+          },
+          {
+            "monster0": 802401107,
+            "monster1": 402302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30114122,
+        "stage_type": "Challenge",
+        "stage_name": 4307424808395091500,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 287,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30137"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033010,
+            "monster1": 4033030,
+            "monster2": 4032030
+          },
+          {
+            "monster0": 2034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-04-07 04:00:00",
+    "end_time": "2025-06-30 04:00:00"
+  }
+]

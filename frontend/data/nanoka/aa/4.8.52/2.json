@@ -1,0 +1,471 @@
+{
+  "id": 2,
+  "name": "Illusory Realm of the Blazing Sun",
+  "pre_level": [
+    {
+      "id": 201,
+      "name": "Knight (I)",
+      "damage_type": [
+        "Physical",
+        "Thunder"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30502011,
+          "stage_type": "Challenge",
+          "stage_name": 17363227603743607000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30502011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 3002030,
+              "monster1": 2013020,
+              "monster2": 2033010,
+              "monster3": 3002030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033023,
+          "name": "Taunting",
+          "desc": "Enemy target takes immediate action after being attacked <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s). This tally resets at the start of the enemy target's turn.",
+          "param": [
+            6
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305020111": {
+          "infinite_wave_id": 305020111,
+          "monster_group_id_list": [
+            3002030,
+            2013020,
+            2033010,
+            3002030,
+            3002030,
+            2033010,
+            3002030,
+            2013020,
+            3002030,
+            3002030
+          ],
+          "max_monster_count": 10,
+          "max_teammate_count": 4,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 345
+        }
+      }
+    },
+    {
+      "id": 202,
+      "name": "Knight (II)",
+      "damage_type": [
+        "Physical",
+        "Wind"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30502012,
+          "stage_type": "Challenge",
+          "stage_name": 4307424808395091500,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30502012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4063010,
+              "monster1": 2033010
+            },
+            {
+              "monster0": 2034010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033025,
+          "name": "Interference",
+          "desc": "After the enemy target uses an attack, randomly causes <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> or <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> action delay to the attacked target.",
+          "param": [
+            0.05,
+            0.1
+          ]
+        },
+        {
+          "id": 3033005,
+          "name": "Energy Absorption",
+          "desc": "After an enemy target receives an attack, reduces the attacker's Energy by <color=#f29e38ff><unbreak>#1[i]</unbreak></color> points, except when the attacker's Energy is maxed. When an enemy target is defeated, the attacker regenerates <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Energy.",
+          "param": [
+            2,
+            10
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305020121": {
+          "infinite_wave_id": 305020121,
+          "monster_group_id_list": [
+            4063010,
+            2033010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 346
+        },
+        "305020122": {
+          "infinite_wave_id": 305020122,
+          "monster_group_id_list": [
+            2034010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 346
+        }
+      }
+    },
+    {
+      "id": 203,
+      "name": "Knight (III)",
+      "damage_type": [
+        "Fire",
+        "Ice"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30502013,
+          "stage_type": "Challenge",
+          "stage_name": 12223446868998010000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30502013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 803301014,
+              "monster1": 2023020
+            },
+            {
+              "monster0": 3004020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033001,
+          "name": "Resilient Armor",
+          "desc": "Enemy target initially has <color=#f29e38ff><unbreak>#1[i]</unbreak></color> stacks of \"Resilient Armor,\" and each stack reduces DMG taken by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>. Enemy targets lose 1 stack of \"Resilient Armor\" each time their Toughness is reduced to 0.",
+          "param": [
+            2,
+            0.15
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305020131": {
+          "infinite_wave_id": 305020131,
+          "monster_group_id_list": [
+            803301014,
+            2023020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 347
+        },
+        "305020132": {
+          "infinite_wave_id": 305020132,
+          "monster_group_id_list": [
+            3004020
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 347
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 204,
+    "name": "King in Check",
+    "damage_type": [
+      "Physical",
+      "Ice",
+      "Quantum"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30502021,
+        "stage_type": "Challenge",
+        "stage_name": 2554924480817709600,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30502021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 401501101
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033012,
+        "name": "Energy Absorption+",
+        "desc": "After an enemy target receives an attack, reduces the attacker's Energy by <color=#f29e38ff><unbreak>#1[i]</unbreak></color> points, except when the attacker's Energy is maxed. When an enemy target is defeated, the attacker regenerates <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Energy.",
+        "param": [
+          3,
+          10
+        ]
+      },
+      {
+        "id": 3033017,
+        "name": "Sunder",
+        "desc": "When ally targets are being attacked by enemies, the \"Sunder\" effect will be inflicted on them. Each stack additionally causes the holder to lose HP equal to <color=#f29e38ff><unbreak>#1[f1]%</unbreak></color> of their Max HP. This effect can be stacked indefinitely and cannot be dissipated. After targets with \"Sunder\" received a Shield from an ally target other than themselves or healing, all \"Sunder\" effects are dispelled on both targets.",
+        "param": [
+          0.008
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305020211": {
+        "infinite_wave_id": 305020211,
+        "monster_group_id_list": [
+          401501101
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 353
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "King in Check: Plight",
+    "buff_list": [
+      {
+        "id": 3033020,
+        "name": "Sanguine Vitality",
+        "desc": "Increases CRIT DMG of all ally targets by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. When using \"Healing Rainbow\", the increased Max HP is further raised by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>.",
+        "param": [
+          0.5,
+          0.6
+        ]
+      },
+      {
+        "id": 3033021,
+        "name": "Power Surge",
+        "desc": "Increases all allies' Basic ATK, Skill, and Ultimate DMG by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. When using \"Healing Rainbow,\" additionally increases all allies' ATK by <color=#f29e38ff><unbreak>#2[i]</unbreak></color> points.",
+        "param": [
+          0.8,
+          2000
+        ]
+      },
+      {
+        "id": 3033022,
+        "name": "Fluid Dash",
+        "desc": "Increases all allies' DoT All-Type RES PEN by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>. When using \"Healing Rainbow,\" additionally increases all allies' SPD by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>.",
+        "param": [
+          0.4,
+          0.3
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30502022,
+        "stage_type": "Challenge",
+        "stage_name": 2554924480817709600,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30502022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 401501101
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033013,
+        "name": "Energy Absorption++",
+        "desc": "After an enemy target receives an attack, reduces the attacker's Energy by <color=#f29e38ff><unbreak>#1[i]</unbreak></color> points, except when the attacker's Energy is maxed. When an enemy target is defeated, the attacker regenerates <color=#f29e38ff><unbreak>#2[i]</unbreak></color> Energy.",
+        "param": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": 3033019,
+        "name": "Sunder++",
+        "desc": "When ally targets are being attacked by enemies, the \"Sunder++\" effect will be inflicted on them. Each stack additionally causes the holder to lose HP equal to <color=#f29e38ff><unbreak>#1[f1]%</unbreak></color> of their Max HP. This effect can be stacked indefinitely and cannot be dissipated. After targets with \"Sunder++\" received a Shield from an ally target other than themselves or healing, all \"Sunder++\" effects are dispelled on both targets.",
+        "param": [
+          0.016
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305020221": {
+        "infinite_wave_id": 305020221,
+        "monster_group_id_list": [
+          401501101
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 348
+      }
+    }
+  }
+}

@@ -11,6 +11,7 @@ import ClientDataFetcher from "@hsr/components/clientDataFetcher";
 import { ClientThemeWrapper, ThemeProvider } from "@hsr/components/themeController";
 import { HsrNavigationProvider, usePathname, useSearchParams } from "@hsr/compat/navigation";
 import "./hsr-global.css";
+import "./hsr-responsive.css";
 
 const pages: Record<string, React.LazyExoticComponent<ComponentType>> = {
     "/": lazy(() => import("@hsr/app/page")),

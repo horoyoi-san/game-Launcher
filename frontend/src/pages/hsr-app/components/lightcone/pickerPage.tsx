@@ -494,7 +494,7 @@ export default function LightconePickerPage() {
 
             {isAddModalOpen && (
                 <div className="hsr-content-overlay fixed inset-y-0 right-0 z-[120] flex items-center justify-center bg-black/70 p-3 sm:p-5" role="dialog" aria-modal="true" aria-labelledby="create-lightcone-title">
-                    <div className="hsr-menu-panel flex max-h-[82vh] w-full max-w-[640px] flex-col overflow-hidden rounded-lg text-[#171717]">
+                    <div className="hsr-menu-panel hsr-create-lightcone-panel flex w-full flex-col overflow-hidden rounded-lg text-[#171717]">
                         <div className="flex h-10 shrink-0 items-center justify-between border-b border-black/20 px-4">
                             <h2 id="create-lightcone-title" className="text-[17px] font-bold">{transI18n("createNewLightcone")}</h2>
                             <button
@@ -555,7 +555,7 @@ export default function LightconePickerPage() {
                         <div className="min-h-0 flex-1 overflow-y-auto px-4 py-3">
                             {isPathFilterOpen ? (
                                 <div className="space-y-3">
-                                    <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                                    <div className="hsr-lightcone-path-grid grid gap-2">
                                         {Object.entries(baseType).map(([key, path]) => (
                                             <button
                                                 key={key}
@@ -566,7 +566,7 @@ export default function LightconePickerPage() {
                                                         ? current.filter((value) => value !== key)
                                                         : [...current, key]
                                                 ))}
-                                                className={`flex h-8 items-center gap-2 border px-2 text-left text-xs font-semibold transition-colors ${
+                                                className={`flex min-h-10 items-center gap-2 border px-3 text-left text-sm font-semibold transition-colors ${
                                                     draftAddPathFilters.includes(key)
                                                         ? "border-amber-400 bg-amber-100"
                                                         : "border-black/10 bg-white hover:bg-[#f5f5f5]"
@@ -600,7 +600,7 @@ export default function LightconePickerPage() {
                                     </button>
                                 </div>
                             ) : availableLightcones.length > 0 ? (
-                                <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 md:grid-cols-5">
+                                <div className="hsr-lightcone-create-grid grid gap-3">
                                     {availableLightcones.map((item) => {
                                         const active = newLightconeId === item.ID;
                                         const art = item.Image.ThumbnailPath || item.Image.ImagePath;

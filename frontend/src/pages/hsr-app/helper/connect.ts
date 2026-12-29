@@ -16,8 +16,8 @@ const withApi = <T,>(run: (m: typeof import("@hsr/lib/api/api")) => Promise<T | 
     import("@hsr/lib/api/api").then(run, (error: unknown) => (error as Error)?.message || "Failed to load the connection module")
 
 const buildPushPayload = (): FreeSRJson => {
-    const { avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config } = useUserDataStore.getState()
-    return converterToFreeSRJson(avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config)
+    const { avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config, odyssey_config } = useUserDataStore.getState()
+    return converterToFreeSRJson(avatars, battle_type, moc_config, pf_config, as_config, ce_config, peak_config, odyssey_config)
 }
 
 const sendData = (

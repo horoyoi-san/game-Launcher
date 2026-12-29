@@ -1,7 +1,7 @@
 
 import useConnectStore from "@hsr/stores/connectStore";
 import useDetailDataStore from "@hsr/stores/detailDataStore";
-import { ASConfigStore, AvatarJson, AvatarStore, BattleConfigJson, CEConfigStore, FreeSRJson, LightconeJson, MOCConfigStore, PEAKConfigStore, PFConfigStore, PSConnectType, RelicJson } from "@hsr/types";
+import { ASConfigStore, AvatarJson, AvatarStore, BattleConfigJson, CEConfigStore, FreeSRJson, LightconeJson, MOCConfigStore, OdysseyConfigStore, PEAKConfigStore, PFConfigStore, PSConnectType, RelicJson } from "@hsr/types";
 
 
 export function converterToFreeSRJson(
@@ -12,6 +12,7 @@ export function converterToFreeSRJson(
     as_config: ASConfigStore,
     ce_config: CEConfigStore,
     peak_config: PEAKConfigStore,
+    odyssey_config?: OdysseyConfigStore,
 ): FreeSRJson {
     const { skillConfig, mapAvatar } = useDetailDataStore.getState()
     const { connectionType } = useConnectStore.getState()
@@ -47,6 +48,12 @@ export function converterToFreeSRJson(
             stage_id: as_config.stage_id,
             path_resonance_id: 0,
             monsters: as_config.monsters,
+        }
+    } else if (battle_type === "ODYSSEY" && odyssey_config) {
+        battleJson = {
+            battle_type: connectionType === PSConnectType.FireflyGo ? "CE" : "DEFAULT",
+            blessings: odyssey_config.blessings, custom_stats: [], cycle_count: odyssey_config.cycle_count,
+            stage_id: odyssey_config.stage_id, path_resonance_id: 0, monsters: odyssey_config.monsters,
         }
     } else if (battle_type === "CE") {
         battleJson = {

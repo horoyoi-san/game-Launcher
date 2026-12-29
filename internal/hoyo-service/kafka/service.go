@@ -207,7 +207,7 @@ func catalogItemByName(items []CatalogItem, name string) (CatalogItem, bool) {
 	const avatarInternalNamePrefix = "avatarfemalesize"
 	if strings.HasPrefix(key, avatarInternalNamePrefix) {
 		alias := strings.TrimPrefix(key, avatarInternalNamePrefix)
-		// Cecilia encodes the avatar size between the common prefix and
+		// zinni encodes the avatar size between the common prefix and
 		// the character alias (for example Size02_Robin_En).
 		for len(alias) > 0 && alias[0] >= '0' && alias[0] <= '9' {
 			alias = alias[1:]
@@ -436,7 +436,7 @@ func (s *HoyoService) ModifyCharacter(playerUID, avatarID, level uint32, skillLe
 }
 
 func modifyAvatarSettings(root *zonNode, catalog HoyoCatalog, avatarID, level uint32, skillLevels []uint32, mindscape, potentialLevel int32, skinID uint32) (bool, error) {
-	// Cecilia's UID format has no per-skill level fields. Ignore values from
+	// zinni's UID format has no per-skill level fields. Ignore values from
 	// the shared UI while still applying the fields this server does store.
 	avatar, _, err := getOrAddAvatar(root, catalog, avatarID)
 	if err != nil {

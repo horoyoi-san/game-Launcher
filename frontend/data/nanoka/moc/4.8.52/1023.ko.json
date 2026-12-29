@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 4201,
+    "name": "피안의 숨결•1",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      4013010
+    ],
+    "npc_monster_id_list2": [
+      3003020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113011,
+        "stage_type": "Challenge",
+        "stage_name": 14859544075813415000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4012010,
+            "monster1": 4013010,
+            "monster2": 4012020
+          },
+          {
+            "monster0": 4012010,
+            "monster1": 4013010,
+            "monster2": 3013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113012,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3003020,
+            "monster2": 3002040
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4202,
+    "name": "피안의 숨결•2",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      8003040
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113021,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013010,
+            "monster2": 1012030
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113022,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 8003040,
+            "monster2": 8002010,
+            "monster3": 1012010
+          },
+          {
+            "monster0": 8002010,
+            "monster1": 8003040,
+            "monster2": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4203,
+    "name": "피안의 숨결•3",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Quantum"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      3003020
+    ],
+    "npc_monster_id_list2": [
+      4013010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113031,
+        "stage_type": "Challenge",
+        "stage_name": 9524722474129506000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 3003020,
+            "monster2": 3002010
+          },
+          {
+            "monster0": 3003020,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113032,
+        "stage_type": "Challenge",
+        "stage_name": 14859544075813415000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 1023020,
+            "monster2": 8002010
+          },
+          {
+            "monster0": 4013010,
+            "monster1": 1023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4204,
+    "name": "피안의 숨결•4",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      4013010
+    ],
+    "npc_monster_id_list2": [
+      1013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113041,
+        "stage_type": "Challenge",
+        "stage_name": 14859544075813415000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 401203005,
+            "monster1": 4013010,
+            "monster2": 401203005
+          },
+          {
+            "monster0": 8003020,
+            "monster1": 4013010,
+            "monster2": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113042,
+        "stage_type": "Challenge",
+        "stage_name": 16229653902150898000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 100202022,
+            "monster1": 1013020,
+            "monster2": 100202022
+          },
+          {
+            "monster0": 1013020,
+            "monster1": 1013020,
+            "monster2": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4205,
+    "name": "피안의 숨결•5",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Ice"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      2033010
+    ],
+    "npc_monster_id_list2": [
+      3024010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113051,
+        "stage_type": "Challenge",
+        "stage_name": 16830651616508960000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2032010,
+            "monster1": 2033010,
+            "monster2": 2032020
+          },
+          {
+            "monster0": 2033010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113052,
+        "stage_type": "Challenge",
+        "stage_name": 14805961183082142000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1003010,
+            "monster1": 1003010
+          },
+          {
+            "monster0": 3024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4206,
+    "name": "피안의 숨결•6",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      8003040
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113061,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012030,
+            "monster1": 1013010,
+            "monster2": 1012030
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 1013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113062,
+        "stage_type": "Challenge",
+        "stage_name": 15864002628047024000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8002010,
+            "monster1": 8003040,
+            "monster2": 8002010,
+            "monster3": 1012010
+          },
+          {
+            "monster0": 8002010,
+            "monster1": 8003040,
+            "monster2": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4207,
+    "name": "피안의 숨결•7",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Wind",
+      "Quantum"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      3003030
+    ],
+    "npc_monster_id_list2": [
+      2013010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113071,
+        "stage_type": "Challenge",
+        "stage_name": 18110657579897696000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3003030,
+            "monster2": 3001010,
+            "monster3": 3001010
+          },
+          {
+            "monster0": 3003030,
+            "monster1": 3003050,
+            "monster2": 3002010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113072,
+        "stage_type": "Challenge",
+        "stage_name": 6099984704558275000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022010,
+            "monster1": 2013010,
+            "monster2": 2022010
+          },
+          {
+            "monster0": 2013010,
+            "monster1": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4208,
+    "name": "피안의 숨결•8",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      4013010
+    ],
+    "npc_monster_id_list2": [
+      3003041
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113081,
+        "stage_type": "Challenge",
+        "stage_name": 14859544075813415000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4012030,
+            "monster1": 4013010,
+            "monster2": 4012030
+          },
+          {
+            "monster0": 4013010,
+            "monster1": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113082,
+        "stage_type": "Challenge",
+        "stage_name": 4192397861333581000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2032010,
+            "monster1": 3003050,
+            "monster2": 3003030,
+            "monster3": 2032010
+          },
+          {
+            "monster0": 3004010,
+            "monster1": 3003051,
+            "monster2": 3003041,
+            "monster3": 3003031
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4209,
+    "name": "피안의 숨결•9",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      4033010
+    ],
+    "npc_monster_id_list2": [
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113091,
+        "stage_type": "Challenge",
+        "stage_name": 14552693742518040000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4032030,
+            "monster1": 4033010,
+            "monster2": 4032030,
+            "monster3": 4032010
+          },
+          {
+            "monster0": 4023010,
+            "monster1": 4033010,
+            "monster2": 4032030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113092,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022050,
+            "monster1": 2023010
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 8003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4210,
+    "name": "피안의 숨결•<unbreak>10</unbreak>",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      1014010
+    ],
+    "npc_monster_id_list2": [
+      4014020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113101,
+        "stage_type": "Challenge",
+        "stage_name": 7306112122138119000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002030,
+            "monster1": 3003010,
+            "monster2": 4032030,
+            "monster3": 3002030
+          },
+          {
+            "monster0": 101401012,
+            "monster1": 3003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113102,
+        "stage_type": "Challenge",
+        "stage_name": 4393863772468710400,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1013010,
+            "monster1": 2023030
+          },
+          {
+            "monster0": 4014020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4211,
+    "name": "피안의 숨결•<unbreak>11</unbreak>",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Quantum"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      2034010
+    ],
+    "npc_monster_id_list2": [
+      4034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113111,
+        "stage_type": "Challenge",
+        "stage_name": 4307424808395091500,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 283,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4032030,
+            "monster1": 4032010,
+            "monster2": 4033010,
+            "monster3": 4032030,
+            "monster4": 4032010
+          },
+          {
+            "monster0": 2034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113112,
+        "stage_type": "Challenge",
+        "stage_name": 394586006630307500,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 283,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2013010,
+            "monster1": 2033010
+          },
+          {
+            "monster0": 4034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  },
+  {
+    "id": 4212,
+    "name": "피안의 숨결•<unbreak>12</unbreak>",
+    "group_name": "피안의 숨결",
+    "desc": "모든 아군 전투 스킬 레벨+<color=#f29e38ff><unbreak>#1[i]</unbreak></color>, 기억 정령 스킬 레벨+<color=#f29e38ff><unbreak>#2[i]</unbreak></color>. 모든 아군이 전투 스킬 또는 기억 정령 스킬 발동 후 랜덤 공격 목표 1기에게 보유하지 않은 랜덤 속성 약점 1개를 부여한다.\\n라운드가 시작될 때마다 [기억의 와류]가 모든 적에게 확정 피해를 1회 가하고, 목표가 약점을 3개 넘게 보유하고 있을 경우, 약점이 1개 늘어날 때마다 추가로 확정 피해를 1회 받는다",
+    "param": [
+      3,
+      2,
+      0.12,
+      0.025,
+      0.015
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Quantum",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 8,
+    "maze_group_id2": 9,
+    "npc_monster_id_list1": [
+      4014030
+    ],
+    "npc_monster_id_list2": [
+      3003014
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30113121,
+        "stage_type": "Challenge",
+        "stage_name": 9761341926756168000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 284,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4014030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30113122,
+        "stage_type": "Challenge",
+        "stage_name": 12223446868998010000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 284,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30136"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003020,
+            "monster1": 2023010,
+            "monster2": 8003020
+          },
+          {
+            "monster0": 3004020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2025-02-24 04:00:00",
+    "end_time": "2025-05-19 04:00:00"
+  }
+]

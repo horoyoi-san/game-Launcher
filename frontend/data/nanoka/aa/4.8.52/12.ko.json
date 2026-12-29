@@ -1,0 +1,505 @@
+{
+  "id": 12,
+  "name": "웃음과 눈물",
+  "pre_level": [
+    {
+      "id": 1201,
+      "name": "나이트•1",
+      "damage_type": [
+        "Thunder",
+        "Quantum"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30512011,
+          "stage_type": "Challenge",
+          "stage_name": 16451895588771373000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30512011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 2013010,
+              "monster1": 3013010
+            },
+            {
+              "monster0": 3013010,
+              "monster1": 3024020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033058,
+          "name": "피의 갈망",
+          "desc": "아군 턴 시작 시 HP를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>pt 잃으며, 해당 효과로 전투 불능 상태가 될 수 있다",
+          "param": [
+            500
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305120111": {
+          "infinite_wave_id": 305120111,
+          "monster_group_id_list": [
+            2013010,
+            3013010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 370
+        },
+        "305120112": {
+          "infinite_wave_id": 305120112,
+          "monster_group_id_list": [
+            3013010,
+            3024020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 378
+        }
+      }
+    },
+    {
+      "id": 1202,
+      "name": "나이트•2",
+      "damage_type": [
+        "Ice"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30512012,
+          "stage_type": "Challenge",
+          "stage_name": 7086853316639385000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "3"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30512012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 2023030,
+              "monster1": 8003020
+            },
+            {
+              "monster0": 8003020,
+              "monster1": 4013010
+            },
+            {
+              "monster0": 2023020,
+              "monster1": 2023030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033090,
+          "name": "망각",
+          "desc": "아군 기억 정령의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소한다",
+          "param": [
+            1.5
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305120121": {
+          "infinite_wave_id": 305120121,
+          "monster_group_id_list": [
+            2023030,
+            8003020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 376
+        },
+        "305120122": {
+          "infinite_wave_id": 305120122,
+          "monster_group_id_list": [
+            8003020,
+            4013010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 376
+        },
+        "305120123": {
+          "infinite_wave_id": 305120123,
+          "monster_group_id_list": [
+            2023020,
+            2023030
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 376
+        }
+      }
+    },
+    {
+      "id": 1203,
+      "name": "나이트•3",
+      "damage_type": [
+        "Physical",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30512013,
+          "stage_type": "Challenge",
+          "stage_name": 13970359017855680000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30512013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 2013020,
+              "monster1": 402301001
+            },
+            {
+              "monster0": 5024010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033093,
+          "name": "잔예",
+          "desc": "전투 시작 시, 모든 아군 캐릭터는 자신의 최대 HP의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 HP를 잃는다",
+          "param": [
+            0.5
+          ]
+        },
+        {
+          "id": 3033056,
+          "name": "침착",
+          "desc": "모든 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소하고, 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소한다",
+          "param": [
+            0.1,
+            0.1
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305120131": {
+          "infinite_wave_id": 305120131,
+          "monster_group_id_list": [
+            2013020,
+            402301001
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 377
+        },
+        "305120132": {
+          "infinite_wave_id": 305120132,
+          "monster_group_id_list": [
+            5024010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 377
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 1204,
+    "name": "체크메이트",
+    "damage_type": [
+      "Physical",
+      "Quantum",
+      "Imaginary"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30512021,
+        "stage_type": "Challenge",
+        "stage_name": 869427521006053800,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30512021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 503501202
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033093,
+        "name": "잔예",
+        "desc": "전투 시작 시, 모든 아군 캐릭터는 자신의 최대 HP의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 HP를 잃는다",
+        "param": [
+          0.5
+        ]
+      },
+      {
+        "id": 3033051,
+        "name": "균형",
+        "desc": "전투 시작 시, 속도가 가장 높은 아군 캐릭터 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>명의 속도가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소하고, 속도가 가장 낮은 아군 캐릭터 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>명의 속도가 <color=#f29e38ff><unbreak>#4[i]%</unbreak></color> 증가한다",
+        "param": [
+          1,
+          0.2,
+          1,
+          0.15
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305120211": {
+        "infinite_wave_id": 305120211,
+        "monster_group_id_list": [
+          503501202
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 369
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "체크메이트•절망",
+    "buff_list": [
+      {
+        "id": 3033096,
+        "name": "청소 시간",
+        "desc": "아군 캐릭터가 가하는 일반 공격 피해의 모든 속성 저항 관통이 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하고, 일반 공격 피해가 [폭식]으로 전환되는 효율이 환락 피해와 동일하다",
+        "param": [
+          0.6
+        ]
+      },
+      {
+        "id": 3033060,
+        "name": "포복절도",
+        "desc": "모든 아군의 환락도가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하고, 아하 타임 시작 시 아군은 추가로 웃음 포인트를 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+        "param": [
+          0.5,
+          10
+        ]
+      },
+      {
+        "id": 3033066,
+        "name": "항법의 맹세",
+        "desc": "아군 파티 편성 내 첫 번째 캐릭터가 가하는 전투 스킬 및 필살기 피해의 모든 속성 저항 관통이 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다",
+        "param": [
+          0.5
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30512022,
+        "stage_type": "Challenge",
+        "stage_name": 869427521006053800,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30512022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 503501202
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033094,
+        "name": "잔예+",
+        "desc": "전투 시작 시, 모든 아군 캐릭터는 자신의 최대 HP의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 HP를 잃는다",
+        "param": [
+          0.7
+        ]
+      },
+      {
+        "id": 3033052,
+        "name": "균형+",
+        "desc": "전투 시작 시, 속도가 가장 높은 아군 캐릭터 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>명의 속도가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소하고, 속도가 가장 낮은 아군 캐릭터 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>명의 속도가 <color=#f29e38ff><unbreak>#4[i]%</unbreak></color> 증가한다",
+        "param": [
+          2,
+          0.2,
+          1,
+          0.15
+        ]
+      },
+      {
+        "id": 3033072,
+        "name": "비늘 갑옷+",
+        "desc": "적은 초기 상태에서 해당 효과를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택 보유하고, 스택마다 적이 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소하며, 적이 피격될 때마다 1스택 감소한다. 해당 효과의 스택 수는 보스 적 단계 전환 시 초기화된다",
+        "param": [
+          20,
+          0.03
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305120221": {
+        "infinite_wave_id": 305120221,
+        "monster_group_id_list": [
+          503501202
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 169
+      }
+    }
+  }
+}

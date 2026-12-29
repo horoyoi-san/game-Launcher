@@ -1,0 +1,586 @@
+{
+  "id": 11,
+  "name": "히든 스테이지",
+  "pre_level": [
+    {
+      "id": 1101,
+      "name": "나이트•1",
+      "damage_type": [
+        "Quantum",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30511011,
+          "stage_type": "Challenge",
+          "stage_name": 12542455939681296000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30511011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5023010,
+              "monster1": 5033010
+            },
+            {
+              "monster0": 5034010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033058,
+          "name": "피의 갈망",
+          "desc": "아군 턴 시작 시 HP를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>pt 잃으며, 해당 효과로 전투 불능 상태가 될 수 있다",
+          "param": [
+            500
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305110111": {
+          "infinite_wave_id": 305110111,
+          "monster_group_id_list": [
+            5023010,
+            5033010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 367
+        },
+        "305110112": {
+          "infinite_wave_id": 305110112,
+          "monster_group_id_list": [
+            5034010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 349
+        }
+      }
+    },
+    {
+      "id": 1102,
+      "name": "나이트•2",
+      "damage_type": [
+        "Fire",
+        "Thunder"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30511012,
+          "stage_type": "Challenge",
+          "stage_name": 11050040960591794000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30511012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5023020,
+              "monster1": 3003010
+            },
+            {
+              "monster0": 5014030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": [],
+          "invasion": {
+            "level": 4,
+            "desc": "오염된 몬스터는 「탐식」의 힘을 얻어 치명적인 공격을 받아도 소멸하지 않고 즉시 일정 비율의 HP를 회복한다.\\n대상에게 피해를 가하면 HP 최대치를 지속적으로 감소시킬 수 있으며, 일정 비율까지 감소시키면 적을 완전히 소멸시킬 수 있다",
+            "maze_buff_id": 3034004,
+            "maze_buff_param": [
+              0.8,
+              0.4,
+              0.5,
+              1,
+              0.65
+            ],
+            "monster_param": [
+              0.77,
+              1.2,
+              1,
+              3,
+              1.8
+            ],
+            "monster_list": [
+              {
+                "monster_id": 5014030,
+                "param_list": []
+              },
+              {
+                "monster_id": 5023020,
+                "param_list": []
+              },
+              {
+                "monster_id": 502302001,
+                "param_list": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033071,
+          "name": "비늘 갑옷",
+          "desc": "적은 초기 상태에서 해당 효과를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택 보유하고, 스택마다 적이 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소하며, 적이 피격될 때마다 1스택 감소한다. 해당 효과의 스택 수는 보스 적 단계 전환 시 초기화된다",
+          "param": [
+            20,
+            0.02
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305110121": {
+          "infinite_wave_id": 305110121,
+          "monster_group_id_list": [
+            5023020,
+            3003010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 352
+        },
+        "305110122": {
+          "infinite_wave_id": 305110122,
+          "monster_group_id_list": [
+            5014030
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 350
+        }
+      }
+    },
+    {
+      "id": 1103,
+      "name": "나이트•3",
+      "damage_type": [
+        "Fire",
+        "Ice"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30511013,
+          "stage_type": "Challenge",
+          "stage_name": 12223446868998010000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30511013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4053020,
+              "monster1": 4063010
+            },
+            {
+              "monster0": 3004020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033088,
+          "name": "굳은 의지",
+          "desc": "적의 강인성을 감소할 수 없으며, 적이 받는 격파 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소한다",
+          "param": [
+            0.5
+          ]
+        },
+        {
+          "id": 3033092,
+          "name": "파군",
+          "desc": "모든 아군의 치유량이 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소한다",
+          "param": [
+            0.7
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305110131": {
+          "infinite_wave_id": 305110131,
+          "monster_group_id_list": [
+            4053020,
+            4063010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 370
+        },
+        "305110132": {
+          "infinite_wave_id": 305110132,
+          "monster_group_id_list": [
+            3004020
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 376
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 1104,
+    "name": "체크메이트",
+    "damage_type": [
+      "Fire",
+      "Wind",
+      "Imaginary"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30511021,
+        "stage_type": "Challenge",
+        "stage_name": 17515627681698437000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30511021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 801503006
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": [],
+        "invasion": {
+          "level": 4,
+          "desc": "오염된 몬스터는 「탐식」의 힘을 얻어 치명적인 공격을 받아도 소멸하지 않고 즉시 일정 비율의 HP를 회복한다.\\n대상에게 피해를 가하면 HP 최대치를 지속적으로 감소시킬 수 있으며, 일정 비율까지 감소시키면 적을 완전히 소멸시킬 수 있다",
+          "maze_buff_id": 3034004,
+          "maze_buff_param": [
+            0.8,
+            0.4,
+            0.5,
+            1,
+            0.65
+          ],
+          "monster_param": [
+            0.77,
+            1.2,
+            1,
+            3,
+            1.8
+          ],
+          "monster_list": [
+            {
+              "monster_id": 801503006,
+              "param_list": []
+            },
+            {
+              "monster_id": 801204002,
+              "param_list": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "monster_id": 801505001,
+              "param_list": []
+            }
+          ]
+        }
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033093,
+        "name": "잔예",
+        "desc": "전투 시작 시, 모든 아군 캐릭터는 자신의 최대 HP의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 HP를 잃는다",
+        "param": [
+          0.5
+        ]
+      },
+      {
+        "id": 3033025,
+        "name": "소동",
+        "desc": "적이 공격 발동 후, 랜덤으로 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 또는 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>만큼 공격 목표의 행동 게이지를 감소시킨다",
+        "param": [
+          0.05,
+          0.1
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305110211": {
+        "infinite_wave_id": 305110211,
+        "monster_group_id_list": [
+          801503006
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 369
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "체크메이트•절망",
+    "buff_list": [
+      {
+        "id": 3033095,
+        "name": "무상의 희열",
+        "desc": "아군 캐릭터가 필살기 발동 시 웃음 포인트를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>pt 획득하며, 해당 효과는 캐릭터마다 1회만 발동한다. 아군 환락 운명의 길 캐릭터가 공격을 발동한 후, [메카아머 검계•파공참]가 고정으로 에너지를 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 회복한다",
+        "param": [
+          30,
+          0.02
+        ]
+      },
+      {
+        "id": 3033074,
+        "name": "종결의 입맞춤",
+        "desc": "임의의 아군 턴 시작 시 모든 아군은 에너지를 고정으로 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 회복한다. 해당 효과는 전투 내내 1회만 발동된다. 모든 아군이 가하는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다",
+        "param": [
+          0.25,
+          0.4
+        ]
+      },
+      {
+        "id": 3033008,
+        "name": "망치와 모루 전술",
+        "desc": "자신을 제외한 아군이 부여한 실드 효과 또는 치유를 받으면 자신이 받는 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소하고, 동시에 모든 속성 저항 관통이 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴",
+        "param": [
+          0.25,
+          0.2,
+          2
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30511022,
+        "stage_type": "Challenge",
+        "stage_name": 17515627681698437000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30511022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 801503006
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": [],
+        "invasion": {
+          "level": 4,
+          "desc": "오염된 몬스터는 「탐식」의 힘을 얻어 치명적인 공격을 받아도 소멸하지 않고 즉시 일정 비율의 HP를 회복한다.\\n대상에게 피해를 가하면 HP 최대치를 지속적으로 감소시킬 수 있으며, 일정 비율까지 감소시키면 적을 완전히 소멸시킬 수 있다",
+          "maze_buff_id": 3034004,
+          "maze_buff_param": [
+            0.8,
+            0.4,
+            0.5,
+            1,
+            0.65
+          ],
+          "monster_param": [
+            0.77,
+            1.2,
+            1,
+            3,
+            1.8
+          ],
+          "monster_list": [
+            {
+              "monster_id": 801503006,
+              "param_list": []
+            },
+            {
+              "monster_id": 801204002,
+              "param_list": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "monster_id": 801505001,
+              "param_list": []
+            }
+          ]
+        }
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033094,
+        "name": "잔예+",
+        "desc": "전투 시작 시, 모든 아군 캐릭터는 자신의 최대 HP의 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>만큼 HP를 잃는다",
+        "param": [
+          0.7
+        ]
+      },
+      {
+        "id": 3033026,
+        "name": "소동+",
+        "desc": "적이 공격 발동 후, 랜덤으로 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 또는 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>만큼 공격 목표의 행동 게이지를 감소시킨다",
+        "param": [
+          0.05,
+          0.2
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305110221": {
+        "infinite_wave_id": 305110221,
+        "monster_group_id_list": [
+          801503006
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 169
+      }
+    }
+  }
+}

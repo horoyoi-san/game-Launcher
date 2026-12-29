@@ -7,8 +7,10 @@ import { useTranslations } from "next-intl";
 import CeBar from "./ce";
 import PeakBar from "./peak";
 import { useShallow } from "zustand/react/shallow";
-import { NeedBattleData } from "@hsr/components/requireData";
-import { Swords } from "lucide-react";
+import { NeedBattleData, NeedMonster } from "@hsr/components/requireData";
+import { BookOpen, Swords } from "lucide-react";
+import OdysseyBar from "./odyssey";
+import MonsterCatalog from "./monsterCatalog";
 
 export default function MonsterBar() {
     const { battle_type, setBattleType } = useUserDataStore(
@@ -24,6 +26,8 @@ export default function MonsterBar() {
         { name: transI18n("pureFiction"), icon: 'ChallengeStory', value: 'PF' },
         { name: transI18n("apocalypticShadow"), icon: 'ChallengeBoss', value: 'AS' },
         { name: transI18n("anomalyArbitration"), icon: 'ChallengePeakIcon', value: 'PEAK' },
+        { name: transI18n("odyssey"), icon: 'ChallengeHoriz', value: 'ODYSSEY' },
+        { name: transI18n("monsterCatalog"), icon: '', value: 'CATALOG' },
         { name: transI18n("customEnemy"), icon: 'MonsterIcon', value: 'CE' },
         { name: transI18n("simulatedUniverse"), icon: 'SimulatedUniverse', value: 'SU' },
 
@@ -34,7 +38,7 @@ export default function MonsterBar() {
         <div className="w-full space-y-5">
             <nav
                 aria-label={transI18n("monsterSetting")}
-                className="sticky top-0 z-30 -mx-4 border-b border-base-content/10 bg-base-100/80 px-4 pb-3 pt-1 backdrop-blur-xl sm:-mx-6 sm:px-6"
+                className="hsr-monster-navigation"
             >
                 <div className="flex items-center justify-center">
                     <div className="block md:hidden w-full">
@@ -51,7 +55,7 @@ export default function MonsterBar() {
                         </select>
                     </div>
 
-                    <div className="hidden md:grid grid-cols-3 lg:grid-cols-6 gap-2.5 w-full">
+                    <div className="hsr-monster-mode-grid hidden md:grid w-full">
                         {navItems.map((item) => {
                             const isSelected = battle_type.toUpperCase() === item.value.toUpperCase()
                             return (
@@ -60,7 +64,8 @@ export default function MonsterBar() {
                                     type="button"
                                     aria-pressed={isSelected}
                                     onClick={() => setBattleType(item.value.toUpperCase())}
-                                    className={`group flex min-h-12 items-center justify-center gap-2 rounded-xl border px-2.5 py-2 text-xs font-semibold transition-all duration-200 lg:text-sm ${
+                                    title={item.name}
+                                    className={`hsr-monster-mode group flex items-center gap-2 rounded-xl border px-2 py-2 text-xs font-semibold transition-colors ${
                                         isSelected
                                             ? 'border-warning/45 bg-linear-to-r from-warning/15 via-base-100/50 to-primary/10 text-base-content shadow-md shadow-warning/10'
                                             : 'border-base-content/10 bg-base-100/20 text-base-content/75 hover:border-base-content/20 hover:bg-base-100/45'
@@ -71,10 +76,10 @@ export default function MonsterBar() {
                                             isSelected ? "bg-warning/15" : "bg-base-100/30 group-hover:bg-base-100/60"
                                         }`}
                                     >
-                                        <Image
+                                        {item.value === "CATALOG" ? <BookOpen className="h-5 w-5" /> : <Image
                                             unoptimized
-                                            src={`/icon/${item.icon}.webp`}
-                                            alt={item.name}
+                                            src={item.value === "ODYSSEY" ? "/hsr/icon/ChallengeHoriz.webp" : `/icon/${item.icon}.webp`}
+                                            alt=""
                                             width={24}
                                             height={24}
                                             className={`h-5 w-5 object-contain ${isSelected ? "" : "theme-path-icon"}`}
@@ -86,9 +91,9 @@ export default function MonsterBar() {
                                                     }
                                                     : undefined
                                             }
-                                        />
+                                        />}
                                     </span>
-                                    <span className="min-w-0 truncate text-left">{item.name}</span>
+                                    <span className="min-w-0 text-left">{item.name}</span>
                                 </button>
                             )
                         })}
@@ -111,6 +116,8 @@ export default function MonsterBar() {
                 {battle_type.toUpperCase() === 'CE' && <CeBar />}
                 {battle_type.toUpperCase() === 'PEAK' && <PeakBar />}
             </NeedBattleData>
+            {battle_type.toUpperCase() === "ODYSSEY" && <NeedMonster><OdysseyBar /></NeedMonster>}
+            {battle_type.toUpperCase() === "CATALOG" && <NeedMonster><MonsterCatalog /></NeedMonster>}
             {battle_type.toUpperCase() === 'SU' && (
                 <div className="mx-auto flex min-h-64 max-w-2xl flex-col items-center justify-center gap-4 rounded-2xl border border-dashed border-primary/30 bg-base-100/25 px-6 py-10 text-center shadow-inner">
                     <span className="grid h-14 w-14 place-items-center rounded-2xl border border-primary/20 bg-primary/10 text-primary">

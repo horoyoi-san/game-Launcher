@@ -32,7 +32,7 @@ function hasEntries(record: object) {
 
 function Gate({ query, ready, variant = "modal", children }: GateProps & { query: UseQueryResult; ready: boolean }) {
   const transI18n = useTranslations("DataPage")
-  if (ready) return <div className="h-full animate-in fade-in duration-200">{children}</div>
+  if (ready) return <div className="h-full animate-in fade-in duration-500">{children}</div>
   if (query.isError) {
     return (
       <div role="alert" className="flex flex-col items-center gap-3 p-6 text-center">

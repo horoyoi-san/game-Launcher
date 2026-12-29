@@ -1,0 +1,484 @@
+{
+  "id": 3,
+  "name": "不協和音",
+  "pre_level": [
+    {
+      "id": 301,
+      "name": "ナイト（I）",
+      "damage_type": [
+        "Ice",
+        "Thunder"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30503011,
+          "stage_type": "Challenge",
+          "stage_name": 6678071601873633000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30503011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4053020,
+              "monster1": 2023030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033003,
+          "name": "反相",
+          "desc": "敵が攻撃を受けるたびに、攻撃者は自身の最大HP<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>分のHPを失う。この効果は非致死性である。",
+          "param": [
+            0.02
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305030111": {
+          "infinite_wave_id": 305030111,
+          "monster_group_id_list": [
+            4053020,
+            2023030,
+            4053020,
+            2023030
+          ],
+          "max_monster_count": 4,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 349
+        }
+      }
+    },
+    {
+      "id": 302,
+      "name": "ナイト（II）",
+      "damage_type": [
+        "Fire",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30503012,
+          "stage_type": "Challenge",
+          "stage_name": 17584672809448223000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30503012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4023010,
+              "monster1": 4023020
+            },
+            {
+              "monster0": 802401107
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033002,
+          "name": "焼入れ",
+          "desc": "敵のHPが1%減少するにつき、味方がその敵に与える会心ダメージ-<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。",
+          "param": [
+            0.03
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305030121": {
+          "infinite_wave_id": 305030121,
+          "monster_group_id_list": [
+            4023010,
+            4023020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 350
+        },
+        "305030122": {
+          "infinite_wave_id": 305030122,
+          "monster_group_id_list": [
+            802401107
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 350
+        }
+      }
+    },
+    {
+      "id": 303,
+      "name": "ナイト（III）",
+      "damage_type": [
+        "Physical",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30503013,
+          "stage_type": "Challenge",
+          "stage_name": 2590962765852260400,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30503013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 1013020,
+              "monster1": 3003020,
+              "monster2": 1013020
+            },
+            {
+              "monster0": 4064010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033023,
+          "name": "挑発",
+          "desc": "敵は攻撃を<color=#f29e38ff><unbreak>#1[i]</unbreak></color>回受けた後即座に行動する。攻撃回数のカウントは敵のターンが回ってきた時にクリアされる。",
+          "param": [
+            6
+          ]
+        },
+        {
+          "id": 3033025,
+          "name": "妨害",
+          "desc": "敵が攻撃を行った後、ターゲットの行動順を遅らせる。遅延幅はランダムに決められ、<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>または<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>になる。",
+          "param": [
+            0.05,
+            0.1
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305030131": {
+          "infinite_wave_id": 305030131,
+          "monster_group_id_list": [
+            1013020,
+            3003020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 351
+        },
+        "305030132": {
+          "infinite_wave_id": 305030132,
+          "monster_group_id_list": [
+            4064010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 351
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 304,
+    "name": "キングへの挑戦",
+    "damage_type": [
+      "Fire"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30503021,
+        "stage_type": "Challenge",
+        "stage_name": 8883840217250798000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30503021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3025016
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033028,
+        "name": "靭甲+",
+        "desc": "敵は初期状態で「靭甲+」を<color=#f29e38ff><unbreak>#1[i]</unbreak></color>層持ち、1層につき敵の受けるダメージ-<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。敵の靭性が0になるたびに「靭甲+」が1層減少する。この効果の層数は敵の各段階でリセットされる。",
+        "param": [
+          3,
+          0.15
+        ]
+      },
+      {
+        "id": 3033038,
+        "name": "エネルギーロス",
+        "desc": "戦闘に入る時、味方のEP-<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、自身のターン以外でのEP回復効率-<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。<color=#f29e38ff><unbreak>#3[i]</unbreak></color>ターン継続。",
+        "param": [
+          0.5,
+          0.5,
+          2
+        ]
+      },
+      {
+        "id": 3033035,
+        "name": "百戦錬磨",
+        "desc": "敵が攻撃を受けるたびに、自身の受けるダメージ-<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、受ける会心ダメージ-<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>。この効果は最大で<color=#f29e38ff><unbreak>#2[i]</unbreak></color>層まで累積でき、敵のターンが回ってきた、または弱点撃破状態になった時に層数がクリアされる。また、敵が弱点撃破状態にある場合、この効果は重ね掛け不可。",
+        "param": [
+          0.02,
+          10,
+          0.04
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305030211": {
+        "infinite_wave_id": 305030211,
+        "monster_group_id_list": [
+          3025016
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 354
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "キングへの挑戦・絶体絶命",
+    "buff_list": [
+      {
+        "id": 3033032,
+        "name": "不破不立",
+        "desc": "味方全体の撃破特効+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。敵の靭性を0にするたびに、その敵への弱点撃破ダメージ+<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。この効果は最大で<color=#f29e38ff><unbreak>#3[i]</unbreak></color>層累積できる。",
+        "param": [
+          0.6,
+          0.15,
+          4
+        ]
+      },
+      {
+        "id": 3033033,
+        "name": "意気軒昂",
+        "desc": "味方全体の攻撃力+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。「遥かなる地平の長音」を発動するたびに、さらに味方全体の攻撃力+<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。この効果は重ね掛け可能。",
+        "param": [
+          0.4,
+          0.2
+        ]
+      },
+      {
+        "id": 3033034,
+        "name": "不意打ち",
+        "desc": "味方全体の与ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。味方が攻撃を行った後、攻撃された敵に自身の属性に対応する弱点を付与する。この効果は敵が弱点撃破状態から回復した時に解除される。",
+        "param": [
+          0.4
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30503022,
+        "stage_type": "Challenge",
+        "stage_name": 8883840217250798000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30503022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3025016
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033029,
+        "name": "靭甲++",
+        "desc": "敵は初期状態で「靭甲++」を<color=#f29e38ff><unbreak>#1[i]</unbreak></color>層持ち、1層につき敵の受けるダメージ-<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。敵の靭性が0になるたびに「靭甲++」が1層減少する。この効果の層数は敵の各段階でリセットされる。",
+        "param": [
+          4,
+          0.15
+        ]
+      },
+      {
+        "id": 3033040,
+        "name": "エネルギーロス++",
+        "desc": "戦闘に入る時、味方のEP-<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、自身のターン以外でのEP回復効率-<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。<color=#f29e38ff><unbreak>#3[i]</unbreak></color>ターン継続。",
+        "param": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "id": 3033036,
+        "name": "百戦錬磨+",
+        "desc": "敵が攻撃を受けるたびに、自身の受けるダメージ-<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、受ける会心ダメージ-<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>。この効果は最大で<color=#f29e38ff><unbreak>#2[i]</unbreak></color>層まで累積でき、敵のターンが回ってきた、または弱点撃破状態になった時に層数がクリアされる。また、敵が弱点撃破状態にある場合、この効果は重ね掛け不可。",
+        "param": [
+          0.03,
+          10,
+          0.06
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305030221": {
+        "infinite_wave_id": 305030221,
+        "monster_group_id_list": [
+          3025016
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 352
+      }
+    }
+  }
+}

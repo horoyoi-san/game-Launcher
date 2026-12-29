@@ -1,0 +1,1698 @@
+[
+  {
+    "id": 5801,
+    "name": "태평한 새해•1",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      5013040
+    ],
+    "npc_monster_id_list2": [
+      1013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129011,
+        "stage_type": "Challenge",
+        "stage_name": 11521268823526758000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012030,
+            "monster1": 5013040,
+            "monster2": 5012030
+          },
+          {
+            "monster0": 5013040,
+            "monster1": 3003040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129012,
+        "stage_type": "Challenge",
+        "stage_name": 16229653902150898000,
+        "hard_level_group": 3,
+        "level": 68,
+        "elite_group": 273,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1012010,
+            "monster1": 1013020,
+            "monster2": 1012010
+          },
+          {
+            "monster0": 1013020,
+            "monster1": 1023010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5802,
+    "name": "태평한 새해•2",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Quantum"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      3003010
+    ],
+    "npc_monster_id_list2": [
+      1003010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129021,
+        "stage_type": "Challenge",
+        "stage_name": 9344842774432864000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012040,
+            "monster1": 3003010,
+            "monster2": 5012040
+          },
+          {
+            "monster0": 3003010,
+            "monster1": 2033010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129022,
+        "stage_type": "Challenge",
+        "stage_name": 9874079526424322000,
+        "hard_level_group": 3,
+        "level": 70,
+        "elite_group": 274,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002050,
+            "monster1": 1003010,
+            "monster2": 1002050
+          },
+          {
+            "monster0": 1003010,
+            "monster1": 8003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5803,
+    "name": "태평한 새해•3",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      1013010
+    ],
+    "npc_monster_id_list2": [
+      2013020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129031,
+        "stage_type": "Challenge",
+        "stage_name": 13087150147011258000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 100202022,
+            "monster1": 1013010,
+            "monster2": 100202022
+          },
+          {
+            "monster0": 1013010,
+            "monster1": 8003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129032,
+        "stage_type": "Challenge",
+        "stage_name": 17363227603743607000,
+        "hard_level_group": 3,
+        "level": 73,
+        "elite_group": 275,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022020,
+            "monster1": 2013020,
+            "monster2": 2022020
+          },
+          {
+            "monster0": 2013020,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5804,
+    "name": "태평한 새해•4",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Wind"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      1023020
+    ],
+    "npc_monster_id_list2": [
+      5013010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129041,
+        "stage_type": "Challenge",
+        "stage_name": 6366857954791301000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002040,
+            "monster1": 1023020,
+            "monster2": 3002040
+          },
+          {
+            "monster0": 1023020,
+            "monster1": 3013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129042,
+        "stage_type": "Challenge",
+        "stage_name": 9742045115079604000,
+        "hard_level_group": 3,
+        "level": 75,
+        "elite_group": 276,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002020,
+            "monster1": 5013010,
+            "monster2": 3002020
+          },
+          {
+            "monster0": 5013010,
+            "monster1": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5805,
+    "name": "태평한 새해•5",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      4053010
+    ],
+    "npc_monster_id_list2": [
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129051,
+        "stage_type": "Challenge",
+        "stage_name": 6737091100483890000,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4052010,
+            "monster1": 4053010,
+            "monster2": 4052010
+          },
+          {
+            "monster0": 4053010,
+            "monster1": 4033020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129052,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 78,
+        "elite_group": 277,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4062020,
+            "monster1": 2023010,
+            "monster2": 4062020
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 803301014
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5806,
+    "name": "태평한 새해•6",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Wind"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      5013070
+    ],
+    "npc_monster_id_list2": [
+      4033010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129061,
+        "stage_type": "Challenge",
+        "stage_name": 17883782000899918000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012010,
+            "monster1": 5013070,
+            "monster2": 5012010
+          },
+          {
+            "monster0": 5013070,
+            "monster1": 402302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129062,
+        "stage_type": "Challenge",
+        "stage_name": 14552693742518040000,
+        "hard_level_group": 3,
+        "level": 80,
+        "elite_group": 278,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4032040,
+            "monster1": 4033010,
+            "monster2": 4032040
+          },
+          {
+            "monster0": 4033010,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5807,
+    "name": "태평한 새해•7",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Ice",
+      "Thunder"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Quantum"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      4053020
+    ],
+    "npc_monster_id_list2": [
+      5013060
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129071,
+        "stage_type": "Challenge",
+        "stage_name": 6678071601873633000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4052020,
+            "monster1": 4053020,
+            "monster2": 4052020
+          },
+          {
+            "monster0": 4053020,
+            "monster1": 2023030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129072,
+        "stage_type": "Challenge",
+        "stage_name": 6800416065479597000,
+        "hard_level_group": 3,
+        "level": 82,
+        "elite_group": 279,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012030,
+            "monster1": 5013060,
+            "monster2": 5012030
+          },
+          {
+            "monster0": 5013060,
+            "monster1": 5013050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5808,
+    "name": "태평한 새해•8",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Thunder",
+      "Imaginary"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      4063010
+    ],
+    "npc_monster_id_list2": [
+      3003030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129081,
+        "stage_type": "Challenge",
+        "stage_name": 10875975535548862000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4062010,
+            "monster1": 4063010,
+            "monster2": 4062010
+          },
+          {
+            "monster0": 4063010,
+            "monster1": 3003020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129082,
+        "stage_type": "Challenge",
+        "stage_name": 18110657579897696000,
+        "hard_level_group": 3,
+        "level": 85,
+        "elite_group": 280,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3003030,
+            "monster2": 3002010
+          },
+          {
+            "monster0": 3003030,
+            "monster1": 5023010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5809,
+    "name": "태평한 새해•9",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Imaginary"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      5013010
+    ],
+    "npc_monster_id_list2": [
+      3003050
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129091,
+        "stage_type": "Challenge",
+        "stage_name": 9742045115079604000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3012010,
+            "monster1": 5013010,
+            "monster2": 3012010
+          },
+          {
+            "monster0": 5013010,
+            "monster1": 800304016
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129092,
+        "stage_type": "Challenge",
+        "stage_name": 11610931649679233000,
+        "hard_level_group": 3,
+        "level": 88,
+        "elite_group": 281,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012010,
+            "monster1": 3003050,
+            "monster2": 5012010
+          },
+          {
+            "monster0": 3003050,
+            "monster1": 5013040
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5810,
+    "name": "태평한 새해•<unbreak>10</unbreak>",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Thunder"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      5014010
+    ],
+    "npc_monster_id_list2": [
+      4034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129101,
+        "stage_type": "Challenge",
+        "stage_name": 18056700297458991000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5013060,
+            "monster1": 4033030
+          },
+          {
+            "monster0": 5014010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129102,
+        "stage_type": "Challenge",
+        "stage_name": 394586006630307500,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 282,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4053020,
+            "monster1": 2023030
+          },
+          {
+            "monster0": 4034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5811,
+    "name": "태평한 새해•<unbreak>11</unbreak>",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Quantum",
+      "Imaginary"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      4044010
+    ],
+    "npc_monster_id_list2": [
+      5034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129111,
+        "stage_type": "Challenge",
+        "stage_name": 7318916243052571000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 266,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5013010,
+            "monster1": 4033020
+          },
+          {
+            "monster0": 4044010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129112,
+        "stage_type": "Challenge",
+        "stage_name": 12542455939681296000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 266,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5013070,
+            "monster1": 402302001
+          },
+          {
+            "monster0": 5034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5812,
+    "name": "태평한 새해•<unbreak>12</unbreak>",
+    "group_name": "태평한 새해",
+    "desc": "아군 파티 편성의 첫 번째 캐릭터의 치명타 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다.\\n각 웨이브 또는 라운드 시작 시, 종말 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]</unbreak></color>pt 획득한다",
+    "param": [
+      0.6,
+      300
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Thunder"
+    ],
+    "maze_group_id1": 14,
+    "maze_group_id2": 15,
+    "npc_monster_id_list1": [
+      6024010
+    ],
+    "npc_monster_id_list2": [
+      5014030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30129121,
+        "stage_type": "Challenge",
+        "stage_name": 1043921819713674800,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 166,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 6002010,
+            "monster1": 6013010,
+            "monster2": 2023020,
+            "monster3": 6002010
+          },
+          {
+            "monster0": 6024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30129122,
+        "stage_type": "Challenge",
+        "stage_name": 11050040960591794000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 167,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5023020,
+            "monster1": 4053010
+          },
+          {
+            "monster0": 5014030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2026-12-22 04:00:00",
+    "end_time": "2027-01-20 04:00:00"
+  },
+  {
+    "id": 5813,
+    "pre_id": 5812,
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 15
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 30
+      },
+      {
+        "name": "전투 불능 캐릭터 <unbreak>#1[i]</unbreak>명 이하"
+      }
+    ],
+    "challenge_special": {
+      "name": "★3 획득 및 승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+      "param": 33
+    },
+    "countdown": 45,
+    "damage_type": [
+      "Physical",
+      "Imaginary"
+    ],
+    "npc_monster_id_list": [
+      5024010
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30129123,
+        "stage_type": "Challenge",
+        "stage_name": 13970359017855680000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 174,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_BGM",
+            "mndfopkbhkp": "State_Belobog_Overworld_Combat_High"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30152"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 402301001,
+            "monster1": 5013050
+          },
+          {
+            "monster0": 5024010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,516 @@
+{
+  "id": 9,
+  "name": "군단의 재림",
+  "pre_level": [
+    {
+      "id": 901,
+      "name": "나이트•1",
+      "damage_type": [
+        "Fire",
+        "Quantum"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30509011,
+          "stage_type": "Challenge",
+          "stage_name": 14813692740671814000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30509011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 8033020,
+              "monster1": 800304016
+            },
+            {
+              "monster0": 8033020,
+              "monster1": 100401014
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033088,
+          "name": "굳은 의지",
+          "desc": "적의 강인성을 감소할 수 없으며, 적이 받는 격파 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소한다",
+          "param": [
+            0.5
+          ]
+        },
+        {
+          "id": 3033071,
+          "name": "비늘 갑옷",
+          "desc": "적은 초기 상태에서 해당 효과를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택 보유하고, 스택마다 적이 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소하며, 적이 피격될 때마다 1스택 감소한다. 해당 효과의 스택 수는 보스 적 단계 전환 시 초기화된다",
+          "param": [
+            20,
+            0.02
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305090111": {
+          "infinite_wave_id": 305090111,
+          "monster_group_id_list": [
+            8033020,
+            800304016
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 367
+        },
+        "305090112": {
+          "infinite_wave_id": 305090112,
+          "monster_group_id_list": [
+            8033020,
+            100401014
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 370
+        }
+      }
+    },
+    {
+      "id": 902,
+      "name": "나이트•2",
+      "damage_type": [
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30509012,
+          "stage_type": "Challenge",
+          "stage_name": 18056700297458991000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30509012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5023010,
+              "monster1": 5013010
+            },
+            {
+              "monster0": 5014010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": [],
+          "invasion": {
+            "level": 2,
+            "desc": "오염된 몬스터는 「탐식」의 힘을 얻어 치명적인 공격을 받아도 소멸하지 않고 즉시 일정 비율의 HP를 회복한다.\\n대상에게 피해를 가하면 HP 최대치를 지속적으로 감소시킬 수 있으며, 일정 비율까지 감소시키면 적을 완전히 소멸시킬 수 있다",
+            "maze_buff_id": 3034002,
+            "maze_buff_param": [
+              0.4,
+              0.2,
+              1,
+              1,
+              0.35
+            ],
+            "monster_param": [
+              0.4,
+              0.4,
+              1,
+              1,
+              0.72
+            ],
+            "monster_list": [
+              {
+                "monster_id": 5013010,
+                "param_list": []
+              },
+              {
+                "monster_id": 5014010,
+                "param_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033063,
+          "name": "파세",
+          "desc": "적이 아군의 공격을 받을 때마다 자신이 받는 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소하고, 받는 치명타 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소한다, 최대 중첩수: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>스택, 해당 효과는 적이 추가 공격을 받거나 아하 타임 종료 시 <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택 감소로 변경된다",
+          "param": [
+            0.02,
+            0.04,
+            10,
+            5
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305090121": {
+          "infinite_wave_id": 305090121,
+          "monster_group_id_list": [
+            5023010,
+            5013010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 367
+        },
+        "305090122": {
+          "infinite_wave_id": 305090122,
+          "monster_group_id_list": [
+            5014010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 367
+        }
+      }
+    },
+    {
+      "id": 903,
+      "name": "나이트•3",
+      "damage_type": [
+        "Ice",
+        "Quantum"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30509013,
+          "stage_type": "Challenge",
+          "stage_name": 394586006630307500,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30509013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5013010,
+              "monster1": 8003020
+            },
+            {
+              "monster0": 4034010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033085,
+          "name": "합세",
+          "desc": "적이 받는 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소하며, 현재 필드에 있는 아군 목표 수가 4보다 많을 시 초과한 목표 1명당 해당 효과의 수치가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소한다",
+          "param": [
+            0.6,
+            0.2
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305090131": {
+          "infinite_wave_id": 305090131,
+          "monster_group_id_list": [
+            4013010,
+            8003020,
+            4013010,
+            8003020
+          ],
+          "max_monster_count": 4,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 369
+        },
+        "305090132": {
+          "infinite_wave_id": 305090132,
+          "monster_group_id_list": [
+            4034010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 361
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 904,
+    "name": "체크메이트",
+    "damage_type": [
+      "Ice",
+      "Thunder",
+      "Quantum"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30509021,
+        "stage_type": "Challenge",
+        "stage_name": 7295373461125871000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30509021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 403501001
+          }
+        ],
+        "level_lose_condition": [
+          "[CDT_WaitCustomString:Level_SpecialLose]"
+        ],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033058,
+        "name": "피의 갈망",
+        "desc": "아군 턴 시작 시 HP를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>pt 잃으며, 해당 효과로 전투 불능 상태가 될 수 있다",
+        "param": [
+          500
+        ]
+      },
+      {
+        "id": 3033071,
+        "name": "비늘 갑옷",
+        "desc": "적은 초기 상태에서 해당 효과를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택 보유하고, 스택마다 적이 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소하며, 적이 피격될 때마다 1스택 감소한다. 해당 효과의 스택 수는 보스 적 단계 전환 시 초기화된다",
+        "param": [
+          20,
+          0.02
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305090211": {
+        "infinite_wave_id": 305090211,
+        "monster_group_id_list": [
+          403501001
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 1
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "체크메이트•절망",
+    "buff_list": [
+      {
+        "id": 3033073,
+        "name": "아름답고 기묘한 웃음",
+        "desc": "모든 아군의 환락도가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하고, 가하는 환락 피해의 모든 속성 저항 관통이 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다. 환락 스킬 발동 시 해당 효과는 2배가 된다",
+        "param": [
+          0.4,
+          0.2
+        ]
+      },
+      {
+        "id": 3033074,
+        "name": "종결의 입맞춤",
+        "desc": "임의의 아군 턴 시작 시 모든 아군은 에너지를 고정으로 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 회복한다. 해당 효과는 전투 내내 1회만 발동된다. 모든 아군이 가하는 전투 스킬과 필살기 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다",
+        "param": [
+          0.25,
+          0.4
+        ]
+      },
+      {
+        "id": 3033087,
+        "name": "벌떼 기억 물질",
+        "desc": "아군 기억 정령 수가 1/2/3/4일 시, 모든 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>/<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>/<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>/<color=#f29e38ff><unbreak>#4[i]%</unbreak></color> 증가한다",
+        "param": [
+          0.2,
+          0.25,
+          0.3,
+          0.5
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30509022,
+        "stage_type": "Challenge",
+        "stage_name": 7295373461125871000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30509022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 403501001
+          }
+        ],
+        "level_lose_condition": [
+          "[CDT_WaitCustomString:Level_SpecialLose]"
+        ],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033059,
+        "name": "피의 갈망+",
+        "desc": "아군 턴 시작 시 HP를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>pt 잃으며, 해당 효과로 전투 불능 상태가 될 수 있다",
+        "param": [
+          1000
+        ]
+      },
+      {
+        "id": 3033072,
+        "name": "비늘 갑옷+",
+        "desc": "적은 초기 상태에서 해당 효과를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택 보유하고, 스택마다 적이 받는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소하며, 적이 피격될 때마다 1스택 감소한다. 해당 효과의 스택 수는 보스 적 단계 전환 시 초기화된다",
+        "param": [
+          20,
+          0.03
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305090221": {
+        "infinite_wave_id": 305090221,
+        "monster_group_id_list": [
+          403501001
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 1
+      }
+    }
+  }
+}

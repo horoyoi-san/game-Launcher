@@ -79,7 +79,7 @@ export default function MocBar() {
     return (
         <div className="pt-4 pb-2 relative space-y-4">
 
-            <div className="rounded-2xl border border-warning/25 bg-base-100/35 p-4 shadow-lg backdrop-blur-sm">
+            <div className="hsr-monster-surface rounded-2xl border border-warning/25 bg-base-100/35 p-4 shadow-lg backdrop-blur-sm">
                 <div className="mb-4 w-full">
                     <SelectCustomText
                         customSet={Object.values(mapMoc).sort((a, b) => b.ID - a.ID).map((moc) => ({
@@ -205,8 +205,8 @@ export default function MocBar() {
                         const targetEvent = eventList[0];
 
                         return (
-                            <div key={i} className="rounded-2xl border border-warning/25 bg-base-100/35 p-4 shadow-lg backdrop-blur-sm">
-                                <h2 className="text-2xl font-bold mb-4 text-warning">{side.wave}</h2>
+                            <div key={i} className="hsr-monster-surface rounded-2xl border border-warning/25 bg-base-100/35 p-4 shadow-lg backdrop-blur-sm">
+                                <h2 className="hsr-monster-node-title text-2xl font-bold mb-4 text-warning">{side.wave}</h2>
 
                                 {targetEvent?.Invasion && (
                                     <VoracityCorrosionAlert

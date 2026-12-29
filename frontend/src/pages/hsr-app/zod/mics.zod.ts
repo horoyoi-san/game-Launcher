@@ -121,6 +121,12 @@ export const ceConfigStoreSchema = z.object({
     monsters: z.array(z.array(monsterStoreSchema))
 });
 
+export const odysseyConfigStoreSchema = ceConfigStoreSchema.extend({
+    event_id: z.number(), difficulty_id: z.number(), level_id: z.number(),
+    fortune_ids: z.array(z.number()), benediction_ids: z.array(z.number()),
+}).default({ event_id: 0, difficulty_id: 0, level_id: 0, stage_id: 0,
+    fortune_ids: [], benediction_ids: [], blessings: [], monsters: [], cycle_count: 30 });
+
 export const micsSchema = z.object({
     avatars: z.record(z.string(), avatarStoreSchema),
     battle_type: z.string(),
@@ -128,7 +134,8 @@ export const micsSchema = z.object({
     pf_config: pfConfigStoreSchema,
     as_config: asConfigStoreSchema,
     ce_config: ceConfigStoreSchema,
-    peak_config: peakConfigStoreSchema
+    peak_config: peakConfigStoreSchema,
+    odyssey_config: odysseyConfigStoreSchema
 }).superRefine((data, ctx) => {
     for (const [avatarId, avatar] of Object.entries(data.avatars)) {
         if (avatar.profileList.length === 0) {

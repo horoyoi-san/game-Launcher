@@ -1,0 +1,527 @@
+{
+  "id": 8,
+  "name": null,
+  "pre_level": [
+    {
+      "id": 801,
+      "name": "Knight (I)",
+      "damage_type": [
+        "Fire",
+        "Ice"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30508011,
+          "stage_type": "Challenge",
+          "stage_name": 14805961183082142000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30508011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 2023020,
+              "monster1": 803301014
+            },
+            {
+              "monster0": 302401012
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033023,
+          "name": "Taunting",
+          "desc": "Enemy target takes immediate action after being attacked <color=#f29e38ff><unbreak>#1[i]</unbreak></color> time(s). This tally resets at the start of the enemy target's turn.",
+          "param": [
+            6
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305080111": {
+          "infinite_wave_id": 305080111,
+          "monster_group_id_list": [
+            2023020,
+            803301014
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 368
+        },
+        "305080112": {
+          "infinite_wave_id": 305080112,
+          "monster_group_id_list": [
+            302401012
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 368
+        }
+      }
+    },
+    {
+      "id": 802,
+      "name": "Knight (II)",
+      "damage_type": [
+        "Fire",
+        "Thunder"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30508012,
+          "stage_type": "Challenge",
+          "stage_name": 7306112122138119000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30508012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5023010,
+              "monster1": 5023020
+            },
+            {
+              "monster0": 101401016,
+              "monster1": 5023010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033063,
+          "name": "Flow Break",
+          "desc": "Each time after an enemy target is attacked by allies, DMG taken by them decreases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and CRIT DMG taken decreases by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, stacking up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s). This effect changes to decreasing by <color=#f29e38ff><unbreak>#4[i]</unbreak></color> stack(s) after the enemy target receives a Follow-Up ATK or when Aha Instant ends.",
+          "param": [
+            0.02,
+            0.04,
+            10,
+            5
+          ]
+        },
+        {
+          "id": 3033038,
+          "name": "Depowered",
+          "desc": "When entering combat, reduces ally target's Energy by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and decreases their Energy Regeneration Rate by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> outside of their turn for <color=#f29e38ff><unbreak>#3[i]</unbreak></color> turn(s).",
+          "param": [
+            0.5,
+            0.5,
+            2
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305080121": {
+          "infinite_wave_id": 305080121,
+          "monster_group_id_list": [
+            5023010,
+            5023020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 361
+        },
+        "305080122": {
+          "infinite_wave_id": 305080122,
+          "monster_group_id_list": [
+            101401016,
+            5023020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 370
+        }
+      }
+    },
+    {
+      "id": 803,
+      "name": "Knight (III)",
+      "damage_type": [
+        "Physical",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30508013,
+          "stage_type": "Challenge",
+          "stage_name": 13970359017855680000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30508013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5013040,
+              "monster1": 402301001
+            },
+            {
+              "monster0": 5024010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033058,
+          "name": "Hemovore",
+          "desc": "At the start of ally targets' turns, they lose <color=#f29e38ff><unbreak>#1[i]</unbreak></color> HP. This effect can be fatal.",
+          "param": [
+            500
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305080131": {
+          "infinite_wave_id": 305080131,
+          "monster_group_id_list": [
+            5013040,
+            402301001
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 345
+        },
+        "305080132": {
+          "infinite_wave_id": 305080132,
+          "monster_group_id_list": [
+            5024010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 354
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 804,
+    "name": "King in Check",
+    "damage_type": [
+      "Fire",
+      "Quantum"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30508021,
+        "stage_type": "Challenge",
+        "stage_name": 11050040960591794000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30508021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033030,
+            "monster1": 402302001
+          },
+          {
+            "monster0": 402302001,
+            "monster1": 501403002,
+            "monster2": 402302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033069,
+        "name": "Enrage",
+        "desc": "After each time an ally target uses their Ultimate, applies 1 stack of this effect to all enemy targets. Each stack increases the enemy target's SPD by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>, up to a max of <color=#f29e38ff><unbreak>#2[i]</unbreak></color> stack(s). All stacks of this effect are cleared at the start of the enemy target's turn.",
+        "param": [
+          0.3,
+          4
+        ]
+      },
+      {
+        "id": 3033051,
+        "name": "Equilibrium",
+        "desc": "At the start of battle, <color=#f29e38ff><unbreak>#1[i]</unbreak></color> ally character(s) with the highest SPD have their SPD reduced by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and <color=#f29e38ff><unbreak>#3[i]</unbreak></color> ally character(s) with the lowest SPD have their SPD increased by <color=#f29e38ff><unbreak>#4[i]%</unbreak></color>.",
+        "param": [
+          1,
+          0.2,
+          1,
+          0.15
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305080211": {
+        "infinite_wave_id": 305080211,
+        "monster_group_id_list": [
+          402302001,
+          4033030
+        ],
+        "max_monster_count": 2,
+        "max_teammate_count": 2,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 372
+      },
+      "305080212": {
+        "infinite_wave_id": 305080212,
+        "monster_group_id_list": [
+          402302001,
+          501403002,
+          402302001
+        ],
+        "max_monster_count": 3,
+        "max_teammate_count": 3,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 372
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "King in Check: Plight",
+    "buff_list": [
+      {
+        "id": 3033066,
+        "name": "Navigator's Oath",
+        "desc": "Increases the All-Type RES PEN for the Skill DMG and Ultimate DMG dealt by the character in position 1 in the lineup by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+        "param": [
+          0.5
+        ]
+      },
+      {
+        "id": 3033068,
+        "name": "Add Insult to Injury",
+        "desc": "After an enemy target is hit by an ally's Follow-Up ATK, DMG taken by them increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> for <color=#f29e38ff><unbreak>#2[i]</unbreak></color> turn(s). This effect can stack up to <color=#f29e38ff><unbreak>#3[i]</unbreak></color> time(s).",
+        "param": [
+          0.15,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 3033067,
+        "name": "Endless Euphoria",
+        "desc": "All ally targets' All-Type RES PEN increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>, and the All-Type RES PEN of Elation DMG dealt additionally increases by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>.",
+        "param": [
+          0.2,
+          0.2
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30508022,
+        "stage_type": "Challenge",
+        "stage_name": 11050040960591794000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30508022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033030,
+            "monster1": 402302001
+          },
+          {
+            "monster0": 402302001,
+            "monster1": 501403002,
+            "monster2": 402302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033070,
+        "name": "Enrage+",
+        "desc": "After each time an ally target uses their Ultimate, applies 1 stack of this effect to all enemy targets. Each stack increases the enemy target's SPD by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>, up to a max of <color=#f29e38ff><unbreak>#2[i]</unbreak></color> stack(s). All stacks of this effect are cleared at the start of the enemy target's turn.",
+        "param": [
+          0.5,
+          4
+        ]
+      },
+      {
+        "id": 3033052,
+        "name": "Equilibrium+",
+        "desc": "At the start of battle, <color=#f29e38ff><unbreak>#1[i]</unbreak></color> ally character(s) with the highest SPD have their SPD reduced by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>, and <color=#f29e38ff><unbreak>#3[i]</unbreak></color> ally character(s) with the lowest SPD have their SPD increased by <color=#f29e38ff><unbreak>#4[i]%</unbreak></color>.",
+        "param": [
+          2,
+          0.2,
+          1,
+          0.15
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305080221": {
+        "infinite_wave_id": 305080221,
+        "monster_group_id_list": [
+          402302001,
+          4033030
+        ],
+        "max_monster_count": 2,
+        "max_teammate_count": 2,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 373
+      },
+      "305080222": {
+        "infinite_wave_id": 305080222,
+        "monster_group_id_list": [
+          402302001,
+          501403002,
+          402302001
+        ],
+        "max_monster_count": 3,
+        "max_teammate_count": 3,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 373
+      }
+    }
+  }
+}

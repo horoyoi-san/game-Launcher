@@ -4,6 +4,7 @@ import path from "node:path";
 import process from "node:process";
 import { downloadNanokaAsset } from "./nanokaAssets.mjs";
 import { readHsrBrotliJson } from "./readHsrData.mjs";
+import { enrichNanokaIndex, mergeNanokaNames } from "./nanokaNames.mjs";
 
 // Download and convert one Nanoka category per invocation. Preserve the app's
 // existing localized strings and game-specific fields wherever Nanoka omits them.
@@ -13,10 +14,10 @@ const sources = {
   lightcone: { index: "lightcone.json", details: (id) => `en/lightcone/${id}.json` },
   relic: { index: "relicset.json", details: (id) => `en/relicset/${id}.json` },
   monster: { index: "monster.json", details: (id) => `en/monster/${id}.json` },
-  moc: { index: "maze.json", versionMap: "en/maze/version.json", details: (id) => `en/maze/${id}.json`, target: "moc.json.br" },
+  moc: { index: "maze.json", details: (id) => `en/maze/${id}.json`, target: "moc.json.br" },
   pf: { index: "maze_extra.json", details: (id) => `en/story/${id}.json`, target: "pf.json.br" },
   as: { index: "maze_boss.json", details: (id) => `en/boss/${id}.json`, target: "as.json.br" },
-  aa: { index: "maze_peak.json", versionMap: "en/peak/version.json", details: (id) => `en/peak/${id}.json`, target: "peak.json.br" },
+  aa: { index: "maze_peak.json", details: (id) => `en/peak/${id}.json`, target: "peak.json.br" },
 };
 if (!sources[category]) throw new Error(`Choose one category: ${Object.keys(sources).join(", ")}`);
 const dryRun = process.argv.includes("--dry-run");
@@ -49,6 +50,13 @@ let details;
 if (version) {
   const base = path.join(root, "nanoka", category, version);
   listing = JSON.parse(await readFile(path.join(base, "index.json"), "utf8"));
+  if (requestedVersion === "latest" && !cacheVersion) {
+    try {
+      listing = await enrichNanokaIndex(listing, source.index, await getJson(`${api}/manifest.json`), getJson);
+    } catch (error) {
+      console.warn(`Using cached names for ${category}: ${error.message}`);
+    }
+  }
   const ids = await readFile(path.join(base, "ids.json"), "utf8").then(JSON.parse).catch(() => Object.keys(listing));
   details = await Promise.all(ids.map(async (id) => {
     const detail = JSON.parse(await readFile(path.join(base, `${id}.json`), "utf8"));
@@ -65,15 +73,12 @@ if (version) {
   const sourceVersion = manifest?.hsr?.[requestedVersion];
   if (!sourceVersion) throw new Error(`No HSR ${requestedVersion} version in Nanoka manifest`);
   listing = await getJson(`${api}/hsr/${sourceVersion}/${source.index}`);
-  let entries = Object.entries(listing ?? {});
-  if (source.versionMap) {
-    const versionMap = await getJson(`${api}/hsr/${sourceVersion}/${source.versionMap}`);
-    const versionKey = sourceVersion.match(/^\d+\.\d+/)?.[0];
-    const selected = versionMap?.[versionKey] ?? versionMap?.static ?? Object.values(versionMap ?? {}).findLast((value) => Array.isArray(value) && value.length);
-    const ids = (Array.isArray(selected) ? selected : [selected]).filter((id) => id != null).map(String);
-    if (!ids.length) throw new Error(`Nanoka ${category} version map has no active IDs for ${versionKey}`);
-    entries = ids.map((id) => [id, listing[id] ?? { id }]);
+  if (requestedVersion === "latest") {
+    listing = await enrichNanokaIndex(listing, source.index, manifest, getJson);
   }
+  let entries = Object.entries(listing ?? {});
+  // Version maps can omit the current patch or put upcoming events under
+  // "unknown". Import the complete index so those events are not skipped.
 if (!entries.length) throw new Error(`Nanoka returned an empty ${category} index; local data was not changed`);
   details = new Array(entries.length);
   let cursor = 0;
@@ -187,9 +192,8 @@ if (category === "relic" && newRelicIds.size > 0) {
   }
 }
 const localize = (value, before = {}) => {
-  if (typeof value === "string") return { ...before, en: value };
-  if (!value || typeof value !== "object") return before;
-  return { ...before, ...(value.en ? { en: value.en } : {}), ...(value.zh ? { cn: value.zh, cht: value.zh } : {}), ...(value.ja ? { jp: value.ja } : {}), ...(value.ko ? { kr: value.ko } : {}) };
+  if (typeof value === "string") return mergeNanokaNames(before, { en: value });
+  return mergeNanokaNames(before, value);
 };
 const addTranslation = (target, value, lang) => {
   if (typeof value !== "string" || !value || !target || typeof target !== "object") return;
@@ -268,7 +272,7 @@ if (["moc", "pf", "as", "aa"].includes(category)) {
       });
       next[id] = {
         ...previous, ID: Number(id), ChallengeGroupType: "Memory",
-        Name: { ...(previous.Name ?? {}), en: "Memory of Chaos" },
+        Name: localize(indexItem, localize(first.group_name, previous.Name)),
         BeginTime: defaultDate(first.begin_time), EndTime: defaultDate(rows.at(-1).end_time),
         Level: levels, Tierce: previous.Tierce ?? null,
       };
@@ -335,17 +339,72 @@ if (["moc", "pf", "as", "aa"].includes(category)) {
     }
   }
   if (category === "as") {
-    const asMonster = (raw, id) => {
+    const asMonster = (raw, id, previous = {}) => {
       if (!raw) return null;
       const tags = raw.tag_list ?? [];
       const phases = raw.phase_list ?? [];
+      const prior = (list, id, index) => list?.find((entry) => Number(entry.ID) === Number(id)) ?? list?.[index] ?? {};
       return {
         ID: Number(id),
-        Tag: tags.map((tag, index) => ({ ID: Number(tag.skill_id ?? index + 1), Name: localize(tag.name), BriefDescription: localize(tag.desc), Param: tag.param ?? [], SkillID: tag.skill_id ?? null, Effect: [] })),
-        Phase: phases.map((phase, index) => ({ ID: Number(phase.id ?? index + 1), Name: localize(phase.name), Answer: localize(phase.answer), Description: localize(phase.desc ?? phase.description), SkillList: (phase.skill_list ?? []).map((skill, skillIndex) => ({ ID: Number(skill.id ?? skillIndex + 1), SkillType: skill.skill_type ?? "", Name: localize(skill.name), TextList: (skill.text_list ?? []).map((text, textIndex) => ({ ID: Number(text.id ?? textIndex + 1), Description: localize(text.desc ?? text.description), Param: text.param ?? [], Effect: [] })) })) })),
-        DifficultyGuide: (raw.difficulty_guide_list ?? []).map((guide, index) => ({ ID: Number(guide.id ?? index + 1), Description: localize(guide.desc ?? guide.description), Param: guide.param ?? [], SkillID: guide.skill_id ?? null })),
-        TextGuide: (raw.text_guide_list ?? []).map((guide, index) => ({ ID: Number(guide.id ?? index + 1), Description: localize(guide.desc ?? guide.description), Param: guide.param ?? [] })),
+        Tag: tags.map((tag, index) => {
+          const id = tag.skill_id ?? index + 1, old = prior(previous?.Tag, id, index);
+          return { ID: Number(id), Name: localize(tag.name, old.Name), BriefDescription: localize(tag.desc, old.BriefDescription), Param: tag.param ?? [], SkillID: tag.skill_id ?? null, Effect: old.Effect ?? [] };
+        }),
+        Phase: phases.map((phase, index) => {
+          const id = phase.id ?? index + 1, old = prior(previous?.Phase, id, index);
+          return {
+            ID: Number(id), Name: localize(phase.name, old.Name), Answer: localize(phase.answer, old.Answer),
+            Description: localize(phase.desc ?? phase.description, old.Description),
+            SkillList: (phase.skill_list ?? []).map((skill, skillIndex) => {
+              const id = skill.id ?? skillIndex + 1, oldSkill = prior(old.SkillList, id, skillIndex);
+              return {
+                ID: Number(id), SkillType: skill.skill_type ?? "", Name: localize(skill.name, oldSkill.Name),
+                TextList: (skill.text_list ?? []).map((text, textIndex) => {
+                  const id = text.id ?? textIndex + 1, oldText = prior(oldSkill.TextList, id, textIndex);
+                  return { ID: Number(id), Description: localize(text.desc ?? text.description, oldText.Description), Param: text.param ?? [], Effect: oldText.Effect ?? [] };
+                }),
+              };
+            }),
+          };
+        }),
+        DifficultyGuide: (raw.difficulty_guide_list ?? []).map((guide, index) => {
+          const id = guide.id ?? index + 1, old = prior(previous?.DifficultyGuide, id, index);
+          return { ID: Number(id), Description: localize(guide.desc ?? guide.description, old.Description), Param: guide.param ?? [], SkillID: guide.skill_id ?? null };
+        }),
+        TextGuide: (raw.text_guide_list ?? []).map((guide, index) => {
+          const id = guide?.id ?? index + 1, old = prior(previous?.TextGuide, id, index);
+          return { ID: Number(id), Description: localize(typeof guide === "string" ? guide : guide.desc ?? guide.description, old.Description), Param: guide.param ?? [] };
+        }),
       };
+    };
+    const translateAsMonster = (target, raw, lang) => {
+      if (!target || !raw) return;
+      const match = (list, id, index) => list?.find((entry) => Number(entry.ID) === Number(id)) ?? list?.[index];
+      (raw.tag_list ?? []).forEach((tag, index) => {
+        const row = match(target.Tag, tag.skill_id ?? index + 1, index);
+        addTranslation(row?.Name, tag.name, lang);
+        addTranslation(row?.BriefDescription, tag.desc, lang);
+      });
+      (raw.phase_list ?? []).forEach((phase, index) => {
+        const row = match(target.Phase, phase.id ?? index + 1, index);
+        addTranslation(row?.Name, phase.name, lang);
+        addTranslation(row?.Answer, phase.answer, lang);
+        addTranslation(row?.Description, phase.desc ?? phase.description, lang);
+        (phase.skill_list ?? []).forEach((skill, skillIndex) => {
+          const converted = match(row?.SkillList, skill.id ?? skillIndex + 1, skillIndex);
+          addTranslation(converted?.Name, skill.name, lang);
+          (skill.text_list ?? []).forEach((text, textIndex) => {
+            const entry = match(converted?.TextList, text.id ?? textIndex + 1, textIndex);
+            addTranslation(entry?.Description, text.desc ?? text.description, lang);
+          });
+        });
+      });
+      for (const [source, field] of [["difficulty_guide_list", "DifficultyGuide"], ["text_guide_list", "TextGuide"]]) {
+        (raw[source] ?? []).forEach((guide, index) => {
+          const row = match(target[field], guide?.id ?? index + 1, index);
+          addTranslation(row?.Description, typeof guide === "string" ? guide : guide.desc ?? guide.description, lang);
+        });
+      }
     };
     for (const [id, item, detail, translations] of details) {
       const previous = old[id] ?? {};
@@ -358,11 +417,13 @@ if (["moc", "pf", "as", "aa"].includes(category)) {
           DamageType1: row.damage_type1 ?? [], DamageType2: row.damage_type2 ?? [],
           MazeBuff: mazeBuffs(row.buff_list, prior.MazeBuff), TurnLimit: Number(row.countdown ?? 0),
           EventList1: eventList(row.event_id_list1, row.infinite_list), EventList2: eventList(row.event_id_list2, row.infinite_list),
-          Monster1: asMonster(row.boss_monster_config1, row.boss_monster_id1),
-          Monster2: asMonster(row.boss_monster_config2, row.boss_monster_id2), Monster3: null,
+          Monster1: asMonster(row.boss_monster_config1, row.boss_monster_id1, prior.Monster1),
+          Monster2: asMonster(row.boss_monster_config2, row.boss_monster_id2, prior.Monster2), Monster3: null,
         };
       });
-      next[id] = { ...previous, ID: Number(id), ChallengeGroupType: "Boss", Name: localize(detail.name ?? item, localize(item, previous.Name)), BeginTime: defaultDate(detail.begin_time ?? item.begin), EndTime: defaultDate(detail.end_time ?? item.end), BuffList1: buffs[0], BuffList2: buffs[1], BuffList3: buffs[2].length ? buffs[2] : null, Level: levels, Tierce: previous.Tierce ?? null };
+      const bossName = monsterMap[String(detail.level?.[0]?.boss_monster_id1)]?.Name ?? {};
+      const groupName = localize(detail.name ?? item, localize(item, { ...bossName, ...(previous.Name ?? {}) }));
+      next[id] = { ...previous, ID: Number(id), ChallengeGroupType: "Boss", Name: groupName, BeginTime: defaultDate(detail.begin_time ?? item.begin), EndTime: defaultDate(detail.end_time ?? item.end), BuffList1: buffs[0], BuffList2: buffs[1], BuffList3: buffs[2].length ? buffs[2] : null, Level: levels, Tierce: previous.Tierce ?? null };
       for (const [lang, td] of Object.entries(translations ?? {})) {
         if (!td) continue;
         addTranslation(next[id].Name, td.name, lang);
@@ -373,6 +434,8 @@ if (["moc", "pf", "as", "aa"].includes(category)) {
         (td.level ?? []).forEach((row, order) => {
           const level = next[id].Level?.[order];
           addTranslation(level?.Name, row.name, lang);
+          translateAsMonster(level?.Monster1, row.boss_monster_config1, lang);
+          translateAsMonster(level?.Monster2, row.boss_monster_config2, lang);
           (row.challenge ?? []).forEach((target, index) => addTranslation(level?.Target?.[index]?.Name, target.name, lang));
           for (const [field, sourceList] of [["MazeBuff", row.buff_list]]) sourceList?.forEach((raw, index) => {
             addTranslation(level?.[field]?.[index]?.Name, raw.name, lang);

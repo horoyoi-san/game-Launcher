@@ -1,0 +1,550 @@
+{
+  "id": 5,
+  "name": "폼폼 주의",
+  "pre_level": [
+    {
+      "id": 501,
+      "name": "나이트•1",
+      "damage_type": [
+        "Fire"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30505011,
+          "stage_type": "Challenge",
+          "stage_name": 11521268823526758000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30505011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5012010,
+              "monster1": 5013040,
+              "monster2": 5012010,
+              "monster3": 5012010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033041,
+          "name": "질곡",
+          "desc": "아군이 기본 상태에서 해당 효과를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택 획득하며, 스택마다 자신이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소한다. 해당 효과는 해제할 수 없으며, 필살기를 발동할 때마다 1스택 제거된다",
+          "param": [
+            2,
+            0.1
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305050111": {
+          "infinite_wave_id": 305050111,
+          "monster_group_id_list": [
+            5012010,
+            5013040,
+            5012010,
+            5012010,
+            5012030,
+            5013010,
+            5012030,
+            5012030,
+            5012010,
+            5013040,
+            5012010,
+            5012010,
+            5012030,
+            5013010,
+            5012030,
+            5012030
+          ],
+          "max_monster_count": 16,
+          "max_teammate_count": 4,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 360
+        }
+      }
+    },
+    {
+      "id": 502,
+      "name": "나이트•2",
+      "damage_type": [
+        "Ice",
+        "Quantum"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30505012,
+          "stage_type": "Challenge",
+          "stage_name": 9761341926756168000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30505012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4033030,
+              "monster1": 4033020
+            },
+            {
+              "monster0": 4014030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033038,
+          "name": "에너지 상실",
+          "desc": "전투 진입 시 고정으로 아군의 에너지를 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소시키고, 자신의 턴이 아닐 때 아군의 에너지 회복효율을 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소시킨다, 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴",
+          "param": [
+            0.5,
+            0.5,
+            2
+          ]
+        },
+        {
+          "id": 3033024,
+          "name": "자극+",
+          "desc": "적이 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>회 피격된 후 즉시 행동하며, 해당 카운트는 적의 턴 시작 시 초기화된다",
+          "param": [
+            5
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305050121": {
+          "infinite_wave_id": 305050121,
+          "monster_group_id_list": [
+            4033030,
+            4033020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 361
+        },
+        "305050122": {
+          "infinite_wave_id": 305050122,
+          "monster_group_id_list": [
+            4014030
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 361
+        }
+      }
+    },
+    {
+      "id": 503,
+      "name": "나이트•3",
+      "damage_type": [
+        "Physical",
+        "Thunder"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30505013,
+          "stage_type": "Challenge",
+          "stage_name": 7318916243052571000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30505013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4012010,
+              "monster1": 4012030,
+              "monster2": 4032030,
+              "monster3": 4032030,
+              "monster4": 4052020
+            },
+            {
+              "monster0": 4044010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033025,
+          "name": "소동",
+          "desc": "적이 공격 발동 후, 랜덤으로 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 또는 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>만큼 공격 목표의 행동 게이지를 감소시킨다",
+          "param": [
+            0.05,
+            0.1
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305050131": {
+          "infinite_wave_id": 305050131,
+          "monster_group_id_list": [
+            4012010,
+            4032030,
+            4012030,
+            4032030,
+            4052020,
+            4052020,
+            4052020,
+            4012010,
+            4032030,
+            4012030,
+            4032030,
+            4052020
+          ],
+          "max_monster_count": 12,
+          "max_teammate_count": 4,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 354
+        },
+        "305050132": {
+          "infinite_wave_id": 305050132,
+          "monster_group_id_list": [
+            4044010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 362
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 504,
+    "name": "체크메이트",
+    "damage_type": [
+      "Fire",
+      "Thunder"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30505021,
+        "stage_type": "Challenge",
+        "stage_name": 3416332227273864000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30505021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012090,
+            "monster1": 4053010,
+            "monster2": 5012090
+          },
+          {
+            "monster0": 5014020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033017,
+        "name": "균열",
+        "desc": "아군이 적의 공격을 받을 시 [균열] 효과가 부여되고, 스택마다 보유자가 피격 후 추가로 최대 HP의 <color=#f29e38ff><unbreak>#1[f1]%</unbreak></color>만큼 HP를 잃으며, 해당 효과의 중첩 가능 스택 수는 상한이 없으며 제거할 수 없다. [균열]을 보유한 목표가 자신 이외의 아군이 부여한 실드 효과 또는 치유를 받으면 양측 모두 모든 [균열] 효과가 해제된다",
+        "param": [
+          0.008
+        ]
+      },
+      {
+        "id": 3033025,
+        "name": "소동",
+        "desc": "적이 공격 발동 후, 랜덤으로 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 또는 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>만큼 공격 목표의 행동 게이지를 감소시킨다",
+        "param": [
+          0.05,
+          0.1
+        ]
+      },
+      {
+        "id": 3033041,
+        "name": "질곡",
+        "desc": "아군이 기본 상태에서 해당 효과를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택 획득하며, 스택마다 자신이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소한다. 해당 효과는 해제할 수 없으며, 필살기를 발동할 때마다 1스택 제거된다",
+        "param": [
+          2,
+          0.1
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305050211": {
+        "infinite_wave_id": 305050211,
+        "monster_group_id_list": [
+          5012090,
+          4053010,
+          5012090,
+          5012090,
+          5012090
+        ],
+        "max_monster_count": 5,
+        "max_teammate_count": 3,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 363
+      },
+      "305050212": {
+        "infinite_wave_id": 305050212,
+        "monster_group_id_list": [
+          5014020
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 363
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "체크메이트•절망",
+    "buff_list": [
+      {
+        "id": 3033048,
+        "name": "기쁨의 얼굴",
+        "desc": "모든 아군의 환락도가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하고, 아하 타임 종료 시 아군 캐릭터가 에너지를 고정으로 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 회복한다",
+        "param": [
+          0.4,
+          0.1
+        ]
+      },
+      {
+        "id": 3033049,
+        "name": "엎친 데 덮친 격",
+        "desc": "적이 아군의 추가 공격을 받은 후, 받는 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다, 지속 시간: <color=#f29e38ff><unbreak>#2[i]</unbreak></color>턴, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>스택",
+        "param": [
+          0.15,
+          2,
+          4
+        ]
+      },
+      {
+        "id": 3033050,
+        "name": "후방의 노력",
+        "desc": "모든 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하고, 아군 「합금 폼시터」의 속도가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다",
+        "param": [
+          0.4,
+          0.5
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30505022,
+        "stage_type": "Challenge",
+        "stage_name": 3416332227273864000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30505022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012090,
+            "monster1": 4053010,
+            "monster2": 5012090
+          },
+          {
+            "monster0": 5014020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033018,
+        "name": "균열+",
+        "desc": "아군이 적의 공격을 받을 시 [균열+] 효과가 부여되고, 스택마다 보유자가 피격 후 추가로 최대 HP의 <color=#f29e38ff><unbreak>#1[f1]%</unbreak></color>만큼 HP를 잃으며, 해당 효과의 중첩 가능 스택 수는 상한이 없으며 제거할 수 없다. [균열+]를 보유한 목표가 자신 이외의 아군이 부여한 실드 효과 또는 치유를 받으면 양측 모두 모든 [균열+] 효과가 해제된다",
+        "param": [
+          0.012
+        ]
+      },
+      {
+        "id": 3033026,
+        "name": "소동+",
+        "desc": "적이 공격 발동 후, 랜덤으로 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 또는 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>만큼 공격 목표의 행동 게이지를 감소시킨다",
+        "param": [
+          0.05,
+          0.2
+        ]
+      },
+      {
+        "id": 3033046,
+        "name": "질곡++",
+        "desc": "아군이 기본 상태에서 해당 효과를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택 획득하며, 스택마다 자신이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소한다. 해당 효과는 해제할 수 없으며, 필살기를 발동할 때마다 1스택 제거된다",
+        "param": [
+          2,
+          0.3
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305050221": {
+        "infinite_wave_id": 305050221,
+        "monster_group_id_list": [
+          5012090,
+          4053010,
+          5012090,
+          5012090,
+          5012090
+        ],
+        "max_monster_count": 5,
+        "max_teammate_count": 3,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 364
+      },
+      "305050222": {
+        "infinite_wave_id": 305050222,
+        "monster_group_id_list": [
+          5014020
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 364
+      }
+    }
+  }
+}

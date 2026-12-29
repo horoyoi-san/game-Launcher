@@ -1,0 +1,1575 @@
+[
+  {
+    "id": 3601,
+    "name": "깨지 않는 깊은 잠•1",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Wind"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      8033010
+    ],
+    "npc_monster_id_list2": [
+      2023010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107011,
+        "stage_type": "Challenge",
+        "stage_name": 13208664396652255000,
+        "hard_level_group": 3,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8033010
+          },
+          {
+            "monster0": 8033010,
+            "monster1": 3003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107012,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 68,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022040,
+            "monster1": 2023020,
+            "monster2": 2022050
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3602,
+    "name": "깨지 않는 깊은 잠•2",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Wind"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      3003040
+    ],
+    "npc_monster_id_list2": [
+      2033010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107021,
+        "stage_type": "Challenge",
+        "stage_name": 12112745649497655000,
+        "hard_level_group": 3,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002030,
+            "monster1": 3003040,
+            "monster2": 3003050,
+            "monster3": 3002030
+          },
+          {
+            "monster0": 3003040,
+            "monster1": 3003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107022,
+        "stage_type": "Challenge",
+        "stage_name": 16830651616508960000,
+        "hard_level_group": 3,
+        "level": 70,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2032010,
+            "monster1": 2033010,
+            "monster2": 2032010
+          },
+          {
+            "monster0": 2033010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3603,
+    "name": "깨지 않는 깊은 잠•3",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      3013010
+    ],
+    "npc_monster_id_list2": [
+      8024011
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107031,
+        "stage_type": "Challenge",
+        "stage_name": 8310250911400761000,
+        "hard_level_group": 3,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3002040,
+            "monster2": 3013010,
+            "monster3": 3002010
+          },
+          {
+            "monster0": 3013010,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107032,
+        "stage_type": "Challenge",
+        "stage_name": 12687103214276588000,
+        "hard_level_group": 3,
+        "level": 73,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 8003050,
+            "monster2": 1022020,
+            "monster3": 1002020
+          },
+          {
+            "monster0": 8024011
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3604,
+    "name": "깨지 않는 깊은 잠•4",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Thunder"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      2023010
+    ],
+    "npc_monster_id_list2": [
+      2023030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107041,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022020,
+            "monster1": 2023010,
+            "monster2": 2022020
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107042,
+        "stage_type": "Challenge",
+        "stage_name": 7086853316639385000,
+        "hard_level_group": 3,
+        "level": 75,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022060,
+            "monster1": 2023030,
+            "monster2": 2022060
+          },
+          {
+            "monster0": 2023030,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3605,
+    "name": "깨지 않는 깊은 잠•5",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Fire"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      2033010
+    ],
+    "npc_monster_id_list2": [
+      3003051
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107051,
+        "stage_type": "Challenge",
+        "stage_name": 16830651616508960000,
+        "hard_level_group": 3,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2032020,
+            "monster1": 2033010,
+            "monster2": 2032020,
+            "monster3": 2032010
+          },
+          {
+            "monster0": 2032010,
+            "monster1": 2033010,
+            "monster2": 8003040,
+            "monster3": 2032010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107052,
+        "stage_type": "Challenge",
+        "stage_name": 6213149876937982000,
+        "hard_level_group": 3,
+        "level": 78,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3003040,
+            "monster2": 3003050
+          },
+          {
+            "monster0": 3004010,
+            "monster1": 3003051,
+            "monster2": 3003041,
+            "monster3": 3003031
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3606,
+    "name": "깨지 않는 깊은 잠•6",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Fire",
+      "Ice",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Wind"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      8033010
+    ],
+    "npc_monster_id_list2": [
+      2023020
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107061,
+        "stage_type": "Challenge",
+        "stage_name": 13208664396652255000,
+        "hard_level_group": 3,
+        "level": 80,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8032010,
+            "monster1": 8033010
+          },
+          {
+            "monster0": 8033010,
+            "monster1": 8003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107062,
+        "stage_type": "Challenge",
+        "stage_name": 5650742420150657000,
+        "hard_level_group": 3,
+        "level": 80,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022040,
+            "monster1": 2023020,
+            "monster2": 2022050
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3607,
+    "name": "깨지 않는 깊은 잠•7",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Fire"
+    ],
+    "damage_type2": [
+      "Wind"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      3003040
+    ],
+    "npc_monster_id_list2": [
+      2033010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107071,
+        "stage_type": "Challenge",
+        "stage_name": 12112745649497655000,
+        "hard_level_group": 3,
+        "level": 82,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002030,
+            "monster1": 3003040,
+            "monster2": 3003050,
+            "monster3": 3002030
+          },
+          {
+            "monster0": 3003040,
+            "monster1": 3003050
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107072,
+        "stage_type": "Challenge",
+        "stage_name": 16830651616508960000,
+        "hard_level_group": 3,
+        "level": 82,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2032010,
+            "monster1": 2033010,
+            "monster2": 2032010
+          },
+          {
+            "monster0": 2033010,
+            "monster1": 2023020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3608,
+    "name": "깨지 않는 깊은 잠•8",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Quantum"
+    ],
+    "damage_type2": [
+      "Ice",
+      "Imaginary"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      3013010
+    ],
+    "npc_monster_id_list2": [
+      8024011
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107081,
+        "stage_type": "Challenge",
+        "stage_name": 8310250911400761000,
+        "hard_level_group": 3,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3002040,
+            "monster2": 3013010,
+            "monster3": 3002010
+          },
+          {
+            "monster0": 3013010,
+            "monster1": 8003030
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107082,
+        "stage_type": "Challenge",
+        "stage_name": 12687103214276588000,
+        "hard_level_group": 3,
+        "level": 85,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1022020,
+            "monster1": 8003050,
+            "monster2": 1022020,
+            "monster3": 1002020
+          },
+          {
+            "monster0": 8024011
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3609,
+    "name": "깨지 않는 깊은 잠•9",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Thunder"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      2023010
+    ],
+    "npc_monster_id_list2": [
+      2023030
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107091,
+        "stage_type": "Challenge",
+        "stage_name": 189339872378837150,
+        "hard_level_group": 3,
+        "level": 88,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022020,
+            "monster1": 2023010,
+            "monster2": 2022020
+          },
+          {
+            "monster0": 2023010,
+            "monster1": 8013010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107092,
+        "stage_type": "Challenge",
+        "stage_name": 7086853316639385000,
+        "hard_level_group": 3,
+        "level": 88,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2022060,
+            "monster1": 2023030,
+            "monster2": 2022060
+          },
+          {
+            "monster0": 2023030,
+            "monster1": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3610,
+    "name": "깨지 않는 깊은 잠•<unbreak>10</unbreak>",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Thunder",
+      "Wind"
+    ],
+    "damage_type2": [
+      "Fire"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      2033010
+    ],
+    "npc_monster_id_list2": [
+      3003051
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107101,
+        "stage_type": "Challenge",
+        "stage_name": 16830651616508960000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 225,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2032020,
+            "monster1": 2033010,
+            "monster2": 2032020,
+            "monster3": 2032010
+          },
+          {
+            "monster0": 2032010,
+            "monster1": 2033010,
+            "monster2": 8003040,
+            "monster3": 2032010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107102,
+        "stage_type": "Challenge",
+        "stage_name": 6213149876937982000,
+        "hard_level_group": 3,
+        "level": 90,
+        "elite_group": 225,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 3002010,
+            "monster1": 3003040,
+            "monster2": 3003050
+          },
+          {
+            "monster0": 3004010,
+            "monster1": 3003051,
+            "monster2": 3003041,
+            "monster3": 3003031
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3611,
+    "name": "깨지 않는 깊은 잠•<unbreak>11</unbreak>",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Physical",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Fire",
+      "Wind"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      1004020
+    ],
+    "npc_monster_id_list2": [
+      1014010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107111,
+        "stage_type": "Challenge",
+        "stage_name": 3927571639738102000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 226,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2012010,
+            "monster1": 3003020,
+            "monster2": 2013020
+          },
+          {
+            "monster0": 2012010,
+            "monster1": 100402010,
+            "monster2": 2013020
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107112,
+        "stage_type": "Challenge",
+        "stage_name": 7306112122138119000,
+        "hard_level_group": 3,
+        "level": 92,
+        "elite_group": 226,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 8003010,
+            "monster1": 2023020
+          },
+          {
+            "monster0": 101401012,
+            "monster1": 8003010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  },
+  {
+    "id": 3612,
+    "name": "깨지 않는 깊은 잠•<unbreak>12</unbreak>",
+    "group_name": "깨지 않는 깊은 잠",
+    "desc": "아군이 공격할 때마다 모든 아군에게 [기억의 표식]을 1스택 부여하고, [기억의 표식] 상태의 아군이 가하는 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#1[i]</unbreak></color>스택. [기억의 표식]이 최대치까지 중첩되면, 즉시 모든 적에게 각자 HP 최대치의 일정 백분율에 기반한 피해를 1회 가한다.\\n웨이브 혹은 라운드가 시작될 때마다 모든 아군의 [기억의 표식]이 제거된다",
+    "param": [
+      6,
+      0.08,
+      0.6,
+      0.12
+    ],
+    "challenge": [
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 10
+      },
+      {
+        "name": "승리 시 남은 라운드 <unbreak>#1[i]</unbreak> 이상",
+        "param": 20
+      },
+      {
+        "name": "전투 불능 캐릭터 없음"
+      }
+    ],
+    "countdown": 30,
+    "damage_type1": [
+      "Wind",
+      "Imaginary"
+    ],
+    "damage_type2": [
+      "Physical",
+      "Ice"
+    ],
+    "maze_group_id1": 6,
+    "maze_group_id2": 7,
+    "npc_monster_id_list1": [
+      2004010
+    ],
+    "npc_monster_id_list2": [
+      8034010
+    ],
+    "event_id_list1": [
+      {
+        "stage_id": 30107121,
+        "stage_type": "Challenge",
+        "stage_name": 17021160864080100000,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 227,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 2032020,
+            "monster1": 2033010,
+            "monster2": 8013010
+          },
+          {
+            "monster0": 2033010,
+            "monster1": 200401007
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "event_id_list2": [
+      {
+        "stage_id": 30107122,
+        "stage_type": "Challenge",
+        "stage_name": 3756729761605363700,
+        "hard_level_group": 3,
+        "level": 95,
+        "elite_group": 227,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30130"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 1002030,
+            "monster1": 8003020,
+            "monster2": 1003010,
+            "monster3": 1002030
+          },
+          {
+            "monster0": 8034010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "begin_time": "2024-06-17 04:00:02",
+    "end_time": "2024-09-06 04:00:00"
+  }
+]

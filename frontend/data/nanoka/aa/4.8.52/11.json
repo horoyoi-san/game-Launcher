@@ -1,0 +1,586 @@
+{
+  "id": 11,
+  "name": "Hidden Stage",
+  "pre_level": [
+    {
+      "id": 1101,
+      "name": "Knight (I)",
+      "damage_type": [
+        "Quantum",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30511011,
+          "stage_type": "Challenge",
+          "stage_name": 12542455939681296000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30511011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5023010,
+              "monster1": 5033010
+            },
+            {
+              "monster0": 5034010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033058,
+          "name": "Hemovore",
+          "desc": "At the start of ally targets' turns, they lose <color=#f29e38ff><unbreak>#1[i]</unbreak></color> HP. This effect can be fatal.",
+          "param": [
+            500
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305110111": {
+          "infinite_wave_id": 305110111,
+          "monster_group_id_list": [
+            5023010,
+            5033010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 367
+        },
+        "305110112": {
+          "infinite_wave_id": 305110112,
+          "monster_group_id_list": [
+            5034010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 349
+        }
+      }
+    },
+    {
+      "id": 1102,
+      "name": "Knight (II)",
+      "damage_type": [
+        "Fire",
+        "Thunder"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30511012,
+          "stage_type": "Challenge",
+          "stage_name": 11050040960591794000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30511012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5023020,
+              "monster1": 3003010
+            },
+            {
+              "monster0": 5014030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": [],
+          "invasion": {
+            "level": 4,
+            "desc": "The contaminated monsters have obtained the power of the Voracity. Upon taking a killing blow, they will not be defeated, but will instead immediately restore a certain percentage of their HP.\\nDealing DMG to them can continuously suppress their Max HP. Once suppressed to a certain percentage, the enemy can be completely defeated.",
+            "maze_buff_id": 3034004,
+            "maze_buff_param": [
+              0.8,
+              0.4,
+              0.5,
+              1,
+              0.65
+            ],
+            "monster_param": [
+              0.77,
+              1.2,
+              1,
+              3,
+              1.8
+            ],
+            "monster_list": [
+              {
+                "monster_id": 5014030,
+                "param_list": []
+              },
+              {
+                "monster_id": 5023020,
+                "param_list": []
+              },
+              {
+                "monster_id": 502302001,
+                "param_list": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033071,
+          "name": "Scales",
+          "desc": "Enemy targets initially have <color=#f29e38ff><unbreak>#1[i]</unbreak></color> stacks of this effect. Each stack reduces enemy targets' DMG taken by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>. Enemy targets lose 1 stack each time they are attacked. Stacks of this effect will reset during boss enemy phase transitions.",
+          "param": [
+            20,
+            0.02
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305110121": {
+          "infinite_wave_id": 305110121,
+          "monster_group_id_list": [
+            5023020,
+            3003010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 352
+        },
+        "305110122": {
+          "infinite_wave_id": 305110122,
+          "monster_group_id_list": [
+            5014030
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 350
+        }
+      }
+    },
+    {
+      "id": 1103,
+      "name": "Knight (III)",
+      "damage_type": [
+        "Fire",
+        "Ice"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30511013,
+          "stage_type": "Challenge",
+          "stage_name": 12223446868998010000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30511013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4053020,
+              "monster1": 4063010
+            },
+            {
+              "monster0": 3004020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033088,
+          "name": "Unwavering",
+          "desc": "Enemy targets' Toughness cannot be reduced, and Break DMG taken is reduced by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+          "param": [
+            0.5
+          ]
+        },
+        {
+          "id": 3033092,
+          "name": "Vanquishment",
+          "desc": "All ally targets' Outgoing Healing reduces by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+          "param": [
+            0.7
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305110131": {
+          "infinite_wave_id": 305110131,
+          "monster_group_id_list": [
+            4053020,
+            4063010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 370
+        },
+        "305110132": {
+          "infinite_wave_id": 305110132,
+          "monster_group_id_list": [
+            3004020
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 376
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 1104,
+    "name": "King in Check",
+    "damage_type": [
+      "Fire",
+      "Wind",
+      "Imaginary"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30511021,
+        "stage_type": "Challenge",
+        "stage_name": 17515627681698437000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30511021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 801503006
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": [],
+        "invasion": {
+          "level": 4,
+          "desc": "The contaminated monsters have obtained the power of the Voracity. Upon taking a killing blow, they will not be defeated, but will instead immediately restore a certain percentage of their HP.\\nDealing DMG to them can continuously suppress their Max HP. Once suppressed to a certain percentage, the enemy can be completely defeated.",
+          "maze_buff_id": 3034004,
+          "maze_buff_param": [
+            0.8,
+            0.4,
+            0.5,
+            1,
+            0.65
+          ],
+          "monster_param": [
+            0.77,
+            1.2,
+            1,
+            3,
+            1.8
+          ],
+          "monster_list": [
+            {
+              "monster_id": 801503006,
+              "param_list": []
+            },
+            {
+              "monster_id": 801204002,
+              "param_list": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "monster_id": 801505001,
+              "param_list": []
+            }
+          ]
+        }
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033093,
+        "name": "Tainted Remains",
+        "desc": "At the start of the battle, all ally characters lose HP equal to <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of their own Max HP.",
+        "param": [
+          0.5
+        ]
+      },
+      {
+        "id": 3033025,
+        "name": "Interference",
+        "desc": "After the enemy target uses an attack, randomly causes <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> or <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> action delay to the attacked target.",
+        "param": [
+          0.05,
+          0.1
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305110211": {
+        "infinite_wave_id": 305110211,
+        "monster_group_id_list": [
+          801503006
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 369
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "King in Check: Plight",
+    "buff_list": [
+      {
+        "id": 3033095,
+        "name": "Supreme Joy",
+        "desc": "When ally character use their Ultimates, they gain <color=#f29e38ff><unbreak>#1[i]</unbreak></color> Punchline. This effect can only be triggered 1 time per character. After any Elation ally uses an attack, causes \"Mechatron Swordomain: Void Slash\" to regenerate a fixed <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> Energy.",
+        "param": [
+          30,
+          0.02
+        ]
+      },
+      {
+        "id": 3033074,
+        "name": "Finale's Kiss",
+        "desc": "At the start of any ally target's turn, all ally targets regenerate <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> Energy. This effect can only be triggered 1 time per battle. Increases Skill and Ultimate DMG dealt by all ally targets by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color>.",
+        "param": [
+          0.25,
+          0.4
+        ]
+      },
+      {
+        "id": 3033008,
+        "name": "Hammer and Anvil",
+        "desc": "After receiving Shield effects or healing from ally targets (excluding this unit), reduces DMG taken by this unit by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>, and increases All-Type RES PEN by <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> for <color=#f29e38ff><unbreak>#3[i]</unbreak></color> turn(s).",
+        "param": [
+          0.25,
+          0.2,
+          2
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30511022,
+        "stage_type": "Challenge",
+        "stage_name": 17515627681698437000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30511022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 801503006
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": [],
+        "invasion": {
+          "level": 4,
+          "desc": "The contaminated monsters have obtained the power of the Voracity. Upon taking a killing blow, they will not be defeated, but will instead immediately restore a certain percentage of their HP.\\nDealing DMG to them can continuously suppress their Max HP. Once suppressed to a certain percentage, the enemy can be completely defeated.",
+          "maze_buff_id": 3034004,
+          "maze_buff_param": [
+            0.8,
+            0.4,
+            0.5,
+            1,
+            0.65
+          ],
+          "monster_param": [
+            0.77,
+            1.2,
+            1,
+            3,
+            1.8
+          ],
+          "monster_list": [
+            {
+              "monster_id": 801503006,
+              "param_list": []
+            },
+            {
+              "monster_id": 801204002,
+              "param_list": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "monster_id": 801505001,
+              "param_list": []
+            }
+          ]
+        }
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033094,
+        "name": "Tainted Remains+",
+        "desc": "At the start of the battle, all ally characters lose HP equal to <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of their own Max HP.",
+        "param": [
+          0.7
+        ]
+      },
+      {
+        "id": 3033026,
+        "name": "Interference+",
+        "desc": "After the enemy target uses an attack, randomly causes <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> or <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> action delay to the attacked target.",
+        "param": [
+          0.05,
+          0.2
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305110221": {
+        "infinite_wave_id": 305110221,
+        "monster_group_id_list": [
+          801503006
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 169
+      }
+    }
+  }
+}

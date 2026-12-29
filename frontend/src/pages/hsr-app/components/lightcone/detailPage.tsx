@@ -98,7 +98,7 @@ export default function LightconeDetailPage() {
     const openPicker = () => router.push("/lightcone-picker", { scroll: false });
 
     return (
-        <main className="detail-page-scroll-lock relative mx-auto grid min-h-[min(520px,calc(100dvh-8rem))] w-full grid-cols-1 gap-5 pb-3 lg:h-[calc(100dvh-11rem)] lg:min-h-[500px] lg:grid-cols-[minmax(0,1fr)_21rem] xl:grid-cols-[minmax(0,1fr)_25rem]">
+        <main className="hsr-lightcone-detail relative mx-auto grid w-full gap-5 pb-3">
             <section className="relative flex min-h-[360px] items-center justify-center overflow-x-clip overflow-y-visible lg:min-h-0">
                 <div
                     className={`lightcone-card-stage relative h-[min(68dvh,620px)] w-[min(44dvh,420px)] min-h-[min(360px,55dvh)] min-w-0 max-w-full lg:translate-y-1 lg:h-[min(72dvh,680px)] lg:w-[min(50dvh,480px)] ${isDraggingCard ? "is-dragging" : ""}`}
@@ -309,7 +309,7 @@ export default function LightconeDetailPage() {
                     <button
                         type="button"
                         onClick={openPicker}
-                        className="hsr-menu-button btn btn-md h-11 min-h-0 min-w-0 flex-1 rounded-full px-2 text-sm font-bold sm:px-4 sm:text-base"
+                        className="hsr-menu-button btn btn-md h-8 min-h-0 min-w-0 flex-1 rounded-full px-2 text-xs font-semibold sm:px-3 sm:text-sm"
                     >
                         {transI18n("equipLightcone")}
                     </button>

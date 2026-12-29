@@ -1,0 +1,527 @@
+{
+  "id": 8,
+  "name": null,
+  "pre_level": [
+    {
+      "id": 801,
+      "name": "나이트•1",
+      "damage_type": [
+        "Fire",
+        "Ice"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30508011,
+          "stage_type": "Challenge",
+          "stage_name": 14805961183082142000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30508011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 2023020,
+              "monster1": 803301014
+            },
+            {
+              "monster0": 302401012
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033023,
+          "name": "자극",
+          "desc": "적이 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>회 피격된 후 즉시 행동하며, 해당 카운트는 적의 턴 시작 시 초기화된다",
+          "param": [
+            6
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305080111": {
+          "infinite_wave_id": 305080111,
+          "monster_group_id_list": [
+            2023020,
+            803301014
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 368
+        },
+        "305080112": {
+          "infinite_wave_id": 305080112,
+          "monster_group_id_list": [
+            302401012
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 368
+        }
+      }
+    },
+    {
+      "id": 802,
+      "name": "나이트•2",
+      "damage_type": [
+        "Fire",
+        "Thunder"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30508012,
+          "stage_type": "Challenge",
+          "stage_name": 7306112122138119000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30508012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5023010,
+              "monster1": 5023020
+            },
+            {
+              "monster0": 101401016,
+              "monster1": 5023010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033063,
+          "name": "파세",
+          "desc": "적이 아군의 공격을 받을 때마다 자신이 받는 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소하고, 받는 치명타 피해가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소한다, 최대 중첩수: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>스택, 해당 효과는 적이 추가 공격을 받거나 아하 타임 종료 시 <color=#f29e38ff><unbreak>#4[i]</unbreak></color>스택 감소로 변경된다",
+          "param": [
+            0.02,
+            0.04,
+            10,
+            5
+          ]
+        },
+        {
+          "id": 3033038,
+          "name": "에너지 상실",
+          "desc": "전투 진입 시 고정으로 아군의 에너지를 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 감소시키고, 자신의 턴이 아닐 때 아군의 에너지 회복효율을 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소시킨다, 지속 시간: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>턴",
+          "param": [
+            0.5,
+            0.5,
+            2
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305080121": {
+          "infinite_wave_id": 305080121,
+          "monster_group_id_list": [
+            5023010,
+            5023020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 361
+        },
+        "305080122": {
+          "infinite_wave_id": 305080122,
+          "monster_group_id_list": [
+            101401016,
+            5023020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 370
+        }
+      }
+    },
+    {
+      "id": 803,
+      "name": "나이트•3",
+      "damage_type": [
+        "Physical",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30508013,
+          "stage_type": "Challenge",
+          "stage_name": 13970359017855680000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30508013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5013040,
+              "monster1": 402301001
+            },
+            {
+              "monster0": 5024010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033058,
+          "name": "피의 갈망",
+          "desc": "아군 턴 시작 시 HP를 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>pt 잃으며, 해당 효과로 전투 불능 상태가 될 수 있다",
+          "param": [
+            500
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305080131": {
+          "infinite_wave_id": 305080131,
+          "monster_group_id_list": [
+            5013040,
+            402301001
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 345
+        },
+        "305080132": {
+          "infinite_wave_id": 305080132,
+          "monster_group_id_list": [
+            5024010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 354
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 804,
+    "name": "체크메이트",
+    "damage_type": [
+      "Fire",
+      "Quantum"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30508021,
+        "stage_type": "Challenge",
+        "stage_name": 11050040960591794000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30508021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033030,
+            "monster1": 402302001
+          },
+          {
+            "monster0": 402302001,
+            "monster1": 501403002,
+            "monster2": 402302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033069,
+        "name": "격노",
+        "desc": "아군이 필살기를 발동할 때마다 모든 적에게 해당 효과가 1스택 중첩된다. 스택당 적의 속도가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#2[i]</unbreak></color>스택. 해당 효과의 스택 수는 적 턴 시작 시 초기화된다",
+        "param": [
+          0.3,
+          4
+        ]
+      },
+      {
+        "id": 3033051,
+        "name": "균형",
+        "desc": "전투 시작 시, 속도가 가장 높은 아군 캐릭터 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>명의 속도가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소하고, 속도가 가장 낮은 아군 캐릭터 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>명의 속도가 <color=#f29e38ff><unbreak>#4[i]%</unbreak></color> 증가한다",
+        "param": [
+          1,
+          0.2,
+          1,
+          0.15
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305080211": {
+        "infinite_wave_id": 305080211,
+        "monster_group_id_list": [
+          402302001,
+          4033030
+        ],
+        "max_monster_count": 2,
+        "max_teammate_count": 2,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 372
+      },
+      "305080212": {
+        "infinite_wave_id": 305080212,
+        "monster_group_id_list": [
+          402302001,
+          501403002,
+          402302001
+        ],
+        "max_monster_count": 3,
+        "max_teammate_count": 3,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 372
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "체크메이트•절망",
+    "buff_list": [
+      {
+        "id": 3033066,
+        "name": "항법의 맹세",
+        "desc": "아군 파티 편성 내 첫 번째 캐릭터가 가하는 전투 스킬 및 필살기 피해의 모든 속성 저항 관통이 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다",
+        "param": [
+          0.5
+        ]
+      },
+      {
+        "id": 3033068,
+        "name": "엎친 데 덮친 격",
+        "desc": "적이 아군의 추가 공격을 받은 후, 받는 피해가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다, 지속 시간: <color=#f29e38ff><unbreak>#2[i]</unbreak></color>턴, 해당 효과 최대 중첩수: <color=#f29e38ff><unbreak>#3[i]</unbreak></color>스택",
+        "param": [
+          0.15,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 3033067,
+        "name": "끝없는 광연",
+        "desc": "모든 아군의 모든 속성 저항 관통이 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가하고, 가하는 환락 피해의 모든 속성 저항 관통이 추가로 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 증가한다",
+        "param": [
+          0.2,
+          0.2
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30508022,
+        "stage_type": "Challenge",
+        "stage_name": 11050040960591794000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30508022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 4033030,
+            "monster1": 402302001
+          },
+          {
+            "monster0": 402302001,
+            "monster1": 501403002,
+            "monster2": 402302001
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033070,
+        "name": "격노+",
+        "desc": "아군이 필살기를 발동할 때마다 모든 적에게 해당 효과가 1스택 중첩된다. 스택당 적의 속도가 <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> 증가한다, 최대 중첩수: <color=#f29e38ff><unbreak>#2[i]</unbreak></color>스택. 해당 효과의 스택 수는 적 턴 시작 시 초기화된다",
+        "param": [
+          0.5,
+          4
+        ]
+      },
+      {
+        "id": 3033052,
+        "name": "균형+",
+        "desc": "전투 시작 시, 속도가 가장 높은 아군 캐릭터 <color=#f29e38ff><unbreak>#1[i]</unbreak></color>명의 속도가 <color=#f29e38ff><unbreak>#2[i]%</unbreak></color> 감소하고, 속도가 가장 낮은 아군 캐릭터 <color=#f29e38ff><unbreak>#3[i]</unbreak></color>명의 속도가 <color=#f29e38ff><unbreak>#4[i]%</unbreak></color> 증가한다",
+        "param": [
+          2,
+          0.2,
+          1,
+          0.15
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305080221": {
+        "infinite_wave_id": 305080221,
+        "monster_group_id_list": [
+          402302001,
+          4033030
+        ],
+        "max_monster_count": 2,
+        "max_teammate_count": 2,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 373
+      },
+      "305080222": {
+        "infinite_wave_id": 305080222,
+        "monster_group_id_list": [
+          402302001,
+          501403002,
+          402302001
+        ],
+        "max_monster_count": 3,
+        "max_teammate_count": 3,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 373
+      }
+    }
+  }
+}

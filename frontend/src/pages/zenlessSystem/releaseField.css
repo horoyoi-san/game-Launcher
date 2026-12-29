@@ -1,0 +1,53 @@
+
+.sunbringer-system__release-field {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(160px, 1.15fr);
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    border: 1px solid #8298ca40;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #17263caa, #101629cc);
+}
+.sunbringer-system__release-field > span {
+    display: grid;
+    gap: 5px;
+}
+.sunbringer-system__release-field strong {
+    color: #e5efff;
+    font-size: 12px;
+}
+.sunbringer-system__release-field small {
+    color: #9aabc9;
+    font-size: 9px;
+    line-height: 1.4;
+}
+.sunbringer-system__release-field input {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: 38px;
+    padding: 0 11px;
+    border: 1px solid #7293c466;
+    border-radius: 8px;
+    background: #0a1122;
+    color: #eaf4ff;
+    font: 600 12px ui-monospace, Consolas, monospace;
+    outline: none;
+    transition: border-color .15s, box-shadow .15s;
+}
+.sunbringer-system__release-field input:focus {
+    border-color: #72dfff;
+    box-shadow: 0 0 0 3px #72dfff22;
+}
+.sunbringer-system__release-field input:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+@media (max-width: 620px) {
+    .sunbringer-system__release-field {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 9px;
+    }
+}
+

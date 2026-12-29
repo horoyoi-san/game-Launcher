@@ -10,6 +10,7 @@ import (
 	"time"
 
 	"SilverWolf999-launcher/pkg/constant"
+
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"golang.org/x/sys/windows"
 )
@@ -36,7 +37,7 @@ func (f *FSService) StartNAPServer() (bool, string) {
 }
 
 func (f *FSService) StartKafkaServer() (bool, string) {
-	serverPath := filepath.Join(constant.KafkaStorageDir, "zig-out", "bin", "cecilia.exe")
+	serverPath := filepath.Join(constant.KafkaStorageDir, "zig-out", "bin", "zinni.exe")
 	command, _, err := startNAPConsoleProcess(serverPath)
 	if err != nil {
 		return false, fmt.Errorf("prepare Kafka server executable: %w", err).Error()

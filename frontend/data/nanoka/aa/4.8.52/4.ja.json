@@ -1,0 +1,519 @@
+{
+  "id": 4,
+  "name": null,
+  "pre_level": [
+    {
+      "id": 401,
+      "name": "ナイト（I）",
+      "damage_type": [
+        "Fire",
+        "Wind"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30504011,
+          "stage_type": "Challenge",
+          "stage_name": 18134484362013514000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30504011"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 3003010,
+              "monster1": 4053010
+            },
+            {
+              "monster0": 3024030
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033002,
+          "name": "焼入れ",
+          "desc": "敵のHPが1%減少するにつき、味方がその敵に与える会心ダメージ-<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。",
+          "param": [
+            0.03
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305040111": {
+          "infinite_wave_id": 305040111,
+          "monster_group_id_list": [
+            3003010,
+            4053010
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 355
+        },
+        "305040112": {
+          "infinite_wave_id": 305040112,
+          "monster_group_id_list": [
+            3024030
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 355
+        }
+      }
+    },
+    {
+      "id": 402,
+      "name": "ナイト（II）",
+      "damage_type": [
+        "Ice",
+        "Quantum"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30504012,
+          "stage_type": "Challenge",
+          "stage_name": 394586006630307500,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30504012"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 4033010,
+              "monster1": 4033030
+            },
+            {
+              "monster0": 4034010
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033003,
+          "name": "反相",
+          "desc": "敵が攻撃を受けるたびに、攻撃者は自身の最大HP<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>分のHPを失う。この効果は非致死性である。",
+          "param": [
+            0.02
+          ]
+        },
+        {
+          "id": 3033038,
+          "name": "エネルギーロス",
+          "desc": "戦闘に入る時、味方のEP-<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、自身のターン以外でのEP回復効率-<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。<color=#f29e38ff><unbreak>#3[i]</unbreak></color>ターン継続。",
+          "param": [
+            0.5,
+            0.5,
+            2
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305040121": {
+          "infinite_wave_id": 305040121,
+          "monster_group_id_list": [
+            4033010,
+            4033030
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 356
+        },
+        "305040122": {
+          "infinite_wave_id": 305040122,
+          "monster_group_id_list": [
+            4034010
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 356
+        }
+      }
+    },
+    {
+      "id": 403,
+      "name": "ナイト（III）",
+      "damage_type": [
+        "Quantum",
+        "Imaginary"
+      ],
+      "event_id_list": [
+        {
+          "stage_id": 30504013,
+          "stage_type": "Challenge",
+          "stage_name": 16451895588771373000,
+          "hard_level_group": 3,
+          "level": 95,
+          "level_graph_path": "Config/Level/StageCommonTemplate.json",
+          "stage_ability_config": [],
+          "sub_level_graphs": [],
+          "stage_config_data": [
+            {
+              "bflifkbeopj": "_Wave",
+              "mndfopkbhkp": "2"
+            },
+            {
+              "bflifkbeopj": "_IsEliteBattle",
+              "mndfopkbhkp": "1"
+            },
+            {
+              "bflifkbeopj": "_StageInfiniteGroup",
+              "mndfopkbhkp": "30504013"
+            },
+            {
+              "bflifkbeopj": "_CreateBattleEvent",
+              "mndfopkbhkp": "30502"
+            }
+          ],
+          "monster_list": [
+            {
+              "monster0": 5013030,
+              "monster1": 8003020
+            },
+            {
+              "monster0": 3024020
+            }
+          ],
+          "level_lose_condition": [],
+          "level_win_condition": [],
+          "release": true,
+          "forbid_exit_battle": true,
+          "monster_warning_ratio": 1.1,
+          "trial_avatar_list": []
+        }
+      ],
+      "tag_list": [
+        {
+          "id": 3033047,
+          "name": "剣の研鑽",
+          "desc": "味方は初期状態でこの効果を<color=#f29e38ff><unbreak>#1[i]</unbreak></color>層付与される。1層につき自身の会心ダメージ-<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。この効果は解除できない。任意の味方がSPを1消費するごとに、味方全体に付与されたこの効果を1層取り除く。",
+          "param": [
+            10,
+            0.15
+          ]
+        }
+      ],
+      "infinite_list": {
+        "305040131": {
+          "infinite_wave_id": 305040131,
+          "monster_group_id_list": [
+            5013030,
+            8003020
+          ],
+          "max_monster_count": 2,
+          "max_teammate_count": 2,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 357
+        },
+        "305040132": {
+          "infinite_wave_id": 305040132,
+          "monster_group_id_list": [
+            3024020
+          ],
+          "max_monster_count": 1,
+          "max_teammate_count": 1,
+          "ability": "",
+          "param_list": [],
+          "clear_previous_ability": true,
+          "elite_group": 357
+        }
+      }
+    }
+  ],
+  "boss_level": {
+    "id": 404,
+    "name": "キングへの挑戦",
+    "damage_type": [
+      "Fire"
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30504021,
+        "stage_type": "Challenge",
+        "stage_name": 18056700297458991000,
+        "hard_level_group": 3,
+        "level": 100,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30504021"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30503"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012030,
+            "monster1": 5013010,
+            "monster2": 2023020,
+            "monster3": 5012030
+          },
+          {
+            "monster0": 5014010
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033025,
+        "name": "妨害",
+        "desc": "敵が攻撃を行った後、ターゲットの行動順を遅らせる。遅延幅はランダムに決められ、<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>または<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>になる。",
+        "param": [
+          0.05,
+          0.1
+        ]
+      },
+      {
+        "id": 3033042,
+        "name": "束縛+",
+        "desc": "味方は初期状態でこの効果を<color=#f29e38ff><unbreak>#1[i]</unbreak></color>層付与される。1層ごとに自身の与えるダメージ-<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。この効果は解除できず、必殺技を発動するたびに1層取り除かれる。",
+        "param": [
+          2,
+          0.2
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305040211": {
+        "infinite_wave_id": 305040211,
+        "monster_group_id_list": [
+          5012030,
+          5013010,
+          2023020,
+          5012030
+        ],
+        "max_monster_count": 4,
+        "max_teammate_count": 4,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 358
+      },
+      "305040212": {
+        "infinite_wave_id": 305040212,
+        "monster_group_id_list": [
+          5014010
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 358
+      }
+    }
+  },
+  "boss_config": {
+    "hard_name": "キングへの挑戦・絶体絶命",
+    "buff_list": [
+      {
+        "id": 3033043,
+        "name": "愉悦の瞬間",
+        "desc": "このステージには特殊な愉悦スキルがある。アッハタイムに入る時、ランダムな敵に虚数属性の愉悦ダメージを<color=#f29e38ff><unbreak>#1[i]</unbreak></color>回与える。アッハタイム終了時、味方全体が<color=#f29e38ff><unbreak>#3[i]%</unbreak></color>の全属性耐性貫通を獲得する、<color=#f29e38ff><unbreak>#4[i]</unbreak></color>ターン継続。",
+        "param": [
+          15,
+          4.5,
+          0.1,
+          2
+        ]
+      },
+      {
+        "id": 3033044,
+        "name": "嬉し泣き",
+        "desc": "サブフィールドにいる敵の受ける最終ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>。しかし、会心ダメージが発生しなくなる。",
+        "param": [
+          0.3
+        ]
+      },
+      {
+        "id": 3033045,
+        "name": "心が躍る",
+        "desc": "味方全体の与ダメージ+<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>、メインフィールドにいる味方の速度+<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。",
+        "param": [
+          0.4,
+          0.4
+        ]
+      }
+    ],
+    "event_id_list": [
+      {
+        "stage_id": 30504022,
+        "stage_type": "Challenge",
+        "stage_name": 18056700297458991000,
+        "hard_level_group": 3,
+        "level": 120,
+        "level_graph_path": "Config/Level/StageCommonTemplate.json",
+        "stage_ability_config": [],
+        "sub_level_graphs": [],
+        "stage_config_data": [
+          {
+            "bflifkbeopj": "_Wave",
+            "mndfopkbhkp": "2"
+          },
+          {
+            "bflifkbeopj": "_IsEliteBattle",
+            "mndfopkbhkp": "1"
+          },
+          {
+            "bflifkbeopj": "_StageInfiniteGroup",
+            "mndfopkbhkp": "30504022"
+          },
+          {
+            "bflifkbeopj": "_CreateBattleEvent",
+            "mndfopkbhkp": "30504"
+          }
+        ],
+        "monster_list": [
+          {
+            "monster0": 5012030,
+            "monster1": 5013010,
+            "monster2": 2023020,
+            "monster3": 5012030
+          },
+          {
+            "monster0": 501401003
+          }
+        ],
+        "level_lose_condition": [],
+        "level_win_condition": [],
+        "release": true,
+        "forbid_exit_battle": true,
+        "monster_warning_ratio": 1.1,
+        "trial_avatar_list": []
+      }
+    ],
+    "tag_list": [
+      {
+        "id": 3033026,
+        "name": "妨害+",
+        "desc": "敵が攻撃を行った後、ターゲットの行動順を遅らせる。遅延幅はランダムに決められ、<color=#f29e38ff><unbreak>#1[i]%</unbreak></color>または<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>になる。",
+        "param": [
+          0.05,
+          0.2
+        ]
+      },
+      {
+        "id": 3033046,
+        "name": "束縛++",
+        "desc": "味方は初期状態でこの効果を<color=#f29e38ff><unbreak>#1[i]</unbreak></color>層付与される。1層ごとに自身の与えるダメージ-<color=#f29e38ff><unbreak>#2[i]%</unbreak></color>。この効果は解除できず、必殺技を発動するたびに1層取り除かれる。",
+        "param": [
+          2,
+          0.3
+        ]
+      }
+    ],
+    "infinite_list": {
+      "305040221": {
+        "infinite_wave_id": 305040221,
+        "monster_group_id_list": [
+          5012030,
+          5013010,
+          2023020,
+          5012030
+        ],
+        "max_monster_count": 4,
+        "max_teammate_count": 4,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 359
+      },
+      "305040222": {
+        "infinite_wave_id": 305040222,
+        "monster_group_id_list": [
+          501401003
+        ],
+        "max_monster_count": 1,
+        "max_teammate_count": 1,
+        "ability": "",
+        "param_list": [],
+        "clear_previous_ability": true,
+        "elite_group": 359
+      }
+    }
+  }
+}

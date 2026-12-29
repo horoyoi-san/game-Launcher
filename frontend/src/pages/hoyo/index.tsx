@@ -665,7 +665,7 @@ export default function HoyoPage() {
             unlockCharacter: unlockRemielleCharacter,
         };
     const disconnectNotice = isKafkaServer
-        ? "Disconnect the game client first. Cecilia stays running while the UID save is updated."
+        ? "Disconnect the game client first. zinni stays running while the UID save is updated."
         : "The UID will be disconnected before the save is updated.";
     useEffect(() => {
         localStorage.setItem("hoyoControlServerChoice", hoyoServer);
@@ -1331,7 +1331,7 @@ export default function HoyoPage() {
             details: [
                 "Items used by another Agent will be kept.",
                 "A .bin backup is created before the change.",
-                `${isKafkaServer ? "Cecilia will stop and disconnect every UID;" : "Remielle will disconnect this UID."} This cannot be undone in-game.`,
+                `${isKafkaServer ? "zinni will stop and disconnect every UID;" : "Remielle will disconnect this UID."} This cannot be undone in-game.`,
             ],
             confirmLabel: "DELETE FROM SAVE",
             danger: true,
@@ -1353,7 +1353,7 @@ export default function HoyoPage() {
             details: [
                 `Gear used by ${character.name} will be kept; other Agents and their gear will be removed.`,
                 "A single .bin backup is created before the change.",
-                `${isKafkaServer ? "Cecilia will stop and disconnect every UID;" : "Remielle will disconnect this UID."} This cannot be undone in-game.`,
+                `${isKafkaServer ? "zinni will stop and disconnect every UID;" : "Remielle will disconnect this UID."} This cannot be undone in-game.`,
             ],
             confirmLabel: "DELETE OTHER AGENTS",
             danger: true,
@@ -1385,7 +1385,7 @@ export default function HoyoPage() {
                     ? `It will be unequipped from ${equippedNames.join(", ")}.`
                     : "This item is currently unequipped.",
                 "A .bin backup is created before the change.",
-                `${isKafkaServer ? "Cecilia will stop and disconnect every UID;" : "Remielle will disconnect this UID."} This cannot be undone in-game.`,
+                `${isKafkaServer ? "zinni will stop and disconnect every UID;" : "Remielle will disconnect this UID."} This cannot be undone in-game.`,
             ],
             confirmLabel: "DELETE ITEM",
             danger: true,
@@ -1743,7 +1743,7 @@ export default function HoyoPage() {
             <div className="hoyo-notice">
                 <ShieldCheck size={17} />
                 <span>{isKafkaServer
-                    ? <>Kafka Control edits <strong>server/kafka/cecilia-storage/players/&lt;UID&gt;.bin</strong> using Cecilia&apos;s print/pack tools. Cecilia has no per-UID kick control, so disconnect the game client before editing. The server stays running, and a backup is created.</>
+                    ? <>Kafka Control edits <strong>server/kafka/zinni-storage/players/&lt;UID&gt;.bin</strong> using zinni&apos;s print/pack tools. zinni has no per-UID kick control, so disconnect the game client before editing. The server stays running, and a backup is created.</>
                     : <>Live controls use <strong>127.0.0.1:15810</strong> and require an online UID. Adding W-Engines or equipping saved gear updates the account save, creates a backup, and disconnects that UID if Remielle is running.</>}</span>
             </div>
             <p className="hoyo-artwork-note">Artwork is loaded from local files in <code>frontend/public/hoyo/</code>; see that folder for the expected image names.</p>
@@ -2342,7 +2342,7 @@ export default function HoyoPage() {
                                             onChange={(value) => setSkillLevels((current) => current.map((level, id) => id === skill.id ? value : level))}
                                         />
                                     ))}
-                                    {isKafkaServer && <small>Cecilia does not store skill levels in the UID file. Level and Mindscape can still be updated.</small>}
+                                    {isKafkaServer && <small>zinni does not store skill levels in the UID file. Level and Mindscape can still be updated.</small>}
                                 </div>
                                 <label className="hoyo-field">
                                     <span>MINDSCAPE <small>OPTIONAL</small></span>
@@ -2371,7 +2371,7 @@ export default function HoyoPage() {
                                         )}
                                     </select>
                                     {isKafkaServer && potentialIDs.length > 0 && (
-                                        <small>Kafka saves this setting in Cecilia&apos;s per-Agent awakening field; the server template validates the selected P level.</small>
+                                        <small>Kafka saves this setting in zinni&apos;s per-Agent awakening field; the server template validates the selected P level.</small>
                                     )}
                                 </label>
                                 <label className="hoyo-field">
@@ -2424,7 +2424,7 @@ export default function HoyoPage() {
                                     {isSubmitting ? "Unlocking…" : "Unlock selected Agent"}
                                 </button>
                                 <div className="hoyo-rank-note">
-                                    {isKafkaServer ? "Disconnect the game client before editing. Cecilia stays running; a backup is created automatically." : "If Remielle is running, this disconnects the selected UID before updating its save. A backup is created automatically."}
+                                    {isKafkaServer ? "Disconnect the game client before editing. zinni stays running; a backup is created automatically." : "If Remielle is running, this disconnects the selected UID before updating its save. A backup is created automatically."}
                                 </div>
                                 <button
                                     type="button"

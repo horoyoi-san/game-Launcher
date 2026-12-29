@@ -200,9 +200,9 @@ export default function RelicsInfo() {
 
   return (
     <div className="relative h-[min(72dvh,calc(100dvh-8rem))] min-h-[20rem] w-full">
-      <div className="absolute inset-0 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_21rem] xl:grid-cols-[minmax(0,1fr)_25rem]">
+      <div className="absolute inset-0 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_clamp(220px,25%,320px)]">
         <div className="relative flex min-h-0 items-center justify-center">
-          <div className="relative aspect-square w-full max-w-[740px] select-none lg:-translate-x-8 lg:-translate-y-12">
+          <div className="relative aspect-square w-full max-w-[740px] select-none lg:h-[90%] lg:w-auto lg:max-w-full lg:-translate-x-4">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-[13%] rounded-full border-2 border-blue-100/90 shadow-[0_0_22px_rgba(147,197,253,0.8),inset_0_0_24px_rgba(96,165,250,0.3)]"
@@ -299,7 +299,7 @@ export default function RelicsInfo() {
           </div>
         </div>
 
-        <aside className="hsr-lightcone-panel relative z-20 max-h-40 w-full overflow-y-auto pt-1 text-right text-sm text-white sm:max-h-48 sm:text-base lg:absolute lg:bottom-24 lg:right-0 lg:top-0 lg:max-h-none lg:w-[min(25rem,calc(100vw-var(--launcher-rail-width)-2rem))] lg:text-xl">
+        <aside className="hsr-lightcone-panel relative z-20 flex max-h-40 w-full flex-col overflow-hidden pt-1 text-right text-sm text-white sm:max-h-48 lg:absolute lg:bottom-20 lg:right-0 lg:top-0 lg:max-h-none lg:w-[clamp(220px,25%,320px)] lg:text-base">
           {(["HP", "ATK", "DEF"] as const).map((key) => {
             const stat = relicStats?.[key];
             return stat ? (
@@ -308,27 +308,27 @@ export default function RelicsInfo() {
                   <Image src={`${process.env.CDN_URL}/${stat.icon}`} alt="" width={22} height={22} unoptimized className="h-[22px] w-[22px] object-contain" />
                   {stat.name}
                 </span>
-                <span className="font-mono text-xl">{Math.round(stat.value)}</span>
+                <span className="font-mono text-base">{Math.round(stat.value)}</span>
               </div>
             ) : null;
           })}
-          <div className="mt-2 flex items-center gap-3 text-left text-2xl font-semibold">
+          <div className="mt-2 flex shrink-0 items-center gap-2 text-left text-lg font-semibold">
             <p className="shrink-0">{transI18n("setEffects")}</p>
             <span aria-hidden="true" className="h-px flex-1 bg-white/35" />
           </div>
-          <div className="max-h-[55vh] overflow-y-auto text-left">
+          <div className="min-h-0 flex-1 overflow-y-auto text-left">
             {relicEffects.map((setEffect) => {
               const relicInfo = mapRelicSet[setEffect.key];
               if (!relicInfo) return null;
               return (
                 <div key={setEffect.key} className="py-1.5">
-                  <p className="text-xl font-bold leading-snug text-amber-300">
+                  <p className="text-base font-bold leading-snug text-amber-300">
                     {getLocaleName(locale, relicInfo.Name)} ({setEffect.count})
                   </p>
                   {Object.entries(relicInfo.Skills).map(([requireNum, value]) => {
                     if (Number(requireNum) > setEffect.count) return null;
                     return (
-                      <p key={requireNum} className="mt-1 text-xl leading-[1.3] text-emerald-300">
+                      <p key={requireNum} className="mt-1 text-sm leading-[1.4] text-emerald-300">
                         {replaceByParam(getLocaleName(locale, value.Desc), value.Param || [])}
                       </p>
                     );
@@ -345,21 +345,21 @@ export default function RelicsInfo() {
         <button
           type="button"
           onClick={() => setIsOpenManageProfiles(true)}
-          className="h-12 w-[min(8rem,28vw)] shrink-0 rounded-full border border-white/80 bg-white/90 px-3 text-sm font-bold text-black shadow-sm hover:bg-white sm:text-base"
+          className="h-8 whitespace-nowrap w-[min(6.5rem,25vw)] shrink-0 rounded-full border border-white/80 bg-white/90 px-2 text-xs font-semibold text-black shadow-sm hover:bg-white"
         >
           {transI18n("loadout")}
         </button>
         <button
           type="button"
           onClick={() => setIsOpenQuickView(true)}
-          className="hidden h-12 w-32 shrink-0 rounded-full border border-white/80 bg-white/90 px-3 text-base font-bold text-black shadow-sm hover:bg-white sm:inline-flex sm:items-center sm:justify-center"
+          className="hidden h-8 w-28 whitespace-nowrap shrink-0 rounded-full border border-white/80 bg-white/90 px-2 text-xs font-semibold text-black shadow-sm hover:bg-white sm:inline-flex sm:items-center sm:justify-center"
         >
           {transI18n("quickView")}
         </button>
         <button
           type="button"
           onClick={() => router.push(`/relic-picker?slot=${selectedRelicSlot || "1"}`, { scroll: false })}
-          className="h-12 w-[min(12rem,34vw)] shrink-0 rounded-full border border-white/80 bg-white/90 px-3 text-sm font-bold text-black shadow-sm hover:bg-white sm:text-base"
+          className="h-8 whitespace-nowrap w-[min(9rem,30vw)] shrink-0 rounded-full border border-white/80 bg-white/90 px-2 text-xs font-semibold text-black shadow-sm hover:bg-white"
         >
           {transI18n("switch")}
         </button>
