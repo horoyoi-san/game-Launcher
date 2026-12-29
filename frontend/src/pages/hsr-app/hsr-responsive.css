@@ -143,6 +143,8 @@
 
 /* Keep the avatar selector clear of the window edge. */
 .hsr-app .detail-avatar-strip {
+    width: 65%;
+    min-height: 120px;
     padding-top: clamp(6px, 1.2vh, 14px);
     flex-shrink: 0;
     min-width: 0;
@@ -384,3 +386,19 @@
     .hsr-eidolon-details { border-left: 0; }
 }
 
+.hsr-app,
+.hsr-app *,
+.hsr-content-overlay,
+.hsr-content-overlay * {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none;
+}
+
+.hsr-app::-webkit-scrollbar,
+.hsr-app *::-webkit-scrollbar,
+.hsr-content-overlay::-webkit-scrollbar,
+.hsr-content-overlay *::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}

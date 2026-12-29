@@ -46,7 +46,7 @@ function HsrLayout() {
             <main className="flex min-h-0 w-full flex-1 overflow-hidden">
                 <PageNavigationRegion />
                 <section className="flex h-full min-w-0 flex-1 flex-col overflow-hidden">
-                    <div className="detail-avatar-strip shrink-0 bg-transparent">
+                    <div className="detail-avatar-strip min-h-[160px] w-full shrink-0 bg-transparent">
                         <AvatarBar layout="strip" />
                     </div>
                     <ActionBar />

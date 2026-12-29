@@ -29,10 +29,12 @@ async function hasZenlessExecutable(gameDir: string) {
 export default function ZenlessSystemPage() {
     const navigate = useNavigate();
     const { serverChoice, setServerChoice, patchChoice, setPatchChoice, locale, setLocale } = useSettingStore();
-    const { gameRunning, setGameRunning, serverRunning, setServerRunning } = useLauncherStore();
+    const { gameRunning, runningGameId, setGameRunning, serverRunning, setServerRunning } = useLauncherStore();
+    const thisGameRunning = gameRunning && (!runningGameId || runningGameId === "Zenless");
     const [gameDir, setGameDir] = useState(() => localStorage.getItem("installPath:Zenless") || "");
     const [resolvedGameDir, setResolvedGameDir] = useState("");
     const [gameExecutableAvailable, setGameExecutableAvailable] = useState(false);
+    const [pathRevision, setPathRevision] = useState(0);
     const [, setSelectingFolder] = useState(false);
     const [selectingExecutable, setSelectingExecutable] = useState(false);
     const [preparingServer, setPreparingServer] = useState(false);
@@ -113,7 +115,7 @@ export default function ZenlessSystemPage() {
         return () => {
             active = false;
         };
-    }, [resolvedGameDir]);
+    }, [resolvedGameDir, pathRevision]);
 
     useEffect(() => {
         let active = true;
@@ -143,6 +145,7 @@ export default function ZenlessSystemPage() {
             if (!selected) return;
             setGameDir(selected);
             setGameExecutableAvailable(false);
+            setPathRevision(value => value + 1);
             localStorage.setItem("installPath:Zenless", selected);
             toast.success("Zenless game folder selected");
         } catch (error) {
@@ -170,6 +173,7 @@ export default function ZenlessSystemPage() {
             setGameDir(folder);
             setResolvedGameDir(folder);
             setGameExecutableAvailable(true);
+            setPathRevision(value => value + 1);
             localStorage.setItem("installPath:Zenless", folder);
             toast.success("Zenless game file selected");
         } catch (error) {
@@ -237,6 +241,8 @@ export default function ZenlessSystemPage() {
                 throw new Error(patchError || "Install or update the selected client patch using Patch & Config Tools.");
             }
 
+            const executable = await FSService.Join(resolvedGameDir, patchChoice === "kafka" ? "Kafka.exe" : "Sunbringer.exe");
+            if (!(await FSService.FileExists(executable))) throw new Error("The selected game launch file is missing. Check the game folder and selected launch mode.");
             if (!serverRunning) {
                 const [started, serverError] = serverChoice === "kafka"
                     ? await FSService.StartKafkaServer()
@@ -246,12 +252,12 @@ export default function ZenlessSystemPage() {
                 await new Promise((resolve) => window.setTimeout(resolve, 2000));
             }
 
-            const executable = await FSService.Join(resolvedGameDir, patchChoice === "kafka" ? "Kafka.exe" : "Sunbringer.exe");
+            setGameRunning(true, "Zenless");
             const [started, startError] = await FSService.StartWithConsole(executable);
             if (!started) throw new Error(startError || "Could not start the patched game");
-            setGameRunning(true);
             toast.success(`Launching Zenless with ${patchChoice === "kafka" ? "Kafka" : "Sunbringer"} patch`);
         } catch (error) {
+            if (useLauncherStore.getState().runningGameId === "Zenless") setGameRunning(false);
             toast.error(error instanceof Error ? error.message : "Could not launch patched Zenless Zone Zero");
         } finally {
             setLaunching(false);
@@ -304,13 +310,14 @@ export default function ZenlessSystemPage() {
                     <div className="sunbringer-system__field-scroll"><span /></div>
                 </section></section>
             <div className="sunbringer-system__bottom-actions">
-                <button type="button" className="sunbringer-system__bottom-start" onClick={() => void launchPatchedGame()} disabled={launching || selectingExecutable || gameRunning}><Play size={17} fill="currentColor" />{selectingExecutable ? "Choosing game file..." : launching ? "Launching..." : gameRunning ? "Game running" : gameExecutableAvailable ? "Start Game" : "Select game file"}</button>
+                <button type="button" className="sunbringer-system__bottom-start" onClick={() => void launchPatchedGame()} disabled={launching || selectingExecutable || gameRunning}><Play size={17} fill="currentColor" />{selectingExecutable ? "Choosing game file..." : launching ? "Launching..." : thisGameRunning ? "Game running" : gameRunning ? "Another game is running" : gameExecutableAvailable ? "Start Game" : "Select game file"}</button>
                 <button type="button" className="sunbringer-system__bottom-menu" aria-label="Quick menu" onClick={() => setQuickMenuOpen((open) => !open)}><Menu size={20} /></button>
             </div>
             {quickMenuOpen && <div className="sunbringer-system__quick-menu">
                 <p>GAME SYSTEMS</p><button onClick={() => { setSettingsTab("updates"); setSettingsOpen(true); setQuickMenuOpen(false); }}><RefreshCw size={15} />Check for updates</button><button onClick={() => { setSettingsTab("server"); setSettingsOpen(true); setQuickMenuOpen(false); }}><Server size={15} />Server settings</button>
                 <p>BACKGROUND</p><button onClick={() => { setBackgroundUrl(""); setBackgroundUrlOpen(true); }}><ImageIcon size={15} />Set Background URL</button>{["/video5.mp4", "/video6.mp4", "/video7.mp4", "/video8.mp4"].map((source, i) => <button key={source} onClick={() => setSystemVideo(source)}><ImageIcon size={15} />Background {i + 1}</button>)}<button onClick={() => setSystemVideo("")}><RefreshCw size={15} />Reset to Default Background</button>
                 <p>GAME CONFIGURATION</p><button onClick={() => { setQuickMenuOpen(false); setIsToolsOpen(true); }} disabled={!resolvedGameDir}><FileText size={15} />Edit offsets / config files</button><button onClick={() => { setQuickMenuOpen(false); void chooseGameFolder(); }}><FolderOpen size={15} />Change game location</button><button onClick={() => { setQuickMenuOpen(false); void openFolder("./server", "Server folder"); }}><FolderOpen size={15} />Open server folder</button>
+                <button onClick={() => { setQuickMenuOpen(false); void chooseGameExecutable(); }}><Gamepad2 size={15} />Choose game executable</button>
             </div>}
             {backgroundUrlOpen && <div className="sunbringer-system__modal-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) setBackgroundUrlOpen(false); }}><section className="sunbringer-system__mini-modal"><h2>Set Background URL</h2><input autoFocus value={backgroundUrl} onChange={(event) => setBackgroundUrl(event.target.value)} placeholder="https://...mp4"/><footer><button onClick={() => setBackgroundUrlOpen(false)}>Cancel</button><button onClick={() => { setSystemVideo(backgroundUrl.trim()); setBackgroundUrlOpen(false); }}>Save</button></footer></section></div>}
             {settingsOpen && <div className="sunbringer-system__modal-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) setSettingsOpen(false); }}><section className="sunbringer-system__settings" role="dialog" aria-modal="true"><header><div className="sunbringer-system__settings-title"><span><Monitor size={20}/></span><div><small>PREFERENCES</small><h2>Settings</h2></div></div><button aria-label="Close settings" onClick={() => setSettingsOpen(false)}><X size={18}/></button></header><nav><small className="sunbringer-system__settings-nav-label">SYSTEM</small>{([ ["server", "Game server", "NAP BACKEND", Server], ["display", "Display", "WINDOW", Monitor], ["language", "Language", "INTERFACE", Languages], ["updates", "Updates", "VERSION", RefreshCw], ["shutdown", "Shutdown", "BEHAVIOR", Power] ] as const).map(([tab, label, hint, Icon]) => <button key={tab} className={settingsTab === tab ? "active" : ""} onClick={() => setSettingsTab(tab)}><Icon size={16}/><span><b>{label}</b><small>{hint}</small></span>{settingsTab === tab && <i/>}</button>)}<div className="sunbringer-system__local-config"><i/><span>LOCAL CONFIG<small>SUNBRINGER / NAP</small></span></div></nav><article>

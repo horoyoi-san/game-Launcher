@@ -10,6 +10,7 @@ import (
 	"time"
 
 	"SilverWolf999-launcher/pkg/constant"
+	"SilverWolf999-launcher/pkg/hiddenexec"
 
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"golang.org/x/sys/windows"
@@ -113,11 +114,13 @@ func monitorLaunchedGame(gameDir string, launcherDone <-chan struct{}) {
 			launcherDone = nil
 		case <-launchGrace:
 			if !detected {
+				application.Get().Event.Emit("game:exit")
 				return
 			}
 			launchGrace = nil
 		case <-timer.C:
 			if !detected {
+				application.Get().Event.Emit("game:exit")
 				return
 			}
 		case <-ticker.C:
@@ -140,6 +143,8 @@ $processes=Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-O
 } | Where-Object { $_.ExecutablePath.StartsWith($target, [System.StringComparison]::OrdinalIgnoreCase) }
 if ($processes) { 'RUNNING' }
 `
-	output, err := exec.Command("powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-Command", script).CombinedOutput()
+	command := exec.Command("powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-Command", script)
+	hiddenexec.HideWindow(command)
+	output, err := command.CombinedOutput()
 	return err == nil && strings.TrimSpace(string(output)) == "RUNNING"
 }

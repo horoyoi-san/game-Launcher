@@ -33,10 +33,7 @@ func (f *FSService) PickFolder() (string, error) {
 	} else {
 		dialog.SetTitle("Select a file/directory")
 	}
-	if path, err := dialog.PromptForSingleSelection(); err == nil {
-		return path, nil
-	}
-	return "", nil
+	return dialogSelection(dialog.PromptForSingleSelection())
 }
 
 func (f *FSService) PickFile(filter string) (string, error) {
@@ -60,10 +57,16 @@ func (f *FSService) PickFile(filter string) (string, error) {
 		dialog.AddFilter("Config and text files (*.txt;*.zon;*.json;*.ini;*.cfg)", "*.txt;*.zon;*.json;*.ini;*.cfg")
 		dialog.AddFilter("All files (*.*)", "*.*")
 	}
-	if path, err := dialog.PromptForSingleSelection(); err == nil {
-		return path, nil
+	return dialogSelection(dialog.PromptForSingleSelection())
+}
+
+// Wails reports cancellation as an error on Windows. Preserve other errors so
+// the caller can show why a file picker failed.
+func dialogSelection(path string, err error) (string, error) {
+	if err != nil && strings.EqualFold(err.Error(), "cancelled by user") {
+		return "", nil
 	}
-	return "", nil
+	return path, err
 }
 
 func (f *FSService) DirExists(path string) bool {

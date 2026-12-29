@@ -461,7 +461,7 @@ export default function DetailPage() {
                                     fill
                                     unoptimized
                                     sizes="320px"
-                                    className="object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]"
+                                    className="object-cover object-[center_20%] transition-transform duration-300 group-hover:scale-[1.03]"
                                 />
                             )}
                             <span className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent" />

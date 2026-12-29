@@ -19,6 +19,7 @@ import type { SophonBuild } from "@/components/sophonBuildSelector";
 import SophonDownloadStatus from "@/components/sophonDownloadStatus";
 import useLauncherStore from "@/stores/launcherStore";
 import useSophonDownloadStore from "@/stores/sophonDownloadStore";
+import { findGameExecutable } from "@/helper/gameLaunchPaths";
 
 type GameConfig = {
   id: string;
@@ -49,7 +50,8 @@ function isAbsolutePath(path: string) {
 
 export default function SophonGamePage({ gameId }: SophonGamePageProps) {
   const prefersReducedMotion = useReducedMotion() ?? false;
-  const { gameRunning, setGameRunning } = useLauncherStore();
+  const { gameRunning, runningGameId, setGameRunning } = useLauncherStore();
+  const thisGameRunning = gameRunning && (!runningGameId || runningGameId === gameId);
   const activeDownload = useSophonDownloadStore((state) => state.activeDownload);
   const startGlobalDownload = useSophonDownloadStore((state) => state.startDownload);
   const clearGlobalDownload = useSophonDownloadStore((state) => state.clearDownload);
@@ -82,6 +84,7 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
   const [launchPath, setLaunchPath] = useState("");
   const [launchAvailable, setLaunchAvailable] = useState(false);
   const [launchPathError, setLaunchPathError] = useState("");
+  const [pathRevision, setPathRevision] = useState(0);
   const [selectingFolder, setSelectingFolder] = useState(false);
   const [selectingExecutable, setSelectingExecutable] = useState(false);
   const [isChangingDownloadState, setIsChangingDownloadState] = useState(false);
@@ -290,17 +293,22 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
     const resolveLaunchPath = async () => {
       const savedPath = localStorage.getItem(`launchPath:${gameId}`);
       if (savedPath) {
-        setLaunchPath(savedPath);
-        setLaunchPathError("");
         try {
           const exists = await FSService.FileExists(savedPath);
-          if (active) setLaunchAvailable(exists);
+          if (!active) return;
+          if (exists) {
+            setLaunchPath(savedPath);
+            setLaunchPathError("");
+            setLaunchAvailable(true);
+            return;
+          }
+          localStorage.removeItem(`launchPath:${gameId}`);
         } catch (error) {
           if (active) {
             setLaunchPathError(error instanceof Error ? error.message : "Could not check the game executable");
           }
+          return;
         }
-        return;
       }
       if (!game?.executable || !installPath) {
         setLaunchPath("");
@@ -311,11 +319,10 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
         const installRoot = isAbsolutePath(installPath)
           ? installPath
           : await FSService.Join(await FSService.GetLauncherDir(), installPath);
-        const executable = await FSService.Join(installRoot, game.executable);
-        const exists = await FSService.FileExists(executable);
+        const executable = await findGameExecutable(gameId, installRoot, game.executable);
         if (active) {
           setLaunchPath(executable);
-          setLaunchAvailable(exists);
+          setLaunchAvailable(Boolean(executable));
           setLaunchPathError("");
         }
       } catch (error) {
@@ -330,7 +337,7 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
     return () => {
       active = false;
     };
-  }, [gameId, game?.executable, installPath, downloading]);
+  }, [gameId, game?.executable, installPath, downloading, pathRevision]);
 
   const chooseFolder = async () => {
     setSelectingFolder(true);
@@ -340,6 +347,7 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
         setInstallPath(folder);
         localStorage.setItem(`installPath:${gameId}`, folder);
         localStorage.removeItem(`launchPath:${gameId}`);
+        setPathRevision(value => value + 1);
         setLaunchPath("");
         setLaunchAvailable(false);
         setLaunchPathError("");
@@ -361,10 +369,18 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
           toast.error("The selected game executable does not exist");
           return;
         }
+        if (!/\.exe$/i.test(path)) {
+          toast.error("Select an .exe file.");
+          return;
+        }
+        const folder = await FSService.GetDir(path);
+        setInstallPath(folder);
+        localStorage.setItem(`installPath:${gameId}`, folder);
         setLaunchPath(path);
         setLaunchAvailable(true);
         setLaunchPathError("");
         localStorage.setItem(`launchPath:${gameId}`, path);
+        setPathRevision(value => value + 1);
       }
     } catch (error) {
       toast.error(error instanceof Error ? error.message : "Could not select the game executable");
@@ -374,6 +390,7 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
   };
 
   const launchGame = async () => {
+    if (useLauncherStore.getState().gameRunning) return;
     if (!launchPath) {
       toast.error("Choose the game executable first");
       return;
@@ -383,13 +400,14 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
         toast.error("Game executable was not found. Select the game executable file.");
         return;
       }
+      setGameRunning(true, gameId);
       const [success, message] = await FSService.StartApp(launchPath);
       if (!success) {
         throw new Error(message || "Could not start the game");
       }
-      setGameRunning(true);
       toast.success(`Launching ${game?.name ?? "game"}`);
     } catch (error) {
+      if (useLauncherStore.getState().runningGameId === gameId) setGameRunning(false);
       toast.error(error instanceof Error ? error.message : "Could not launch the game");
     }
   };
@@ -483,8 +501,8 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
           const installRoot = isAbsolutePath(output)
             ? output
             : await FSService.Join(await FSService.GetLauncherDir(), output);
-          const executable = await FSService.Join(installRoot, game.executable);
-          if (await FSService.FileExists(executable)) {
+          const executable = await findGameExecutable(gameId, installRoot, game.executable);
+          if (executable) {
             localStorage.setItem(`launchPath:${gameId}`, executable);
             setLaunchPath(executable);
             setLaunchAvailable(true);
@@ -530,7 +548,7 @@ export default function SophonGamePage({ gameId }: SophonGamePageProps) {
 
   const regionLabel = selectedBuild?.regionLabel ?? selectedBuild?.region ?? game?.region ?? "";
   const isBetaRegion = /BETA/i.test(regionLabel);
-  let downloadButtonLabel = launchAvailable ? (gameRunning ? "Game is running" : "Open game") : "Download game";
+  let downloadButtonLabel = launchAvailable ? (thisGameRunning ? "Game is running" : gameRunning ? "Another game is running" : "Open game") : "Download game";
   if (downloading) {
     switch (activeDownload?.status) {
       case "paused":

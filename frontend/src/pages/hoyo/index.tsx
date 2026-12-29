@@ -140,7 +140,7 @@ const filterWebsiteCatalog = (catalog: HoyoCatalog): HoyoCatalog => ({
     characters: catalog.characters.filter((item) => catalogIdSets.characters.has(item.id)).map((item) => ({
         ...item,
         imagePath: CHARACTER_IMAGES[item.id]
-            ? `/hoyo/characters/${CHARACTER_IMAGES[item.id]}`
+            ? `/hoyo/characters/${encodeURIComponent(CHARACTER_IMAGES[item.id])}`
             : item.imagePath,
     })),
     weapons: catalog.weapons.filter((item) => catalogIdSets.weapons.has(item.id)).map((item) => ({
@@ -425,11 +425,15 @@ function CatalogCard({
     category,
     selected,
     onSelect,
+    disabled = false,
+    eagerArtwork = false,
 }: {
     item: CatalogItem;
     category: Category;
     selected: boolean;
     onSelect: () => void;
+    disabled?: boolean;
+    eagerArtwork?: boolean;
 }) {
     const [imageFailed, setImageFailed] = useState(false);
 
@@ -443,12 +447,13 @@ function CatalogCard({
             type="button"
             className={`hoyo-item-card ${selected ? "is-selected" : ""} ${rarityLabel ? `rarity-${rarity}` : ""}`}
             onClick={onSelect}
+            disabled={disabled}
             aria-pressed={selected}
             title={item.name}
         >
             <span className="hoyo-item-card__art">
                 {item.imagePath && !imageFailed ? (
-                    <img src={item.imagePath} alt="" loading="lazy" onError={() => setImageFailed(true)} />
+                    <img src={item.imagePath} alt="" loading={eagerArtwork ? "eager" : "lazy"} onError={() => setImageFailed(true)} />
                 ) : (
                     <span className="hoyo-item-card__fallback">
                         <span aria-hidden="true">{category === "disks" ? <Sparkles size={24} /> : item.name.slice(0, 1)}</span>
@@ -2548,19 +2553,18 @@ export default function HoyoPage() {
                                     <div className="hoyo-save-inventory__empty">No Agents found in this UID&apos;s save.</div>
                                 ) : (
                                     <>
-                                        <label className="hoyo-save-characters__select">
+                                        <div className="hoyo-save-characters__picker" role="group" aria-label="Agent to keep or delete">
                                             <span>AGENT TO KEEP OR DELETE</span>
-                                            <select
-                                                value={selectedSavedCharacterId ?? ""}
-                                                onChange={(event) => setSaveCharacterId(Number(event.target.value))}
-                                                disabled={isSubmitting}
-                                            >
+                                            <div className="hoyo-save-characters__grid">
                                                 {currentSaveInventory.characters.map((avatarID) => {
-                                                    const agent = catalog.characters.find((item) => item.id === avatarID);
-                                                    return <option key={avatarID} value={avatarID}>{agent?.name ?? `Agent ${avatarID}`}</option>;
+                                                    const agent = catalog.characters.find((item) => item.id === avatarID)
+                                                        ?? { id: avatarID, name: `Agent ${avatarID}`, imageId: "", imagePath: "", rank: 0 };
+                                                    return <CatalogCard key={avatarID} item={agent} category="characters" eagerArtwork
+                                                        selected={selectedSavedCharacterId === avatarID} disabled={isSubmitting}
+                                                        onSelect={() => setSaveCharacterId(avatarID)} />;
                                                 })}
-                                            </select>
-                                        </label>
+                                            </div>
+                                        </div>
                                         {(() => {
                                             const agent = catalog.characters.find((item) => item.id === selectedSavedCharacterId);
                                             if (!agent) return null;
