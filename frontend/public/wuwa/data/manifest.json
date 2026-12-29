@@ -2,7 +2,7 @@
   "game": "ww",
   "version": "4.0",
   "source": "https://ww.nanoka.cc",
-  "updatedAt": "2026-12-24T02:13:02.583Z",
+  "updatedAt": "2026-12-29T04:49:50.052Z",
   "locales": [
     "en",
     "zh",
@@ -146,16 +146,16 @@
       "error": "Error: 404 Not Found: https://static.nanoka.cc/assets/ww/UIResources/UiActivity/Image/RoleHalfBody/T_ActivityRoleOntrialHalfBodySuoMing.webp"
     },
     {
-      "url": "https://static.nanoka.cc/assets/ww/UIResources/UiRole/Image/T_RoleSkillTreeSuoming3.webp",
-      "error": "Error: 404 Not Found: https://static.nanoka.cc/assets/ww/UIResources/UiRole/Image/T_RoleSkillTreeSuoming3.webp"
-    },
-    {
       "url": "https://static.nanoka.cc/assets/ww/UIResources/UiRole/Image/T_RoleSkillTreeSuoming2.webp",
       "error": "Error: 404 Not Found: https://static.nanoka.cc/assets/ww/UIResources/UiRole/Image/T_RoleSkillTreeSuoming2.webp"
     },
     {
       "url": "https://static.nanoka.cc/assets/ww/UIResources/UiRole/Image/T_RoleSkillTreeSuoming1.webp",
       "error": "Error: 404 Not Found: https://static.nanoka.cc/assets/ww/UIResources/UiRole/Image/T_RoleSkillTreeSuoming1.webp"
+    },
+    {
+      "url": "https://static.nanoka.cc/assets/ww/UIResources/UiRole/Image/T_RoleSkillTreeSuoming3.webp",
+      "error": "Error: 404 Not Found: https://static.nanoka.cc/assets/ww/UIResources/UiRole/Image/T_RoleSkillTreeSuoming3.webp"
     },
     {
       "url": "https://static.nanoka.cc/assets/ww/UIResources/UiActivity/Image/RoleHalfBody/T_ActivityRoleOntrialHalfBodyYangyang.webp",
